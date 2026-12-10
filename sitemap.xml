@@ -1031,11 +1031,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://evansademilua.vercel.app/work/concepts/</loc>
-    <lastmod>2026-12-10</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://evansademilua.vercel.app/work/caretrac/</loc>
     <lastmod>2026-12-10</lastmod>
     <priority>0.6</priority>
@@ -1076,7 +1071,17 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://evansademilua.vercel.app/blog/ai-receptionist-voice-agent/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://evansademilua.vercel.app/blog/app-development-cost/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://evansademilua.vercel.app/blog/automate-invoices-and-emails/</loc>
     <lastmod>2026-12-10</lastmod>
     <priority>0.7</priority>
   </url>
@@ -1086,7 +1091,17 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://evansademilua.vercel.app/blog/bubble-developer-guide/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://evansademilua.vercel.app/blog/chrome-extension-api-integration/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://evansademilua.vercel.app/blog/church-management-software/</loc>
     <lastmod>2026-12-10</lastmod>
     <priority>0.7</priority>
   </url>
@@ -1101,12 +1116,22 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://evansademilua.vercel.app/blog/custom-crm-development/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://evansademilua.vercel.app/blog/custom-dashboard-small-business/</loc>
     <lastmod>2026-12-10</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://evansademilua.vercel.app/blog/custom-software-vs-off-the-shelf/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://evansademilua.vercel.app/blog/cybersecurity-small-business-website/</loc>
     <lastmod>2026-12-10</lastmod>
     <priority>0.7</priority>
   </url>
@@ -1141,12 +1166,102 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://evansademilua.vercel.app/blog/hire-remote-developer-usa-uk/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://evansademilua.vercel.app/blog/inventory-management-system/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://evansademilua.vercel.app/blog/landing-page-design/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://evansademilua.vercel.app/blog/lead-generation-automation/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://evansademilua.vercel.app/blog/learning-management-system/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://evansademilua.vercel.app/blog/mobile-app-for-small-business/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://evansademilua.vercel.app/blog/mvp-development/</loc>
     <lastmod>2026-12-10</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://evansademilua.vercel.app/blog/n8n-vs-zapier-vs-make/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://evansademilua.vercel.app/blog/openai-api-integration/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://evansademilua.vercel.app/blog/payment-integration-nigeria/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://evansademilua.vercel.app/blog/property-management-software/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://evansademilua.vercel.app/blog/pwa-vs-native-app/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://evansademilua.vercel.app/blog/rag-chatbot-company-documents/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://evansademilua.vercel.app/blog/react-native-vs-flutter/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://evansademilua.vercel.app/blog/saas-development-guide/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://evansademilua.vercel.app/blog/school-management-system/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://evansademilua.vercel.app/blog/shopify-vs-custom-store/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://evansademilua.vercel.app/blog/stripe-integration-guide/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://evansademilua.vercel.app/blog/subscription-website/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://evansademilua.vercel.app/blog/web-developer-dubai-uae-kuwait/</loc>
     <lastmod>2026-12-10</lastmod>
     <priority>0.7</priority>
   </url>
@@ -1166,7 +1281,27 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://evansademilua.vercel.app/blog/website-maintenance-cost/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://evansademilua.vercel.app/blog/website-redesign-checklist/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://evansademilua.vercel.app/blog/website-speed-seo-basics/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://evansademilua.vercel.app/blog/whatsapp-chatbot-business/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://evansademilua.vercel.app/blog/wordpress-vs-custom-website/</loc>
     <lastmod>2026-12-10</lastmod>
     <priority>0.7</priority>
   </url>

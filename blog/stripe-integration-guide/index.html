@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stripe Integration Guide: Checkout and Subscriptions | Evans Ademilua</title>
+<meta name="description" content="A plain English Stripe integration guide: Payment Links, Checkout or embedded forms, subscriptions, webhooks, testing, and the mistakes that cost businesses money.">
+<meta name="theme-color" content="#f7f4ef">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Evans Ademilua blog" href="/blog/feed.xml">
+<link rel="stylesheet" href="/css/site.css">
+<link rel="stylesheet" href="/css/blog.css">
+<script src="/js/theme.js"></script>
+<script src="/js/cursor.js" defer></script>
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://evansademilua.vercel.app/blog/stripe-integration-guide/">
+<meta name="author" content="Evans Ademilua">
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2026-12-11">
+<meta property="article:author" content="Evans Ademilua">
+<meta property="og:site_name" content="Evans Ademilua">
+<meta property="og:title" content="Stripe Integration Guide: Checkout and Subscriptions | Evans Ademilua">
+<meta property="og:description" content="A plain English Stripe integration guide: Payment Links, Checkout or embedded forms, subscriptions, webhooks, testing, and the mistakes that cost businesses money.">
+<meta property="og:url" content="https://evansademilua.vercel.app/blog/stripe-integration-guide/">
+<meta property="og:image" content="https://evansademilua.vercel.app/images/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Evans Ademilua, full stack developer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Stripe Integration Guide: Checkout and Subscriptions | Evans Ademilua">
+<meta name="twitter:description" content="A plain English Stripe integration guide: Payment Links, Checkout or embedded forms, subscriptions, webhooks, testing, and the mistakes that cost businesses money.">
+<meta name="twitter:image" content="https://evansademilua.vercel.app/images/og-image.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://evansademilua.vercel.app/#website","url":"https://evansademilua.vercel.app/","name":"Evans Ademilua","description":"Evans Ademilua, also known as Evans Large and Olufemi Evans Ademilua, is a full stack software developer, cybersecurity enthusiast and the CEO of Large Technologies, based in Lagos, Nigeria and working with clients worldwide. Top Rated on Upwork with 5-star client reviews, he builds websites, web apps, AI chatbots and agents, workflow automation, booking systems, client portals, dashboards, online stores, mobile and desktop apps and browser games for small businesses and startups, and runs his own apps including Presenter, a video editor and an audio studio.","inLanguage":"en","publisher":{"@id":"https://evansademilua.vercel.app/#person"}},{"@type":"Person","@id":"https://evansademilua.vercel.app/#person","name":"Evans Ademilua","alternateName":["Olufemi Ademilua","Olufemi Evans Ademilua","Evans Large"],"url":"https://evansademilua.vercel.app/","image":"https://evansademilua.vercel.app/images/evans-headshot.jpg","jobTitle":"Full Stack Software Developer, CEO of Large Technologies","description":"Evans Ademilua, also known as Evans Large and Olufemi Evans Ademilua, is a full stack software developer, cybersecurity enthusiast and the CEO of Large Technologies, based in Lagos, Nigeria and working with clients worldwide. Top Rated on Upwork with 5-star client reviews, he builds websites, web apps, AI chatbots and agents, workflow automation, booking systems, client portals, dashboards, online stores, mobile and desktop apps and browser games for small businesses and startups, and runs his own apps including Presenter, a video editor and an audio studio.","address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"worksFor":{"@id":"https://evansademilua.vercel.app/#org"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Obafemi Awolowo University"},"knowsAbout":["Full-stack web development","Web development","Web design","Video, PDF, image and QR code tools","Python","FastAPI","React","Next.js","TypeScript","PostgreSQL","Supabase","Workflow automation","n8n","Zapier","Make.com","LLM and AI integration","AI agents","AI chatbots","Bubble.io","Client portals","Booking systems","Dashboards","E-commerce","Payment integration","Mobile app development","Desktop app development","Electron","Browser games","Chrome extensions","API integration","Cybersecurity","Website design","SaaS and MVP development"],"sameAs":["https://www.linkedin.com/in/evansademilua","https://www.upwork.com/freelancers/~018567da5396e7b2fe","https://github.com/Evansrite1"]},{"@type":"Organization","@id":"https://evansademilua.vercel.app/#org","name":"Large Technologies","url":"https://evansademilua.vercel.app/","logo":"https://evansademilua.vercel.app/favicon-192.png","founder":{"@id":"https://evansademilua.vercel.app/#person"},"description":"Software studio led by Evans Ademilua that builds websites, web apps, AI automation, booking systems, client portals and dashboards for businesses worldwide.","sameAs":["https://www.linkedin.com/in/evansademilua","https://www.upwork.com/freelancers/~018567da5396e7b2fe","https://github.com/Evansrite1"]},{"@type":"ProfessionalService","@id":"https://evansademilua.vercel.app/#service","name":"Large Technologies: software development by Evans Ademilua","url":"https://evansademilua.vercel.app/","image":"https://evansademilua.vercel.app/images/og-image.jpg","provider":{"@id":"https://evansademilua.vercel.app/#person"},"parentOrganization":{"@id":"https://evansademilua.vercel.app/#org"},"address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"areaServed":"Worldwide","knowsLanguage":"en","serviceType":["Website design and development","Web app and SaaS development","AI chatbots and AI agents","Workflow and business automation (n8n, Zapier, Make)","Booking and appointment systems","Client portals and membership platforms","Custom dashboards and internal tools","E-commerce and payment integration","Mobile and desktop app development","Browser game development","Chrome extensions and API integrations","Website redesign and speed optimization"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"What Evans builds","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website design and development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Web app and SaaS development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI chatbots and AI agents"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Workflow and business automation (n8n, Zapier, Make)"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Booking and appointment systems"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Client portals and membership platforms"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Custom dashboards and internal tools"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"E-commerce and payment integration"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Mobile and desktop app development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Browser game development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Chrome extensions and API integrations"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website redesign and speed optimization"}}]}},{"@type":"BlogPosting","@id":"https://evansademilua.vercel.app/blog/stripe-integration-guide/#article","headline":"Stripe Integration Guide: Checkout and Subscriptions","description":"A plain English Stripe integration guide: Payment Links, Checkout or embedded forms, subscriptions, webhooks, testing, and the mistakes that cost businesses money.","url":"https://evansademilua.vercel.app/blog/stripe-integration-guide/","mainEntityOfPage":"https://evansademilua.vercel.app/blog/stripe-integration-guide/","datePublished":"2026-12-11","dateModified":"2026-12-11","author":{"@id":"https://evansademilua.vercel.app/#person"},"publisher":{"@id":"https://evansademilua.vercel.app/#org"},"image":"https://evansademilua.vercel.app/images/og-image.jpg","articleSection":"Guides","keywords":"api integration for payment, api integration for payment gateway, api integration for website, api integration cost, api integration patterns, api integration testing, web app development, custom web application, build saas app, build saas application, saas development, saas development cost, build a web app, mobile app development for ecommerce, ecommerce website development, ecommerce website for digital products, online store for small business, hire a developer for a project, hire web developers in usa, hire web developer uk, web app developer for hire, api developer, saas mvp development cost","wordCount":1235,"inLanguage":"en"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://evansademilua.vercel.app/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://evansademilua.vercel.app/blog/"},{"@type":"ListItem","position":3,"name":"Stripe Integration Guide: Checkout and Subscriptions","item":"https://evansademilua.vercel.app/blog/stripe-integration-guide/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the easiest way to accept payments with Stripe?","acceptedAnswer":{"@type":"Answer","text":"Payment Links need no code at all: you create a link in the Stripe dashboard and share it. Stripe Checkout, a hosted payment page, is the next step up and still needs only a small amount of server code."}},{"@type":"Question","name":"Should I use Stripe Checkout or build my own payment form?","acceptedAnswer":{"@type":"Answer","text":"Start with Checkout unless you have a clear reason not to. It handles cards, wallets, many local payment methods, tax and authentication for you. An embedded form gives more design control but takes more work to build and test."}},{"@type":"Question","name":"How do subscriptions work in Stripe?","acceptedAnswer":{"@type":"Answer","text":"You create products and prices in Stripe, the customer subscribes through Checkout, and Stripe charges them on schedule. Your app listens for webhooks to grant or remove access, and the Customer Portal lets customers update cards or cancel."}},{"@type":"Question","name":"Can I use Stripe in a mobile app?","acceptedAnswer":{"@type":"Answer","text":"Yes, for physical goods and services. For digital content used inside an iPhone or Android app, Apple and Google have their own payment rules that change over time, so check the current store guidelines before you decide."}}]}]}</script>
+</head>
+<body>
+<div class="wrap">
+  <header class="site">
+    <a class="mark" href="/"><span class="name">Evans Ademilua</span></a>
+    <nav class="site" aria-label="Main">
+      <a href="/work/">Previous works</a>
+      <a href="/tools/">Tools</a>
+      <a href="/#book" class="nav-cta">Book a free call</a>
+    </nav>
+  </header>
+  <main id="main" class="bl-main">
+    <nav class="bl-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>/</span> <a href="/blog/">Blog</a></nav>
+    <article class="bl-article" style="--c:#22c4d6">
+      <header class="bl-head">
+        <span class="bl-cat">Guides</span>
+        <h1>Stripe Integration Guide: Checkout and Subscriptions</h1>
+        <p class="bl-lead">A plain English Stripe integration guide: Payment Links, Checkout or embedded forms, subscriptions, webhooks, testing, and the mistakes that cost businesses money.</p>
+        <p class="bl-by"><img src="/images/evans-headshot-320.jpg" alt="" width="40" height="40"><span><b>Evans Ademilua</b><br>11 December 2026 &middot; 6 min read</span></p>
+      </header>
+      <div class="bl-layout">
+        <aside class="bl-toc" aria-label="In this article"><b>In this article</b><ol><li><a href="#four-ways-to-take-payments-with-stripe">Four ways to take payments with Stripe</a></li><li><a href="#subscriptions-how-they-actually-work">Subscriptions: how they actually work</a></li><li><a href="#webhooks-the-part-that-matters-most">Webhooks: the part that matters most</a></li><li><a href="#testing-before-you-go-live">Testing before you go live</a></li><li><a href="#things-stripe-can-handle-for-you">Things Stripe can handle for you</a></li><li><a href="#stripe-in-mobile-apps">Stripe in mobile apps</a></li><li><a href="#what-a-stripe-integration-costs">What a Stripe integration costs</a></li><li><a href="#mistakes-to-avoid">Mistakes to avoid</a></li></ol></aside>
+        <div class="bl-body"><p>Stripe is one of the most popular ways to take payments on a website or app, especially for businesses selling to customers in the US, UK and Europe. It can be as simple as a link you send by email or as complete as a full subscription system for a SaaS product. This guide walks through the options from simplest to most custom, explains subscriptions and webhooks in plain English, and lists the mistakes I see most often.</p>
+<p>If most of your customers are in Nigeria or elsewhere in Africa, read <a href="/blog/payment-integration-nigeria/">payment integration in Nigeria</a> first, because Paystack or Flutterwave may suit you better or work alongside Stripe.</p>
+<h2 id="four-ways-to-take-payments-with-stripe">Four ways to take payments with Stripe</h2>
+<h3 id="1-payment-links-no-code">1. Payment Links (no code)</h3>
+<p>Create a product in the Stripe dashboard, generate a link, and share it in an email, a WhatsApp message or a button on your site. Good for selling a few services, taking deposits, or testing demand before you build anything.</p>
+<p><strong>Limit:</strong> your site does not automatically know who paid, unless you connect it with an automation or webhook.</p>
+<h3 id="2-stripe-checkout-hosted-page">2. Stripe Checkout (hosted page)</h3>
+<p>Your server creates a checkout session, the customer is sent to a Stripe hosted payment page, then returns to your site. Stripe handles card entry, Apple Pay and Google Pay, many local payment methods, bank authentication and receipts.</p>
+<p>For most businesses this is the right starting point. The page is well tested, it adapts to the customer's country and device, and card details never touch your server.</p>
+<h3 id="3-embedded-payment-form-elements">3. Embedded payment form (Elements)</h3>
+<p>Stripe's Payment Element puts the payment form inside your own page. You get more control over design and flow, which can matter for a custom web application or a multi step checkout. The trade off is more work: you handle more of the states (loading, errors, authentication) yourself.</p>
+<h3 id="4-fully-custom-flows">4. Fully custom flows</h3>
+<p>Marketplaces that pay out to sellers (Stripe Connect), saved cards charged later, usage based billing, or deposits followed by a balance payment. This is where an experienced developer earns their fee, because the edge cases multiply.</p>
+<h2 id="subscriptions-how-they-actually-work">Subscriptions: how they actually work</h2>
+<p>Subscriptions are where many businesses want Stripe most, and where integrations most often go wrong.</p>
+<h3 id="the-pieces">The pieces</h3>
+<ul>
+<li><strong>Product and price.</strong> For example, "Pro plan, monthly" and "Pro plan, yearly".</li>
+<li><strong>Customer.</strong> Stripe's record of the person or company paying.</li>
+<li><strong>Subscription.</strong> Links the customer to a price and charges them on schedule.</li>
+<li><strong>Invoice.</strong> Created for each billing period, paid automatically from the saved card.</li>
+</ul>
+<h3 id="the-flow">The flow</h3>
+<ol>
+<li>The customer picks a plan on your site.</li>
+<li>Your server creates a Checkout session in subscription mode.</li>
+<li>The customer pays; Stripe creates the subscription.</li>
+<li>Stripe sends your server a webhook. Your app gives the customer access.</li>
+<li>Each month or year, Stripe charges again and sends another webhook.</li>
+<li>If a payment fails, Stripe retries and notifies you. Your app decides when to pause access.</li>
+<li>If the customer cancels, a webhook tells your app to remove access at the end of the period.</li>
+</ol>
+<h3 id="the-customer-portal">The Customer Portal</h3>
+<p>Stripe offers a ready made portal where customers update their card, download invoices, switch plans or cancel. Turning it on saves you building those screens and cuts support emails.</p>
+<p>If you are building a membership or SaaS product, see my articles on <a href="/blog/subscription-website/">subscription websites</a> and <a href="/blog/saas-development-guide/">SaaS development</a> for the product side.</p>
+<h2 id="webhooks-the-part-that-matters-most">Webhooks: the part that matters most</h2>
+<p>A webhook is a message Stripe sends to your server when something happens: a payment succeeded, a subscription renewed, a card failed, a refund went through, a customer disputed a charge.</p>
+<p>Why it matters: the customer's browser is not reliable. They might close the tab, lose signal, or never return to your thank you page. If your app only grants access when the browser comes back, some paying customers get nothing. If your app grants access when the browser says "success" without checking, someone can fake it.</p>
+<p>A solid integration:</p>
+<ul>
+<li><strong>Trusts webhooks, not the browser,</strong> for anything involving money or access</li>
+<li><strong>Verifies the signature</strong> on every webhook, so only Stripe can trigger it</li>
+<li><strong>Handles duplicates.</strong> Stripe may send the same event more than once. Processing it twice must not create two orders.</li>
+<li><strong>Handles events arriving out of order</strong></li>
+<li><strong>Logs everything,</strong> so you can answer "did this customer pay?" in seconds</li>
+</ul>
+<p>The same pattern applies to API integration for payment gateways generally, which is why I check it first when someone asks me to fix a payment problem. It also comes up when I fix Bubble apps, covered in the <a href="/blog/bubble-developer-guide/">Bubble developer guide</a>.</p>
+<h2 id="testing-before-you-go-live">Testing before you go live</h2>
+<p>Stripe has a full test mode with test card numbers, including cards that decline, cards that require authentication, and cards that fail on renewal. Before launch, test:</p>
+<ul>
+<li>A normal successful payment</li>
+<li>A declined card</li>
+<li>A card that requires bank authentication (common in Europe and the UK)</li>
+<li>A subscription renewal and a failed renewal (Stripe lets you simulate time passing for subscriptions)</li>
+<li>A cancellation</li>
+<li>A refund</li>
+<li>Your webhook endpoint receiving and processing each event</li>
+</ul>
+<p>Then make one small real payment and refund it. Test mode cannot catch everything, such as a wrong live key or a webhook pointed at the test endpoint.</p>
+<h2 id="things-stripe-can-handle-for-you">Things Stripe can handle for you</h2>
+<ul>
+<li><strong>Tax.</strong> Stripe Tax can calculate sales tax or VAT where you are registered.</li>
+<li><strong>Fraud screening.</strong> Stripe Radar flags suspicious payments.</li>
+<li><strong>Receipts and invoices.</strong> Sent automatically, with your branding.</li>
+<li><strong>Retries.</strong> Stripe retries failed subscription payments on a schedule you set.</li>
+<li><strong>Multiple currencies.</strong> Show prices in the customer's currency.</li>
+</ul>
+<p>Use these before building your own versions.</p>
+<h2 id="stripe-in-mobile-apps">Stripe in mobile apps</h2>
+<p>Stripe has SDKs for iPhone and Android, and works well for physical products, services and bookings. For digital content or features opened up inside an app, Apple and Google have their own rules about in app purchases, and those rules have been changing in some countries. Check the current guidelines before you design the payment flow. Many apps take subscriptions on the website and let users log in to the app.</p>
+<h2 id="what-a-stripe-integration-costs">What a Stripe integration costs</h2>
+<p>Stripe charges a fee per successful payment, with different rates for international cards, currency conversion and some features. Check Stripe's pricing page for your country.</p>
+<p>The development cost depends on which of the four levels above you need. A Payment Link costs almost nothing to set up. Checkout for a simple product is a small job. A subscription system with plans, trials, upgrades, team seats and an admin view is a real piece of web app development. Write down your plans, prices, trial rules and what happens on a failed payment before asking for a quote; that list alone makes any estimate far more accurate.</p>
+<h2 id="mistakes-to-avoid">Mistakes to avoid</h2>
+<ul>
+<li>Granting access from the browser redirect instead of a webhook</li>
+<li>Not verifying webhook signatures</li>
+<li>Secret keys in front end code or a public repository</li>
+<li>Hard coding prices in your app instead of reading them from Stripe</li>
+<li>No plan for failed renewals</li>
+<li>Forgetting to switch webhooks and keys from test to live</li>
+<li>Creating a new Stripe customer every time the same person pays</li>
+</ul>
+<p>If you need Stripe Checkout, subscriptions or a custom payment flow added to your website or app, or your current setup is losing payments, <a href="/#book">book a free call</a>. I work with clients worldwide, and I will tell you the simplest setup that does the job.</p><section class="bl-faq" aria-labelledby="faq-h"><h2 id="faq-h">Questions people ask</h2><details><summary>What is the easiest way to accept payments with Stripe?</summary><p>Payment Links need no code at all: you create a link in the Stripe dashboard and share it. Stripe Checkout, a hosted payment page, is the next step up and still needs only a small amount of server code.</p></details><details><summary>Should I use Stripe Checkout or build my own payment form?</summary><p>Start with Checkout unless you have a clear reason not to. It handles cards, wallets, many local payment methods, tax and authentication for you. An embedded form gives more design control but takes more work to build and test.</p></details><details><summary>How do subscriptions work in Stripe?</summary><p>You create products and prices in Stripe, the customer subscribes through Checkout, and Stripe charges them on schedule. Your app listens for webhooks to grant or remove access, and the Customer Portal lets customers update cards or cancel.</p></details><details><summary>Can I use Stripe in a mobile app?</summary><p>Yes, for physical goods and services. For digital content used inside an iPhone or Android app, Apple and Google have their own payment rules that change over time, so check the current store guidelines before you decide.</p></details></section>
+          <section class="bl-author">
+            <img src="/images/evans-headshot-320.jpg" alt="Evans Ademilua" width="88" height="88" loading="lazy">
+            <div><b>Written by Evans Ademilua</b><p>Full stack software developer, cybersecurity enthusiast and CEO of Large Technologies. Top Rated on Upwork. I build websites, web apps, AI automation and apps for businesses worldwide.</p>
+            <p><a href="/work/">See my work</a> &nbsp;|&nbsp; <a href="https://www.upwork.com/freelancers/~018567da5396e7b2fe" target="_blank" rel="noopener">Upwork reviews</a> &nbsp;|&nbsp; <a href="https://www.linkedin.com/in/evansademilua" target="_blank" rel="noopener">LinkedIn</a></p></div>
+          </section>
+          <section class="bl-cta"><h2>Want this built for your business?</h2><p>Tell me what you need. I will reply fast with a clear plan and a price that fits your budget.</p><a class="btn primary" href="/#book">Book a free call</a></section>
+        </div>
+      </div>
+    </article>
+    <section class="bl-related" aria-label="More articles"><h2>Keep reading</h2><div class="bl-grid"><a class="bl-card" href="/blog/payment-integration-nigeria/" data-cat="Guides" style="--c:#22c4d6"><span class="bl-cat">Guides</span><b>Payment Integration in Nigeria: Paystack and Flutterwave</b><span class="bl-desc">Payment integration in Nigeria and Africa explained: Paystack vs Flutterwave, cards, bank transfer and USSD, international payments, webhooks and mistakes to avoid.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/cybersecurity-small-business-website/" data-cat="Guides" style="--c:#22c4d6"><span class="bl-cat">Guides</span><b>Cybersecurity for a Small Business Website and App</b><span class="bl-desc">A plain guide to small business website security: safer logins, backups, updates, data protection and the common attacks to watch for, with a simple checklist.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/n8n-vs-zapier-vs-make/" data-cat="AI and automation" style="--c:#ff5b52"><span class="bl-cat">AI and automation</span><b>n8n vs Zapier vs Make: Which Automation Tool to Choose</b><span class="bl-desc">A practical comparison of n8n vs Zapier vs Make for business automation, CRM and lead generation workflows, and when to hire an n8n developer or Zapier expert.</span><span class="bl-meta">6 min read</span></a></div></section>
+  </main>
+  <footer class="bl-foot">
+    <span>Evans Ademilua, Large Technologies</span>
+    <span><a href="/">Home</a> &nbsp;|&nbsp; <a href="/blog/">Blog</a> &nbsp;|&nbsp; <a href="/work/">Previous works</a> &nbsp;|&nbsp; <a href="/tools/">Tools</a></span>
+  </footer>
+</div>
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>

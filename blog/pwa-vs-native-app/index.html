@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PWA vs Native App: When a Progressive Web App Is Enough | Evans Ademilua</title>
+<meta name="description" content="PWA vs native app in plain words: what a progressive web app can and cannot do on iPhone and Android, the real cost difference, and when a PWA is enough.">
+<meta name="theme-color" content="#f7f4ef">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Evans Ademilua blog" href="/blog/feed.xml">
+<link rel="stylesheet" href="/css/site.css">
+<link rel="stylesheet" href="/css/blog.css">
+<script src="/js/theme.js"></script>
+<script src="/js/cursor.js" defer></script>
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://evansademilua.vercel.app/blog/pwa-vs-native-app/">
+<meta name="author" content="Evans Ademilua">
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2026-12-11">
+<meta property="article:author" content="Evans Ademilua">
+<meta property="og:site_name" content="Evans Ademilua">
+<meta property="og:title" content="PWA vs Native App: When a Progressive Web App Is Enough | Evans Ademilua">
+<meta property="og:description" content="PWA vs native app in plain words: what a progressive web app can and cannot do on iPhone and Android, the real cost difference, and when a PWA is enough.">
+<meta property="og:url" content="https://evansademilua.vercel.app/blog/pwa-vs-native-app/">
+<meta property="og:image" content="https://evansademilua.vercel.app/images/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Evans Ademilua, full stack developer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="PWA vs Native App: When a Progressive Web App Is Enough | Evans Ademilua">
+<meta name="twitter:description" content="PWA vs native app in plain words: what a progressive web app can and cannot do on iPhone and Android, the real cost difference, and when a PWA is enough.">
+<meta name="twitter:image" content="https://evansademilua.vercel.app/images/og-image.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://evansademilua.vercel.app/#website","url":"https://evansademilua.vercel.app/","name":"Evans Ademilua","description":"Evans Ademilua, also known as Evans Large and Olufemi Evans Ademilua, is a full stack software developer, cybersecurity enthusiast and the CEO of Large Technologies, based in Lagos, Nigeria and working with clients worldwide. Top Rated on Upwork with 5-star client reviews, he builds websites, web apps, AI chatbots and agents, workflow automation, booking systems, client portals, dashboards, online stores, mobile and desktop apps and browser games for small businesses and startups, and runs his own apps including Presenter, a video editor and an audio studio.","inLanguage":"en","publisher":{"@id":"https://evansademilua.vercel.app/#person"}},{"@type":"Person","@id":"https://evansademilua.vercel.app/#person","name":"Evans Ademilua","alternateName":["Olufemi Ademilua","Olufemi Evans Ademilua","Evans Large"],"url":"https://evansademilua.vercel.app/","image":"https://evansademilua.vercel.app/images/evans-headshot.jpg","jobTitle":"Full Stack Software Developer, CEO of Large Technologies","description":"Evans Ademilua, also known as Evans Large and Olufemi Evans Ademilua, is a full stack software developer, cybersecurity enthusiast and the CEO of Large Technologies, based in Lagos, Nigeria and working with clients worldwide. Top Rated on Upwork with 5-star client reviews, he builds websites, web apps, AI chatbots and agents, workflow automation, booking systems, client portals, dashboards, online stores, mobile and desktop apps and browser games for small businesses and startups, and runs his own apps including Presenter, a video editor and an audio studio.","address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"worksFor":{"@id":"https://evansademilua.vercel.app/#org"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Obafemi Awolowo University"},"knowsAbout":["Full-stack web development","Web development","Web design","Video, PDF, image and QR code tools","Python","FastAPI","React","Next.js","TypeScript","PostgreSQL","Supabase","Workflow automation","n8n","Zapier","Make.com","LLM and AI integration","AI agents","AI chatbots","Bubble.io","Client portals","Booking systems","Dashboards","E-commerce","Payment integration","Mobile app development","Desktop app development","Electron","Browser games","Chrome extensions","API integration","Cybersecurity","Website design","SaaS and MVP development"],"sameAs":["https://www.linkedin.com/in/evansademilua","https://www.upwork.com/freelancers/~018567da5396e7b2fe","https://github.com/Evansrite1"]},{"@type":"Organization","@id":"https://evansademilua.vercel.app/#org","name":"Large Technologies","url":"https://evansademilua.vercel.app/","logo":"https://evansademilua.vercel.app/favicon-192.png","founder":{"@id":"https://evansademilua.vercel.app/#person"},"description":"Software studio led by Evans Ademilua that builds websites, web apps, AI automation, booking systems, client portals and dashboards for businesses worldwide.","sameAs":["https://www.linkedin.com/in/evansademilua","https://www.upwork.com/freelancers/~018567da5396e7b2fe","https://github.com/Evansrite1"]},{"@type":"ProfessionalService","@id":"https://evansademilua.vercel.app/#service","name":"Large Technologies: software development by Evans Ademilua","url":"https://evansademilua.vercel.app/","image":"https://evansademilua.vercel.app/images/og-image.jpg","provider":{"@id":"https://evansademilua.vercel.app/#person"},"parentOrganization":{"@id":"https://evansademilua.vercel.app/#org"},"address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"areaServed":"Worldwide","knowsLanguage":"en","serviceType":["Website design and development","Web app and SaaS development","AI chatbots and AI agents","Workflow and business automation (n8n, Zapier, Make)","Booking and appointment systems","Client portals and membership platforms","Custom dashboards and internal tools","E-commerce and payment integration","Mobile and desktop app development","Browser game development","Chrome extensions and API integrations","Website redesign and speed optimization"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"What Evans builds","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website design and development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Web app and SaaS development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI chatbots and AI agents"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Workflow and business automation (n8n, Zapier, Make)"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Booking and appointment systems"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Client portals and membership platforms"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Custom dashboards and internal tools"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"E-commerce and payment integration"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Mobile and desktop app development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Browser game development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Chrome extensions and API integrations"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website redesign and speed optimization"}}]}},{"@type":"BlogPosting","@id":"https://evansademilua.vercel.app/blog/pwa-vs-native-app/#article","headline":"PWA vs Native App: When a Progressive Web App Is Enough","description":"PWA vs native app in plain words: what a progressive web app can and cannot do on iPhone and Android, the real cost difference, and when a PWA is enough.","url":"https://evansademilua.vercel.app/blog/pwa-vs-native-app/","mainEntityOfPage":"https://evansademilua.vercel.app/blog/pwa-vs-native-app/","datePublished":"2026-12-11","dateModified":"2026-12-11","author":{"@id":"https://evansademilua.vercel.app/#person"},"publisher":{"@id":"https://evansademilua.vercel.app/#org"},"image":"https://evansademilua.vercel.app/images/og-image.jpg","articleSection":"Apps and systems","keywords":"progressive web app development cost, create a web app for iphone, create a web app for android, build a web app, build a web application, web app development, web app development cost, cost to build a web app, how much does it cost to build a web application, web app cost, custom web application, web development app for mobile, build an app for phone, build an app for iphone, build an app for android, build an app for app store, mobile app development cost, how much does it cost to develop a mobile app, develop an app cost, make an app cost, does creating an app cost money, can i develop an app on my own, mobile app development for small business, create an app for small business, web app developers for hire","wordCount":1259,"inLanguage":"en"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://evansademilua.vercel.app/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://evansademilua.vercel.app/blog/"},{"@type":"ListItem","position":3,"name":"PWA vs Native App: When a Progressive Web App Is Enough","item":"https://evansademilua.vercel.app/blog/pwa-vs-native-app/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is a progressive web app?","acceptedAnswer":{"@type":"Answer","text":"A progressive web app is a website built to behave like an app. People open it in the browser, can add it to their home screen with its own icon, and it can work offline and send notifications on supported devices."}},{"@type":"Question","name":"Can a PWA send push notifications on iPhone?","acceptedAnswer":{"@type":"Answer","text":"Yes, since iOS 16.4 Apple supports web push for web apps that the user has added to the home screen. The user has to add the app first and then allow notifications, which is an extra step compared with Android."}},{"@type":"Question","name":"Is a PWA cheaper than a native app?","acceptedAnswer":{"@type":"Answer","text":"Usually yes. You build and maintain one web codebase, with no separate iOS and Android builds and no app store review. You trade away some device features and the discovery that comes from being listed in the app stores."}},{"@type":"Question","name":"Can I put a PWA in the app stores?","acceptedAnswer":{"@type":"Answer","text":"Google Play accepts PWAs wrapped with a tool called Trusted Web Activity. Apple is stricter and expects apps to offer more than a repackaged website, so plan for extra native features if the App Store matters to you."}}]}]}</script>
+</head>
+<body>
+<div class="wrap">
+  <header class="site">
+    <a class="mark" href="/"><span class="name">Evans Ademilua</span></a>
+    <nav class="site" aria-label="Main">
+      <a href="/work/">Previous works</a>
+      <a href="/tools/">Tools</a>
+      <a href="/#book" class="nav-cta">Book a free call</a>
+    </nav>
+  </header>
+  <main id="main" class="bl-main">
+    <nav class="bl-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>/</span> <a href="/blog/">Blog</a></nav>
+    <article class="bl-article" style="--c:#9b6bff">
+      <header class="bl-head">
+        <span class="bl-cat">Apps and systems</span>
+        <h1>PWA vs Native App: When a Progressive Web App Is Enough</h1>
+        <p class="bl-lead">PWA vs native app in plain words: what a progressive web app can and cannot do on iPhone and Android, the real cost difference, and when a PWA is enough.</p>
+        <p class="bl-by"><img src="/images/evans-headshot-320.jpg" alt="" width="40" height="40"><span><b>Evans Ademilua</b><br>11 December 2026 &middot; 6 min read</span></p>
+      </header>
+      <div class="bl-layout">
+        <aside class="bl-toc" aria-label="In this article"><b>In this article</b><ol><li><a href="#what-a-pwa-is-in-plain-words">What a PWA is, in plain words</a></li><li><a href="#what-a-native-app-is">What a native app is</a></li><li><a href="#pwa-vs-native-app-the-real-differences">PWA vs native app: the real differences</a></li><li><a href="#when-a-pwa-is-enough">When a PWA is enough</a></li><li><a href="#when-you-need-a-native-app">When you need a native app</a></li><li><a href="#a-middle-path">A middle path</a></li><li><a href="#questions-to-answer-before-deciding">Questions to answer before deciding</a></li><li><a href="#can-i-build-it-myself">Can I build it myself?</a></li><li><a href="#common-mistakes">Common mistakes</a></li></ol></aside>
+        <div class="bl-body"><p>Many business owners who ask me for an app do not actually need one from the App Store. What they need is something customers can open quickly on their phone, that remembers them, and that works even when the signal is weak. A progressive web app often does exactly that, at a lower cost and with no app store gatekeeping. Here is how to tell when a PWA is enough and when you really need a native app.</p>
+<h2 id="what-a-pwa-is-in-plain-words">What a PWA is, in plain words</h2>
+<p>A progressive web app (PWA) is a website built with a few extra pieces that make it behave like an installed app:</p>
+<ul>
+<li><strong>An install option.</strong> Users can add it to their home screen. It gets its own icon and opens full screen, without the browser bar.</li>
+<li><strong>Offline support.</strong> A small background script, called a service worker, can store pages and data so the app still opens without a connection.</li>
+<li><strong>Notifications.</strong> On Android, and on iPhone for home screen web apps since iOS 16.4, a PWA can send push notifications once the user allows them.</li>
+<li><strong>One codebase.</strong> The same app runs on iPhone, Android, tablets and computers.</li>
+</ul>
+<p>So if you want to create a web app for iPhone and create a web app for Android at the same time, a PWA is the most direct route: you build a web app once and it works on both.</p>
+<h2 id="what-a-native-app-is">What a native app is</h2>
+<p>A native app is downloaded from Apple's App Store or Google Play. It can be fully native (Swift and Kotlin) or cross platform (React Native or Flutter), but either way it is installed through a store and has deeper access to the phone. My <a href="/blog/react-native-vs-flutter/">React Native vs Flutter guide</a> covers those choices.</p>
+<h2 id="pwa-vs-native-app-the-real-differences">PWA vs native app: the real differences</h2>
+<h3 id="cost">Cost</h3>
+<p>Progressive web app development cost is usually lower because there is one codebase, no store submission, and no separate update process for each platform. You fix a bug, deploy, and every user has the fix the next time they open the app. With store apps, each update goes through review and users have to install it.</p>
+<p>Native apps cost more to build and more to maintain, mainly because of two platforms, store requirements, and yearly changes from Apple and Google. My <a href="/blog/app-development-cost/">app development cost guide</a> explains the drivers in detail.</p>
+<h3 id="reach-and-discovery">Reach and discovery</h3>
+<p>A PWA is found through Google, your website, social links, QR codes and messages. There is nothing to download from a store, which removes a big step for first time users.</p>
+<p>A native app can be found by people browsing the App Store or Google Play. In practice, few small business apps are discovered by browsing, but some customers simply trust and expect an app store listing.</p>
+<h3 id="device-features">Device features</h3>
+<p>PWAs can use the camera, location, notifications, payments in the browser, and offline storage. They are weaker at:</p>
+<ul>
+<li>Background tasks that run while the app is closed (for example constant location tracking).</li>
+<li>Bluetooth and some hardware connections, especially on iPhone.</li>
+<li>Deep features such as widgets, advanced camera work, health data and contacts access.</li>
+<li>Payments through Apple Pay and Google Pay are possible on the web, but in app purchases through the stores are not.</li>
+</ul>
+<p>If your idea depends on any of these, lean native.</p>
+<h3 id="install-friction">Install friction</h3>
+<p>On Android, browsers can prompt users to install a PWA. On iPhone, users have to tap Share and then "Add to Home Screen", which many people do not know. You can guide them with a short instruction screen, but expect fewer installs on iPhone. The good news: the app still works perfectly in the browser even if they never install it.</p>
+<h3 id="updates-and-control">Updates and control</h3>
+<p>A PWA updates when you deploy. No waiting for review, no users stuck on old versions. Store apps need review for each release and can be rejected, which matters if you ship changes often.</p>
+<h2 id="when-a-pwa-is-enough">When a PWA is enough</h2>
+<p>From the projects I see, a PWA is usually the right choice for:</p>
+<ul>
+<li><strong>Booking and appointments.</strong> Customers pick a time, pay a deposit, get a reminder. My <a href="/blog/booking-system-for-business/">booking system guide</a> covers the features.</li>
+<li><strong>Ordering</strong> for restaurants, bakeries and shops, where speed from link to checkout matters more than an app icon.</li>
+<li><strong>Client portals</strong> where customers check progress, upload files and approve work. <a href="/work/caretrac/">CareTRAC</a>, the portal I built for Care General Construction, is a good example of this kind of tool: builders and homeowners share progress, photos and approvals in the browser, with no app store involved.</li>
+<li><strong>Internal tools and dashboards</strong> for staff: stock, attendance, field reports, inspections.</li>
+<li><strong>Member areas</strong> for gyms, schools, churches and clubs.</li>
+<li><strong>Testing a new idea</strong> before paying for a full store app.</li>
+</ul>
+<p>In all of these, people mostly need forms, lists, photos, payments and notifications, all of which a PWA handles well.</p>
+<h2 id="when-you-need-a-native-app">When you need a native app</h2>
+<p>Choose a store app when:</p>
+<ul>
+<li>Your app tracks location in the background, such as delivery drivers or fitness tracking.</li>
+<li>It connects to hardware over Bluetooth.</li>
+<li>It needs heavy graphics, real time audio or video, or augmented reality.</li>
+<li>You sell digital content through in app purchases.</li>
+<li>Your customers strongly expect to find you in the App Store, or your competitors' store apps set that expectation.</li>
+<li>You need iPhone notifications to reach users who will not add a web app to the home screen.</li>
+</ul>
+<h2 id="a-middle-path">A middle path</h2>
+<p>You do not have to choose forever. A common, sensible plan:</p>
+<ol>
+<li>Build the core as a web app with a solid backend.</li>
+<li>Make it a PWA so people can install it and use it offline.</li>
+<li>Watch how customers use it for a few months.</li>
+<li>If you hit a real limit, build a store app on top of the same backend.</li>
+</ol>
+<p>Because the backend (accounts, data, payments, admin panel) is often half the work, it carries over and you do not pay for it twice. This is one of the cheapest ways to build a web application now and keep the door open for a store app later.</p>
+<h2 id="questions-to-answer-before-deciding">Questions to answer before deciding</h2>
+<ul>
+<li>Will customers use this weekly, or once a year? Rare use rarely justifies an install.</li>
+<li>Which device features are truly essential on launch day?</li>
+<li>Do your customers mostly use iPhone or Android?</li>
+<li>How often will you ship changes?</li>
+<li>What is the budget for building and for the next two years of upkeep?</li>
+</ul>
+<p>If most of your answers point to "simple features, frequent changes, tight budget", start with a PWA.</p>
+<h2 id="can-i-build-it-myself">Can I build it myself?</h2>
+<p>People ask, "can I develop an app on my own?" For a simple PWA, website builders and AI tools can get you a working prototype. Things get harder with accounts, payments, offline data and security. A sensible route is to prototype yourself, test with real customers, then bring in a developer for the parts that handle money and personal data.</p>
+<h2 id="common-mistakes">Common mistakes</h2>
+<ul>
+<li>Building a store app for something customers use twice a year.</li>
+<li>Promising offline mode without deciding which data must be available offline.</li>
+<li>Forgetting to show iPhone users how to add the app to their home screen.</li>
+<li>Treating the PWA as "just a website" and skipping speed work. Fast loading is the whole point. My <a href="/blog/website-speed-seo-basics/">website speed guide</a> helps.</li>
+</ul>
+<p>If you are unsure whether a PWA or a native app fits your business, <a href="/#book">book a free call</a>. Tell me how your customers will use it, and I will tell you honestly which route gives you the most for your budget.</p><section class="bl-faq" aria-labelledby="faq-h"><h2 id="faq-h">Questions people ask</h2><details><summary>What is a progressive web app?</summary><p>A progressive web app is a website built to behave like an app. People open it in the browser, can add it to their home screen with its own icon, and it can work offline and send notifications on supported devices.</p></details><details><summary>Can a PWA send push notifications on iPhone?</summary><p>Yes, since iOS 16.4 Apple supports web push for web apps that the user has added to the home screen. The user has to add the app first and then allow notifications, which is an extra step compared with Android.</p></details><details><summary>Is a PWA cheaper than a native app?</summary><p>Usually yes. You build and maintain one web codebase, with no separate iOS and Android builds and no app store review. You trade away some device features and the discovery that comes from being listed in the app stores.</p></details><details><summary>Can I put a PWA in the app stores?</summary><p>Google Play accepts PWAs wrapped with a tool called Trusted Web Activity. Apple is stricter and expects apps to offer more than a repackaged website, so plan for extra native features if the App Store matters to you.</p></details></section>
+          <section class="bl-author">
+            <img src="/images/evans-headshot-320.jpg" alt="Evans Ademilua" width="88" height="88" loading="lazy">
+            <div><b>Written by Evans Ademilua</b><p>Full stack software developer, cybersecurity enthusiast and CEO of Large Technologies. Top Rated on Upwork. I build websites, web apps, AI automation and apps for businesses worldwide.</p>
+            <p><a href="/work/">See my work</a> &nbsp;|&nbsp; <a href="https://www.upwork.com/freelancers/~018567da5396e7b2fe" target="_blank" rel="noopener">Upwork reviews</a> &nbsp;|&nbsp; <a href="https://www.linkedin.com/in/evansademilua" target="_blank" rel="noopener">LinkedIn</a></p></div>
+          </section>
+          <section class="bl-cta"><h2>Want this built for your business?</h2><p>Tell me what you need. I will reply fast with a clear plan and a price that fits your budget.</p><a class="btn primary" href="/#book">Book a free call</a></section>
+        </div>
+      </div>
+    </article>
+    <section class="bl-related" aria-label="More articles"><h2>Keep reading</h2><div class="bl-grid"><a class="bl-card" href="/blog/school-management-system/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>School Management System: Admissions, Fees and Results</b><span class="bl-desc">What a school management system should do: admissions, fees, attendance, results and a parents&#x27; portal, plus when a custom build is really worth the money.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/saas-development-guide/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>SaaS Development Guide: Build, Bill and Launch in 2026</b><span class="bl-desc">A plain SaaS development guide for founders: architecture, multi-tenant data, subscription billing, launch steps, and what drives SaaS development cost.</span><span class="bl-meta">7 min read</span></a><a class="bl-card" href="/blog/react-native-vs-flutter/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>React Native vs Flutter vs Native: Which for Your App?</b><span class="bl-desc">React Native vs Flutter vs native, explained for business owners: cost, speed, look and feel, hiring, and which one fits your mobile app for iOS and Android.</span><span class="bl-meta">6 min read</span></a></div></section>
+  </main>
+  <footer class="bl-foot">
+    <span>Evans Ademilua, Large Technologies</span>
+    <span><a href="/">Home</a> &nbsp;|&nbsp; <a href="/blog/">Blog</a> &nbsp;|&nbsp; <a href="/work/">Previous works</a> &nbsp;|&nbsp; <a href="/tools/">Tools</a></span>
+  </footer>
+</div>
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>

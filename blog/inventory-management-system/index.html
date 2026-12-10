@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inventory Management System for Shops and Warehouses | Evans Ademilua</title>
+<meta name="description" content="How an inventory management system works for shops and warehouses: stock tracking, barcodes, reorder alerts, and ready made tools versus custom software.">
+<meta name="theme-color" content="#f7f4ef">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Evans Ademilua blog" href="/blog/feed.xml">
+<link rel="stylesheet" href="/css/site.css">
+<link rel="stylesheet" href="/css/blog.css">
+<script src="/js/theme.js"></script>
+<script src="/js/cursor.js" defer></script>
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://evansademilua.vercel.app/blog/inventory-management-system/">
+<meta name="author" content="Evans Ademilua">
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2026-12-11">
+<meta property="article:author" content="Evans Ademilua">
+<meta property="og:site_name" content="Evans Ademilua">
+<meta property="og:title" content="Inventory Management System for Shops and Warehouses | Evans Ademilua">
+<meta property="og:description" content="How an inventory management system works for shops and warehouses: stock tracking, barcodes, reorder alerts, and ready made tools versus custom software.">
+<meta property="og:url" content="https://evansademilua.vercel.app/blog/inventory-management-system/">
+<meta property="og:image" content="https://evansademilua.vercel.app/images/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Evans Ademilua, full stack developer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Inventory Management System for Shops and Warehouses | Evans Ademilua">
+<meta name="twitter:description" content="How an inventory management system works for shops and warehouses: stock tracking, barcodes, reorder alerts, and ready made tools versus custom software.">
+<meta name="twitter:image" content="https://evansademilua.vercel.app/images/og-image.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://evansademilua.vercel.app/#website","url":"https://evansademilua.vercel.app/","name":"Evans Ademilua","description":"Evans Ademilua, also known as Evans Large and Olufemi Evans Ademilua, is a full stack software developer, cybersecurity enthusiast and the CEO of Large Technologies, based in Lagos, Nigeria and working with clients worldwide. Top Rated on Upwork with 5-star client reviews, he builds websites, web apps, AI chatbots and agents, workflow automation, booking systems, client portals, dashboards, online stores, mobile and desktop apps and browser games for small businesses and startups, and runs his own apps including Presenter, a video editor and an audio studio.","inLanguage":"en","publisher":{"@id":"https://evansademilua.vercel.app/#person"}},{"@type":"Person","@id":"https://evansademilua.vercel.app/#person","name":"Evans Ademilua","alternateName":["Olufemi Ademilua","Olufemi Evans Ademilua","Evans Large"],"url":"https://evansademilua.vercel.app/","image":"https://evansademilua.vercel.app/images/evans-headshot.jpg","jobTitle":"Full Stack Software Developer, CEO of Large Technologies","description":"Evans Ademilua, also known as Evans Large and Olufemi Evans Ademilua, is a full stack software developer, cybersecurity enthusiast and the CEO of Large Technologies, based in Lagos, Nigeria and working with clients worldwide. Top Rated on Upwork with 5-star client reviews, he builds websites, web apps, AI chatbots and agents, workflow automation, booking systems, client portals, dashboards, online stores, mobile and desktop apps and browser games for small businesses and startups, and runs his own apps including Presenter, a video editor and an audio studio.","address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"worksFor":{"@id":"https://evansademilua.vercel.app/#org"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Obafemi Awolowo University"},"knowsAbout":["Full-stack web development","Web development","Web design","Video, PDF, image and QR code tools","Python","FastAPI","React","Next.js","TypeScript","PostgreSQL","Supabase","Workflow automation","n8n","Zapier","Make.com","LLM and AI integration","AI agents","AI chatbots","Bubble.io","Client portals","Booking systems","Dashboards","E-commerce","Payment integration","Mobile app development","Desktop app development","Electron","Browser games","Chrome extensions","API integration","Cybersecurity","Website design","SaaS and MVP development"],"sameAs":["https://www.linkedin.com/in/evansademilua","https://www.upwork.com/freelancers/~018567da5396e7b2fe","https://github.com/Evansrite1"]},{"@type":"Organization","@id":"https://evansademilua.vercel.app/#org","name":"Large Technologies","url":"https://evansademilua.vercel.app/","logo":"https://evansademilua.vercel.app/favicon-192.png","founder":{"@id":"https://evansademilua.vercel.app/#person"},"description":"Software studio led by Evans Ademilua that builds websites, web apps, AI automation, booking systems, client portals and dashboards for businesses worldwide.","sameAs":["https://www.linkedin.com/in/evansademilua","https://www.upwork.com/freelancers/~018567da5396e7b2fe","https://github.com/Evansrite1"]},{"@type":"ProfessionalService","@id":"https://evansademilua.vercel.app/#service","name":"Large Technologies: software development by Evans Ademilua","url":"https://evansademilua.vercel.app/","image":"https://evansademilua.vercel.app/images/og-image.jpg","provider":{"@id":"https://evansademilua.vercel.app/#person"},"parentOrganization":{"@id":"https://evansademilua.vercel.app/#org"},"address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"areaServed":"Worldwide","knowsLanguage":"en","serviceType":["Website design and development","Web app and SaaS development","AI chatbots and AI agents","Workflow and business automation (n8n, Zapier, Make)","Booking and appointment systems","Client portals and membership platforms","Custom dashboards and internal tools","E-commerce and payment integration","Mobile and desktop app development","Browser game development","Chrome extensions and API integrations","Website redesign and speed optimization"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"What Evans builds","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website design and development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Web app and SaaS development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI chatbots and AI agents"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Workflow and business automation (n8n, Zapier, Make)"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Booking and appointment systems"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Client portals and membership platforms"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Custom dashboards and internal tools"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"E-commerce and payment integration"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Mobile and desktop app development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Browser game development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Chrome extensions and API integrations"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website redesign and speed optimization"}}]}},{"@type":"BlogPosting","@id":"https://evansademilua.vercel.app/blog/inventory-management-system/#article","headline":"Inventory Management System for Shops and Warehouses","description":"How an inventory management system works for shops and warehouses: stock tracking, barcodes, reorder alerts, and ready made tools versus custom software.","url":"https://evansademilua.vercel.app/blog/inventory-management-system/","mainEntityOfPage":"https://evansademilua.vercel.app/blog/inventory-management-system/","datePublished":"2026-12-11","dateModified":"2026-12-11","author":{"@id":"https://evansademilua.vercel.app/#person"},"publisher":{"@id":"https://evansademilua.vercel.app/#org"},"image":"https://evansademilua.vercel.app/images/og-image.jpg","articleSection":"Apps and systems","keywords":"custom web application, web app development, web app development cost, build a web app, business dashboard, custom dashboard for business, admin panel development, api integration, api integration for shopify, api integration for logistics, progressive web app development cost, ecommerce website","wordCount":1290,"inLanguage":"en"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://evansademilua.vercel.app/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://evansademilua.vercel.app/blog/"},{"@type":"ListItem","position":3,"name":"Inventory Management System for Shops and Warehouses","item":"https://evansademilua.vercel.app/blog/inventory-management-system/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is an inventory management system?","acceptedAnswer":{"@type":"Answer","text":"It is software that tracks what stock you have, where it is, what is coming in and what is going out. Good systems also warn you before items run out and show which products actually make money."}},{"@type":"Question","name":"Can I manage inventory in Excel?","acceptedAnswer":{"@type":"Answer","text":"Yes, for a small number of products and one person updating it. Spreadsheets start to fail when several people edit at once, when you sell in more than one place, or when you need accurate stock counts in real time."}},{"@type":"Question","name":"Do I need barcode scanners for an inventory system?","acceptedAnswer":{"@type":"Answer","text":"Not always. Many modern systems can use a phone camera to scan barcodes and QR codes. Dedicated scanners are faster for high volume warehouses, but a phone is often enough for a shop or small store room."}},{"@type":"Question","name":"Should I buy inventory software or build a custom one?","acceptedAnswer":{"@type":"Answer","text":"Buy if your needs are standard and a ready made tool connects to the way you sell. Build when you have unusual stock rules, several locations with their own processes, or you need inventory tied closely to production, orders or a custom app."}}]}]}</script>
+</head>
+<body>
+<div class="wrap">
+  <header class="site">
+    <a class="mark" href="/"><span class="name">Evans Ademilua</span></a>
+    <nav class="site" aria-label="Main">
+      <a href="/work/">Previous works</a>
+      <a href="/tools/">Tools</a>
+      <a href="/#book" class="nav-cta">Book a free call</a>
+    </nav>
+  </header>
+  <main id="main" class="bl-main">
+    <nav class="bl-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>/</span> <a href="/blog/">Blog</a></nav>
+    <article class="bl-article" style="--c:#9b6bff">
+      <header class="bl-head">
+        <span class="bl-cat">Apps and systems</span>
+        <h1>Inventory Management System for Shops and Warehouses</h1>
+        <p class="bl-lead">How an inventory management system works for shops and warehouses: stock tracking, barcodes, reorder alerts, and ready made tools versus custom software.</p>
+        <p class="bl-by"><img src="/images/evans-headshot-320.jpg" alt="" width="40" height="40"><span><b>Evans Ademilua</b><br>11 December 2026 &middot; 6 min read</span></p>
+      </header>
+      <div class="bl-layout">
+        <aside class="bl-toc" aria-label="In this article"><b>In this article</b><ol><li><a href="#what-an-inventory-management-system-does">What an inventory management system does</a></li><li><a href="#signs-your-spreadsheet-has-reached-its-limit">Signs your spreadsheet has reached its limit</a></li><li><a href="#features-that-matter">Features that matter</a></li><li><a href="#inventory-for-online-stores">Inventory for online stores</a></li><li><a href="#ready-made-inventory-software-vs-a-custom-system">Ready made inventory software vs a custom system</a></li><li><a href="#dashboards-seeing-stock-at-a-glance">Dashboards: seeing stock at a glance</a></li><li><a href="#web-app-mobile-app-or-both">Web app, mobile app or both?</a></li><li><a href="#what-drives-the-cost">What drives the cost</a></li><li><a href="#how-to-plan-an-inventory-system">How to plan an inventory system</a></li><li><a href="#mistakes-to-avoid">Mistakes to avoid</a></li></ol></aside>
+        <div class="bl-body"><p>Running out of your best seller is painful. Discovering a shelf of stock nobody has bought in a year is painful too. An inventory management system exists to prevent both. Whether you run a single shop, an online store, or a warehouse feeding several locations, this guide explains what a stock management system should do, how to choose one, and when it makes sense to build your own.</p>
+<h2 id="what-an-inventory-management-system-does">What an inventory management system does</h2>
+<p>At its core, inventory software answers four questions at any moment:</p>
+<ol>
+<li><strong>What do we have?</strong> Quantities for every product, size and variant.</li>
+<li><strong>Where is it?</strong> Which shop, warehouse, shelf or bin.</li>
+<li><strong>What is moving?</strong> Sales, returns, transfers, damages and write offs.</li>
+<li><strong>What do we need?</strong> Low stock alerts and suggested reorders.</li>
+</ol>
+<p>Everything else (barcodes, purchase orders, supplier lists, reports) supports those four answers.</p>
+<h2 id="signs-your-spreadsheet-has-reached-its-limit">Signs your spreadsheet has reached its limit</h2>
+<p>Many businesses start with a spreadsheet, and a business dashboard in Excel can carry you a long way. It stops working when:</p>
+<ul>
+<li>Two people update the sheet at once and numbers go wrong</li>
+<li>Online and in store sales both draw from the same stock and you oversell</li>
+<li>Counting stock takes a whole day and still does not match the sheet</li>
+<li>Nobody can say quickly which products are profitable</li>
+<li>Staff write stock changes on paper and type them in later (or forget)</li>
+<li>You open a second location or a warehouse</li>
+</ul>
+<p>If several of these sound familiar, it is time for proper stock management software.</p>
+<h2 id="features-that-matter">Features that matter</h2>
+<h3 id="for-shops-and-retail">For shops and retail</h3>
+<ul>
+<li><strong>Point of sale link:</strong> every sale reduces stock automatically</li>
+<li><strong>Variants:</strong> sizes, colours and styles tracked separately</li>
+<li><strong>Barcode or QR scanning</strong> with a scanner or a phone camera</li>
+<li><strong>Low stock alerts</strong> set per product</li>
+<li><strong>Stock counts</strong> with a simple way to fix differences</li>
+<li><strong>Returns and damages</strong> recorded properly, not just deleted</li>
+</ul>
+<h3 id="for-warehouses">For warehouses</h3>
+<ul>
+<li><strong>Locations and bins</strong> so pickers know exactly where things are</li>
+<li><strong>Goods received</strong> against purchase orders, with checks for missing or damaged items</li>
+<li><strong>Transfers</strong> between warehouses and shops</li>
+<li><strong>Batch numbers and expiry dates</strong> for food, cosmetics and medicine</li>
+<li><strong>Pick, pack and dispatch</strong> steps for orders</li>
+<li><strong>User roles</strong> so warehouse staff, managers and accounts each see the right screens</li>
+</ul>
+<h3 id="for-everyone">For everyone</h3>
+<ul>
+<li><strong>Purchase orders and suppliers:</strong> what you ordered, from whom, at what price</li>
+<li><strong>Stock valuation:</strong> what your inventory is worth</li>
+<li><strong>Reports:</strong> best sellers, slow movers, stock turnover and margin per product</li>
+<li><strong>An audit trail:</strong> who changed what, and when</li>
+</ul>
+<h2 id="inventory-for-online-stores">Inventory for online stores</h2>
+<p>If you sell online, your inventory and your store must agree in real time. Platforms like Shopify and WooCommerce have built in stock tracking that works well for a single store. Things get harder when you sell on your own site, a marketplace and in a physical shop at once. Then you need one source of truth and an API integration for Shopify (or whichever platforms you use) so every channel reads from the same numbers. My <a href="/blog/ecommerce-website-guide/">ecommerce website guide</a> and <a href="/blog/shopify-vs-custom-store/">Shopify vs a custom store</a> cover the store side.</p>
+<h2 id="ready-made-inventory-software-vs-a-custom-system">Ready made inventory software vs a custom system</h2>
+<h3 id="ready-made-tools">Ready made tools</h3>
+<p>There are many solid inventory tools, from simple apps for small shops to large ERP systems that tie stock to accounting, purchasing and manufacturing. They make sense when:</p>
+<ul>
+<li>Your stock rules are standard</li>
+<li>The tool connects to your point of sale, store and accounting software</li>
+<li>You can accept its way of working</li>
+<li>You want to start quickly</li>
+</ul>
+<p>Watch for per user and per location fees, and check whether the features you need are only in the most expensive plan.</p>
+<h3 id="when-a-custom-inventory-system-pays-off">When a custom inventory system pays off</h3>
+<p>A custom web application for inventory makes sense when:</p>
+<ul>
+<li>You make products as well as sell them, and need raw materials, recipes or bills of materials tracked</li>
+<li>You have several locations with their own processes and reporting</li>
+<li>You rent, lend or service items rather than just selling them</li>
+<li>Stock must connect to a custom booking, delivery or field service system</li>
+<li>Licence fees for a big ERP are far beyond what you actually use</li>
+<li>You need a specific workflow, like approvals before stock leaves the building</li>
+</ul>
+<p>Often the best path is a mix: keep your accounting software and store platform, and build a light custom layer on top. My article on <a href="/blog/custom-software-vs-off-the-shelf/">custom software vs off the shelf</a> explains that middle path in more detail.</p>
+<h2 id="dashboards-seeing-stock-at-a-glance">Dashboards: seeing stock at a glance</h2>
+<p>Owners rarely need every stock movement. They need a clear view: what is low, what is not selling, what stock is worth, and how each location is doing. That is a custom dashboard for business problem as much as an inventory problem.</p>
+<p><a href="/work/sky-team-ife/">Sky Team Ife</a> is a live operations dashboard I built for a multi-location organization. It covers attendance, weekly reports and rankings, built on Supabase and Vercel with row-level security so each person only sees what they should. It is not an inventory system, but the same pattern of many locations, each reporting in and leaders seeing the whole picture fits stock very well. More on this in my guide to <a href="/blog/custom-dashboard-small-business/">custom dashboards</a>.</p>
+<h2 id="web-app-mobile-app-or-both">Web app, mobile app or both?</h2>
+<p>Most inventory systems today are web apps that work in a browser on a computer, tablet or phone. For staff on a shop floor or in a warehouse, a progressive web app (a website that installs on a phone like an app) can use the camera for scanning and is usually cheaper than building separate native apps. Progressive web app development cost is often lower because there is one codebase. Native apps make sense for heavy offline use or dedicated scanning devices. My comparison of <a href="/blog/pwa-vs-native-app/">PWA vs native apps</a> goes deeper.</p>
+<h2 id="what-drives-the-cost">What drives the cost</h2>
+<p>How much it costs to build a web application for inventory depends on:</p>
+<ul>
+<li><strong>Number of locations</strong> and whether stock moves between them</li>
+<li><strong>Product complexity:</strong> variants, batches, expiry dates, serial numbers</li>
+<li><strong>Integrations:</strong> point of sale, online stores, accounting, couriers. API integration for logistics or e invoicing adds work depending on the provider.</li>
+<li><strong>Scanning and offline needs</strong></li>
+<li><strong>User roles and approvals</strong></li>
+<li><strong>Reports and dashboards</strong></li>
+<li><strong>Data migration</strong> from spreadsheets or old software</li>
+</ul>
+<p>Admin panel development (managing products, users, locations and settings) is a big part of any inventory build. Do not leave it out of the estimate. See <a href="/blog/app-development-cost/">app development cost</a> for how projects are priced in general.</p>
+<h2 id="how-to-plan-an-inventory-system">How to plan an inventory system</h2>
+<ol>
+<li><strong>List every way stock moves:</strong> purchase, sale, return, transfer, damage, production.</li>
+<li><strong>Map your locations,</strong> including any shelf or bin layout.</li>
+<li><strong>Decide what a "product" is</strong> for you, including variants and units (box vs piece).</li>
+<li><strong>Write down your reorder rules,</strong> even rough ones.</li>
+<li><strong>Pick your top five reports.</strong></li>
+<li><strong>List every system it must talk to.</strong></li>
+<li><strong>Plan a clean stock count</strong> on launch day so you start with true numbers.</li>
+</ol>
+<h2 id="mistakes-to-avoid">Mistakes to avoid</h2>
+<ul>
+<li><strong>Starting with dirty data.</strong> If your opening stock is wrong, every report after is wrong.</li>
+<li><strong>Too many manual steps.</strong> Every time a person retypes a number, errors creep in. Scan where you can.</li>
+<li><strong>Ignoring units.</strong> Buying by the carton and selling by the piece needs clear conversion rules.</li>
+<li><strong>No audit trail,</strong> which makes missing stock impossible to investigate.</li>
+<li><strong>Skipping staff training.</strong> The system is only as accurate as the people using it.</li>
+</ul>
+<p>If stock counts never match, or you are planning a second location and dread the spreadsheet, <a href="/#book">book a free call</a>. We can look at how stock moves in your business today and work out whether a ready made tool, a custom system or a mix of both fits your budget.</p><section class="bl-faq" aria-labelledby="faq-h"><h2 id="faq-h">Questions people ask</h2><details><summary>What is an inventory management system?</summary><p>It is software that tracks what stock you have, where it is, what is coming in and what is going out. Good systems also warn you before items run out and show which products actually make money.</p></details><details><summary>Can I manage inventory in Excel?</summary><p>Yes, for a small number of products and one person updating it. Spreadsheets start to fail when several people edit at once, when you sell in more than one place, or when you need accurate stock counts in real time.</p></details><details><summary>Do I need barcode scanners for an inventory system?</summary><p>Not always. Many modern systems can use a phone camera to scan barcodes and QR codes. Dedicated scanners are faster for high volume warehouses, but a phone is often enough for a shop or small store room.</p></details><details><summary>Should I buy inventory software or build a custom one?</summary><p>Buy if your needs are standard and a ready made tool connects to the way you sell. Build when you have unusual stock rules, several locations with their own processes, or you need inventory tied closely to production, orders or a custom app.</p></details></section>
+          <section class="bl-author">
+            <img src="/images/evans-headshot-320.jpg" alt="Evans Ademilua" width="88" height="88" loading="lazy">
+            <div><b>Written by Evans Ademilua</b><p>Full stack software developer, cybersecurity enthusiast and CEO of Large Technologies. Top Rated on Upwork. I build websites, web apps, AI automation and apps for businesses worldwide.</p>
+            <p><a href="/work/">See my work</a> &nbsp;|&nbsp; <a href="https://www.upwork.com/freelancers/~018567da5396e7b2fe" target="_blank" rel="noopener">Upwork reviews</a> &nbsp;|&nbsp; <a href="https://www.linkedin.com/in/evansademilua" target="_blank" rel="noopener">LinkedIn</a></p></div>
+          </section>
+          <section class="bl-cta"><h2>Want this built for your business?</h2><p>Tell me what you need. I will reply fast with a clear plan and a price that fits your budget.</p><a class="btn primary" href="/#book">Book a free call</a></section>
+        </div>
+      </div>
+    </article>
+    <section class="bl-related" aria-label="More articles"><h2>Keep reading</h2><div class="bl-grid"><a class="bl-card" href="/blog/school-management-system/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>School Management System: Admissions, Fees and Results</b><span class="bl-desc">What a school management system should do: admissions, fees, attendance, results and a parents&#x27; portal, plus when a custom build is really worth the money.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/saas-development-guide/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>SaaS Development Guide: Build, Bill and Launch in 2026</b><span class="bl-desc">A plain SaaS development guide for founders: architecture, multi-tenant data, subscription billing, launch steps, and what drives SaaS development cost.</span><span class="bl-meta">7 min read</span></a><a class="bl-card" href="/blog/react-native-vs-flutter/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>React Native vs Flutter vs Native: Which for Your App?</b><span class="bl-desc">React Native vs Flutter vs native, explained for business owners: cost, speed, look and feel, hiring, and which one fits your mobile app for iOS and Android.</span><span class="bl-meta">6 min read</span></a></div></section>
+  </main>
+  <footer class="bl-foot">
+    <span>Evans Ademilua, Large Technologies</span>
+    <span><a href="/">Home</a> &nbsp;|&nbsp; <a href="/blog/">Blog</a> &nbsp;|&nbsp; <a href="/work/">Previous works</a> &nbsp;|&nbsp; <a href="/tools/">Tools</a></span>
+  </footer>
+</div>
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>

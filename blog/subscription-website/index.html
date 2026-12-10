@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Subscription Website: Membership, Billing and Gated Content | Evans Ademilua</title>
+<meta name="description" content="How to plan a subscription website or membership site: recurring billing, gated content, failed payments, platforms vs a custom build, and what drives the cost.">
+<meta name="theme-color" content="#f7f4ef">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Evans Ademilua blog" href="/blog/feed.xml">
+<link rel="stylesheet" href="/css/site.css">
+<link rel="stylesheet" href="/css/blog.css">
+<script src="/js/theme.js"></script>
+<script src="/js/cursor.js" defer></script>
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://evansademilua.vercel.app/blog/subscription-website/">
+<meta name="author" content="Evans Ademilua">
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2026-12-11">
+<meta property="article:author" content="Evans Ademilua">
+<meta property="og:site_name" content="Evans Ademilua">
+<meta property="og:title" content="Subscription Website: Membership, Billing and Gated Content | Evans Ademilua">
+<meta property="og:description" content="How to plan a subscription website or membership site: recurring billing, gated content, failed payments, platforms vs a custom build, and what drives the cost.">
+<meta property="og:url" content="https://evansademilua.vercel.app/blog/subscription-website/">
+<meta property="og:image" content="https://evansademilua.vercel.app/images/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Evans Ademilua, full stack developer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Subscription Website: Membership, Billing and Gated Content | Evans Ademilua">
+<meta name="twitter:description" content="How to plan a subscription website or membership site: recurring billing, gated content, failed payments, platforms vs a custom build, and what drives the cost.">
+<meta name="twitter:image" content="https://evansademilua.vercel.app/images/og-image.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://evansademilua.vercel.app/#website","url":"https://evansademilua.vercel.app/","name":"Evans Ademilua","description":"Evans Ademilua, also known as Evans Large and Olufemi Evans Ademilua, is a full stack software developer, cybersecurity enthusiast and the CEO of Large Technologies, based in Lagos, Nigeria and working with clients worldwide. Top Rated on Upwork with 5-star client reviews, he builds websites, web apps, AI chatbots and agents, workflow automation, booking systems, client portals, dashboards, online stores, mobile and desktop apps and browser games for small businesses and startups, and runs his own apps including Presenter, a video editor and an audio studio.","inLanguage":"en","publisher":{"@id":"https://evansademilua.vercel.app/#person"}},{"@type":"Person","@id":"https://evansademilua.vercel.app/#person","name":"Evans Ademilua","alternateName":["Olufemi Ademilua","Olufemi Evans Ademilua","Evans Large"],"url":"https://evansademilua.vercel.app/","image":"https://evansademilua.vercel.app/images/evans-headshot.jpg","jobTitle":"Full Stack Software Developer, CEO of Large Technologies","description":"Evans Ademilua, also known as Evans Large and Olufemi Evans Ademilua, is a full stack software developer, cybersecurity enthusiast and the CEO of Large Technologies, based in Lagos, Nigeria and working with clients worldwide. Top Rated on Upwork with 5-star client reviews, he builds websites, web apps, AI chatbots and agents, workflow automation, booking systems, client portals, dashboards, online stores, mobile and desktop apps and browser games for small businesses and startups, and runs his own apps including Presenter, a video editor and an audio studio.","address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"worksFor":{"@id":"https://evansademilua.vercel.app/#org"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Obafemi Awolowo University"},"knowsAbout":["Full-stack web development","Web development","Web design","Video, PDF, image and QR code tools","Python","FastAPI","React","Next.js","TypeScript","PostgreSQL","Supabase","Workflow automation","n8n","Zapier","Make.com","LLM and AI integration","AI agents","AI chatbots","Bubble.io","Client portals","Booking systems","Dashboards","E-commerce","Payment integration","Mobile app development","Desktop app development","Electron","Browser games","Chrome extensions","API integration","Cybersecurity","Website design","SaaS and MVP development"],"sameAs":["https://www.linkedin.com/in/evansademilua","https://www.upwork.com/freelancers/~018567da5396e7b2fe","https://github.com/Evansrite1"]},{"@type":"Organization","@id":"https://evansademilua.vercel.app/#org","name":"Large Technologies","url":"https://evansademilua.vercel.app/","logo":"https://evansademilua.vercel.app/favicon-192.png","founder":{"@id":"https://evansademilua.vercel.app/#person"},"description":"Software studio led by Evans Ademilua that builds websites, web apps, AI automation, booking systems, client portals and dashboards for businesses worldwide.","sameAs":["https://www.linkedin.com/in/evansademilua","https://www.upwork.com/freelancers/~018567da5396e7b2fe","https://github.com/Evansrite1"]},{"@type":"ProfessionalService","@id":"https://evansademilua.vercel.app/#service","name":"Large Technologies: software development by Evans Ademilua","url":"https://evansademilua.vercel.app/","image":"https://evansademilua.vercel.app/images/og-image.jpg","provider":{"@id":"https://evansademilua.vercel.app/#person"},"parentOrganization":{"@id":"https://evansademilua.vercel.app/#org"},"address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"areaServed":"Worldwide","knowsLanguage":"en","serviceType":["Website design and development","Web app and SaaS development","AI chatbots and AI agents","Workflow and business automation (n8n, Zapier, Make)","Booking and appointment systems","Client portals and membership platforms","Custom dashboards and internal tools","E-commerce and payment integration","Mobile and desktop app development","Browser game development","Chrome extensions and API integrations","Website redesign and speed optimization"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"What Evans builds","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website design and development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Web app and SaaS development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI chatbots and AI agents"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Workflow and business automation (n8n, Zapier, Make)"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Booking and appointment systems"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Client portals and membership platforms"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Custom dashboards and internal tools"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"E-commerce and payment integration"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Mobile and desktop app development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Browser game development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Chrome extensions and API integrations"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website redesign and speed optimization"}}]}},{"@type":"BlogPosting","@id":"https://evansademilua.vercel.app/blog/subscription-website/#article","headline":"Subscription Website: Membership, Billing and Gated Content","description":"How to plan a subscription website or membership site: recurring billing, gated content, failed payments, platforms vs a custom build, and what drives the cost.","url":"https://evansademilua.vercel.app/blog/subscription-website/","mainEntityOfPage":"https://evansademilua.vercel.app/blog/subscription-website/","datePublished":"2026-12-11","dateModified":"2026-12-11","author":{"@id":"https://evansademilua.vercel.app/#person"},"publisher":{"@id":"https://evansademilua.vercel.app/#org"},"image":"https://evansademilua.vercel.app/images/og-image.jpg","articleSection":"Websites","keywords":"custom website, custom website cost, api integration for payment, custom web application, custom web application development cost, saas development, build saas, build saas without code, client portal, admin panel development, wordpress","wordCount":1406,"inLanguage":"en"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://evansademilua.vercel.app/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://evansademilua.vercel.app/blog/"},{"@type":"ListItem","position":3,"name":"Subscription Website: Membership, Billing and Gated Content","item":"https://evansademilua.vercel.app/blog/subscription-website/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the difference between a subscription website and a membership site?","acceptedAnswer":{"@type":"Answer","text":"They overlap a lot. A subscription website charges on a schedule, monthly or yearly, for a product, service or content. A membership site is a subscription where what people pay for is access: lessons, a community, tools or premium articles behind a login."}},{"@type":"Question","name":"Which payment provider should I use for recurring billing?","acceptedAnswer":{"@type":"Answer","text":"Stripe is widely used for international cards and has strong subscription tools. Paystack and Flutterwave support recurring payments for many African markets. Pick the one that supports your country as a seller and the payment methods your members actually use."}},{"@type":"Question","name":"Can I start on a membership platform and move to a custom site later?","acceptedAnswer":{"@type":"Answer","text":"Yes, and it is often the smart order. Before you start, check that you can export your member list and that your billing provider lets you move active subscriptions, so you are not forced to ask every member to sign up again."}},{"@type":"Question","name":"How much does a subscription website cost?","acceptedAnswer":{"@type":"Answer","text":"A hosted membership platform usually charges a monthly fee and sometimes a share of each sale. A custom subscription website is a one time build plus hosting and upkeep. The cost depends on billing rules, how content is gated, the number of user types and integrations."}}]}]}</script>
+</head>
+<body>
+<div class="wrap">
+  <header class="site">
+    <a class="mark" href="/"><span class="name">Evans Ademilua</span></a>
+    <nav class="site" aria-label="Main">
+      <a href="/work/">Previous works</a>
+      <a href="/tools/">Tools</a>
+      <a href="/#book" class="nav-cta">Book a free call</a>
+    </nav>
+  </header>
+  <main id="main" class="bl-main">
+    <nav class="bl-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>/</span> <a href="/blog/">Blog</a></nav>
+    <article class="bl-article" style="--c:#ffb347">
+      <header class="bl-head">
+        <span class="bl-cat">Websites</span>
+        <h1>Subscription Website: Membership, Billing and Gated Content</h1>
+        <p class="bl-lead">How to plan a subscription website or membership site: recurring billing, gated content, failed payments, platforms vs a custom build, and what drives the cost.</p>
+        <p class="bl-by"><img src="/images/evans-headshot-320.jpg" alt="" width="40" height="40"><span><b>Evans Ademilua</b><br>11 December 2026 &middot; 6 min read</span></p>
+      </header>
+      <div class="bl-layout">
+        <aside class="bl-toc" aria-label="In this article"><b>In this article</b><ol><li><a href="#what-a-subscription-website-actually-is">What a subscription website actually is</a></li><li><a href="#the-four-parts-of-every-membership-site">The four parts of every membership site</a></li><li><a href="#failed-payments-the-part-nobody-plans-for">Failed payments: the part nobody plans for</a></li><li><a href="#platform-or-custom-build">Platform or custom build?</a></li><li><a href="#what-drives-the-cost">What drives the cost</a></li><li><a href="#planning-checklist">Planning checklist</a></li><li><a href="#mistakes-to-avoid">Mistakes to avoid</a></li><li><a href="#where-a-subscription-site-fits-with-other-systems">Where a subscription site fits with other systems</a></li></ol></aside>
+        <div class="bl-body"><p>Recurring revenue is the reason most people want a subscription website: money that arrives every month instead of starting from zero each time. The hard part is not the payment button. It is everything around it: who can see what, what happens when a card fails, how people cancel, and how you keep members long enough to make the model work. This guide walks through how to plan one properly.</p>
+<h2 id="what-a-subscription-website-actually-is">What a subscription website actually is</h2>
+<p>A subscription website charges people on a schedule and gives them something in return for as long as they keep paying. Common models:</p>
+<ul>
+<li><strong>Content memberships:</strong> premium articles, videos, templates, research or a private podcast</li>
+<li><strong>Community memberships:</strong> a private forum, group calls, a member directory</li>
+<li><strong>Learning memberships:</strong> courses and coaching, which overlap with a <a href="/blog/learning-management-system/">learning management system</a></li>
+<li><strong>Product subscriptions:</strong> coffee, skincare or supplements shipped every month</li>
+<li><strong>Service subscriptions:</strong> monthly maintenance, retainers, support plans</li>
+<li><strong>Software subscriptions:</strong> a tool people log in to use, which is really <a href="/blog/saas-development-guide/">SaaS development</a></li>
+</ul>
+<p>Know which one you are building before anything else. A product subscription is mostly an online store problem, and my <a href="/blog/ecommerce-website-guide/">ecommerce website guide</a> covers it. This article focuses on memberships and gated content, where access is the thing being sold.</p>
+<h2 id="the-four-parts-of-every-membership-site">The four parts of every membership site</h2>
+<h3 id="1-sign-up-and-login">1. Sign up and login</h3>
+<p>People need to create an account, choose a plan and pay in one smooth flow. Every extra screen loses people. Ask for the minimum at sign up and collect the rest later.</p>
+<h3 id="2-recurring-billing">2. Recurring billing</h3>
+<p>This is where the money lives. Your site needs to:</p>
+<ul>
+<li>Charge on the right day, every period</li>
+<li>Handle monthly and yearly plans, and maybe a free trial</li>
+<li>Let members upgrade, downgrade, pause or cancel</li>
+<li>Send receipts and invoices automatically</li>
+<li>Handle failed payments without locking out loyal members instantly</li>
+</ul>
+<p>You should never build card handling yourself. A payment provider does that. The work is the API integration for payment: connecting your site to the provider so that when a payment succeeds, fails or is cancelled, your site updates the member's access correctly. My <a href="/blog/stripe-integration-guide/">Stripe integration guide</a> goes deeper on this, and <a href="/blog/payment-integration-nigeria/">payment integration in Nigeria</a> covers Paystack and Flutterwave.</p>
+<h3 id="3-gated-content">3. Gated content</h3>
+<p>Gated content is anything only paying members can see. Decide the rules early:</p>
+<ul>
+<li>Is everything locked, or is some content free to attract new members?</li>
+<li>Do different plans open up different content?</li>
+<li>Does content drip out over time (week 1, week 2) or is it all available at once?</li>
+<li>What does a non member see when they hit a locked page: a teaser, a preview, or a sign up prompt?</li>
+</ul>
+<p>A good teaser is one of the best sales tools you have. A visitor who reads the first two paragraphs of a strong article is far more likely to pay than one who hits a blank wall.</p>
+<h3 id="4-the-member-area-and-the-admin-side">4. The member area and the admin side</h3>
+<p>Members need a simple account page: their plan, next payment date, invoices, a way to update their card and a clear cancel button. Your team needs an admin view to see members, issue refunds, give free access and check who is about to churn. Admin panel development is easy to forget and often half the work.</p>
+<h2 id="failed-payments-the-part-nobody-plans-for">Failed payments: the part nobody plans for</h2>
+<p>Cards expire. Banks decline payments for no clear reason. If your site cancels access the moment a charge fails, you will lose members who never meant to leave. A sensible approach:</p>
+<ol>
+<li>Retry the charge automatically over a few days (most providers can do this)</li>
+<li>Email the member with a one click link to update their card</li>
+<li>Keep access open for a short grace period</li>
+<li>Only then pause or cancel the membership</li>
+</ol>
+<p>This one flow can matter as much as your marketing, because keeping a member is far cheaper than finding a new one.</p>
+<h2 id="platform-or-custom-build">Platform or custom build?</h2>
+<h3 id="hosted-membership-platforms">Hosted membership platforms</h3>
+<p>Tools like Kajabi, Memberful, Patreon, Substack and Ghost let you launch quickly. Some focus on writers, some on creators, some on courses. On WordPress, plugins like MemberPress or WooCommerce Subscriptions add memberships to an existing site.</p>
+<p><strong>Good for:</strong> testing an idea, a single type of content, a small or medium member base, and anyone who wants to start this month.</p>
+<p><strong>Trade-offs:</strong> monthly fees, sometimes a percentage of every sale, limited control over the member experience, and your brand sits inside someone else's product. If you are weighing WordPress against custom code, see <a href="/blog/wordpress-vs-custom-website/">WordPress vs a custom website</a>.</p>
+<h3 id="a-custom-subscription-website">A custom subscription website</h3>
+<p>A custom website or custom web application makes sense when:</p>
+<ul>
+<li>Your plans have rules no platform supports (team seats, usage limits, regional pricing, credits)</li>
+<li>Membership connects to other systems, like a CRM, a booking tool or a physical product</li>
+<li>Platform fees take a noticeable share of your revenue as you grow</li>
+<li>The member experience is part of what you sell and needs to feel like yours</li>
+<li>You want to own your member data fully</li>
+</ul>
+<p>You can also build saas without code using no code tools for an early version. That is fine for testing, as long as you know where the limits are and can move your members later.</p>
+<h2 id="what-drives-the-cost">What drives the cost</h2>
+<p>People often ask how much a custom website costs for subscriptions. The honest answer is that it depends on a few clear drivers rather than one average number:</p>
+<ul>
+<li><strong>Number of plans and billing rules.</strong> One monthly plan is simple. Trials, coupons, team seats and proration add work.</li>
+<li><strong>How content is gated.</strong> Simple locked pages are cheaper than drip schedules and per plan rules.</li>
+<li><strong>User types.</strong> Members only, or members plus coaches, moderators and admins.</li>
+<li><strong>Integrations.</strong> Email tools, CRM, community software, analytics.</li>
+<li><strong>Content volume and migration.</strong> Moving hundreds of posts or videos takes time.</li>
+<li><strong>Payment providers and currencies.</strong> One provider in one currency is simpler than several.</li>
+</ul>
+<p>Custom web application development cost is a one time build plus hosting, payment provider fees and maintenance. A platform's cost is mostly a monthly fee that grows with you. Compare both over two or three years, not just the first month. My article on <a href="/blog/app-development-cost/">app development cost</a> explains how developers estimate projects like this.</p>
+<h2 id="planning-checklist">Planning checklist</h2>
+<p>Before you talk to a developer or pick a platform, write down:</p>
+<ol>
+<li>What exactly members pay for, in one sentence</li>
+<li>Your plans and prices, including any free tier or trial</li>
+<li>Which content is free, which is gated, and which plan includes what</li>
+<li>How members cancel, pause and get refunds</li>
+<li>What happens when a payment fails</li>
+<li>What your team needs to see each week (new members, cancellations, revenue)</li>
+<li>Where your members are and which payment methods they use</li>
+<li>Which tools the site must connect to</li>
+</ol>
+<p>That list alone will make every quote you get more accurate.</p>
+<h2 id="mistakes-to-avoid">Mistakes to avoid</h2>
+<ul>
+<li><strong>Hiding the cancel button.</strong> It creates angry members, chargebacks and, in some countries, legal trouble. Make cancelling easy and ask why they are leaving.</li>
+<li><strong>No free taste.</strong> If nobody can see what they are paying for, few will pay.</li>
+<li><strong>Launching with too many plans.</strong> Two or three clear options beat seven confusing ones.</li>
+<li><strong>Ignoring email.</strong> Welcome emails, renewal reminders and "you have not logged in" nudges keep members active.</li>
+<li><strong>Trusting the front end for access.</strong> Gated content must be protected on the server, not just hidden in the page, or anyone curious can reach it.</li>
+<li><strong>No export plan.</strong> Make sure you can always get your member list and billing data out.</li>
+</ul>
+<h2 id="where-a-subscription-site-fits-with-other-systems">Where a subscription site fits with other systems</h2>
+<p>A membership site often grows into something bigger. If each member also needs their own private files or progress, it starts to look like a <a href="/blog/client-portal-guide/">client portal</a>. If members book sessions, you need a <a href="/blog/booking-system-for-business/">booking system</a>. If you want to see revenue, churn and engagement in one place, a <a href="/blog/custom-dashboard-small-business/">custom dashboard</a> helps. Plan the first version small, but choose tools that will not trap you when that day comes.</p>
+<p>If you are thinking about a subscription website and want to work out the simplest version that could start earning, <a href="/#book">book a free call</a>. We can go through your plans, your members and your budget and decide whether a platform or a custom build fits better.</p><section class="bl-faq" aria-labelledby="faq-h"><h2 id="faq-h">Questions people ask</h2><details><summary>What is the difference between a subscription website and a membership site?</summary><p>They overlap a lot. A subscription website charges on a schedule, monthly or yearly, for a product, service or content. A membership site is a subscription where what people pay for is access: lessons, a community, tools or premium articles behind a login.</p></details><details><summary>Which payment provider should I use for recurring billing?</summary><p>Stripe is widely used for international cards and has strong subscription tools. Paystack and Flutterwave support recurring payments for many African markets. Pick the one that supports your country as a seller and the payment methods your members actually use.</p></details><details><summary>Can I start on a membership platform and move to a custom site later?</summary><p>Yes, and it is often the smart order. Before you start, check that you can export your member list and that your billing provider lets you move active subscriptions, so you are not forced to ask every member to sign up again.</p></details><details><summary>How much does a subscription website cost?</summary><p>A hosted membership platform usually charges a monthly fee and sometimes a share of each sale. A custom subscription website is a one time build plus hosting and upkeep. The cost depends on billing rules, how content is gated, the number of user types and integrations.</p></details></section>
+          <section class="bl-author">
+            <img src="/images/evans-headshot-320.jpg" alt="Evans Ademilua" width="88" height="88" loading="lazy">
+            <div><b>Written by Evans Ademilua</b><p>Full stack software developer, cybersecurity enthusiast and CEO of Large Technologies. Top Rated on Upwork. I build websites, web apps, AI automation and apps for businesses worldwide.</p>
+            <p><a href="/work/">See my work</a> &nbsp;|&nbsp; <a href="https://www.upwork.com/freelancers/~018567da5396e7b2fe" target="_blank" rel="noopener">Upwork reviews</a> &nbsp;|&nbsp; <a href="https://www.linkedin.com/in/evansademilua" target="_blank" rel="noopener">LinkedIn</a></p></div>
+          </section>
+          <section class="bl-cta"><h2>Want this built for your business?</h2><p>Tell me what you need. I will reply fast with a clear plan and a price that fits your budget.</p><a class="btn primary" href="/#book">Book a free call</a></section>
+        </div>
+      </div>
+    </article>
+    <section class="bl-related" aria-label="More articles"><h2>Keep reading</h2><div class="bl-grid"><a class="bl-card" href="/blog/wordpress-vs-custom-website/" data-cat="Websites" style="--c:#ffb347"><span class="bl-cat">Websites</span><b>WordPress vs Custom Website: Which Fits Your Business?</b><span class="bl-desc">WordPress vs custom website, plus Webflow, Wix and other builders: what each is good at, what each costs to run, and how to choose for your business.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/website-by-industry/" data-cat="Websites" style="--c:#ffb347"><span class="bl-cat">Websites</span><b>What a Business Website Needs, Industry by Industry</b><span class="bl-desc">What a business website needs for restaurants, salons, real estate, clinics, law firms, contractors, coaches, churches, gyms, photographers and startups.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/website-speed-seo-basics/" data-cat="Websites" style="--c:#ffb347"><span class="bl-cat">Websites</span><b>Website Speed and SEO Basics for a Business Site</b><span class="bl-desc">Website speed and SEO basics every business site needs: Core Web Vitals in plain words, page titles, local SEO, Google Business Profile and quick fixes.</span><span class="bl-meta">6 min read</span></a></div></section>
+  </main>
+  <footer class="bl-foot">
+    <span>Evans Ademilua, Large Technologies</span>
+    <span><a href="/">Home</a> &nbsp;|&nbsp; <a href="/blog/">Blog</a> &nbsp;|&nbsp; <a href="/work/">Previous works</a> &nbsp;|&nbsp; <a href="/tools/">Tools</a></span>
+  </footer>
+</div>
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>

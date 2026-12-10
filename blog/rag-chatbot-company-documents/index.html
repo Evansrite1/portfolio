@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RAG Chatbot: An AI That Answers From Your Documents | Evans Ademilua</title>
+<meta name="description" content="How a RAG chatbot answers questions from your company documents, how to keep it accurate and private, what it costs, and how to build one step by step.">
+<meta name="theme-color" content="#f7f4ef">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Evans Ademilua blog" href="/blog/feed.xml">
+<link rel="stylesheet" href="/css/site.css">
+<link rel="stylesheet" href="/css/blog.css">
+<script src="/js/theme.js"></script>
+<script src="/js/cursor.js" defer></script>
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://evansademilua.vercel.app/blog/rag-chatbot-company-documents/">
+<meta name="author" content="Evans Ademilua">
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2026-12-11">
+<meta property="article:author" content="Evans Ademilua">
+<meta property="og:site_name" content="Evans Ademilua">
+<meta property="og:title" content="RAG Chatbot: An AI That Answers From Your Documents | Evans Ademilua">
+<meta property="og:description" content="How a RAG chatbot answers questions from your company documents, how to keep it accurate and private, what it costs, and how to build one step by step.">
+<meta property="og:url" content="https://evansademilua.vercel.app/blog/rag-chatbot-company-documents/">
+<meta property="og:image" content="https://evansademilua.vercel.app/images/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Evans Ademilua, full stack developer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="RAG Chatbot: An AI That Answers From Your Documents | Evans Ademilua">
+<meta name="twitter:description" content="How a RAG chatbot answers questions from your company documents, how to keep it accurate and private, what it costs, and how to build one step by step.">
+<meta name="twitter:image" content="https://evansademilua.vercel.app/images/og-image.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://evansademilua.vercel.app/#website","url":"https://evansademilua.vercel.app/","name":"Evans Ademilua","description":"Evans Ademilua, also known as Evans Large and Olufemi Evans Ademilua, is a full stack software developer, cybersecurity enthusiast and the CEO of Large Technologies, based in Lagos, Nigeria and working with clients worldwide. Top Rated on Upwork with 5-star client reviews, he builds websites, web apps, AI chatbots and agents, workflow automation, booking systems, client portals, dashboards, online stores, mobile and desktop apps and browser games for small businesses and startups, and runs his own apps including Presenter, a video editor and an audio studio.","inLanguage":"en","publisher":{"@id":"https://evansademilua.vercel.app/#person"}},{"@type":"Person","@id":"https://evansademilua.vercel.app/#person","name":"Evans Ademilua","alternateName":["Olufemi Ademilua","Olufemi Evans Ademilua","Evans Large"],"url":"https://evansademilua.vercel.app/","image":"https://evansademilua.vercel.app/images/evans-headshot.jpg","jobTitle":"Full Stack Software Developer, CEO of Large Technologies","description":"Evans Ademilua, also known as Evans Large and Olufemi Evans Ademilua, is a full stack software developer, cybersecurity enthusiast and the CEO of Large Technologies, based in Lagos, Nigeria and working with clients worldwide. Top Rated on Upwork with 5-star client reviews, he builds websites, web apps, AI chatbots and agents, workflow automation, booking systems, client portals, dashboards, online stores, mobile and desktop apps and browser games for small businesses and startups, and runs his own apps including Presenter, a video editor and an audio studio.","address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"worksFor":{"@id":"https://evansademilua.vercel.app/#org"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Obafemi Awolowo University"},"knowsAbout":["Full-stack web development","Web development","Web design","Video, PDF, image and QR code tools","Python","FastAPI","React","Next.js","TypeScript","PostgreSQL","Supabase","Workflow automation","n8n","Zapier","Make.com","LLM and AI integration","AI agents","AI chatbots","Bubble.io","Client portals","Booking systems","Dashboards","E-commerce","Payment integration","Mobile app development","Desktop app development","Electron","Browser games","Chrome extensions","API integration","Cybersecurity","Website design","SaaS and MVP development"],"sameAs":["https://www.linkedin.com/in/evansademilua","https://www.upwork.com/freelancers/~018567da5396e7b2fe","https://github.com/Evansrite1"]},{"@type":"Organization","@id":"https://evansademilua.vercel.app/#org","name":"Large Technologies","url":"https://evansademilua.vercel.app/","logo":"https://evansademilua.vercel.app/favicon-192.png","founder":{"@id":"https://evansademilua.vercel.app/#person"},"description":"Software studio led by Evans Ademilua that builds websites, web apps, AI automation, booking systems, client portals and dashboards for businesses worldwide.","sameAs":["https://www.linkedin.com/in/evansademilua","https://www.upwork.com/freelancers/~018567da5396e7b2fe","https://github.com/Evansrite1"]},{"@type":"ProfessionalService","@id":"https://evansademilua.vercel.app/#service","name":"Large Technologies: software development by Evans Ademilua","url":"https://evansademilua.vercel.app/","image":"https://evansademilua.vercel.app/images/og-image.jpg","provider":{"@id":"https://evansademilua.vercel.app/#person"},"parentOrganization":{"@id":"https://evansademilua.vercel.app/#org"},"address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"areaServed":"Worldwide","knowsLanguage":"en","serviceType":["Website design and development","Web app and SaaS development","AI chatbots and AI agents","Workflow and business automation (n8n, Zapier, Make)","Booking and appointment systems","Client portals and membership platforms","Custom dashboards and internal tools","E-commerce and payment integration","Mobile and desktop app development","Browser game development","Chrome extensions and API integrations","Website redesign and speed optimization"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"What Evans builds","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website design and development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Web app and SaaS development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI chatbots and AI agents"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Workflow and business automation (n8n, Zapier, Make)"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Booking and appointment systems"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Client portals and membership platforms"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Custom dashboards and internal tools"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"E-commerce and payment integration"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Mobile and desktop app development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Browser game development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Chrome extensions and API integrations"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website redesign and speed optimization"}}]}},{"@type":"BlogPosting","@id":"https://evansademilua.vercel.app/blog/rag-chatbot-company-documents/#article","headline":"RAG Chatbot: An AI That Answers From Your Documents","description":"How a RAG chatbot answers questions from your company documents, how to keep it accurate and private, what it costs, and how to build one step by step.","url":"https://evansademilua.vercel.app/blog/rag-chatbot-company-documents/","mainEntityOfPage":"https://evansademilua.vercel.app/blog/rag-chatbot-company-documents/","datePublished":"2026-12-11","dateModified":"2026-12-11","author":{"@id":"https://evansademilua.vercel.app/#person"},"publisher":{"@id":"https://evansademilua.vercel.app/#org"},"image":"https://evansademilua.vercel.app/images/og-image.jpg","articleSection":"AI and automation","keywords":"build ai chatbot with rag, build ai chatbot with custom knowledge base, build ai chatbot for business, build ai chatbot using python, build ai chatbot, ai chatbot in business, ai chatbot for website customer service, cost to build ai chatbot, ai chatbot cost, how to build an ai chat bot, custom gpt for business, custom gpt vs agent, custom gpt cost, does custom gpt cost money, chatgpt custom gpt cost, ai agent development for business, ai development cost breakdown, how much does it cost to build an ai system, ai software development cost, hire generative ai developers, hire ai developers, ai developer for hire, ai software developer for hire, api integration for ai, business process automation with ai, what can ai do for business, how can ai help small businesses","wordCount":1298,"inLanguage":"en"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://evansademilua.vercel.app/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://evansademilua.vercel.app/blog/"},{"@type":"ListItem","position":3,"name":"RAG Chatbot: An AI That Answers From Your Documents","item":"https://evansademilua.vercel.app/blog/rag-chatbot-company-documents/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is a RAG chatbot?","acceptedAnswer":{"@type":"Answer","text":"RAG stands for retrieval augmented generation. When someone asks a question, the system first searches your documents for the most relevant passages, then gives those passages to an AI model so it can write an answer based on them, ideally with links to the sources."}},{"@type":"Question","name":"Is a custom GPT enough, or do I need a custom RAG chatbot?","acceptedAnswer":{"@type":"Answer","text":"A custom GPT with uploaded files is a quick, low cost way to test the idea for internal use. A custom build makes sense when you need it on your website or inside your tools, need per user permissions, need documents to stay in sync automatically, or need tighter control of data and logging."}},{"@type":"Question","name":"Will my company documents be used to train the AI model?","acceptedAnswer":{"@type":"Answer","text":"Major AI API providers state that data sent through their business APIs is not used to train their models by default, but terms differ and change. Read the current data terms of the provider you use and choose settings that match your privacy needs."}},{"@type":"Question","name":"Can a RAG chatbot still give wrong answers?","acceptedAnswer":{"@type":"Answer","text":"Yes. It can retrieve the wrong passage, misread a table, or fill gaps with guesses. Good builds reduce this by citing sources, refusing to answer when nothing relevant is found, keeping documents up to date, and testing against a list of real questions."}}]}]}</script>
+</head>
+<body>
+<div class="wrap">
+  <header class="site">
+    <a class="mark" href="/"><span class="name">Evans Ademilua</span></a>
+    <nav class="site" aria-label="Main">
+      <a href="/work/">Previous works</a>
+      <a href="/tools/">Tools</a>
+      <a href="/#book" class="nav-cta">Book a free call</a>
+    </nav>
+  </header>
+  <main id="main" class="bl-main">
+    <nav class="bl-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>/</span> <a href="/blog/">Blog</a></nav>
+    <article class="bl-article" style="--c:#ff5b52">
+      <header class="bl-head">
+        <span class="bl-cat">AI and automation</span>
+        <h1>RAG Chatbot: An AI That Answers From Your Documents</h1>
+        <p class="bl-lead">How a RAG chatbot answers questions from your company documents, how to keep it accurate and private, what it costs, and how to build one step by step.</p>
+        <p class="bl-by"><img src="/images/evans-headshot-320.jpg" alt="" width="40" height="40"><span><b>Evans Ademilua</b><br>11 December 2026 &middot; 6 min read</span></p>
+      </header>
+      <div class="bl-layout">
+        <aside class="bl-toc" aria-label="In this article"><b>In this article</b><ol><li><a href="#what-rag-means-in-plain-words">What RAG means in plain words</a></li><li><a href="#what-happens-behind-the-scenes">What happens behind the scenes</a></li><li><a href="#where-a-document-assistant-helps-most">Where a document assistant helps most</a></li><li><a href="#accuracy-how-to-keep-answers-right">Accuracy: how to keep answers right</a></li><li><a href="#privacy-who-can-see-what">Privacy: who can see what</a></li><li><a href="#custom-gpt-vs-a-custom-rag-build">Custom GPT vs a custom RAG build</a></li><li><a href="#what-it-costs-to-build">What it costs to build</a></li><li><a href="#a-safe-path-to-launch">A safe path to launch</a></li></ol></aside>
+        <div class="bl-body"><p>Every company has answers buried in documents: policies, price lists, product manuals, contracts, onboarding guides, past proposals. Staff ask the same questions again and again, and customers wait while someone digs through folders. An AI assistant that answers from your own documents, usually called a RAG chatbot, can find and explain those answers in seconds. Done well, it is one of the most useful AI tools a business can have. Done carelessly, it leaks private data or gives confident wrong answers. Here is how to get it right.</p>
+<h2 id="what-rag-means-in-plain-words">What RAG means in plain words</h2>
+<p>RAG stands for retrieval augmented generation. It is a fancy name for a simple idea:</p>
+<ol>
+<li><strong>Retrieval</strong>: when someone asks a question, the system searches your documents for the passages most likely to contain the answer.</li>
+<li><strong>Augmented</strong>: those passages are added to the question.</li>
+<li><strong>Generation</strong>: an AI model writes an answer using only those passages, and points to where it found them.</li>
+</ol>
+<p>Without RAG, a general AI model only knows what it learned in training. It has never seen your refund policy or your installation manual, so it guesses. With RAG, it reads the relevant parts of your documents first, then answers. That is how you build an AI chatbot with a custom knowledge base without training your own model.</p>
+<h2 id="what-happens-behind-the-scenes">What happens behind the scenes</h2>
+<p>A RAG system has two stages.</p>
+<p><strong>Preparing your documents (done once, then kept updated):</strong></p>
+<ul>
+<li>Collect the files: PDFs, Word documents, web pages, help articles, spreadsheets, sometimes emails or tickets.</li>
+<li>Clean them: remove duplicates, old versions and junk.</li>
+<li>Split them into chunks, such as a few paragraphs each, keeping headings so each chunk makes sense alone.</li>
+<li>Turn each chunk into an embedding, a list of numbers that captures its meaning, and store them in a vector database (for example PostgreSQL with pgvector, or a dedicated service).</li>
+</ul>
+<p><strong>Answering a question:</strong></p>
+<ul>
+<li>Turn the question into an embedding too.</li>
+<li>Find the chunks with the closest meaning, often combined with normal keyword search for names and codes.</li>
+<li>Send the best chunks plus the question to the AI model with clear instructions: answer only from these sources, cite them, and say "I do not know" if the answer is not there.</li>
+<li>Show the answer with links to the source documents.</li>
+</ul>
+<p>Most RAG systems are built in Python or JavaScript. If you want to build an AI chatbot using Python, there are mature libraries for every step, but the quality comes from the decisions, not the library.</p>
+<h2 id="where-a-document-assistant-helps-most">Where a document assistant helps most</h2>
+<ul>
+<li><strong>Internal help desk</strong>: HR policies, leave rules, IT how tos, expense rules.</li>
+<li><strong>Sales support</strong>: product specs, pricing rules, past proposals, case studies.</li>
+<li><strong>Customer service</strong>: an AI chatbot for website customer service that answers from your help articles and policies. My <a href="/blog/ai-chatbot-for-website/">AI chatbot for website guide</a> covers the website side.</li>
+<li><strong>Technical manuals</strong>: field staff asking "how do I reset model X?" from a phone.</li>
+<li><strong>Legal and compliance teams</strong>: finding clauses across contracts, with a person always checking the result.</li>
+<li><strong>Onboarding</strong>: new staff asking questions they would feel awkward asking a manager five times.</li>
+</ul>
+<h2 id="accuracy-how-to-keep-answers-right">Accuracy: how to keep answers right</h2>
+<p>A RAG chatbot is only as good as its sources and its rules.</p>
+<h3 id="clean-current-documents">Clean, current documents</h3>
+<p>If three versions of the price list exist, the assistant may quote the old one. Decide which folder is the source of truth, remove outdated files, and set up automatic syncing so updates flow in.</p>
+<h3 id="show-sources-every-time">Show sources every time</h3>
+<p>Every answer should link to the document and section it came from. That lets people check quickly and builds trust. Answers with no source should be treated as suspicious.</p>
+<h3 id="allow-i-do-not-know">Allow "I do not know"</h3>
+<p>Instruct the model to say it could not find the answer rather than guess, and offer a next step, such as contacting a person. This one rule prevents most embarrassing mistakes.</p>
+<h3 id="watch-out-for-tables-and-scans">Watch out for tables and scans</h3>
+<p>Spreadsheets, complex tables and scanned PDFs often extract badly. Convert important tables into clean text or structured data, and run text recognition on scans.</p>
+<h3 id="test-with-real-questions">Test with real questions</h3>
+<p>Collect 30 to 50 real questions people ask, with the correct answers. Run them after every change. If accuracy drops, you know before your staff or customers do.</p>
+<h2 id="privacy-who-can-see-what">Privacy: who can see what</h2>
+<p>This is the part many quick builds get wrong.</p>
+<h3 id="permissions">Permissions</h3>
+<p>If the assistant can read the HR folder, the finance folder and the board minutes, then without proper controls anyone who can use the assistant can effectively read them too. A good build filters search results by the user's permissions before anything reaches the AI model. Sales staff should only get answers from documents sales staff can open. I take the same approach with data access in the systems I build, such as row level security on the <a href="/work/sky-team-ife/">Sky Team Ife dashboard</a>, where each person only sees what they are allowed to see.</p>
+<h3 id="where-your-data-goes">Where your data goes</h3>
+<p>Your document chunks are sent to an AI provider to generate answers. Check the provider's data terms: whether API data is used for training (major providers say it is not by default for their business APIs), how long it is stored, and where. For highly sensitive data, options include regional hosting, enterprise agreements, or running an open model on your own servers, each with cost and quality trade-offs.</p>
+<h3 id="logging-and-retention">Logging and retention</h3>
+<p>Store questions and answers so you can improve the system and audit it, but protect those logs: they can contain sensitive details. Set a retention period. My <a href="/blog/cybersecurity-small-business-website/">cybersecurity guide</a> covers the basics.</p>
+<h3 id="personal-data">Personal data</h3>
+<p>Avoid loading personal customer records into a general knowledge base unless there is a clear need and proper controls.</p>
+<h2 id="custom-gpt-vs-a-custom-rag-build">Custom GPT vs a custom RAG build</h2>
+<p>A custom GPT (or a similar project feature in other AI tools) lets you upload files and chat with them. It is a fine way to test whether a document assistant is useful, and it costs little beyond the subscription. People often ask "does custom GPT cost money?": building one is included in paid ChatGPT plans, but sharing it widely and controlling access has limits.</p>
+<p>Choose a custom build when you need:</p>
+<ul>
+<li>The assistant on your website, intranet, Slack or WhatsApp.</li>
+<li>Per user permissions across many documents.</li>
+<li>Automatic syncing from Google Drive, SharePoint or your database.</li>
+<li>Source citations in your own format and full logs.</li>
+<li>Actions beyond answering, such as creating a ticket. That moves toward an agent; my <a href="/blog/ai-agent-for-business/">AI agent for business guide</a> explains the difference between a custom GPT vs agent.</li>
+</ul>
+<h2 id="what-it-costs-to-build">What it costs to build</h2>
+<p>The cost to build an AI chatbot with RAG has a few parts:</p>
+<ul>
+<li><strong>Setup</strong>: connecting document sources, cleaning, chunking, permissions, the chat interface, testing. The number and messiness of sources drives this most.</li>
+<li><strong>Running costs</strong>: AI model usage per question, embedding new or changed documents, the vector database and hosting.</li>
+<li><strong>Upkeep</strong>: adding sources, reviewing failed questions, updating prompts.</li>
+</ul>
+<p>A pilot on one clean folder of documents for one team is a sensible, lower cost start. For more on how AI usage is billed, see my <a href="/blog/openai-api-integration/">OpenAI API integration guide</a>.</p>
+<h2 id="a-safe-path-to-launch">A safe path to launch</h2>
+<ol>
+<li>Pick one team and one document set.</li>
+<li>Write the 30 to 50 test questions with correct answers.</li>
+<li>Build the pilot with citations and "I do not know".</li>
+<li>Add permissions before adding sensitive folders.</li>
+<li>Let the team use it for a few weeks and log failures.</li>
+<li>Fix sources, then expand to the next team.</li>
+</ol>
+<p>If you want an assistant that answers from your company's documents without leaking what it should not, <a href="/#book">book a free call</a>. We can look at your documents, your privacy needs and the smallest useful pilot, built to your budget.</p><section class="bl-faq" aria-labelledby="faq-h"><h2 id="faq-h">Questions people ask</h2><details><summary>What is a RAG chatbot?</summary><p>RAG stands for retrieval augmented generation. When someone asks a question, the system first searches your documents for the most relevant passages, then gives those passages to an AI model so it can write an answer based on them, ideally with links to the sources.</p></details><details><summary>Is a custom GPT enough, or do I need a custom RAG chatbot?</summary><p>A custom GPT with uploaded files is a quick, low cost way to test the idea for internal use. A custom build makes sense when you need it on your website or inside your tools, need per user permissions, need documents to stay in sync automatically, or need tighter control of data and logging.</p></details><details><summary>Will my company documents be used to train the AI model?</summary><p>Major AI API providers state that data sent through their business APIs is not used to train their models by default, but terms differ and change. Read the current data terms of the provider you use and choose settings that match your privacy needs.</p></details><details><summary>Can a RAG chatbot still give wrong answers?</summary><p>Yes. It can retrieve the wrong passage, misread a table, or fill gaps with guesses. Good builds reduce this by citing sources, refusing to answer when nothing relevant is found, keeping documents up to date, and testing against a list of real questions.</p></details></section>
+          <section class="bl-author">
+            <img src="/images/evans-headshot-320.jpg" alt="Evans Ademilua" width="88" height="88" loading="lazy">
+            <div><b>Written by Evans Ademilua</b><p>Full stack software developer, cybersecurity enthusiast and CEO of Large Technologies. Top Rated on Upwork. I build websites, web apps, AI automation and apps for businesses worldwide.</p>
+            <p><a href="/work/">See my work</a> &nbsp;|&nbsp; <a href="https://www.upwork.com/freelancers/~018567da5396e7b2fe" target="_blank" rel="noopener">Upwork reviews</a> &nbsp;|&nbsp; <a href="https://www.linkedin.com/in/evansademilua" target="_blank" rel="noopener">LinkedIn</a></p></div>
+          </section>
+          <section class="bl-cta"><h2>Want this built for your business?</h2><p>Tell me what you need. I will reply fast with a clear plan and a price that fits your budget.</p><a class="btn primary" href="/#book">Book a free call</a></section>
+        </div>
+      </div>
+    </article>
+    <section class="bl-related" aria-label="More articles"><h2>Keep reading</h2><div class="bl-grid"><a class="bl-card" href="/blog/n8n-vs-zapier-vs-make/" data-cat="AI and automation" style="--c:#ff5b52"><span class="bl-cat">AI and automation</span><b>n8n vs Zapier vs Make: Which Automation Tool to Choose</b><span class="bl-desc">A practical comparison of n8n vs Zapier vs Make for business automation, CRM and lead generation workflows, and when to hire an n8n developer or Zapier expert.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/whatsapp-chatbot-business/" data-cat="AI and automation" style="--c:#ff5b52"><span class="bl-cat">AI and automation</span><b>WhatsApp Chatbot for Business: Orders, Bookings, Support</b><span class="bl-desc">How a WhatsApp chatbot for business handles orders, bookings and support, how the WhatsApp Business API works, what it costs, and the rules to follow.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/openai-api-integration/" data-cat="AI and automation" style="--c:#ff5b52"><span class="bl-cat">AI and automation</span><b>OpenAI API Integration: Add AI to Your App or Website</b><span class="bl-desc">A plain guide to OpenAI API integration and other LLM APIs like Claude: how adding AI to an existing app works, what it costs to run, and how to protect data.</span><span class="bl-meta">7 min read</span></a></div></section>
+  </main>
+  <footer class="bl-foot">
+    <span>Evans Ademilua, Large Technologies</span>
+    <span><a href="/">Home</a> &nbsp;|&nbsp; <a href="/blog/">Blog</a> &nbsp;|&nbsp; <a href="/work/">Previous works</a> &nbsp;|&nbsp; <a href="/tools/">Tools</a></span>
+  </footer>
+</div>
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>

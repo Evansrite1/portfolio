@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bubble Developer Guide: Build, Fix or Move Your App | Evans Ademilua</title>
+<meta name="description" content="A Bubble developer&#x27;s guide for founders: when Bubble.io fits, how to fix a slow or broken Bubble app, what to watch on cost, and when to move to custom code.">
+<meta name="theme-color" content="#f7f4ef">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Evans Ademilua blog" href="/blog/feed.xml">
+<link rel="stylesheet" href="/css/site.css">
+<link rel="stylesheet" href="/css/blog.css">
+<script src="/js/theme.js"></script>
+<script src="/js/cursor.js" defer></script>
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://evansademilua.vercel.app/blog/bubble-developer-guide/">
+<meta name="author" content="Evans Ademilua">
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2026-12-11">
+<meta property="article:author" content="Evans Ademilua">
+<meta property="og:site_name" content="Evans Ademilua">
+<meta property="og:title" content="Bubble Developer Guide: Build, Fix or Move Your App | Evans Ademilua">
+<meta property="og:description" content="A Bubble developer&#x27;s guide for founders: when Bubble.io fits, how to fix a slow or broken Bubble app, what to watch on cost, and when to move to custom code.">
+<meta property="og:url" content="https://evansademilua.vercel.app/blog/bubble-developer-guide/">
+<meta property="og:image" content="https://evansademilua.vercel.app/images/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Evans Ademilua, full stack developer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Bubble Developer Guide: Build, Fix or Move Your App | Evans Ademilua">
+<meta name="twitter:description" content="A Bubble developer&#x27;s guide for founders: when Bubble.io fits, how to fix a slow or broken Bubble app, what to watch on cost, and when to move to custom code.">
+<meta name="twitter:image" content="https://evansademilua.vercel.app/images/og-image.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://evansademilua.vercel.app/#website","url":"https://evansademilua.vercel.app/","name":"Evans Ademilua","description":"Evans Ademilua, also known as Evans Large and Olufemi Evans Ademilua, is a full stack software developer, cybersecurity enthusiast and the CEO of Large Technologies, based in Lagos, Nigeria and working with clients worldwide. Top Rated on Upwork with 5-star client reviews, he builds websites, web apps, AI chatbots and agents, workflow automation, booking systems, client portals, dashboards, online stores, mobile and desktop apps and browser games for small businesses and startups, and runs his own apps including Presenter, a video editor and an audio studio.","inLanguage":"en","publisher":{"@id":"https://evansademilua.vercel.app/#person"}},{"@type":"Person","@id":"https://evansademilua.vercel.app/#person","name":"Evans Ademilua","alternateName":["Olufemi Ademilua","Olufemi Evans Ademilua","Evans Large"],"url":"https://evansademilua.vercel.app/","image":"https://evansademilua.vercel.app/images/evans-headshot.jpg","jobTitle":"Full Stack Software Developer, CEO of Large Technologies","description":"Evans Ademilua, also known as Evans Large and Olufemi Evans Ademilua, is a full stack software developer, cybersecurity enthusiast and the CEO of Large Technologies, based in Lagos, Nigeria and working with clients worldwide. Top Rated on Upwork with 5-star client reviews, he builds websites, web apps, AI chatbots and agents, workflow automation, booking systems, client portals, dashboards, online stores, mobile and desktop apps and browser games for small businesses and startups, and runs his own apps including Presenter, a video editor and an audio studio.","address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"worksFor":{"@id":"https://evansademilua.vercel.app/#org"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Obafemi Awolowo University"},"knowsAbout":["Full-stack web development","Web development","Web design","Video, PDF, image and QR code tools","Python","FastAPI","React","Next.js","TypeScript","PostgreSQL","Supabase","Workflow automation","n8n","Zapier","Make.com","LLM and AI integration","AI agents","AI chatbots","Bubble.io","Client portals","Booking systems","Dashboards","E-commerce","Payment integration","Mobile app development","Desktop app development","Electron","Browser games","Chrome extensions","API integration","Cybersecurity","Website design","SaaS and MVP development"],"sameAs":["https://www.linkedin.com/in/evansademilua","https://www.upwork.com/freelancers/~018567da5396e7b2fe","https://github.com/Evansrite1"]},{"@type":"Organization","@id":"https://evansademilua.vercel.app/#org","name":"Large Technologies","url":"https://evansademilua.vercel.app/","logo":"https://evansademilua.vercel.app/favicon-192.png","founder":{"@id":"https://evansademilua.vercel.app/#person"},"description":"Software studio led by Evans Ademilua that builds websites, web apps, AI automation, booking systems, client portals and dashboards for businesses worldwide.","sameAs":["https://www.linkedin.com/in/evansademilua","https://www.upwork.com/freelancers/~018567da5396e7b2fe","https://github.com/Evansrite1"]},{"@type":"ProfessionalService","@id":"https://evansademilua.vercel.app/#service","name":"Large Technologies: software development by Evans Ademilua","url":"https://evansademilua.vercel.app/","image":"https://evansademilua.vercel.app/images/og-image.jpg","provider":{"@id":"https://evansademilua.vercel.app/#person"},"parentOrganization":{"@id":"https://evansademilua.vercel.app/#org"},"address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"areaServed":"Worldwide","knowsLanguage":"en","serviceType":["Website design and development","Web app and SaaS development","AI chatbots and AI agents","Workflow and business automation (n8n, Zapier, Make)","Booking and appointment systems","Client portals and membership platforms","Custom dashboards and internal tools","E-commerce and payment integration","Mobile and desktop app development","Browser game development","Chrome extensions and API integrations","Website redesign and speed optimization"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"What Evans builds","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website design and development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Web app and SaaS development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI chatbots and AI agents"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Workflow and business automation (n8n, Zapier, Make)"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Booking and appointment systems"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Client portals and membership platforms"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Custom dashboards and internal tools"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"E-commerce and payment integration"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Mobile and desktop app development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Browser game development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Chrome extensions and API integrations"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website redesign and speed optimization"}}]}},{"@type":"BlogPosting","@id":"https://evansademilua.vercel.app/blog/bubble-developer-guide/#article","headline":"Bubble Developer Guide: Build, Fix or Move Your App","description":"A Bubble developer's guide for founders: when Bubble.io fits, how to fix a slow or broken Bubble app, what to watch on cost, and when to move to custom code.","url":"https://evansademilua.vercel.app/blog/bubble-developer-guide/","mainEntityOfPage":"https://evansademilua.vercel.app/blog/bubble-developer-guide/","datePublished":"2026-12-11","dateModified":"2026-12-11","author":{"@id":"https://evansademilua.vercel.app/#person"},"publisher":{"@id":"https://evansademilua.vercel.app/#org"},"image":"https://evansademilua.vercel.app/images/og-image.jpg","articleSection":"Apps and systems","keywords":"build saas without code, build a web app, build a web app with ai, build a web application, custom web application, web app development, web app developers for hire, web app developer for hire, build saas, build saas product, build saas with ai, build saas with lovable, build saas with cursor, mvp development, mvp development for startups, saas mvp development cost, saas developer for hire, hire a developer for a project, hire freelance developers, freelance app developer for hire, how to hire a software developer for an idea, cost to build a web app, api integration, api integration for payment, custom web application development cost, app development cost breakdown","wordCount":1280,"inLanguage":"en"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://evansademilua.vercel.app/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://evansademilua.vercel.app/blog/"},{"@type":"ListItem","position":3,"name":"Bubble Developer Guide: Build, Fix or Move Your App","item":"https://evansademilua.vercel.app/blog/bubble-developer-guide/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is Bubble good for building a real product?","acceptedAnswer":{"@type":"Answer","text":"Yes, for many MVPs and internal tools. Real businesses run on Bubble. It becomes harder when you need heavy data processing, very custom interfaces, strict performance or full ownership of the code."}},{"@type":"Question","name":"Can I export my Bubble app's code?","acceptedAnswer":{"@type":"Answer","text":"No. Bubble does not let you export your app as code you can host elsewhere. You can export your data, but moving off Bubble means rebuilding the app."}},{"@type":"Question","name":"Why is my Bubble app slow?","acceptedAnswer":{"@type":"Answer","text":"The usual causes are searches that load too much data, heavy work done on the page instead of in backend workflows, repeating groups showing too many items, and large images. Most of these can be fixed without a rebuild."}},{"@type":"Question","name":"When should I move off Bubble?","acceptedAnswer":{"@type":"Answer","text":"Consider it when costs from workload grow faster than revenue, when performance limits hurt users, when you need features Bubble handles badly, or when investors or clients require code ownership. Moving is a rebuild, so plan it carefully."}}]}]}</script>
+</head>
+<body>
+<div class="wrap">
+  <header class="site">
+    <a class="mark" href="/"><span class="name">Evans Ademilua</span></a>
+    <nav class="site" aria-label="Main">
+      <a href="/work/">Previous works</a>
+      <a href="/tools/">Tools</a>
+      <a href="/#book" class="nav-cta">Book a free call</a>
+    </nav>
+  </header>
+  <main id="main" class="bl-main">
+    <nav class="bl-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>/</span> <a href="/blog/">Blog</a></nav>
+    <article class="bl-article" style="--c:#9b6bff">
+      <header class="bl-head">
+        <span class="bl-cat">Apps and systems</span>
+        <h1>Bubble Developer Guide: Build, Fix or Move Your App</h1>
+        <p class="bl-lead">A Bubble developer&#x27;s guide for founders: when Bubble.io fits, how to fix a slow or broken Bubble app, what to watch on cost, and when to move to custom code.</p>
+        <p class="bl-by"><img src="/images/evans-headshot-320.jpg" alt="" width="40" height="40"><span><b>Evans Ademilua</b><br>11 December 2026 &middot; 6 min read</span></p>
+      </header>
+      <div class="bl-layout">
+        <aside class="bl-toc" aria-label="In this article"><b>In this article</b><ol><li><a href="#when-bubble-is-a-good-choice">When Bubble is a good choice</a></li><li><a href="#when-bubble-is-the-wrong-choice">When Bubble is the wrong choice</a></li><li><a href="#bubble-vs-ai-app-builders-and-ai-coding-tools">Bubble vs AI app builders and AI coding tools</a></li><li><a href="#the-most-common-bubble-problems-and-how-they-get-fixed">The most common Bubble problems, and how they get fixed</a></li><li><a href="#what-a-bubble-fix-project-looks-like">What a Bubble fix project looks like</a></li><li><a href="#when-to-move-off-bubble">When to move off Bubble</a></li><li><a href="#how-to-hire-a-bubble-developer">How to hire a Bubble developer</a></li></ol></aside>
+        <div class="bl-body"><p>Bubble.io lets you build a web app without writing code: pages, a database, user logins and workflows, all in a visual editor. It is one of the most popular ways to build a SaaS without code, and I have spent real time inside other people's Bubble apps, fixing them. Several of my Upwork reviews are for exactly that, including fixes to Bubble apps with AI features. This guide covers when Bubble fits, how to fix the common problems, and when it is time to move on.</p>
+<h2 id="when-bubble-is-a-good-choice">When Bubble is a good choice</h2>
+<p>Bubble shines when:</p>
+<ul>
+<li><strong>You need to test an idea quickly.</strong> For MVP development for startups, getting something real in front of users fast matters more than perfect code. See my <a href="/blog/mvp-development/">MVP development guide</a> for how to scope one.</li>
+<li><strong>The app is mostly forms, lists and dashboards.</strong> Marketplaces, directories, booking tools, internal admin tools, simple CRMs and client portals all fit Bubble's model well.</li>
+<li><strong>A non technical founder wants to keep editing.</strong> With some training, you can change text, add fields and adjust workflows yourself.</li>
+<li><strong>The budget is tight.</strong> A Bubble build can cost less than a custom web application for the first version, because so much comes ready made.</li>
+</ul>
+<h2 id="when-bubble-is-the-wrong-choice">When Bubble is the wrong choice</h2>
+<p>Be cautious if:</p>
+<ul>
+<li><strong>You need heavy processing.</strong> Large data imports, complex calculations across thousands of records, or real time features push Bubble hard.</li>
+<li><strong>Performance is the product.</strong> If users expect instant responses at scale, custom code gives you more control.</li>
+<li><strong>You must own the code.</strong> Bubble does not export your app as code. Some investors, enterprise clients and acquirers care about this.</li>
+<li><strong>You need a native mobile app with deep phone features.</strong> Bubble has been adding native mobile support, so check its current state, but a custom app is still more flexible here.</li>
+<li><strong>The interface is very unusual.</strong> Complex drag and drop editors, canvas tools and custom animations fight the visual editor.</li>
+</ul>
+<h2 id="bubble-vs-ai-app-builders-and-ai-coding-tools">Bubble vs AI app builders and AI coding tools</h2>
+<p>You can now build a web app with AI using tools such as Lovable, Bolt, or AI coding assistants like Cursor and Claude. The difference matters:</p>
+<ul>
+<li><strong>Bubble</strong> keeps everything (hosting, database, logic) inside its platform. You edit visually.</li>
+<li><strong>AI app builders</strong> usually generate real code you can export. Getting a demo is fast; keeping a growing app clean and secure still needs someone who reads code.</li>
+<li><strong>Building a SaaS with Cursor or Claude</strong> means a developer, or a technical founder, writing real code with AI help. You own everything, and you are responsible for everything.</li>
+</ul>
+<p>If you want to stay no code and keep editing yourself, Bubble is still a strong choice. If you want code ownership from day one, an AI assisted custom build may suit you better.</p>
+<h2 id="the-most-common-bubble-problems-and-how-they-get-fixed">The most common Bubble problems, and how they get fixed</h2>
+<p>These are the issues I see again and again when people ask me to fix a Bubble app.</p>
+<h3 id="1-slow-pages">1. Slow pages</h3>
+<p>Usually caused by searches that pull far more data than the page shows, filters applied after loading instead of in the search itself, nested repeating groups, and large uploaded images. Fixes include tightening search constraints, paginating lists, storing summary values instead of recounting every time, and resizing images.</p>
+<h3 id="2-high-workload-costs">2. High workload costs</h3>
+<p>Bubble charges based on how much work your app makes its servers do (it calls these workload units). Badly designed workflows can burn through them. Common culprits are workflows that run on every page load, recursive backend workflows without limits, and searches inside loops. A careful review often brings usage down a lot without changing what users see.</p>
+<h3 id="3-privacy-rules-that-leak-data">3. Privacy rules that leak data</h3>
+<p>Bubble's privacy rules decide who can see which records. If they are missing or too open, users can sometimes read other users' data, even if the page does not display it. This is the first thing I check in any app that holds client information.</p>
+<h3 id="4-broken-api-connections">4. Broken API connections</h3>
+<p>Many Bubble apps rely on the API Connector to talk to payment providers, email services, AI models and other tools. When a provider changes its API or a key expires, workflows fail quietly. API integration for payments deserves extra care: use webhooks to confirm payments rather than trusting the page alone. My <a href="/blog/stripe-integration-guide/">Stripe integration guide</a> explains why.</p>
+<h3 id="5-ai-features-that-misbehave">5. AI features that misbehave</h3>
+<p>Bubble apps that call OpenAI or other models often fail on long inputs, time out, or show raw errors to users. Fixes include moving the call to a backend workflow, handling errors gracefully, limiting input size and storing results so you do not pay twice for the same answer.</p>
+<h3 id="6-messy-structure">6. Messy structure</h3>
+<p>Apps built quickly, sometimes by several people, end up with duplicate data types, unused fields, copied workflows and plugins nobody remembers installing. A clean up makes every future change cheaper.</p>
+<h2 id="what-a-bubble-fix-project-looks-like">What a Bubble fix project looks like</h2>
+<p>When someone asks me to fix their Bubble app, the work usually goes:</p>
+<ol>
+<li><strong>Access.</strong> You add me as a collaborator. Never share your personal login.</li>
+<li><strong>Reproduce.</strong> I confirm the problem on a test version, not the live app.</li>
+<li><strong>Diagnose.</strong> I find the cause, not just the symptom.</li>
+<li><strong>Fix on development, then deploy.</strong> Bubble has a separate development version, so live users are not affected while work happens.</li>
+<li><strong>Explain.</strong> You get a short note of what changed and why, so the next person understands it too.</li>
+</ol>
+<h2 id="when-to-move-off-bubble">When to move off Bubble</h2>
+<p>Moving off Bubble is a rebuild, so do not do it lightly. Good reasons:</p>
+<ul>
+<li>Workload costs grow faster than revenue, even after optimisation</li>
+<li>Performance limits are costing you users or deals</li>
+<li>You keep needing features Bubble handles badly</li>
+<li>A client, investor or buyer requires code ownership</li>
+<li>You need a strong native mobile app</li>
+</ul>
+<p>Bad reasons: a developer told you no code is "not real", or you are bored of the editor. Many profitable products run on Bubble.</p>
+<h3 id="how-to-move-without-losing-everything">How to move without losing everything</h3>
+<ol>
+<li><strong>Export your data</strong> and map every data type and field.</li>
+<li><strong>Document every workflow,</strong> especially payments, emails and permissions. These are the parts most often missed.</li>
+<li><strong>Rebuild the core first,</strong> test it with a small group, then migrate users.</li>
+<li><strong>Plan the switch:</strong> password resets or a login migration, payment subscriptions, redirects from old links.</li>
+<li><strong>Keep Bubble running</strong> until the new version is proven.</li>
+</ol>
+<p>A custom rebuild typically uses a modern front end and a backend with a proper database. The cost depends on how many screens and workflows you have, which is why documenting the Bubble app first gives you a far more accurate quote. My <a href="/blog/app-development-cost/">app development cost</a> article explains the cost breakdown in more detail.</p>
+<h2 id="how-to-hire-a-bubble-developer">How to hire a Bubble developer</h2>
+<p>Whether you are building, fixing or moving, ask:</p>
+<ul>
+<li>Can you show me Bubble apps you have built or fixed?</li>
+<li>How do you handle privacy rules?</li>
+<li>How do you keep workload usage down?</li>
+<li>Do you work on the development version first?</li>
+<li>Will you document what you change?</li>
+</ul>
+<p>A good freelance app developer for hire will also tell you when Bubble is not the right tool, even if it means less work for them. For more on vetting, see <a href="/blog/find-a-developer-you-can-trust/">how to find a developer you can trust</a>.</p>
+<p>If your Bubble app is slow, expensive to run, or broken in a way you cannot track down, or you are deciding whether to build on Bubble at all, <a href="/#book">book a free call</a>. Tell me what the app does and what is going wrong, and I will give you a straight answer on whether to fix it, rebuild it, or leave it alone.</p><section class="bl-faq" aria-labelledby="faq-h"><h2 id="faq-h">Questions people ask</h2><details><summary>Is Bubble good for building a real product?</summary><p>Yes, for many MVPs and internal tools. Real businesses run on Bubble. It becomes harder when you need heavy data processing, very custom interfaces, strict performance or full ownership of the code.</p></details><details><summary>Can I export my Bubble app&#x27;s code?</summary><p>No. Bubble does not let you export your app as code you can host elsewhere. You can export your data, but moving off Bubble means rebuilding the app.</p></details><details><summary>Why is my Bubble app slow?</summary><p>The usual causes are searches that load too much data, heavy work done on the page instead of in backend workflows, repeating groups showing too many items, and large images. Most of these can be fixed without a rebuild.</p></details><details><summary>When should I move off Bubble?</summary><p>Consider it when costs from workload grow faster than revenue, when performance limits hurt users, when you need features Bubble handles badly, or when investors or clients require code ownership. Moving is a rebuild, so plan it carefully.</p></details></section>
+          <section class="bl-author">
+            <img src="/images/evans-headshot-320.jpg" alt="Evans Ademilua" width="88" height="88" loading="lazy">
+            <div><b>Written by Evans Ademilua</b><p>Full stack software developer, cybersecurity enthusiast and CEO of Large Technologies. Top Rated on Upwork. I build websites, web apps, AI automation and apps for businesses worldwide.</p>
+            <p><a href="/work/">See my work</a> &nbsp;|&nbsp; <a href="https://www.upwork.com/freelancers/~018567da5396e7b2fe" target="_blank" rel="noopener">Upwork reviews</a> &nbsp;|&nbsp; <a href="https://www.linkedin.com/in/evansademilua" target="_blank" rel="noopener">LinkedIn</a></p></div>
+          </section>
+          <section class="bl-cta"><h2>Want this built for your business?</h2><p>Tell me what you need. I will reply fast with a clear plan and a price that fits your budget.</p><a class="btn primary" href="/#book">Book a free call</a></section>
+        </div>
+      </div>
+    </article>
+    <section class="bl-related" aria-label="More articles"><h2>Keep reading</h2><div class="bl-grid"><a class="bl-card" href="/blog/school-management-system/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>School Management System: Admissions, Fees and Results</b><span class="bl-desc">What a school management system should do: admissions, fees, attendance, results and a parents&#x27; portal, plus when a custom build is really worth the money.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/saas-development-guide/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>SaaS Development Guide: Build, Bill and Launch in 2026</b><span class="bl-desc">A plain SaaS development guide for founders: architecture, multi-tenant data, subscription billing, launch steps, and what drives SaaS development cost.</span><span class="bl-meta">7 min read</span></a><a class="bl-card" href="/blog/react-native-vs-flutter/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>React Native vs Flutter vs Native: Which for Your App?</b><span class="bl-desc">React Native vs Flutter vs native, explained for business owners: cost, speed, look and feel, hiring, and which one fits your mobile app for iOS and Android.</span><span class="bl-meta">6 min read</span></a></div></section>
+  </main>
+  <footer class="bl-foot">
+    <span>Evans Ademilua, Large Technologies</span>
+    <span><a href="/">Home</a> &nbsp;|&nbsp; <a href="/blog/">Blog</a> &nbsp;|&nbsp; <a href="/work/">Previous works</a> &nbsp;|&nbsp; <a href="/tools/">Tools</a></span>
+  </footer>
+</div>
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>

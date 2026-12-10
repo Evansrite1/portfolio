@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WhatsApp Chatbot for Business: Orders, Bookings, Support | Evans Ademilua</title>
+<meta name="description" content="How a WhatsApp chatbot for business handles orders, bookings and support, how the WhatsApp Business API works, what it costs, and the rules to follow.">
+<meta name="theme-color" content="#f7f4ef">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Evans Ademilua blog" href="/blog/feed.xml">
+<link rel="stylesheet" href="/css/site.css">
+<link rel="stylesheet" href="/css/blog.css">
+<script src="/js/theme.js"></script>
+<script src="/js/cursor.js" defer></script>
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://evansademilua.vercel.app/blog/whatsapp-chatbot-business/">
+<meta name="author" content="Evans Ademilua">
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2026-12-11">
+<meta property="article:author" content="Evans Ademilua">
+<meta property="og:site_name" content="Evans Ademilua">
+<meta property="og:title" content="WhatsApp Chatbot for Business: Orders, Bookings, Support | Evans Ademilua">
+<meta property="og:description" content="How a WhatsApp chatbot for business handles orders, bookings and support, how the WhatsApp Business API works, what it costs, and the rules to follow.">
+<meta property="og:url" content="https://evansademilua.vercel.app/blog/whatsapp-chatbot-business/">
+<meta property="og:image" content="https://evansademilua.vercel.app/images/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Evans Ademilua, full stack developer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="WhatsApp Chatbot for Business: Orders, Bookings, Support | Evans Ademilua">
+<meta name="twitter:description" content="How a WhatsApp chatbot for business handles orders, bookings and support, how the WhatsApp Business API works, what it costs, and the rules to follow.">
+<meta name="twitter:image" content="https://evansademilua.vercel.app/images/og-image.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://evansademilua.vercel.app/#website","url":"https://evansademilua.vercel.app/","name":"Evans Ademilua","description":"Evans Ademilua, also known as Evans Large and Olufemi Evans Ademilua, is a full stack software developer, cybersecurity enthusiast and the CEO of Large Technologies, based in Lagos, Nigeria and working with clients worldwide. Top Rated on Upwork with 5-star client reviews, he builds websites, web apps, AI chatbots and agents, workflow automation, booking systems, client portals, dashboards, online stores, mobile and desktop apps and browser games for small businesses and startups, and runs his own apps including Presenter, a video editor and an audio studio.","inLanguage":"en","publisher":{"@id":"https://evansademilua.vercel.app/#person"}},{"@type":"Person","@id":"https://evansademilua.vercel.app/#person","name":"Evans Ademilua","alternateName":["Olufemi Ademilua","Olufemi Evans Ademilua","Evans Large"],"url":"https://evansademilua.vercel.app/","image":"https://evansademilua.vercel.app/images/evans-headshot.jpg","jobTitle":"Full Stack Software Developer, CEO of Large Technologies","description":"Evans Ademilua, also known as Evans Large and Olufemi Evans Ademilua, is a full stack software developer, cybersecurity enthusiast and the CEO of Large Technologies, based in Lagos, Nigeria and working with clients worldwide. Top Rated on Upwork with 5-star client reviews, he builds websites, web apps, AI chatbots and agents, workflow automation, booking systems, client portals, dashboards, online stores, mobile and desktop apps and browser games for small businesses and startups, and runs his own apps including Presenter, a video editor and an audio studio.","address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"worksFor":{"@id":"https://evansademilua.vercel.app/#org"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Obafemi Awolowo University"},"knowsAbout":["Full-stack web development","Web development","Web design","Video, PDF, image and QR code tools","Python","FastAPI","React","Next.js","TypeScript","PostgreSQL","Supabase","Workflow automation","n8n","Zapier","Make.com","LLM and AI integration","AI agents","AI chatbots","Bubble.io","Client portals","Booking systems","Dashboards","E-commerce","Payment integration","Mobile app development","Desktop app development","Electron","Browser games","Chrome extensions","API integration","Cybersecurity","Website design","SaaS and MVP development"],"sameAs":["https://www.linkedin.com/in/evansademilua","https://www.upwork.com/freelancers/~018567da5396e7b2fe","https://github.com/Evansrite1"]},{"@type":"Organization","@id":"https://evansademilua.vercel.app/#org","name":"Large Technologies","url":"https://evansademilua.vercel.app/","logo":"https://evansademilua.vercel.app/favicon-192.png","founder":{"@id":"https://evansademilua.vercel.app/#person"},"description":"Software studio led by Evans Ademilua that builds websites, web apps, AI automation, booking systems, client portals and dashboards for businesses worldwide.","sameAs":["https://www.linkedin.com/in/evansademilua","https://www.upwork.com/freelancers/~018567da5396e7b2fe","https://github.com/Evansrite1"]},{"@type":"ProfessionalService","@id":"https://evansademilua.vercel.app/#service","name":"Large Technologies: software development by Evans Ademilua","url":"https://evansademilua.vercel.app/","image":"https://evansademilua.vercel.app/images/og-image.jpg","provider":{"@id":"https://evansademilua.vercel.app/#person"},"parentOrganization":{"@id":"https://evansademilua.vercel.app/#org"},"address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"areaServed":"Worldwide","knowsLanguage":"en","serviceType":["Website design and development","Web app and SaaS development","AI chatbots and AI agents","Workflow and business automation (n8n, Zapier, Make)","Booking and appointment systems","Client portals and membership platforms","Custom dashboards and internal tools","E-commerce and payment integration","Mobile and desktop app development","Browser game development","Chrome extensions and API integrations","Website redesign and speed optimization"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"What Evans builds","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website design and development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Web app and SaaS development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI chatbots and AI agents"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Workflow and business automation (n8n, Zapier, Make)"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Booking and appointment systems"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Client portals and membership platforms"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Custom dashboards and internal tools"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"E-commerce and payment integration"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Mobile and desktop app development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Browser game development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Chrome extensions and API integrations"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website redesign and speed optimization"}}]}},{"@type":"BlogPosting","@id":"https://evansademilua.vercel.app/blog/whatsapp-chatbot-business/#article","headline":"WhatsApp Chatbot for Business: Orders, Bookings, Support","description":"How a WhatsApp chatbot for business handles orders, bookings and support, how the WhatsApp Business API works, what it costs, and the rules to follow.","url":"https://evansademilua.vercel.app/blog/whatsapp-chatbot-business/","mainEntityOfPage":"https://evansademilua.vercel.app/blog/whatsapp-chatbot-business/","datePublished":"2026-12-11","dateModified":"2026-12-11","author":{"@id":"https://evansademilua.vercel.app/#person"},"publisher":{"@id":"https://evansademilua.vercel.app/#org"},"image":"https://evansademilua.vercel.app/images/og-image.jpg","articleSection":"AI and automation","keywords":"build ai chatbot for whatsapp, build a chatbot for whatsapp, api integration for whatsapp, whatsapp api integration cost, build ai chatbot for business, ai chatbot in business, ai chatbot cost, cost to build ai chatbot, how to build an ai chat bot, build ai chatbot, ai chatbot companies, ai automation for small businesses, ai automation services for small businesses, ai automation agency for ecommerce, ai automation agency for local businesses, ai marketing automation for small businesses, workflow automation, business process automation, business process automation with ai, process automation for small business, api integration, api integration for payment, api integration cost, api integration charges, n8n developer, hire ai developers, ai developer for hire","wordCount":1300,"inLanguage":"en"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://evansademilua.vercel.app/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://evansademilua.vercel.app/blog/"},{"@type":"ListItem","position":3,"name":"WhatsApp Chatbot for Business: Orders, Bookings, Support","item":"https://evansademilua.vercel.app/blog/whatsapp-chatbot-business/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the difference between the WhatsApp Business app and the WhatsApp Business API?","acceptedAnswer":{"@type":"Answer","text":"The free WhatsApp Business app is for one phone and a few devices, with quick replies and simple auto messages. The WhatsApp Business Platform (often called the API) connects WhatsApp to software, so a chatbot, a CRM or several staff members can handle messages at scale."}},{"@type":"Question","name":"How much does WhatsApp API integration cost?","acceptedAnswer":{"@type":"Answer","text":"There are three parts: the build (chatbot logic and connections to your systems), Meta's message charges, which depend on the message type and the customer's country, and any provider or AI usage fees. Meta changes its pricing from time to time, so check its current rates before you plan."}},{"@type":"Question","name":"Can a WhatsApp chatbot take payments?","acceptedAnswer":{"@type":"Answer","text":"It can send a secure payment link from your payment provider and confirm the order when the payment succeeds. In some countries WhatsApp also offers built in payment features. The payment itself should always happen on the provider's secure page or system."}},{"@type":"Question","name":"Can I send marketing messages to anyone on WhatsApp?","acceptedAnswer":{"@type":"Answer","text":"No. Customers must opt in to receive messages from you, and messages you start outside a customer service conversation must use approved templates. Sending unwanted messages can get your number restricted."}}]}]}</script>
+</head>
+<body>
+<div class="wrap">
+  <header class="site">
+    <a class="mark" href="/"><span class="name">Evans Ademilua</span></a>
+    <nav class="site" aria-label="Main">
+      <a href="/work/">Previous works</a>
+      <a href="/tools/">Tools</a>
+      <a href="/#book" class="nav-cta">Book a free call</a>
+    </nav>
+  </header>
+  <main id="main" class="bl-main">
+    <nav class="bl-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>/</span> <a href="/blog/">Blog</a></nav>
+    <article class="bl-article" style="--c:#ff5b52">
+      <header class="bl-head">
+        <span class="bl-cat">AI and automation</span>
+        <h1>WhatsApp Chatbot for Business: Orders, Bookings, Support</h1>
+        <p class="bl-lead">How a WhatsApp chatbot for business handles orders, bookings and support, how the WhatsApp Business API works, what it costs, and the rules to follow.</p>
+        <p class="bl-by"><img src="/images/evans-headshot-320.jpg" alt="" width="40" height="40"><span><b>Evans Ademilua</b><br>11 December 2026 &middot; 6 min read</span></p>
+      </header>
+      <div class="bl-layout">
+        <aside class="bl-toc" aria-label="In this article"><b>In this article</b><ol><li><a href="#whatsapp-business-app-vs-whatsapp-business-api">WhatsApp Business app vs WhatsApp Business API</a></li><li><a href="#what-a-whatsapp-chatbot-can-do">What a WhatsApp chatbot can do</a></li><li><a href="#menu-bots-vs-ai-chatbots">Menu bots vs AI chatbots</a></li><li><a href="#the-rules-you-must-follow">The rules you must follow</a></li><li><a href="#whatsapp-api-integration-cost">WhatsApp API integration cost</a></li><li><a href="#how-the-pieces-connect">How the pieces connect</a></li><li><a href="#step-by-step-plan">Step by step plan</a></li><li><a href="#mistakes-to-avoid">Mistakes to avoid</a></li></ol></aside>
+        <div class="bl-body"><p>In many markets, WhatsApp is where customers already talk to businesses. They message to ask prices, place orders, book appointments and chase deliveries. When those messages pile up, owners and staff end up answering the same questions all day from one phone. A WhatsApp chatbot, connected properly to your systems, can take much of that load. This guide explains how it works, what it costs, and the rules you need to know before you build one.</p>
+<h2 id="whatsapp-business-app-vs-whatsapp-business-api">WhatsApp Business app vs WhatsApp Business API</h2>
+<p>There are two ways a business uses WhatsApp:</p>
+<p><strong>The WhatsApp Business app</strong> is the free app you install on a phone. It has a business profile, a catalogue, labels, quick replies and simple greeting and away messages. It is great for a small shop with one person answering. It is not built for chatbots, many staff, or connections to other software.</p>
+<p><strong>The WhatsApp Business Platform</strong>, usually just called the WhatsApp Business API, lets software send and receive WhatsApp messages. Meta offers it directly (the Cloud API), and many providers such as Twilio and 360dialog offer access with their own tools on top. This is what you need for a real chatbot, a shared team inbox, or automatic messages from your store or booking system.</p>
+<p>To use the API you need a verified Meta business account, a phone number dedicated to the API, and a display name that follows Meta's rules.</p>
+<h2 id="what-a-whatsapp-chatbot-can-do">What a WhatsApp chatbot can do</h2>
+<h3 id="orders">Orders</h3>
+<p>A customer messages "Hi", sees a menu or product list, picks items, confirms the address, and gets a payment link. When the payment provider confirms payment, the bot sends an order confirmation and alerts your staff. Later it can send "out for delivery" and "delivered" updates.</p>
+<h3 id="bookings">Bookings</h3>
+<p>The bot shows available services, asks for a date, checks real availability in your booking system, books the slot, and sends a reminder the day before. Customers can reply to reschedule or cancel. My <a href="/blog/booking-system-for-business/">booking system guide</a> covers the booking side in detail.</p>
+<h3 id="support">Support</h3>
+<p>The bot answers common questions (hours, prices, delivery areas, return policy), looks up order status by order number, and hands over to a person when the question is complex or the customer asks for a human.</p>
+<h3 id="lead-capture">Lead capture</h3>
+<p>For service businesses, the bot asks a few qualifying questions, then passes a neat summary to sales. My <a href="/blog/lead-generation-automation/">lead generation automation guide</a> shows how that fits into a wider funnel.</p>
+<h2 id="menu-bots-vs-ai-chatbots">Menu bots vs AI chatbots</h2>
+<p>There are two styles, and many good bots mix both.</p>
+<p><strong>Menu or button bots</strong> offer fixed choices: "1. Order, 2. Book, 3. Talk to us". They are predictable, cheap to run and easy to test. Customers who know what they want get through fast.</p>
+<p><strong>AI chatbots</strong> understand free text, such as "do you have the blue one in size 42 and can you deliver to Lekki tomorrow?". When you build an AI chatbot for WhatsApp, a language model reads the message and decides what to do, using tools to check stock or availability. They feel more natural but need guardrails so they do not invent prices or promises.</p>
+<p>A practical pattern: buttons for the main paths, AI for free questions, and the AI only answers from your approved information. If you want the AI to answer from your own documents and policies, read my guide on <a href="/blog/rag-chatbot-company-documents/">AI assistants that answer from company documents</a>.</p>
+<h2 id="the-rules-you-must-follow">The rules you must follow</h2>
+<p>WhatsApp is strict, and breaking the rules can get your number limited or blocked.</p>
+<ul>
+<li><strong>Opt in.</strong> Customers must agree to receive messages from you, for example by ticking a box at checkout or messaging you first.</li>
+<li><strong>The customer service window.</strong> When a customer messages you, a 24 hour window opens where you can reply freely.</li>
+<li><strong>Templates outside the window.</strong> Messages you start (order updates, reminders, promotions) must use templates that Meta has approved in advance.</li>
+<li><strong>Template categories.</strong> Templates are grouped into types such as marketing, utility (like order updates) and authentication (like one time codes), and the category affects the price.</li>
+<li><strong>Quality rating.</strong> If many people block or report you, your number's quality drops and limits tighten.</li>
+<li><strong>Commerce policy.</strong> Some products and services are not allowed on WhatsApp at all. Check Meta's policies for your industry.</li>
+</ul>
+<h2 id="whatsapp-api-integration-cost">WhatsApp API integration cost</h2>
+<p>When people search for WhatsApp API integration cost, they usually mean three different things:</p>
+<ol>
+<li><strong>The build.</strong> Designing the conversation flows, connecting to your store, booking system, CRM or payment provider, setting up templates, building handoff to staff, and testing. This depends on how many flows and integrations you need. A bot that only answers FAQs and books appointments is a much smaller job than one tied to stock, payments and delivery tracking.</li>
+<li><strong>Meta's charges.</strong> Meta charges for certain messages, mainly template messages you send, and rates depend on the template category and the customer's country. Replies inside the customer service window have generally been free or very cheap. Meta has changed its pricing model before, so always check the current official rates.</li>
+<li><strong>Provider and AI fees.</strong> If you use a provider on top of Meta, they may charge a monthly fee or a markup per message. If the bot uses an AI model, each response has a small usage cost.</li>
+</ol>
+<p>So the honest answer to "what is the AI chatbot cost on WhatsApp?" is: a one time build, plus running costs that grow with message volume. Ask any developer or provider to estimate both at your real volume. My <a href="/blog/ai-chatbot-for-website/">AI chatbot for website guide</a> explains how AI usage costs work in more detail.</p>
+<h2 id="how-the-pieces-connect">How the pieces connect</h2>
+<p>A typical setup looks like this:</p>
+<ol>
+<li>A customer sends a WhatsApp message.</li>
+<li>Meta forwards it to your server (a webhook).</li>
+<li>Your bot logic decides what to do, sometimes asking an AI model.</li>
+<li>The bot calls your other systems through API integrations: stock, bookings, payments, CRM.</li>
+<li>The bot replies through the WhatsApp API.</li>
+<li>When needed, the conversation goes to a staff inbox.</li>
+</ol>
+<p>The bot logic can be custom code, or built with an automation tool such as n8n, which works well for many small business flows. I have built n8n automations and a Slack bot for Upwork clients, and the same thinking applies to WhatsApp: clear triggers, clear actions, and good error handling when another system does not respond. My <a href="/blog/n8n-vs-zapier-vs-make/">n8n vs Zapier vs Make guide</a> compares the tools.</p>
+<h2 id="step-by-step-plan">Step by step plan</h2>
+<ol>
+<li><strong>Export or review a month of chats.</strong> What do customers ask most?</li>
+<li><strong>Pick two or three flows</strong> to automate first, such as order status, booking and FAQs.</li>
+<li><strong>Decide where data lives</strong>: your store, booking tool or a database.</li>
+<li><strong>Set up the Meta business account and API number.</strong> Use a number that is not active on the regular WhatsApp app.</li>
+<li><strong>Write and submit templates</strong> for confirmations and reminders.</li>
+<li><strong>Build the flows with a clear "talk to a person" option</strong> on every path.</li>
+<li><strong>Test with staff and friendly customers.</strong></li>
+<li><strong>Launch, then read conversations weekly</strong> and fix where people get stuck.</li>
+</ol>
+<h2 id="mistakes-to-avoid">Mistakes to avoid</h2>
+<ul>
+<li>Moving your main personal business number to the API without planning, then losing chat history or access on the phone app.</li>
+<li>Sending promotions to people who never opted in.</li>
+<li>Building a bot with no way to reach a human.</li>
+<li>Letting the AI quote prices it was never given.</li>
+<li>Forgetting to tell staff how handoff works, so customers wait in silence.</li>
+</ul>
+<p>If you want a WhatsApp chatbot that takes orders, books appointments or answers support questions, <a href="/#book">book a free call</a>. We can map your most common chats and work out the simplest bot that saves you time, built to your budget.</p><section class="bl-faq" aria-labelledby="faq-h"><h2 id="faq-h">Questions people ask</h2><details><summary>What is the difference between the WhatsApp Business app and the WhatsApp Business API?</summary><p>The free WhatsApp Business app is for one phone and a few devices, with quick replies and simple auto messages. The WhatsApp Business Platform (often called the API) connects WhatsApp to software, so a chatbot, a CRM or several staff members can handle messages at scale.</p></details><details><summary>How much does WhatsApp API integration cost?</summary><p>There are three parts: the build (chatbot logic and connections to your systems), Meta&#x27;s message charges, which depend on the message type and the customer&#x27;s country, and any provider or AI usage fees. Meta changes its pricing from time to time, so check its current rates before you plan.</p></details><details><summary>Can a WhatsApp chatbot take payments?</summary><p>It can send a secure payment link from your payment provider and confirm the order when the payment succeeds. In some countries WhatsApp also offers built in payment features. The payment itself should always happen on the provider&#x27;s secure page or system.</p></details><details><summary>Can I send marketing messages to anyone on WhatsApp?</summary><p>No. Customers must opt in to receive messages from you, and messages you start outside a customer service conversation must use approved templates. Sending unwanted messages can get your number restricted.</p></details></section>
+          <section class="bl-author">
+            <img src="/images/evans-headshot-320.jpg" alt="Evans Ademilua" width="88" height="88" loading="lazy">
+            <div><b>Written by Evans Ademilua</b><p>Full stack software developer, cybersecurity enthusiast and CEO of Large Technologies. Top Rated on Upwork. I build websites, web apps, AI automation and apps for businesses worldwide.</p>
+            <p><a href="/work/">See my work</a> &nbsp;|&nbsp; <a href="https://www.upwork.com/freelancers/~018567da5396e7b2fe" target="_blank" rel="noopener">Upwork reviews</a> &nbsp;|&nbsp; <a href="https://www.linkedin.com/in/evansademilua" target="_blank" rel="noopener">LinkedIn</a></p></div>
+          </section>
+          <section class="bl-cta"><h2>Want this built for your business?</h2><p>Tell me what you need. I will reply fast with a clear plan and a price that fits your budget.</p><a class="btn primary" href="/#book">Book a free call</a></section>
+        </div>
+      </div>
+    </article>
+    <section class="bl-related" aria-label="More articles"><h2>Keep reading</h2><div class="bl-grid"><a class="bl-card" href="/blog/n8n-vs-zapier-vs-make/" data-cat="AI and automation" style="--c:#ff5b52"><span class="bl-cat">AI and automation</span><b>n8n vs Zapier vs Make: Which Automation Tool to Choose</b><span class="bl-desc">A practical comparison of n8n vs Zapier vs Make for business automation, CRM and lead generation workflows, and when to hire an n8n developer or Zapier expert.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/rag-chatbot-company-documents/" data-cat="AI and automation" style="--c:#ff5b52"><span class="bl-cat">AI and automation</span><b>RAG Chatbot: An AI That Answers From Your Documents</b><span class="bl-desc">How a RAG chatbot answers questions from your company documents, how to keep it accurate and private, what it costs, and how to build one step by step.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/openai-api-integration/" data-cat="AI and automation" style="--c:#ff5b52"><span class="bl-cat">AI and automation</span><b>OpenAI API Integration: Add AI to Your App or Website</b><span class="bl-desc">A plain guide to OpenAI API integration and other LLM APIs like Claude: how adding AI to an existing app works, what it costs to run, and how to protect data.</span><span class="bl-meta">7 min read</span></a></div></section>
+  </main>
+  <footer class="bl-foot">
+    <span>Evans Ademilua, Large Technologies</span>
+    <span><a href="/">Home</a> &nbsp;|&nbsp; <a href="/blog/">Blog</a> &nbsp;|&nbsp; <a href="/work/">Previous works</a> &nbsp;|&nbsp; <a href="/tools/">Tools</a></span>
+  </footer>
+</div>
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>
