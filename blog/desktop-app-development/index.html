@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Desktop App Development for Windows and Mac: A Guide | Evans Ademilua</title>
+<meta name="description" content="When does a business need a desktop app for Windows and Mac? A plain guide to Electron, offline apps, PWAs vs desktop apps, installers, updates and cost drivers.">
+<meta name="theme-color" content="#f7f4ef">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Evans Ademilua blog" href="/blog/feed.xml">
+<link rel="stylesheet" href="/css/site.css">
+<link rel="stylesheet" href="/css/blog.css">
+<script src="/js/theme.js"></script>
+<script src="/js/cursor.js" defer></script>
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://evansademilua.vercel.app/blog/desktop-app-development/">
+<meta name="author" content="Evans Ademilua">
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2026-12-11">
+<meta property="article:author" content="Evans Ademilua">
+<meta property="og:site_name" content="Evans Ademilua">
+<meta property="og:title" content="Desktop App Development for Windows and Mac: A Guide | Evans Ademilua">
+<meta property="og:description" content="When does a business need a desktop app for Windows and Mac? A plain guide to Electron, offline apps, PWAs vs desktop apps, installers, updates and cost drivers.">
+<meta property="og:url" content="https://evansademilua.vercel.app/blog/desktop-app-development/">
+<meta property="og:image" content="https://evansademilua.vercel.app/images/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Evans Ademilua, full stack developer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Desktop App Development for Windows and Mac: A Guide | Evans Ademilua">
+<meta name="twitter:description" content="When does a business need a desktop app for Windows and Mac? A plain guide to Electron, offline apps, PWAs vs desktop apps, installers, updates and cost drivers.">
+<meta name="twitter:image" content="https://evansademilua.vercel.app/images/og-image.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://evansademilua.vercel.app/#website","url":"https://evansademilua.vercel.app/","name":"Evans Ademilua","description":"Evans Ademilua, also known as Evans Large and Olufemi Evans Ademilua, is a full stack software developer, cybersecurity enthusiast and the CEO of Large Technologies, based in Lagos, Nigeria and working with clients worldwide. Top Rated on Upwork with 5-star client reviews, he builds websites, web apps, AI chatbots and agents, workflow automation, booking systems, client portals, dashboards, online stores, mobile and desktop apps and browser games for small businesses and startups, and runs his own apps including Presenter, a video editor and an audio studio.","inLanguage":"en","publisher":{"@id":"https://evansademilua.vercel.app/#person"}},{"@type":"Person","@id":"https://evansademilua.vercel.app/#person","name":"Evans Ademilua","alternateName":["Olufemi Ademilua","Olufemi Evans Ademilua","Evans Large"],"url":"https://evansademilua.vercel.app/","image":"https://evansademilua.vercel.app/images/evans-headshot.jpg","jobTitle":"Full Stack Software Developer, CEO of Large Technologies","description":"Evans Ademilua, also known as Evans Large and Olufemi Evans Ademilua, is a full stack software developer, cybersecurity enthusiast and the CEO of Large Technologies, based in Lagos, Nigeria and working with clients worldwide. Top Rated on Upwork with 5-star client reviews, he builds websites, web apps, AI chatbots and agents, workflow automation, booking systems, client portals, dashboards, online stores, mobile and desktop apps and browser games for small businesses and startups, and runs his own apps including Presenter, a video editor and an audio studio.","address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"worksFor":{"@id":"https://evansademilua.vercel.app/#org"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Obafemi Awolowo University"},"knowsAbout":["Full-stack web development","Web development","Web design","Video, PDF, image and QR code tools","Python","FastAPI","React","Next.js","TypeScript","PostgreSQL","Supabase","Workflow automation","n8n","Zapier","Make.com","LLM and AI integration","AI agents","AI chatbots","Bubble.io","Client portals","Booking systems","Dashboards","E-commerce","Payment integration","Mobile app development","Desktop app development","Electron","Browser games","Chrome extensions","API integration","Cybersecurity","Website design","SaaS and MVP development"],"sameAs":["https://www.linkedin.com/in/evansademilua","https://www.upwork.com/freelancers/~018567da5396e7b2fe","https://github.com/Evansrite1"]},{"@type":"Organization","@id":"https://evansademilua.vercel.app/#org","name":"Large Technologies","url":"https://evansademilua.vercel.app/","logo":"https://evansademilua.vercel.app/favicon-192.png","founder":{"@id":"https://evansademilua.vercel.app/#person"},"description":"Software studio led by Evans Ademilua that builds websites, web apps, AI automation, booking systems, client portals and dashboards for businesses worldwide.","sameAs":["https://www.linkedin.com/in/evansademilua","https://www.upwork.com/freelancers/~018567da5396e7b2fe","https://github.com/Evansrite1"]},{"@type":"ProfessionalService","@id":"https://evansademilua.vercel.app/#service","name":"Large Technologies: software development by Evans Ademilua","url":"https://evansademilua.vercel.app/","image":"https://evansademilua.vercel.app/images/og-image.jpg","provider":{"@id":"https://evansademilua.vercel.app/#person"},"parentOrganization":{"@id":"https://evansademilua.vercel.app/#org"},"address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"areaServed":"Worldwide","knowsLanguage":"en","serviceType":["Website design and development","Web app and SaaS development","AI chatbots and AI agents","Workflow and business automation (n8n, Zapier, Make)","Booking and appointment systems","Client portals and membership platforms","Custom dashboards and internal tools","E-commerce and payment integration","Mobile and desktop app development","Browser game development","Chrome extensions and API integrations","Website redesign and speed optimization"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"What Evans builds","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website design and development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Web app and SaaS development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI chatbots and AI agents"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Workflow and business automation (n8n, Zapier, Make)"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Booking and appointment systems"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Client portals and membership platforms"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Custom dashboards and internal tools"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"E-commerce and payment integration"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Mobile and desktop app development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Browser game development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Chrome extensions and API integrations"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website redesign and speed optimization"}}]}},{"@type":"BlogPosting","@id":"https://evansademilua.vercel.app/blog/desktop-app-development/#article","headline":"Desktop App Development for Windows and Mac: A Guide","description":"When does a business need a desktop app for Windows and Mac? A plain guide to Electron, offline apps, PWAs vs desktop apps, installers, updates and cost drivers.","url":"https://evansademilua.vercel.app/blog/desktop-app-development/","mainEntityOfPage":"https://evansademilua.vercel.app/blog/desktop-app-development/","datePublished":"2026-12-11","dateModified":"2026-12-11","author":{"@id":"https://evansademilua.vercel.app/#person"},"publisher":{"@id":"https://evansademilua.vercel.app/#org"},"image":"https://evansademilua.vercel.app/images/og-image.jpg","articleSection":"Apps and systems","keywords":"desktop app development, desktop app for windows and mac, electron app, offline app, progressive web app, progressive web app development cost, pwa vs desktop app, app developer, hire a developer to make an app, who can build an app for me, app development cost, custom software vs off the shelf","wordCount":1313,"inLanguage":"en"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://evansademilua.vercel.app/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://evansademilua.vercel.app/blog/"},{"@type":"ListItem","position":3,"name":"Desktop App Development for Windows and Mac: A Guide","item":"https://evansademilua.vercel.app/blog/desktop-app-development/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Do I need a desktop app or will a web app do?","acceptedAnswer":{"@type":"Answer","text":"A web app is usually enough if your users are online and need to reach the tool from anywhere. A desktop app makes sense when the tool must work offline, handle large files, control screens or hardware, or run heavy work on the computer itself."}},{"@type":"Question","name":"What is an Electron app?","acceptedAnswer":{"@type":"Answer","text":"Electron is a framework that lets developers build a desktop app for Windows, Mac and Linux using web technology. Many well known apps use it. The trade-off is a larger download and more memory use than a fully native app."}},{"@type":"Question","name":"Can one desktop app work on both Windows and Mac?","acceptedAnswer":{"@type":"Answer","text":"Yes. Cross platform frameworks such as Electron or Tauri let one codebase produce versions for both, though each still needs testing on real machines and its own installer."}},{"@type":"Question","name":"How do desktop app updates work?","acceptedAnswer":{"@type":"Answer","text":"A well built desktop app checks for updates on its own and offers to install them, so users are not stuck on old versions. Plan this from day one, because adding it later is harder."}}]}]}</script>
+</head>
+<body>
+<div class="wrap">
+  <header class="site">
+    <a class="mark" href="/"><span class="name">Evans Ademilua</span></a>
+    <nav class="site" aria-label="Main">
+      <a href="/work/">Previous works</a>
+      <a href="/tools/">Tools</a>
+      <a href="/#book" class="nav-cta">Book a free call</a>
+    </nav>
+  </header>
+  <main id="main" class="bl-main">
+    <nav class="bl-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>/</span> <a href="/blog/">Blog</a></nav>
+    <article class="bl-article" style="--c:#9b6bff">
+      <header class="bl-head">
+        <span class="bl-cat">Apps and systems</span>
+        <h1>Desktop App Development for Windows and Mac: A Guide</h1>
+        <p class="bl-lead">When does a business need a desktop app for Windows and Mac? A plain guide to Electron, offline apps, PWAs vs desktop apps, installers, updates and cost drivers.</p>
+        <p class="bl-by"><img src="/images/evans-headshot-320.jpg" alt="" width="40" height="40"><span><b>Evans Ademilua</b><br>11 December 2026 &middot; 6 min read</span></p>
+      </header>
+      <div class="bl-layout">
+        <aside class="bl-toc" aria-label="In this article"><b>In this article</b><ol><li><a href="#when-does-a-business-need-a-desktop-app">When does a business need a desktop app?</a></li><li><a href="#real-examples">Real examples</a></li><li><a href="#the-main-ways-to-build-a-desktop-app">The main ways to build a desktop app</a></li><li><a href="#pwa-vs-desktop-app-the-honest-comparison">PWA vs desktop app: the honest comparison</a></li><li><a href="#installers-signing-and-updates-the-parts-people-forget">Installers, signing and updates: the parts people forget</a></li><li><a href="#what-drives-desktop-app-development-cost">What drives desktop app development cost</a></li><li><a href="#questions-to-ask-before-you-hire">Questions to ask before you hire</a></li><li><a href="#mistakes-to-avoid">Mistakes to avoid</a></li><li><a href="#thinking-about-a-desktop-app">Thinking about a desktop app?</a></li></ol></aside>
+        <div class="bl-body"><p>Most software today lives in the browser, and for good reason. But some jobs still belong on the desktop: running a church service with no internet, sending huge files across an office, recording and editing audio, or controlling a second screen. I build and run desktop apps for Windows and Mac myself, so this guide explains when a business actually needs one, the main ways to build it, and what to plan for that people usually forget.</p>
+<h2 id="when-does-a-business-need-a-desktop-app">When does a business need a desktop app?</h2>
+<p>Before you hire a developer to make an app for the desktop, ask whether a website or web app would do the job. Usually it will. A desktop app earns its place when one or more of these is true:</p>
+<ul>
+<li><strong>It must work offline.</strong> Halls, warehouses, ships, rural sites, or anywhere the connection cannot be trusted.</li>
+<li><strong>It handles large files.</strong> Video, audio, design files, or big data exports that would be slow to upload.</li>
+<li><strong>It controls screens or hardware.</strong> Projectors, TVs, cameras, scanners, printers, card readers, or a second display.</li>
+<li><strong>It does heavy processing.</strong> Video editing, audio work or large calculations that should run on the computer itself.</li>
+<li><strong>It needs deep access to the computer.</strong> Watching folders, working with local files, or running in the background.</li>
+<li><strong>Users expect a "real app".</strong> Some customers simply prefer an icon on the desktop over a browser tab.</li>
+</ul>
+<p>If none of those apply, a web app or a progressive web app (more on those below) is usually cheaper to build and easier to update.</p>
+<h2 id="real-examples">Real examples</h2>
+<p>Three of the desktop tools I built and run show the kinds of jobs that suit the desktop:</p>
+<ul>
+<li><strong><a href="/tools/second-screen-presenter/">Presenter</a></strong> is a church and event presentation app for Windows and Mac. It shows Bible verses, song lyrics, videos and cameras on a TV, works offline, and lets you use your phone as a remote. A church service cannot depend on the Wi-Fi, so offline was a hard requirement.</li>
+<li><strong>File Share</strong> sends big files between computers. Large files are exactly where the browser and cloud uploads start to struggle.</li>
+<li><strong>Audio by Evans Large</strong> is a music studio. Audio work needs low delay and steady performance on the machine itself.</li>
+</ul>
+<p>You can find these on my <a href="/tools/">tools page</a>.</p>
+<h2 id="the-main-ways-to-build-a-desktop-app">The main ways to build a desktop app</h2>
+<h3 id="native-apps">Native apps</h3>
+<p>A native app is written with each platform's own tools: for example Swift for Mac and C# for Windows. Native apps feel at home on their system and use resources efficiently. The catch is that you often build and maintain two separate apps, which costs more.</p>
+<h3 id="electron-apps">Electron apps</h3>
+<p>Electron lets a developer build a desktop app using web technology (HTML, CSS and JavaScript) and package it for Windows, Mac and Linux from one codebase. Many popular apps are built this way. The advantages are speed of development and one shared codebase. The trade-offs are a larger download and higher memory use, because each app carries its own browser engine.</p>
+<h3 id="tauri-and-other-lighter-options">Tauri and other lighter options</h3>
+<p>Tauri is a newer approach that also uses web technology for the interface, but relies on the system's built in web view, which typically makes apps much smaller. It is a good option for lighter tools, with a smaller ecosystem than Electron.</p>
+<h3 id="which-one-should-you-choose">Which one should you choose?</h3>
+<p>For most small business tools, a cross platform framework is the sensible default: one codebase, two platforms, faster delivery. Go native when performance or deep system features really matter. A good app developer should explain this choice in plain words for your specific project, not just use whatever they always use.</p>
+<h2 id="pwa-vs-desktop-app-the-honest-comparison">PWA vs desktop app: the honest comparison</h2>
+<p>A progressive web app (PWA) is a website that can be installed like an app, gets its own icon and window, and can work offline for many tasks. It is a strong middle ground.</p>
+<p><strong>Choose a PWA when:</strong></p>
+<ul>
+<li>Your users are mostly online but want an app-like icon</li>
+<li>You want one version that works on phones and computers</li>
+<li>Updates should reach everyone instantly with no installer</li>
+<li>Budget matters and you want to keep progressive web app development cost down</li>
+</ul>
+<p><strong>Choose a desktop app when:</strong></p>
+<ul>
+<li>It must work fully offline for long stretches</li>
+<li>It needs real access to files, folders or hardware</li>
+<li>It must control external screens or devices reliably</li>
+<li>It runs heavy work like audio or video processing</li>
+</ul>
+<p>Browser support for PWA features also varies between Chrome, Edge, Safari and Firefox, so test on what your users actually use.</p>
+<h2 id="installers-signing-and-updates-the-parts-people-forget">Installers, signing and updates: the parts people forget</h2>
+<p>Building the app is only half the job. Getting it onto people's computers, safely, is the other half.</p>
+<h3 id="installers">Installers</h3>
+<p>Windows users expect a normal setup file that installs the app, adds a shortcut and can be uninstalled cleanly. Mac users expect to drag an app into Applications or run a standard installer. Zip files with loose files inside confuse people and look untrustworthy.</p>
+<h3 id="code-signing">Code signing</h3>
+<p>Windows and Mac both warn users about apps from unknown publishers. On Windows, unsigned apps often trigger a SmartScreen warning. On Mac, apps distributed outside the App Store need to be signed and notarized by Apple to open without warnings. Signing involves certificates and yearly costs, so budget for it.</p>
+<h3 id="automatic-updates">Automatic updates</h3>
+<p>Your app will need fixes and improvements. Without an update system, users stay on old, buggy versions forever. Ask for automatic update checks from the first release, along with a simple way to see which version someone is running when they report a problem.</p>
+<h3 id="data-and-backups">Data and backups</h3>
+<p>If the app stores data on the computer, plan how users back it up and move it to a new machine.</p>
+<h2 id="what-drives-desktop-app-development-cost">What drives desktop app development cost</h2>
+<p>I work to each client's budget, and I would be wary of anyone quoting before they understand your project. The real cost drivers are:</p>
+<ul>
+<li><strong>Number of platforms.</strong> Windows only is less work than Windows and Mac.</li>
+<li><strong>Native vs cross platform.</strong> Two native apps cost more than one shared codebase.</li>
+<li><strong>Hardware and file access.</strong> Cameras, screens, printers and large files add complexity.</li>
+<li><strong>Accounts and syncing.</strong> An offline app that also syncs to the cloud needs a backend and careful conflict handling.</li>
+<li><strong>Signing, installers and updates.</strong> Setup time plus ongoing certificate costs.</li>
+<li><strong>Testing.</strong> Desktop apps need testing on several real machines and system versions.</li>
+</ul>
+<p>For a broader view, see <a href="/blog/app-development-cost/">how much an app costs to build</a> and <a href="/blog/custom-software-vs-off-the-shelf/">custom software vs off the shelf</a>.</p>
+<h2 id="questions-to-ask-before-you-hire">Questions to ask before you hire</h2>
+<p>If you have been asking "who can build an app for me?", the answer is any experienced app developer who can show you desktop apps they have actually shipped, installers and all. When you talk to them, ask:</p>
+<ul>
+<li>Which framework will you use, and why for my project?</li>
+<li>Will it work offline? What exactly happens when the connection drops?</li>
+<li>How will users install it, and will it be signed on Windows and Mac?</li>
+<li>How do updates reach users?</li>
+<li>Where is user data stored, and how is it backed up?</li>
+<li>Who owns the code, the signing certificates and the update server? (It should be you.)</li>
+</ul>
+<h2 id="mistakes-to-avoid">Mistakes to avoid</h2>
+<ul>
+<li><strong>Building a desktop app when a web app would do.</strong> It costs more to build, ship and update.</li>
+<li><strong>Skipping signing.</strong> Scary warnings stop people from installing your app.</li>
+<li><strong>No update plan.</strong> You will need to ship fixes. Plan for it on day one.</li>
+<li><strong>Testing on one computer.</strong> Test on older machines and on both platforms if you support both.</li>
+</ul>
+<h2 id="thinking-about-a-desktop-app">Thinking about a desktop app?</h2>
+<p>If you are wondering whether your idea needs a desktop app, a web app or a PWA, you can <a href="/#book">book a free call</a>. Tell me what the tool needs to do and where it will be used, and I will give you a straight answer on the simplest way to build it.</p><section class="bl-faq" aria-labelledby="faq-h"><h2 id="faq-h">Questions people ask</h2><details><summary>Do I need a desktop app or will a web app do?</summary><p>A web app is usually enough if your users are online and need to reach the tool from anywhere. A desktop app makes sense when the tool must work offline, handle large files, control screens or hardware, or run heavy work on the computer itself.</p></details><details><summary>What is an Electron app?</summary><p>Electron is a framework that lets developers build a desktop app for Windows, Mac and Linux using web technology. Many well known apps use it. The trade-off is a larger download and more memory use than a fully native app.</p></details><details><summary>Can one desktop app work on both Windows and Mac?</summary><p>Yes. Cross platform frameworks such as Electron or Tauri let one codebase produce versions for both, though each still needs testing on real machines and its own installer.</p></details><details><summary>How do desktop app updates work?</summary><p>A well built desktop app checks for updates on its own and offers to install them, so users are not stuck on old versions. Plan this from day one, because adding it later is harder.</p></details></section>
+          <section class="bl-author">
+            <img src="/images/evans-headshot-320.jpg" alt="Evans Ademilua" width="88" height="88" loading="lazy">
+            <div><b>Written by Evans Ademilua</b><p>Full stack software developer, cybersecurity enthusiast and CEO of Large Technologies. Top Rated on Upwork. I build websites, web apps, AI automation and apps for businesses worldwide.</p>
+            <p><a href="/work/">See my work</a> &nbsp;|&nbsp; <a href="https://www.upwork.com/freelancers/~018567da5396e7b2fe" target="_blank" rel="noopener">Upwork reviews</a> &nbsp;|&nbsp; <a href="https://www.linkedin.com/in/evansademilua" target="_blank" rel="noopener">LinkedIn</a></p></div>
+          </section>
+          <section class="bl-cta"><h2>Want this built for your business?</h2><p>Tell me what you need. I will reply fast with a clear plan and a price that fits your budget.</p><a class="btn primary" href="/#book">Book a free call</a></section>
+        </div>
+      </div>
+    </article>
+    <section class="bl-related" aria-label="More articles"><h2>Keep reading</h2><div class="bl-grid"><a class="bl-card" href="/blog/mvp-development/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>MVP Development: Turn Your App Idea Into a Real Product</b><span class="bl-desc">A practical guide to MVP development for startups: what to build first, SaaS MVP costs, the MVP development process, and how to work with a developer.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/chrome-extension-api-integration/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>Hire a Chrome Extension Developer or API Integration Expert</b><span class="bl-desc">A plain guide to hiring a Chrome extension developer or API developer, plus Google Sheets and Airtable automation, ethical web scraping, Bubble.io and Webflow help.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/custom-software-vs-off-the-shelf/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>Custom Software vs Off-the-Shelf for Small Business</b><span class="bl-desc">Custom software vs off-the-shelf tools for small business: CRM, ERP, inventory, school, church and property management, and when a custom build pays off.</span><span class="bl-meta">6 min read</span></a></div></section>
+  </main>
+  <footer class="bl-foot">
+    <span>Evans Ademilua, Large Technologies</span>
+    <span><a href="/">Home</a> &nbsp;|&nbsp; <a href="/blog/">Blog</a> &nbsp;|&nbsp; <a href="/work/">Previous works</a> &nbsp;|&nbsp; <a href="/tools/">Tools</a></span>
+  </footer>
+</div>
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>

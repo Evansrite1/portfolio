@@ -239,10 +239,6 @@
 .mk-stage .scn { transform: perspective(140cqw) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)); transition: transform .5s cubic-bezier(.2,.7,.2,1); animation: scnIdle 8s ease-in-out infinite; transform-style: preserve-3d; }
 @keyframes scnIdle { 50% { translate: 0 -.9cqw; } }
 .mk-stage .scn > * { transition: translate 1.1s cubic-bezier(.16,.84,.24,1), opacity .9s ease, transform .9s cubic-bezier(.2,.7,.2,1), filter .6s; }
-.mk-stage:not(.in) .scn > * { translate: 0 12cqw; opacity: 0; }
-.mk-stage:not(.in) .scn > .sl:nth-child(odd) { translate: 14cqw -4cqw; }
-.mk-stage:not(.in) .scn > .sl:nth-child(even) { translate: -14cqw 6cqw; }
-.mk-stage:not(.in) .scn > .dv-phone { translate: 10cqw 16cqw; }
 .mk-stage .scn > :nth-child(1) { transition-delay: 0s; } .mk-stage .scn > :nth-child(2) { transition-delay: .08s; }
 .mk-stage .scn > :nth-child(3) { transition-delay: .16s; } .mk-stage .scn > :nth-child(4) { transition-delay: .24s; }
 .mk-stage .scn > :nth-child(5) { transition-delay: .32s; } .mk-stage .scn > :nth-child(6) { transition-delay: .4s; }
@@ -254,3 +250,116 @@
 .mk-stage.in .dv-phone img, .mk-stage.in .dv-tab img { animation: scnPeek 9s ease-in-out 1.5s infinite; }
 @keyframes scnPeek { 0%, 40%, 100% { object-position: top center; } 60%, 85% { object-position: center 35%; } }
 @media (prefers-reduced-motion: reduce) { .mk-stage .scn, .mk-stage .scn > *, .mk-stage img { animation: none !important; transition: none !important; translate: none !important; opacity: 1 !important; } }
+
+/* ---------------------------------------------------------------- every scene moves its own way
+   Entrances use the translate, rotate and scale properties (they stack on top of each scene's transform), so a
+   tilted phone flies in still tilted. Idle motion starts after the entrance. The shared float above is switched off. */
+.mk-stage .scn { animation: none; }
+.mk-stage .scn > *, .mk-stage .scn .plane > * { transition: translate 1.1s cubic-bezier(.16,.84,.24,1), rotate 1.1s cubic-bezier(.16,.84,.24,1), scale 1.1s cubic-bezier(.16,.84,.24,1), opacity .9s ease, transform .9s cubic-bezier(.2,.7,.2,1), filter .9s, clip-path 1.1s cubic-bezier(.7,0,.2,1); }
+.mk-stage:not(.in) .scn > * { translate: none; opacity: 0; }
+
+/* cascade (CareTRAC): the laptop rises, then the page cards fan out of it one after another */
+.mk-stage:not(.in) .sc-cascade .dv-laptop { translate: 0 10cqw; }
+.mk-stage:not(.in) .sc-cascade .sl { translate: -34cqw 14cqw; scale: .4; rotate: -12deg; }
+.sc-cascade .sl.a { transition-delay: .35s; } .sc-cascade .sl.b { transition-delay: .5s; } .sc-cascade .sl.c { transition-delay: .65s; }
+.mk-stage.in .sc-cascade .sl { animation: idBob 6s ease-in-out 1.8s infinite; } .mk-stage.in .sc-cascade .sl.b { animation-delay: 2.6s; } .mk-stage.in .sc-cascade .sl.c { animation-delay: 3.4s; }
+@keyframes idBob { 50% { translate: 0 -1.2cqw; } }
+
+/* studio (Sky Team Ife): the laptop swings in out of the dark and the spotlight breathes */
+.mk-stage:not(.in) .sc-studio .dv-laptop { rotate: y -50deg; scale: .7; filter: brightness(.2); }
+.mk-stage.in .sc-studio::before { animation: idSpot 5s ease-in-out infinite; }
+@keyframes idSpot { 50% { opacity: .55; } }
+
+/* poster (big name behind): the name slides across while the browser rises and the phone spins in */
+.mk-stage:not(.in) .sc-poster .sc-type { translate: -30cqw 0; }
+.mk-stage:not(.in) .sc-poster .dv-browser { translate: 0 30cqw; }
+.mk-stage:not(.in) .sc-poster .dv-phone { rotate: 40deg; translate: 20cqw 0; }
+.mk-stage.in .sc-poster .sc-type { animation: idDrift 14s ease-in-out 1.5s infinite alternate; }
+@keyframes idDrift { to { translate: -4cqw 0; } }
+
+/* desk (Common Ground): things are set down on the desk from above, one by one */
+.mk-stage:not(.in) .sc-desk > * { scale: 1.25; translate: 0 -6cqw; }
+.sc-desk .note { transition-delay: 0s; } .sc-desk .dv-top { transition-delay: .12s; } .sc-desk .dv-phone { transition-delay: .3s; } .sc-desk .pen { transition-delay: .45s; } .sc-desk .cup { transition-delay: .6s; }
+.mk-stage.in .sc-desk .pen { animation: idRoll 7s ease-in-out 2s infinite; }
+@keyframes idRoll { 50% { translate: 1cqw .4cqw; rotate: 2deg; } }
+
+/* trio (Chill Wireless): bubbles pop, the tablet comes from the left, the phone from the right */
+.mk-stage:not(.in) .sc-trio .blob { scale: 0; }
+.mk-stage:not(.in) .sc-trio .dv-laptop { translate: 0 8cqw; }
+.mk-stage:not(.in) .sc-trio .dv-tab { translate: -30cqw 0; rotate: -20deg; }
+.mk-stage:not(.in) .sc-trio .dv-phone { translate: 30cqw 0; rotate: 20deg; }
+
+/* pedestal (Natasha Cadman): the stool grows from the floor and the laptop lands on it */
+.mk-stage:not(.in) .sc-pedestal .leg, .mk-stage:not(.in) .sc-pedestal .stool { scale: 1 0; translate: 0 10cqw; }
+.mk-stage:not(.in) .sc-pedestal .dv-laptop { translate: 0 -40cqw; }
+.mk-stage.in .sc-pedestal .dv-laptop { transition: translate 1.2s cubic-bezier(.34,1.56,.64,1) .35s, opacity .5s .35s; }
+
+/* split (TEK Hydration): the brand panel wipes across, then the devices lean in */
+.mk-stage:not(.in) .sc-split .panel { clip-path: inset(0 100% 0 0); opacity: 1; }
+.sc-split .panel { clip-path: inset(0 0 0 0); }
+.mk-stage:not(.in) .sc-split .dv-tab { translate: 20cqw -10cqw; rotate: 15deg; }
+.mk-stage:not(.in) .sc-split .dv-phone { translate: 20cqw 20cqw; rotate: 25deg; }
+.sc-split .dv-tab { transition-delay: .45s; } .sc-split .dv-phone { transition-delay: .6s; }
+
+/* monitor (Maison Gray): the screen powers on, the plant keeps swaying */
+.mk-stage:not(.in) .sc-monitor .dv-monitor { filter: brightness(0) contrast(1.4); scale: .96; }
+.mk-stage:not(.in) .sc-monitor .plant { translate: 6cqw 0; }
+.mk-stage.in .sc-monitor .plant i { animation: idSway 5s ease-in-out infinite; } .mk-stage.in .sc-monitor .plant i:nth-child(2) { animation-delay: -1.5s; } .mk-stage.in .sc-monitor .plant i:nth-child(3) { animation-delay: -3s; }
+@keyframes idSway { 50% { rotate: 6deg; } }
+
+/* isometric (Aqua Edge): the tiles rise up out of the floor one at a time, then keep breathing */
+.mk-stage:not(.in) .sc-iso .plane > .sl { opacity: 0; translate: 0 0 -10cqw; scale: .85; }
+.sc-iso .plane > .sl:nth-child(2) { transition-delay: .15s; } .sc-iso .plane > .sl:nth-child(3) { transition-delay: .3s; } .sc-iso .plane > .sl:nth-child(4) { transition-delay: .45s; }
+.mk-stage.in .sc-iso .plane > .sl { animation: idRise 6s ease-in-out 1.6s infinite; } .mk-stage.in .sc-iso .plane > .sl:nth-child(even) { animation-delay: 3.6s; }
+@keyframes idRise { 50% { translate: 0 0 1.6cqw; } }
+
+/* scroll (Crescent): the window swings in and keeps scrolling the page slowly by itself */
+.mk-stage:not(.in) .sc-scroll .dv-browser { rotate: y 40deg; translate: 20cqw 0; }
+.mk-stage:not(.in) .sc-scroll .sc-type { translate: -10cqw 0; }
+.mk-stage.in .sc-scroll .dv-browser .shot img { animation: idScroll 22s ease-in-out 1.5s infinite; }
+.mk:hover .mk-stage.in .sc-scroll .dv-browser .shot img { animation-play-state: paused; }
+@keyframes idScroll { 0%, 8% { translate: 0 0; } 50%, 58% { translate: 0 calc(-100% + 62cqw); } 100% { translate: 0 0; } }
+
+/* float (Sofiti): the cards swirl in from the corners */
+.mk-stage:not(.in) .sc-float .sl.a { translate: -20cqw -20cqw; rotate: -30deg; }
+.mk-stage:not(.in) .sc-float .sl.b { translate: 20cqw -20cqw; rotate: 30deg; }
+.mk-stage:not(.in) .sc-float .sl.c { translate: 20cqw 20cqw; rotate: 30deg; }
+.mk-stage:not(.in) .sc-float .dv-laptop { scale: .8; }
+
+/* phones (NAVA KW): three phones start stacked and fan out like cards */
+.mk-stage:not(.in) .sc-phones .dv-phone { opacity: 1; }
+.mk-stage:not(.in) .sc-phones .dv-phone.a { translate: 23cqw 0; rotate: 13deg; }
+.mk-stage:not(.in) .sc-phones .dv-phone.c { translate: -23cqw 0; rotate: -13deg; }
+.mk-stage:not(.in) .sc-phones .dv-phone.b { translate: 0 6cqw; }
+.mk-stage.in .sc-phones .dv-phone.b { animation: idBob 5s ease-in-out 1.5s infinite; }
+
+/* stack (R Grand's): windows are dealt in from the top left like cards */
+.mk-stage:not(.in) .sc-stack .dv-browser { translate: -40cqw -30cqw; rotate: -10deg; }
+.sc-stack .dv-browser.b { transition-delay: .15s; } .sc-stack .dv-browser.c { transition-delay: .3s; }
+
+/* tablet (Lesa Property): the devices turn to face you from flat */
+.mk-stage:not(.in) .sc-tablet .dv-tab, .mk-stage:not(.in) .sc-tablet .dv-phone { rotate: x 70deg; translate: 0 10cqw; }
+.mk-stage:not(.in) .sc-tablet .sl { translate: 0 20cqw; }
+.mk-stage.in .sc-tablet .sl { animation: idBob 6s ease-in-out 2s infinite; }
+
+/* angle (Dinero en Orden): the big laptop slides in from the left edge, the phone drops in */
+.mk-stage:not(.in) .sc-angle .dv-laptop { translate: -50cqw 0; }
+.mk-stage:not(.in) .sc-angle .dv-phone { translate: 0 -40cqw; rotate: -20deg; }
+.sc-angle .dv-phone { transition-delay: .4s; }
+
+/* gallery (Stratum): the prints are hung on the wall and swing to rest */
+.sc-gallery .dv-browser, .sc-gallery .sl { transform-origin: 50% 0; }
+.mk-stage:not(.in) .sc-gallery .dv-browser, .mk-stage:not(.in) .sc-gallery .sl { rotate: 12deg; translate: 0 -8cqw; }
+.mk-stage.in .sc-gallery .dv-browser, .mk-stage.in .sc-gallery .sl { transition: rotate 1.6s cubic-bezier(.34,1.56,.64,1), translate .9s ease, opacity .6s; }
+.sc-gallery .sl.a { transition-delay: .2s; } .sc-gallery .sl.b { transition-delay: .35s; }
+
+/* close (OCG Pro): the phone zooms in from the front, the laptop comes into focus behind it */
+.mk-stage:not(.in) .sc-close .dv-phone { scale: 2.2; translate: 0 10cqw; }
+.mk-stage:not(.in) .sc-close .dv-laptop { filter: blur(3cqw); }
+.mk-stage.in .sc-close .dv-phone { animation: idBob 5.5s ease-in-out 1.5s infinite; }
+
+/* strips (Kelcie Mae): the columns slide in from opposite ends, the middle one keeps scrolling */
+.mk-stage:not(.in) .sc-strips .sl.a, .mk-stage:not(.in) .sc-strips .sl.c { translate: 0 60cqw; }
+.mk-stage:not(.in) .sc-strips .sl.b { translate: 0 -60cqw; }
+.mk-stage.in .sc-strips .sl.b { animation: idStrip 16s ease-in-out 1.5s infinite alternate; }
+@keyframes idStrip { to { background-position: 0 70%; } }

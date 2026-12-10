@@ -59,7 +59,7 @@ FOOTER = '''<footer>
     </div>
   </div>
 </section>
-<div class="legal"><div class="wrap"><span>&copy; Evans Ademilua. Your data stays in your browser.</span><span><a href="/">Portfolio</a> &nbsp;|&nbsp; <a href="/tools/">All tools</a> &nbsp;|&nbsp; </span></div></div>
+<div class="legal"><div class="wrap"><span>&copy; Evans Ademilua. Your data stays in your browser.</span><span><a href="/">Portfolio</a> &nbsp;|&nbsp; <a href="/tools/">All tools</a> &nbsp;|&nbsp; <a href="/blog/">Blog</a></span></div></div>
 </footer>
 <div id="print-sheet" aria-hidden="true"></div>''' % (WA, ICO['chat'], EMAIL, ICO['mail'], LINKEDIN, ICO['in'])
 

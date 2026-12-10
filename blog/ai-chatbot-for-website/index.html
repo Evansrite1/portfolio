@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Chatbot for Your Website: What It Takes to Build One | Evans Ademilua</title>
+<meta name="description" content="How to add an AI chatbot to your website or WhatsApp: customer service bots, RAG chatbots on your own documents, what drives cost, and mistakes to avoid.">
+<meta name="theme-color" content="#f7f4ef">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Evans Ademilua blog" href="/blog/feed.xml">
+<link rel="stylesheet" href="/css/site.css">
+<link rel="stylesheet" href="/css/blog.css">
+<script src="/js/theme.js"></script>
+<script src="/js/cursor.js" defer></script>
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://evansademilua.vercel.app/blog/ai-chatbot-for-website/">
+<meta name="author" content="Evans Ademilua">
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2026-12-11">
+<meta property="article:author" content="Evans Ademilua">
+<meta property="og:site_name" content="Evans Ademilua">
+<meta property="og:title" content="AI Chatbot for Your Website: What It Takes to Build One | Evans Ademilua">
+<meta property="og:description" content="How to add an AI chatbot to your website or WhatsApp: customer service bots, RAG chatbots on your own documents, what drives cost, and mistakes to avoid.">
+<meta property="og:url" content="https://evansademilua.vercel.app/blog/ai-chatbot-for-website/">
+<meta property="og:image" content="https://evansademilua.vercel.app/images/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Evans Ademilua, full stack developer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AI Chatbot for Your Website: What It Takes to Build One | Evans Ademilua">
+<meta name="twitter:description" content="How to add an AI chatbot to your website or WhatsApp: customer service bots, RAG chatbots on your own documents, what drives cost, and mistakes to avoid.">
+<meta name="twitter:image" content="https://evansademilua.vercel.app/images/og-image.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://evansademilua.vercel.app/#website","url":"https://evansademilua.vercel.app/","name":"Evans Ademilua","description":"Evans Ademilua, also known as Evans Large and Olufemi Evans Ademilua, is a full stack software developer, cybersecurity enthusiast and the CEO of Large Technologies, based in Lagos, Nigeria and working with clients worldwide. Top Rated on Upwork with 5-star client reviews, he builds websites, web apps, AI chatbots and agents, workflow automation, booking systems, client portals, dashboards, online stores, mobile and desktop apps and browser games for small businesses and startups, and runs his own apps including Presenter, a video editor and an audio studio.","inLanguage":"en","publisher":{"@id":"https://evansademilua.vercel.app/#person"}},{"@type":"Person","@id":"https://evansademilua.vercel.app/#person","name":"Evans Ademilua","alternateName":["Olufemi Ademilua","Olufemi Evans Ademilua","Evans Large"],"url":"https://evansademilua.vercel.app/","image":"https://evansademilua.vercel.app/images/evans-headshot.jpg","jobTitle":"Full Stack Software Developer, CEO of Large Technologies","description":"Evans Ademilua, also known as Evans Large and Olufemi Evans Ademilua, is a full stack software developer, cybersecurity enthusiast and the CEO of Large Technologies, based in Lagos, Nigeria and working with clients worldwide. Top Rated on Upwork with 5-star client reviews, he builds websites, web apps, AI chatbots and agents, workflow automation, booking systems, client portals, dashboards, online stores, mobile and desktop apps and browser games for small businesses and startups, and runs his own apps including Presenter, a video editor and an audio studio.","address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"worksFor":{"@id":"https://evansademilua.vercel.app/#org"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Obafemi Awolowo University"},"knowsAbout":["Full-stack web development","Web development","Web design","Video, PDF, image and QR code tools","Python","FastAPI","React","Next.js","TypeScript","PostgreSQL","Supabase","Workflow automation","n8n","Zapier","Make.com","LLM and AI integration","AI agents","AI chatbots","Bubble.io","Client portals","Booking systems","Dashboards","E-commerce","Payment integration","Mobile app development","Desktop app development","Electron","Browser games","Chrome extensions","API integration","Cybersecurity","Website design","SaaS and MVP development"],"sameAs":["https://www.linkedin.com/in/evansademilua","https://www.upwork.com/freelancers/~018567da5396e7b2fe","https://github.com/Evansrite1"]},{"@type":"Organization","@id":"https://evansademilua.vercel.app/#org","name":"Large Technologies","url":"https://evansademilua.vercel.app/","logo":"https://evansademilua.vercel.app/favicon-192.png","founder":{"@id":"https://evansademilua.vercel.app/#person"},"description":"Software studio led by Evans Ademilua that builds websites, web apps, AI automation, booking systems, client portals and dashboards for businesses worldwide.","sameAs":["https://www.linkedin.com/in/evansademilua","https://www.upwork.com/freelancers/~018567da5396e7b2fe","https://github.com/Evansrite1"]},{"@type":"ProfessionalService","@id":"https://evansademilua.vercel.app/#service","name":"Large Technologies: software development by Evans Ademilua","url":"https://evansademilua.vercel.app/","image":"https://evansademilua.vercel.app/images/og-image.jpg","provider":{"@id":"https://evansademilua.vercel.app/#person"},"parentOrganization":{"@id":"https://evansademilua.vercel.app/#org"},"address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"areaServed":"Worldwide","knowsLanguage":"en","serviceType":["Website design and development","Web app and SaaS development","AI chatbots and AI agents","Workflow and business automation (n8n, Zapier, Make)","Booking and appointment systems","Client portals and membership platforms","Custom dashboards and internal tools","E-commerce and payment integration","Mobile and desktop app development","Browser game development","Chrome extensions and API integrations","Website redesign and speed optimization"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"What Evans builds","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website design and development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Web app and SaaS development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI chatbots and AI agents"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Workflow and business automation (n8n, Zapier, Make)"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Booking and appointment systems"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Client portals and membership platforms"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Custom dashboards and internal tools"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"E-commerce and payment integration"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Mobile and desktop app development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Browser game development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Chrome extensions and API integrations"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website redesign and speed optimization"}}]}},{"@type":"BlogPosting","@id":"https://evansademilua.vercel.app/blog/ai-chatbot-for-website/#article","headline":"AI Chatbot for Your Website: What It Takes to Build One","description":"How to add an AI chatbot to your website or WhatsApp: customer service bots, RAG chatbots on your own documents, what drives cost, and mistakes to avoid.","url":"https://evansademilua.vercel.app/blog/ai-chatbot-for-website/","mainEntityOfPage":"https://evansademilua.vercel.app/blog/ai-chatbot-for-website/","datePublished":"2026-12-11","dateModified":"2026-12-11","author":{"@id":"https://evansademilua.vercel.app/#person"},"publisher":{"@id":"https://evansademilua.vercel.app/#org"},"image":"https://evansademilua.vercel.app/images/og-image.jpg","articleSection":"AI and automation","keywords":"ai chatbot for website, ai chatbot for website customer service, ai chatbot for website integration, ai chatbot for website wordpress, ai chatbot for website design, ai chatbot for website cost, ai chatbot for website price, ai chatbot on website, ai chat for website, build ai chatbot, build ai chatbot for website, build ai chatbot for business, build ai chatbot for whatsapp, build ai chatbot with rag, build ai chatbot with custom knowledge base, build ai chatbot using python, build a chatbot for my website, build a chatbot for whatsapp, how to build an ai chat bot, cost to build ai chatbot, ai chatbot cost, ai chatbot in business, ai chatbot companies, custom gpt for business, custom gpt vs agent, custom gpt cost, api integration for whatsapp, whatsapp api integration cost, api integration for ai, ai developer for website","wordCount":1272,"inLanguage":"en"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://evansademilua.vercel.app/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://evansademilua.vercel.app/blog/"},{"@type":"ListItem","position":3,"name":"AI Chatbot for Your Website: What It Takes to Build One","item":"https://evansademilua.vercel.app/blog/ai-chatbot-for-website/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Can an AI chatbot answer questions about my own business?","acceptedAnswer":{"@type":"Answer","text":"Yes. The usual method is called RAG: your documents, FAQs and policies are stored in a searchable form, and the bot looks up the right passages before it answers. That keeps answers tied to your information instead of general internet knowledge."}},{"@type":"Question","name":"Can I put the same chatbot on my website and WhatsApp?","acceptedAnswer":{"@type":"Answer","text":"Usually yes. The bot's brain can sit in one place and connect to a website widget and to WhatsApp through the official WhatsApp Business Platform, which has its own setup steps and per-conversation fees."}},{"@type":"Question","name":"How much does an AI chatbot for a website cost?","acceptedAnswer":{"@type":"Answer","text":"Cost depends on how much content it must know, how many channels it connects to, whether it takes actions like bookings, and how many conversations it handles each month. Ready-made widgets have monthly plans; a custom build costs more upfront but gives you control."}},{"@type":"Question","name":"Will a chatbot replace my customer service staff?","acceptedAnswer":{"@type":"Answer","text":"For most small businesses, no. A good bot handles the repeated questions and passes the rest to a person, which frees your staff for the conversations that matter."}}]}]}</script>
+</head>
+<body>
+<div class="wrap">
+  <header class="site">
+    <a class="mark" href="/"><span class="name">Evans Ademilua</span></a>
+    <nav class="site" aria-label="Main">
+      <a href="/work/">Previous works</a>
+      <a href="/tools/">Tools</a>
+      <a href="/#book" class="nav-cta">Book a free call</a>
+    </nav>
+  </header>
+  <main id="main" class="bl-main">
+    <nav class="bl-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>/</span> <a href="/blog/">Blog</a></nav>
+    <article class="bl-article" style="--c:#ff5b52">
+      <header class="bl-head">
+        <span class="bl-cat">AI and automation</span>
+        <h1>AI Chatbot for Your Website: What It Takes to Build One</h1>
+        <p class="bl-lead">How to add an AI chatbot to your website or WhatsApp: customer service bots, RAG chatbots on your own documents, what drives cost, and mistakes to avoid.</p>
+        <p class="bl-by"><img src="/images/evans-headshot-320.jpg" alt="" width="40" height="40"><span><b>Evans Ademilua</b><br>11 December 2026 &middot; 6 min read</span></p>
+      </header>
+      <div class="bl-layout">
+        <aside class="bl-toc" aria-label="In this article"><b>In this article</b><ol><li><a href="#what-an-ai-chatbot-on-a-website-actually-does">What an AI chatbot on a website actually does</a></li><li><a href="#the-key-idea-a-chatbot-with-a-custom-knowledge-base">The key idea: a chatbot with a custom knowledge base</a></li><li><a href="#website-chatbot-integration-how-it-fits-on-your-site">Website chatbot integration: how it fits on your site</a></li><li><a href="#building-a-chatbot-for-whatsapp">Building a chatbot for WhatsApp</a></li><li><a href="#taking-actions-not-just-answering">Taking actions, not just answering</a></li><li><a href="#what-drives-ai-chatbot-cost">What drives AI chatbot cost</a></li><li><a href="#how-to-build-an-ai-chat-bot-the-steps">How to build an AI chat bot: the steps</a></li><li><a href="#mistakes-to-avoid">Mistakes to avoid</a></li></ol></aside>
+        <div class="bl-body"><p>An AI chatbot for your website can answer the same twenty questions your team answers every day, at any hour, in a friendly way. Built badly, it makes things up and annoys customers. This guide explains what a good one needs, how it connects to your site and WhatsApp, and what drives the cost.</p>
+<h2 id="what-an-ai-chatbot-on-a-website-actually-does">What an AI chatbot on a website actually does</h2>
+<p>An older chatbot followed a script: press 1 for opening hours, press 2 for prices. An AI chatbot understands questions written in normal language and replies in normal language. Ask "are you open on Sunday and can I park near you?" and it can answer both parts.</p>
+<p>The useful jobs for an AI chatbot in business are usually these:</p>
+<ul>
+<li>Answering common questions about services, hours, delivery, returns and pricing ranges.</li>
+<li>Collecting details from a new lead (name, need, budget, contact) and sending them to you.</li>
+<li>Booking an appointment or call through your calendar.</li>
+<li>Checking an order status by looking it up in your system.</li>
+<li>Passing the conversation to a human when it cannot help.</li>
+</ul>
+<h2 id="the-key-idea-a-chatbot-with-a-custom-knowledge-base">The key idea: a chatbot with a custom knowledge base</h2>
+<p>A general AI model knows a lot about the world but nothing about your business. If you just plug it in, it will guess. Guessing is where wrong prices and invented policies come from.</p>
+<p>The fix is to build the AI chatbot with a custom knowledge base. The common method is called RAG, which stands for retrieval augmented generation. In plain words:</p>
+<ol>
+<li>Your documents (FAQs, service pages, price lists, policies) are split into small pieces and stored in a searchable database.</li>
+<li>When a visitor asks a question, the system searches those pieces for the most relevant ones.</li>
+<li>The AI writes its answer using only those pieces, and is told to say "I don't know" if the answer is not there.</li>
+</ol>
+<p>When you build an AI chatbot with RAG, the quality of your documents matters more than the AI model you pick. Out-of-date PDFs produce out-of-date answers. Before any build, I ask clients to gather and clean the content first.</p>
+<h3 id="custom-gpt-vs-a-real-website-chatbot">Custom GPT vs a real website chatbot</h3>
+<p>Many people start with a custom GPT inside ChatGPT. That is a fine way to test whether your content can answer customer questions. But a custom GPT lives inside ChatGPT, so your visitors would need to go there to use it, and you have limited control over the design, data capture and handoff. For a custom GPT for business use inside your team, it can be enough. For customers on your own site, you generally want a chatbot built into the site itself. The custom GPT vs agent question is similar: a custom GPT answers questions, while an agent can also take actions in your systems. I cover agents in /blog/ai-agent-for-business/.</p>
+<h2 id="website-chatbot-integration-how-it-fits-on-your-site">Website chatbot integration: how it fits on your site</h2>
+<p>AI chatbot for website integration usually means a small chat window in the corner of your pages, added with a short script. It works on most platforms, including an AI chatbot for a WordPress website, Shopify, Webflow or a custom-coded site.</p>
+<p>A few design points make a big difference:</p>
+<ul>
+<li><strong>Set expectations.</strong> The first message should say what the bot can help with.</li>
+<li><strong>Offer buttons for the top questions</strong> so people do not have to type.</li>
+<li><strong>Always show a way to reach a person,</strong> such as "talk to the team" or your WhatsApp number.</li>
+<li><strong>Keep it out of the way on mobile.</strong> A chat window that covers the "Book now" button costs you sales.</li>
+<li><strong>Match your brand voice.</strong> Good ai chatbot for website design includes the words it uses, not just the colours.</li>
+</ul>
+<h2 id="building-a-chatbot-for-whatsapp">Building a chatbot for WhatsApp</h2>
+<p>In many markets, customers would rather message you on WhatsApp than use a website widget. To build an AI chatbot for WhatsApp properly, you use the official WhatsApp Business Platform through Meta or an approved provider. This involves verifying your business, connecting a phone number, and getting message templates approved for messages you send first.</p>
+<p>WhatsApp API integration cost comes from two places: Meta charges based on conversations or messages (the rules and rates vary by country and message type and have changed over time, so check the current pricing page), and any provider you use may add its own fee. The AI part is then connected to that channel, often the same brain that runs your website bot.</p>
+<p>Avoid unofficial tools that automate a personal WhatsApp account. They break the terms of service and numbers can be banned.</p>
+<h2 id="taking-actions-not-just-answering">Taking actions, not just answering</h2>
+<p>A chatbot gets much more useful when it can do things: create a booking, add a lead to your CRM, check stock, send a quote request to your team. This needs API integration for AI, which means connecting the bot to your other systems so it can read and write data safely.</p>
+<p>Each action adds build time and testing. Start with answers plus lead capture, then add actions one at a time.</p>
+<p>For example, on the Chill Wireless phone plan store I built, the goal was to carry the whole sales conversation through to checkout (/work/chillwireless/). Whether that conversation is a guided page or a bot, the principle is the same: every step should move the customer closer to a clear action.</p>
+<h2 id="what-drives-ai-chatbot-cost">What drives AI chatbot cost</h2>
+<p>People ask about ai chatbot for website price all the time. There is no fair single number, but these are the factors behind the cost to build an AI chatbot:</p>
+<ul>
+<li><strong>Ready-made or custom.</strong> Many ai chatbot companies offer widgets on monthly plans. They are quick to set up. A custom build costs more upfront but you control the data, design and behaviour.</li>
+<li><strong>Amount and messiness of content.</strong> Ten clean pages is quick. Hundreds of scanned PDFs take real work.</li>
+<li><strong>Channels.</strong> Website only is simpler than website plus WhatsApp plus Instagram.</li>
+<li><strong>Actions.</strong> Bookings, CRM updates and order lookups each need integration work.</li>
+<li><strong>Conversation volume.</strong> AI models charge per use. More chats means higher running costs.</li>
+<li><strong>Languages.</strong> Supporting several languages well needs testing in each.</li>
+<li><strong>Maintenance.</strong> Content changes, so the knowledge base needs updating.</li>
+</ul>
+<p>When comparing ai chatbot for website cost, ask every vendor what the monthly running costs will be at your expected volume, not just the setup fee.</p>
+<h2 id="how-to-build-an-ai-chat-bot-the-steps">How to build an AI chat bot: the steps</h2>
+<p>Whether you hire someone or build an AI chatbot using Python yourself, the process looks like this:</p>
+<ol>
+<li><strong>List the top questions.</strong> Pull them from your inbox, DMs and phone calls.</li>
+<li><strong>Gather and clean your content.</strong> One source of truth per topic.</li>
+<li><strong>Decide the channels:</strong> website, WhatsApp, or both.</li>
+<li><strong>Decide the handoff:</strong> when and how a person takes over.</li>
+<li><strong>Build a first version</strong> that answers questions and captures leads.</li>
+<li><strong>Test with real questions,</strong> including tricky and off-topic ones.</li>
+<li><strong>Launch quietly,</strong> review conversations weekly, and fix gaps in the content.</li>
+<li><strong>Add actions</strong> like bookings once answers are reliable.</li>
+</ol>
+<h2 id="mistakes-to-avoid">Mistakes to avoid</h2>
+<ul>
+<li>Letting the bot answer without a knowledge base. It will invent things.</li>
+<li>Hiding the human option. Frustrated customers leave.</li>
+<li>Collecting personal data without telling people how it is used.</li>
+<li>Never reading the conversation logs. They show you exactly what customers want to know.</li>
+<li>Treating launch as the finish line. A chatbot improves with weekly care.</li>
+</ul>
+<p>If you want an AI chatbot for website customer service and are not sure whether a ready-made widget or a custom build fits, book a free call at /#book. I will look at your questions and content and tell you honestly which route makes sense.</p><section class="bl-faq" aria-labelledby="faq-h"><h2 id="faq-h">Questions people ask</h2><details><summary>Can an AI chatbot answer questions about my own business?</summary><p>Yes. The usual method is called RAG: your documents, FAQs and policies are stored in a searchable form, and the bot looks up the right passages before it answers. That keeps answers tied to your information instead of general internet knowledge.</p></details><details><summary>Can I put the same chatbot on my website and WhatsApp?</summary><p>Usually yes. The bot&#x27;s brain can sit in one place and connect to a website widget and to WhatsApp through the official WhatsApp Business Platform, which has its own setup steps and per-conversation fees.</p></details><details><summary>How much does an AI chatbot for a website cost?</summary><p>Cost depends on how much content it must know, how many channels it connects to, whether it takes actions like bookings, and how many conversations it handles each month. Ready-made widgets have monthly plans; a custom build costs more upfront but gives you control.</p></details><details><summary>Will a chatbot replace my customer service staff?</summary><p>For most small businesses, no. A good bot handles the repeated questions and passes the rest to a person, which frees your staff for the conversations that matter.</p></details></section>
+          <section class="bl-author">
+            <img src="/images/evans-headshot-320.jpg" alt="Evans Ademilua" width="88" height="88" loading="lazy">
+            <div><b>Written by Evans Ademilua</b><p>Full stack software developer, cybersecurity enthusiast and CEO of Large Technologies. Top Rated on Upwork. I build websites, web apps, AI automation and apps for businesses worldwide.</p>
+            <p><a href="/work/">See my work</a> &nbsp;|&nbsp; <a href="https://www.upwork.com/freelancers/~018567da5396e7b2fe" target="_blank" rel="noopener">Upwork reviews</a> &nbsp;|&nbsp; <a href="https://www.linkedin.com/in/evansademilua" target="_blank" rel="noopener">LinkedIn</a></p></div>
+          </section>
+          <section class="bl-cta"><h2>Want this built for your business?</h2><p>Tell me what you need. I will reply fast with a clear plan and a price that fits your budget.</p><a class="btn primary" href="/#book">Book a free call</a></section>
+        </div>
+      </div>
+    </article>
+    <section class="bl-related" aria-label="More articles"><h2>Keep reading</h2><div class="bl-grid"><a class="bl-card" href="/blog/n8n-vs-zapier-vs-make/" data-cat="AI and automation" style="--c:#ff5b52"><span class="bl-cat">AI and automation</span><b>n8n vs Zapier vs Make: Which Automation Tool to Choose</b><span class="bl-desc">A practical comparison of n8n vs Zapier vs Make for business automation, CRM and lead generation workflows, and when to hire an n8n developer or Zapier expert.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/ai-automation-small-business/" data-cat="AI and automation" style="--c:#ff5b52"><span class="bl-cat">AI and automation</span><b>AI Automation for Small Business: What to Automate First</b><span class="bl-desc">A plain guide to AI automation for small business: which tasks to automate first, how workflow automation works, what drives cost, and the risks to watch.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/ai-agent-for-business/" data-cat="AI and automation" style="--c:#ff5b52"><span class="bl-cat">AI and automation</span><b>AI Agent for Business: What It Is and What It Can Do</b><span class="bl-desc">What an AI agent for business is in plain words, what it can and cannot do, how AI agent development works, voice agents and receptionists, and cost drivers.</span><span class="bl-meta">6 min read</span></a></div></section>
+  </main>
+  <footer class="bl-foot">
+    <span>Evans Ademilua, Large Technologies</span>
+    <span><a href="/">Home</a> &nbsp;|&nbsp; <a href="/blog/">Blog</a> &nbsp;|&nbsp; <a href="/work/">Previous works</a> &nbsp;|&nbsp; <a href="/tools/">Tools</a></span>
+  </footer>
+</div>
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>
