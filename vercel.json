@@ -1,6 +1,36 @@
 {
   "redirects": [
     {
+      "source": "/drafts/stratum",
+      "destination": "/stratum/",
+      "permanent": true
+    },
+    {
+      "source": "/drafts/stratum/",
+      "destination": "/stratum/",
+      "permanent": true
+    },
+    {
+      "source": "/drafts/ocgpro",
+      "destination": "/ocgpro/",
+      "permanent": true
+    },
+    {
+      "source": "/drafts/ocgpro/",
+      "destination": "/ocgpro/",
+      "permanent": true
+    },
+    {
+      "source": "/drafts/kelcie-mae",
+      "destination": "/kelcie-mae/",
+      "permanent": true
+    },
+    {
+      "source": "/drafts/kelcie-mae/",
+      "destination": "/kelcie-mae/",
+      "permanent": true
+    },
+    {
       "source": "/tools/ig-leads-finder",
       "destination": "/tools/ig-outreach/",
       "permanent": true
