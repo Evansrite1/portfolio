@@ -1,6 +1,6 @@
 title: Lead Generation Automation: Never Lose an Enquiry
 description: A practical guide to lead generation automation: capture every enquiry, reply fast, follow up on time and keep your CRM updated without copy and paste.
-date: 2026-12-11
+date: 2026-12-10
 category: AI and automation
 keywords: workflow automation, workflow automation ai, workflow automation tools, process automation for small business, ai automation for small businesses, ai marketing automation for small businesses, ai workflow automation for small business, ai automation agency for local businesses, ai automation agency for small businesses, ai automation agency for law firms, ai automation agency for hvac, ai automation agency for dentists, business process automation, business process automation in salesforce, business process automation with ai agents, custom crm, custom crm development, crm development, crm development cost, api integration for website, api integration for whatsapp, build ai chatbot for business, ai chatbot for website customer service, how can ai help small businesses, n8n developer, benefits of workflow automation
 faq: What is lead generation automation? || It is a set of workflows that catch every enquiry from your website, phone, social media and messaging apps, reply quickly, put the details in one place and remind someone to follow up. It does not replace sales conversations; it makes sure they happen.

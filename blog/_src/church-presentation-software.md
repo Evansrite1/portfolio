@@ -1,6 +1,6 @@
 title: Church Presentation Software: How to Choose the Right One
 description: A plain guide to choosing church presentation software for song lyrics, Bible verses and a second screen, with fair notes on free and paid options for Windows and Mac.
-date: 2026-12-11
+date: 2026-12-10
 category: Apps and systems
 keywords: church presentation software, church projection software, church presentation app, song lyrics, bible verses, second screen, free church presentation software, windows and mac, works offline, custom tools, custom software vs off the shelf
 faq: What is the best free church presentation software? || There is no single best one. Free options include open source tools like OpenLP and FreeShow, and my own app, Presenter, for Windows and Mac. Try two or three on the actual computer and screen you will use on Sunday before deciding.

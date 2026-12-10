@@ -1,6 +1,6 @@
 title: Desktop App Development for Windows and Mac: A Guide
 description: When does a business need a desktop app for Windows and Mac? A plain guide to Electron, offline apps, PWAs vs desktop apps, installers, updates and cost drivers.
-date: 2026-12-11
+date: 2026-12-10
 category: Apps and systems
 keywords: desktop app development, desktop app for windows and mac, electron app, offline app, progressive web app, progressive web app development cost, pwa vs desktop app, app developer, hire a developer to make an app, who can build an app for me, app development cost, custom software vs off the shelf
 faq: Do I need a desktop app or will a web app do? || A web app is usually enough if your users are online and need to reach the tool from anywhere. A desktop app makes sense when the tool must work offline, handle large files, control screens or hardware, or run heavy work on the computer itself.

@@ -1,6 +1,6 @@
 title: How to Hire a Game Developer for Browser and HTML5 Games
 description: Want to hire a game developer for a browser game, branded game, quiz or learning game? What to ask, what drives cost and how to avoid common mistakes.
-date: 2026-12-11
+date: 2026-12-10
 category: Hiring a developer
 keywords: hire a game developer, how to hire a game developer, game developer for hire, hire game developers, freelance game developer for hire, indie game developer for hire, mobile game developer for hire, hire game designer, game programmers for hire, hire game programmer, hire game dev team, hire game development company, hire game development studio, how much does it cost to hire a game developer, html5 game developer, html5 game development, browser game development, web game development framework, web game development engine, 3d web game development with javascript and three js, quiz game for classroom, quiz game for friends, online game development for kids
 faq: How much does it cost to hire a game developer? || It depends far more on scope than on the person. A simple branded browser game or quiz is a small project, while a multiplayer or 3D game with accounts and leaderboards is a much bigger one. Ask for a quote on a small first version and grow from there.

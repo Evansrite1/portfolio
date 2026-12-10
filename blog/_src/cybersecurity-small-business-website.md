@@ -1,6 +1,6 @@
 title: Cybersecurity for a Small Business Website and App
 description: A plain guide to small business website security: safer logins, backups, updates, data protection and the common attacks to watch for, with a simple checklist.
-date: 2026-12-11
+date: 2026-12-10
 category: Guides
 keywords: website for small business, website maintenance cost for small business, hire a wordpress developer, online store for small business, client portal for small business, customer portal for small business, admin panel development, api integration for website, api integration for payment, web app development, custom web application, how to hire a web developer
 faq: Is my small business website really a target? || Yes. Most attacks are automated, scanning thousands of sites for known weaknesses such as outdated plugins or weak passwords. Being small does not make you invisible; it often makes you easier.

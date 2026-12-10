@@ -1,6 +1,6 @@
 title: Church Management Software: Members, Giving and Events
 description: A practical guide to church management software: member records, online giving, events, attendance and follow up, and when a church should build custom.
-date: 2026-12-11
+date: 2026-12-10
 category: Apps and systems
 keywords: website design for non profit organizations, custom web application, admin panel development, custom dashboard, api integration, api integration for payment, api integration for whatsapp, workflow automation, custom crm, saas development
 faq: What does church management software do? || It keeps member records, tracks attendance, manages giving and donations, organises events and volunteers, and helps leaders follow up with new visitors. Many systems also include a member app for giving, events and announcements.

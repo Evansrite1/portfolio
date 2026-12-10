@@ -1,6 +1,6 @@
 title: Subscription Website: Membership, Billing and Gated Content
 description: How to plan a subscription website or membership site: recurring billing, gated content, failed payments, platforms vs a custom build, and what drives the cost.
-date: 2026-12-11
+date: 2026-12-10
 category: Websites
 keywords: custom website, custom website cost, api integration for payment, custom web application, custom web application development cost, saas development, build saas, build saas without code, client portal, admin panel development, wordpress
 faq: What is the difference between a subscription website and a membership site? || They overlap a lot. A subscription website charges on a schedule, monthly or yearly, for a product, service or content. A membership site is a subscription where what people pay for is access: lessons, a community, tools or premium articles behind a login.

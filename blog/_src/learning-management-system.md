@@ -1,6 +1,6 @@
 title: Learning Management System: Build or Use a Platform?
 description: How to choose a learning management system or online course platform, which features really matter, and when building a custom LMS beats using a platform.
-date: 2026-12-11
+date: 2026-12-10
 category: Apps and systems
 keywords: custom web application, build a web app, saas development, build saas, build saas without code, mvp development, client portal, admin panel development, api integration, api integration for payment, api integration for ai, ai chatbot
 faq: What is a learning management system? || A learning management system (LMS) is software for delivering and tracking learning: lessons, videos, quizzes, assignments, progress and certificates. Schools, trainers, coaches and companies use one for paid courses or staff training.

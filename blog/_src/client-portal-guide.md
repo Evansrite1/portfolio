@@ -1,6 +1,6 @@
 title: Client Portal Guide: What It Is and When You Need One
 description: What a client portal or customer portal is, when a small business needs one, which features matter, and how membership sites and learning platforms fit in.
-date: 2026-12-11
+date: 2026-12-10
 category: Apps and systems
 keywords: client portal, client portal app, client portal for small business, client portal software for small business, best client portal for small business, best client portal software for small business, client portal for law firms, client portal for accountants, client portal for accounting firms, client portal for tax professionals, client portal for agencies, client portal for freelancers, client portal therapy, client portal cost, client portal fee, patient portal cost, customer portal development, customer portal development company, custom web application, custom web application development cost, saas development, admin panel development
 faq: What is a client portal? || A client portal is a private, logged in area of your website or app where each client sees their own projects, documents, messages, invoices or bookings. It replaces scattered emails and calls with one secure place.

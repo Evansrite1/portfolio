@@ -1,6 +1,6 @@
 title: Custom Dashboard for Business: What to Track and Build
 description: A practical guide to building a custom dashboard for your business: admin dashboards, data dashboards and internal tools, what to track, and what it costs.
-date: 2026-12-11
+date: 2026-12-10
 category: Apps and systems
 keywords: custom dashboard, custom dashboard for business, custom dashboard cost, business dashboard, business dashboard software, business dashboard design, business dashboard excel, power bi dashboard cost, admin dashboard development, admin panel development, custom crm, custom crm development, crm development cost, custom web application, custom web application development cost, web app development, custom dashboard for wordpress, workflow automation, business process automation, api integration
 faq: What is a custom business dashboard? || It is a screen built around your own business that shows the numbers and lists you need to make decisions, pulled from your own data. Unlike a generic tool, it matches your workflow, your roles and your terms.

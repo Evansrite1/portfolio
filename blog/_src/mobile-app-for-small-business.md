@@ -1,6 +1,6 @@
 title: Does Your Small Business Need a Mobile App?
 description: Does a small business need a mobile app? An honest guide to which apps pay off, from bookings and loyalty to ordering, and how to start small on a budget.
-date: 2026-12-11
+date: 2026-12-10
 category: Apps and systems
 keywords: mobile app development for small business, app developer for small business, create an app for small business, how to make an app for small business, can i create an app for my business, how to make my own app for my business, apps to start a small business, build an app for me, build an app, build an app to make money, build an app with ai, build an app for phone, build an app cost, creating an app cost, develop an app cost, make an app cost, build an app price, does creating an app cost money, mobile app development cost, how much does it cost to develop a mobile app, mobile app development for ecommerce, mobile app development services, mobile app development company near me, app developers near me, mobile app development near me, hire app developer, app developers for hire, who can build an app for me, how to hire a developer for app
 faq: Does every small business need an app? || No. Many small businesses are better served by a fast mobile website with online booking or ordering. An app pays off when customers come back often, such as weekly orders, regular appointments or a loyalty programme.

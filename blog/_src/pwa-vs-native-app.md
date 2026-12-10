@@ -1,6 +1,6 @@
 title: PWA vs Native App: When a Progressive Web App Is Enough
 description: PWA vs native app in plain words: what a progressive web app can and cannot do on iPhone and Android, the real cost difference, and when a PWA is enough.
-date: 2026-12-11
+date: 2026-12-10
 category: Apps and systems
 keywords: progressive web app development cost, create a web app for iphone, create a web app for android, build a web app, build a web application, web app development, web app development cost, cost to build a web app, how much does it cost to build a web application, web app cost, custom web application, web development app for mobile, build an app for phone, build an app for iphone, build an app for android, build an app for app store, mobile app development cost, how much does it cost to develop a mobile app, develop an app cost, make an app cost, does creating an app cost money, can i develop an app on my own, mobile app development for small business, create an app for small business, web app developers for hire
 faq: What is a progressive web app? || A progressive web app is a website built to behave like an app. People open it in the browser, can add it to their home screen with its own icon, and it can work offline and send notifications on supported devices.

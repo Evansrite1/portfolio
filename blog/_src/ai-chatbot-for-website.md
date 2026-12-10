@@ -1,6 +1,6 @@
 title: AI Chatbot for Your Website: What It Takes to Build One
 description: How to add an AI chatbot to your website or WhatsApp: customer service bots, RAG chatbots on your own documents, what drives cost, and mistakes to avoid.
-date: 2026-12-11
+date: 2026-12-10
 category: AI and automation
 keywords: ai chatbot for website, ai chatbot for website customer service, ai chatbot for website integration, ai chatbot for website wordpress, ai chatbot for website design, ai chatbot for website cost, ai chatbot for website price, ai chatbot on website, ai chat for website, build ai chatbot, build ai chatbot for website, build ai chatbot for business, build ai chatbot for whatsapp, build ai chatbot with rag, build ai chatbot with custom knowledge base, build ai chatbot using python, build a chatbot for my website, build a chatbot for whatsapp, how to build an ai chat bot, cost to build ai chatbot, ai chatbot cost, ai chatbot in business, ai chatbot companies, custom gpt for business, custom gpt vs agent, custom gpt cost, api integration for whatsapp, whatsapp api integration cost, api integration for ai, ai developer for website
 faq: Can an AI chatbot answer questions about my own business? || Yes. The usual method is called RAG: your documents, FAQs and policies are stored in a searchable form, and the bot looks up the right passages before it answers. That keeps answers tied to your information instead of general internet knowledge.

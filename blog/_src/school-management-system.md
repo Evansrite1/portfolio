@@ -1,6 +1,6 @@
 title: School Management System: Admissions, Fees and Results
 description: What a school management system should do: admissions, fees, attendance, results and a parents' portal, plus when a custom build is really worth the money.
-date: 2026-12-11
+date: 2026-12-10
 category: Apps and systems
 keywords: custom web application, custom web application development cost, admin dashboard development, custom dashboard, client portal, client portal app, api integration, api integration for payment, api integration for whatsapp, saas development
 faq: What is a school management system? || It is software that runs the admin side of a school in one place: admissions, student records, fees, attendance, timetables, results and communication with parents. Teachers, admin staff, parents and sometimes students each get their own view.

@@ -1,6 +1,6 @@
 title: Property Management Software for Landlords and Agencies
 description: How property management software helps landlords and agencies with rent, tenants, repairs and owner reports, and when a custom system is worth building.
-date: 2026-12-11
+date: 2026-12-10
 category: Apps and systems
 keywords: custom web application, client portal, client portal app, admin panel development, custom dashboard for business, api integration, api integration for payment, api integration for whatsapp, workflow automation, website design for real estate, custom crm, saas development
 faq: What does property management software do? || It tracks properties, units, tenants and leases, collects rent, handles maintenance requests and produces reports for owners. Agencies managing property for several landlords also use it to keep each owner's money and reports separate.

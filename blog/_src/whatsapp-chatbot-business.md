@@ -1,6 +1,6 @@
 title: WhatsApp Chatbot for Business: Orders, Bookings, Support
 description: How a WhatsApp chatbot for business handles orders, bookings and support, how the WhatsApp Business API works, what it costs, and the rules to follow.
-date: 2026-12-11
+date: 2026-12-10
 category: AI and automation
 keywords: build ai chatbot for whatsapp, build a chatbot for whatsapp, api integration for whatsapp, whatsapp api integration cost, build ai chatbot for business, ai chatbot in business, ai chatbot cost, cost to build ai chatbot, how to build an ai chat bot, build ai chatbot, ai chatbot companies, ai automation for small businesses, ai automation services for small businesses, ai automation agency for ecommerce, ai automation agency for local businesses, ai marketing automation for small businesses, workflow automation, business process automation, business process automation with ai, process automation for small business, api integration, api integration for payment, api integration cost, api integration charges, n8n developer, hire ai developers, ai developer for hire
 faq: What is the difference between the WhatsApp Business app and the WhatsApp Business API? || The free WhatsApp Business app is for one phone and a few devices, with quick replies and simple auto messages. The WhatsApp Business Platform (often called the API) connects WhatsApp to software, so a chatbot, a CRM or several staff members can handle messages at scale.

@@ -1,6 +1,6 @@
 title: Website Speed and SEO Basics for a Business Site
 description: Website speed and SEO basics every business site needs: Core Web Vitals in plain words, page titles, local SEO, Google Business Profile and quick fixes.
-date: 2026-12-11
+date: 2026-12-10
 category: Websites
 keywords: website for small business, website design tips for small business, website for small business owners, website for small business sales, small business website design, create a website for my business on google, website redesign for seo, website redesign, website design for small business near me, website maintenance cost for small business, custom website, custom website hosting
 faq: How fast should my business website load? || Google's own guidance is that the main content should appear within about 2.5 seconds for most visitors, and the page should respond quickly when tapped. In practice, aim for a site that feels instant on a normal phone connection.

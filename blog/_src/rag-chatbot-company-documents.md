@@ -1,6 +1,6 @@
 title: RAG Chatbot: An AI That Answers From Your Documents
 description: How a RAG chatbot answers questions from your company documents, how to keep it accurate and private, what it costs, and how to build one step by step.
-date: 2026-12-11
+date: 2026-12-10
 category: AI and automation
 keywords: build ai chatbot with rag, build ai chatbot with custom knowledge base, build ai chatbot for business, build ai chatbot using python, build ai chatbot, ai chatbot in business, ai chatbot for website customer service, cost to build ai chatbot, ai chatbot cost, how to build an ai chat bot, custom gpt for business, custom gpt vs agent, custom gpt cost, does custom gpt cost money, chatgpt custom gpt cost, ai agent development for business, ai development cost breakdown, how much does it cost to build an ai system, ai software development cost, hire generative ai developers, hire ai developers, ai developer for hire, ai software developer for hire, api integration for ai, business process automation with ai, what can ai do for business, how can ai help small businesses
 faq: What is a RAG chatbot? || RAG stands for retrieval augmented generation. When someone asks a question, the system first searches your documents for the most relevant passages, then gives those passages to an AI model so it can write an answer based on them, ideally with links to the sources.

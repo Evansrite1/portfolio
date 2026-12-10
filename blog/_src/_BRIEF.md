@@ -32,7 +32,7 @@ You may describe what drives cost and give broad, commonly reported market range
 ```
 title: <60 characters or fewer, includes the main search phrase>
 description: <150 to 160 characters, plain sentence, includes the main phrase>
-date: 2026-12-11
+date: 2026-12-10
 category: <one of: Websites, AI and automation, Apps and systems, Hiring a developer, Guides>
 keywords: <comma separated list of the search phrases from the keyword file this article covers>
 faq: <question 1> || <answer 1, 1 to 3 sentences>

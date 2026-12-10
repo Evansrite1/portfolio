@@ -1,6 +1,6 @@
 title: AI Receptionist and Voice Agents: What They Can Do
 description: What an AI receptionist or voice agent can do for your business: answering calls, booking appointments, costs, limits and risks, explained in plain words.
-date: 2026-12-11
+date: 2026-12-10
 category: AI and automation
 keywords: ai voice agent development cost, ai agent development, ai agent development for business, ai agent development services, ai agent development company, ai agent development companies for small and medium businesses, how much does ai agent development cost, ai agent development cost in 2026, ai agent development price, build ai agents, how to create an ai agent, ai agent developer for hire, hire ai agent developers, ai automation for small businesses, ai automation services for small businesses, ai automation agency for dentists, ai automation agency for hvac, ai automation agency for law firms, ai automation agency for local businesses, ai automation agency for small businesses, how can ai help small businesses, what can ai do for business, ai sales agent development cost, ai development cost breakdown, ai workflow automation for small business, business process automation with ai agents, api integration for ai
 faq: Can an AI receptionist book appointments directly into my calendar? || Yes, if it is connected to your booking system or calendar through an integration. The agent checks open slots, offers times, books the one the caller picks and sends a confirmation. Without that connection it can only take a message.

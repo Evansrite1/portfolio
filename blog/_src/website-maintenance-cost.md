@@ -1,6 +1,6 @@
 title: Website Maintenance Cost: What You Pay For and Why
 description: Website maintenance cost explained: hosting, domain, updates, backups and security, what each site type needs, and whether to do it yourself or pay a developer.
-date: 2026-12-11
+date: 2026-12-10
 category: Websites
 keywords: website maintenance cost for small business, website maintenance cost, custom website hosting, custom website domain, website developer cost per hour, website developer low cost, website developer for wordpress, hire a wordpress developer, hire freelance wordpress developer, wordpress website redesign cost, wix website redesign cost, website for small business cost, website builder for small business cost, custom website cost, website developer average cost, freelance web developer rates, website redesign, website developer freelancer cost, hire web developer freelance, api integration cost
 faq: How much does website maintenance cost for a small business? || It varies with the type of site. A builder site may only need the monthly plan and occasional edits. A WordPress or custom site adds hosting, plugin renewals and a developer's time, either as a small monthly retainer or paid per job.

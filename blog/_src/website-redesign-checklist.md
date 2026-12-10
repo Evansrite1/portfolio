@@ -1,6 +1,6 @@
 title: Website Redesign Checklist: Signs, Speed, SEO, Cost
 description: A website redesign checklist: signs your site needs one, how to fix a slow or broken site, speed and SEO basics, safe migration and what drives redesign cost.
-date: 2026-12-11
+date: 2026-12-10
 category: Websites
 keywords: website redesign, website redesign cost, website redesign for seo, website redesign pricing, average cost of website redesign, average website redesign cost, website redesign cost breakdown, wordpress website redesign cost, wix website redesign cost, shopify website redesign cost, website redesign proposal, website redesign rfp, website redesign request for proposal, website redesign case study, website redesign ai, website redesign services near me, website for redesign, website redesign looking for, business website design, custom website design, landing page design for website, website developer for wordpress, website developer for shopify, custom website hosting, custom website domain, website maintenance cost for small business, best website design for business, website design company for small business
 faq: How do I know if my website needs a redesign? || Common signs are a site that is slow, hard to use on a phone, hard for you to update, out of date in look or content, or one that gets visits but few enquiries. If several apply, a redesign is usually worth it.
