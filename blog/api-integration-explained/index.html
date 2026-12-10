@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>API Integration Explained: What It Is and What It Costs | Evans Ademilua</title>
+<meta name="description" content="API integration explained for business owners: what an API is, how integrations work, common examples, what drives the cost and what to ask a developer.">
+<meta name="theme-color" content="#f7f4ef">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Evans Ademilua blog" href="/blog/feed.xml">
+<link rel="stylesheet" href="/css/site.css">
+<link rel="stylesheet" href="/css/blog.css">
+<script src="/js/theme.js"></script>
+<script src="/js/cursor.js" defer></script>
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://evansademilua.vercel.app/blog/api-integration-explained/">
+<meta name="author" content="Evans Ademilua">
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2026-12-10">
+<meta property="article:author" content="Evans Ademilua">
+<meta property="og:site_name" content="Evans Ademilua">
+<meta property="og:title" content="API Integration Explained: What It Is and What It Costs | Evans Ademilua">
+<meta property="og:description" content="API integration explained for business owners: what an API is, how integrations work, common examples, what drives the cost and what to ask a developer.">
+<meta property="og:url" content="https://evansademilua.vercel.app/blog/api-integration-explained/">
+<meta property="og:image" content="https://evansademilua.vercel.app/images/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Evans Ademilua, full stack developer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="API Integration Explained: What It Is and What It Costs | Evans Ademilua">
+<meta name="twitter:description" content="API integration explained for business owners: what an API is, how integrations work, common examples, what drives the cost and what to ask a developer.">
+<meta name="twitter:image" content="https://evansademilua.vercel.app/images/og-image.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://evansademilua.vercel.app/#website","url":"https://evansademilua.vercel.app/","name":"Evans Ademilua","description":"Evans Ademilua, also known as Evans Large and Olufemi Evans Ademilua, is a full stack software developer, cybersecurity enthusiast and the CEO of Large Technologies, based in Lagos, Nigeria and working with clients worldwide. Top Rated on Upwork with 5-star client reviews, he builds websites, web apps, AI chatbots and agents, workflow automation, booking systems, client portals, dashboards, online stores, mobile and desktop apps and browser games for small businesses and startups, and runs his own apps including Presenter, a video editor and an audio studio.","inLanguage":"en","publisher":{"@id":"https://evansademilua.vercel.app/#person"}},{"@type":"Person","@id":"https://evansademilua.vercel.app/#person","name":"Evans Ademilua","alternateName":["Olufemi Ademilua","Olufemi Evans Ademilua","Evans Large"],"url":"https://evansademilua.vercel.app/","image":"https://evansademilua.vercel.app/images/evans-headshot.jpg","jobTitle":"Full Stack Software Developer, CEO of Large Technologies","description":"Evans Ademilua, also known as Evans Large and Olufemi Evans Ademilua, is a full stack software developer, cybersecurity enthusiast and the CEO of Large Technologies, based in Lagos, Nigeria and working with clients worldwide. Top Rated on Upwork with 5-star client reviews, he builds websites, web apps, AI chatbots and agents, workflow automation, booking systems, client portals, dashboards, online stores, mobile and desktop apps and browser games for small businesses and startups, and runs his own apps including Presenter, a video editor and an audio studio.","address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"worksFor":{"@id":"https://evansademilua.vercel.app/#org"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Obafemi Awolowo University"},"knowsAbout":["Full-stack web development","Web development","Web design","Video, PDF, image and QR code tools","Python","FastAPI","React","Next.js","TypeScript","PostgreSQL","Supabase","Workflow automation","n8n","Zapier","Make.com","LLM and AI integration","AI agents","AI chatbots","Bubble.io","Client portals","Booking systems","Dashboards","E-commerce","Payment integration","Mobile app development","Desktop app development","Electron","Browser games","Chrome extensions","API integration","Cybersecurity","Website design","SaaS and MVP development"],"sameAs":["https://www.linkedin.com/in/evansademilua","https://www.upwork.com/freelancers/~018567da5396e7b2fe","https://github.com/Evansrite1"]},{"@type":"Organization","@id":"https://evansademilua.vercel.app/#org","name":"Large Technologies","url":"https://evansademilua.vercel.app/","logo":"https://evansademilua.vercel.app/favicon-192.png","founder":{"@id":"https://evansademilua.vercel.app/#person"},"description":"Software studio led by Evans Ademilua that builds websites, web apps, AI automation, booking systems, client portals and dashboards for businesses worldwide.","sameAs":["https://www.linkedin.com/in/evansademilua","https://www.upwork.com/freelancers/~018567da5396e7b2fe","https://github.com/Evansrite1"]},{"@type":"ProfessionalService","@id":"https://evansademilua.vercel.app/#service","name":"Large Technologies: software development by Evans Ademilua","url":"https://evansademilua.vercel.app/","image":"https://evansademilua.vercel.app/images/og-image.jpg","provider":{"@id":"https://evansademilua.vercel.app/#person"},"parentOrganization":{"@id":"https://evansademilua.vercel.app/#org"},"address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"areaServed":"Worldwide","knowsLanguage":"en","serviceType":["Website design and development","Web app and SaaS development","AI chatbots and AI agents","Workflow and business automation (n8n, Zapier, Make)","Booking and appointment systems","Client portals and membership platforms","Custom dashboards and internal tools","E-commerce and payment integration","Mobile and desktop app development","Browser game development","Chrome extensions and API integrations","Website redesign and speed optimization"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"What Evans builds","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website design and development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Web app and SaaS development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI chatbots and AI agents"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Workflow and business automation (n8n, Zapier, Make)"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Booking and appointment systems"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Client portals and membership platforms"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Custom dashboards and internal tools"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"E-commerce and payment integration"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Mobile and desktop app development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Browser game development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Chrome extensions and API integrations"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website redesign and speed optimization"}}]}},{"@type":"BlogPosting","@id":"https://evansademilua.vercel.app/blog/api-integration-explained/#article","headline":"API Integration Explained: What It Is and What It Costs","description":"API integration explained for business owners: what an API is, how integrations work, common examples, what drives the cost and what to ask a developer.","url":"https://evansademilua.vercel.app/blog/api-integration-explained/","mainEntityOfPage":"https://evansademilua.vercel.app/blog/api-integration-explained/","datePublished":"2026-12-10","dateModified":"2026-12-10","author":{"@id":"https://evansademilua.vercel.app/#person"},"publisher":{"@id":"https://evansademilua.vercel.app/#org"},"image":"https://evansademilua.vercel.app/images/og-image.jpg","articleSection":"Guides","keywords":"api integration, api integration platforms, api integration engineer, api integration testing, api integration patterns, api integration for business analyst, api integration for website, api integration for payment, api integration for payment gateway, api integration for ai, api integration for logistics, api integration for shopify, api integration for whatsapp, api integration cost, api integration charges, api developer, api developer portal, api integration near me","wordCount":1109,"inLanguage":"en","isPartOf":{"@id":"https://evansademilua.vercel.app/blog/#blog"},"about":"Guides","timeRequired":"PT5M","speakable":{"@type":"SpeakableSpecification","cssSelector":[".bl-lead",".bl-body > p:first-of-type","#key-takeaways + ul"]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://evansademilua.vercel.app/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://evansademilua.vercel.app/blog/"},{"@type":"ListItem","position":3,"name":"Guides","item":"https://evansademilua.vercel.app/blog/topic/guides/"},{"@type":"ListItem","position":4,"name":"API Integration Explained: What It Is and What It Costs","item":"https://evansademilua.vercel.app/blog/api-integration-explained/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is API integration in simple terms?","acceptedAnswer":{"@type":"Answer","text":"API integration is connecting two pieces of software so they can exchange data or trigger actions automatically, using the official interface (the API) each one provides. It replaces copying information between systems by hand."}},{"@type":"Question","name":"How much does API integration cost?","acceptedAnswer":{"@type":"Answer","text":"It depends on how many systems are involved, the quality of their documentation, how much data moves, how errors are handled and whether any service charges for API access. A simple one-way sync is a small job; a two-way sync between several systems is a project."}},{"@type":"Question","name":"Do I need a developer for API integration?","acceptedAnswer":{"@type":"Answer","text":"Not always. Workflow tools like Zapier, Make and n8n handle many integrations without code. You need a developer for custom systems, high volume, complex rules, sensitive data or APIs with no ready-made connector."}},{"@type":"Question","name":"What is an API developer portal?","acceptedAnswer":{"@type":"Answer","text":"It is the section of a company's website where developers find API documentation, create keys, test requests and read about limits. A good developer portal makes integration faster and cheaper."}}]}]}</script>
+</head>
+<body>
+<div class="wrap">
+  <header class="site">
+    <a class="mark" href="/"><span class="name">Evans Ademilua</span></a>
+    <nav class="site" aria-label="Main">
+      <a href="/work/">Previous works</a>
+      <a href="/tools/">Tools</a>
+      <a href="/#book" class="nav-cta">Book a free call</a>
+    </nav>
+  </header>
+  <main id="main" class="bl-main">
+    <nav class="bl-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>/</span> <a href="/blog/">Blog</a> <span>/</span> <a href="/blog/topic/guides/">Guides</a></nav>
+    <article class="bl-article" style="--c:#22c4d6">
+      <header class="bl-head">
+        <span class="bl-cat">Guides</span>
+        <h1>API Integration Explained: What It Is and What It Costs</h1>
+        <p class="bl-lead">API integration explained for business owners: what an API is, how integrations work, common examples, what drives the cost and what to ask a developer.</p>
+        <p class="bl-by"><img src="/images/evans-headshot-320.jpg" alt="" width="40" height="40"><span><b>Evans Ademilua</b><br>10 December 2026 &middot; 5 min read</span></p>
+      </header>
+      <div class="bl-layout">
+        <aside class="bl-toc" aria-label="In this article"><b>In this article</b><ol><li><a href="#what-is-an-api-in-plain-words">What is an API, in plain words?</a></li><li><a href="#what-are-common-api-integration-examples-for-businesses">What are common API integration examples for businesses?</a></li><li><a href="#how-does-an-api-integration-project-work">How does an API integration project work?</a></li><li><a href="#workflow-tool-or-custom-integration">Workflow tool or custom integration?</a></li><li><a href="#what-drives-api-integration-cost">What drives API integration cost?</a></li><li><a href="#what-questions-should-i-ask-an-api-developer">What questions should I ask an API developer?</a></li><li><a href="#what-api-integration-mistakes-should-i-avoid">What API integration mistakes should I avoid?</a></li><li><a href="#key-takeaways">Key takeaways</a></li></ol></aside>
+        <div class="bl-body"><p>API integration is connecting two pieces of software through their official interfaces (APIs) so they exchange data or trigger actions automatically, for example your website creating a customer in your CRM, or your store sending orders to your courier. It replaces the copying, exporting and retyping that happens when systems cannot talk to each other.</p>
+<h2 id="what-is-an-api-in-plain-words">What is an API, in plain words?</h2>
+<p>An API (application programming interface) is a set of rules that lets one program ask another for data or ask it to do something. It is like a restaurant menu: you can only order what is listed, in the way the menu describes, and the kitchen handles the rest.</p>
+<p>A few terms you will hear:</p>
+<ul>
+<li><strong>Endpoint:</strong> one item on the menu, such as "create invoice" or "get customer".</li>
+<li><strong>Request and response:</strong> your system asks; the other system answers, usually in a format called JSON.</li>
+<li><strong>API key or token:</strong> a secret that proves your system is allowed to make requests. Treat it like a password.</li>
+<li><strong>OAuth:</strong> a safer sign-in method where a user approves access without sharing their password.</li>
+<li><strong>Rate limit:</strong> how many requests you may make in a period.</li>
+<li><strong>Webhook:</strong> the reverse direction, where the other system notifies yours when something happens. See <a href="/blog/webhooks-explained/">Webhooks Explained for Business Owners</a>.</li>
+</ul>
+<h2 id="what-are-common-api-integration-examples-for-businesses">What are common API integration examples for businesses?</h2>
+<p>Most business integrations fall into a few familiar patterns. Here are examples by area.</p>
+<table>
+<thead>
+<tr>
+<th>Area</th>
+<th>Example integration</th>
+<th>What it removes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Website</td>
+<td>Form creates a CRM contact and a task</td>
+<td>Copying enquiries from email</td>
+</tr>
+<tr>
+<td>Payments</td>
+<td>Payment gateway marks invoice paid and grants access</td>
+<td>Checking the bank and updating records</td>
+</tr>
+<tr>
+<td>Accounting</td>
+<td>Store orders become invoices in accounting software</td>
+<td>Retyping sales for the bookkeeper</td>
+</tr>
+<tr>
+<td>Logistics</td>
+<td>Orders sent to courier, tracking number returned</td>
+<td>Copying addresses into courier sites</td>
+</tr>
+<tr>
+<td>Messaging</td>
+<td>Order updates sent by WhatsApp or SMS</td>
+<td>Manual texts</td>
+</tr>
+<tr>
+<td>AI</td>
+<td>Website or app sends text to an AI model for answers or summaries</td>
+<td>Manual reading and drafting</td>
+</tr>
+<tr>
+<td>E-commerce</td>
+<td>Shopify syncs stock with a warehouse system</td>
+<td>Spreadsheet stock counts</td>
+</tr>
+</tbody>
+</table>
+<h2 id="how-does-an-api-integration-project-work">How does an API integration project work?</h2>
+<p>A good integration project starts with the business flow, not the code: what should happen, when, and what to do when it goes wrong. Here are the typical steps.</p>
+<ol>
+<li><strong>Describe the flow in plain words.</strong> "When a deposit is paid, create the project and send the welcome email."</li>
+<li><strong>List the systems and check their APIs.</strong> Read each provider's API documentation and developer portal: what data is available, how authentication works, what limits apply, and whether API access needs a particular plan.</li>
+<li><strong>Map the data.</strong> Field by field: which field in system A goes into which field in system B, and in what format.</li>
+<li><strong>Decide the direction.</strong> One-way (A updates B) is much simpler than two-way sync (both update each other), which needs rules for conflicts.</li>
+<li><strong>Choose the approach.</strong> A workflow tool, a small custom service, or code inside an existing app.</li>
+<li><strong>Build with error handling.</strong> Retries for temporary failures, alerts for persistent ones, and logs of every action.</li>
+<li><strong>Test with realistic data.</strong> Odd names, missing fields, very large orders, different currencies and time zones.</li>
+<li><strong>Go live gradually.</strong> Run alongside the manual process for a short time, compare results, then switch over.</li>
+<li><strong>Monitor and maintain.</strong> APIs change versions; someone needs to watch for deprecation notices.</li>
+</ol>
+<h2 id="workflow-tool-or-custom-integration">Workflow tool or custom integration?</h2>
+<p>Use a workflow tool when both apps have ready-made connectors and the logic is simple. Use a custom integration when volume is high, data is sensitive, logic is complex or no connector exists.</p>
+<p><strong>Workflow tools (Zapier, Make, n8n):</strong> fast to build, easy to change, running costs grow with volume. Compared in <a href="/blog/n8n-vs-zapier-vs-make/">n8n vs Zapier vs Make: Which Automation Tool to Choose</a>.</p>
+<p><strong>Custom integration:</strong> more up-front work, full control, often cheaper to run at volume, and can include custom screens, logs and permissions. Needed when a system's API is unusual or the integration is central to your product.</p>
+<p>Many businesses mix both: custom code for the core, workflow tools for the edges.</p>
+<h2 id="what-drives-api-integration-cost">What drives API integration cost?</h2>
+<p>API integration cost is driven by complexity, not by the number of lines of code. The same "connect A to B" request can be an afternoon or several weeks depending on these factors.</p>
+<ul>
+<li><strong>Number of systems</strong> and whether data moves one way or both ways.</li>
+<li><strong>API quality.</strong> Clear documentation, sandboxes for testing and stable versions make work faster. Poor documentation adds time.</li>
+<li><strong>Authentication.</strong> Simple API keys are quick; OAuth flows for many users take longer.</li>
+<li><strong>Data volume and rate limits.</strong> Syncing thousands of records within strict limits needs queues and batching.</li>
+<li><strong>Error handling and reconciliation.</strong> Making sure nothing is lost or duplicated is often half the work.</li>
+<li><strong>API charges.</strong> Some providers charge for API access, per call, or require higher plans. Banking and messaging APIs often have their own fees.</li>
+<li><strong>Compliance.</strong> Personal, health or financial data adds security and audit requirements.</li>
+<li><strong>Maintenance.</strong> Version changes and new features over time.</li>
+</ul>
+<h2 id="what-questions-should-i-ask-an-api-developer">What questions should I ask an API developer?</h2>
+<p>Ask questions that reveal how they handle failure and change, not just whether they can "connect it". Any developer can make a happy-path demo work.</p>
+<ul>
+<li>What happens if one system is down when an event occurs?</li>
+<li>How will we know if the integration stops working?</li>
+<li>How do you prevent duplicate records?</li>
+<li>Where will API keys and tokens be stored?</li>
+<li>What will running costs be at our expected volume?</li>
+<li>What happens when the provider releases a new API version?</li>
+<li>Will I get documentation of what was built and access to everything?</li>
+</ul>
+<h2 id="what-api-integration-mistakes-should-i-avoid">What API integration mistakes should I avoid?</h2>
+<p>The common mistakes are building two-way sync when one-way would do, ignoring limits and failures, and keeping secrets in unsafe places.</p>
+<ul>
+<li>Two-way sync without clear rules on which system wins a conflict.</li>
+<li>No retries or alerts, so data quietly goes missing.</li>
+<li>API keys pasted into spreadsheets, emails or front-end code.</li>
+<li>Ignoring rate limits until a busy day breaks everything.</li>
+<li>No test environment, so testing happens on live customer data.</li>
+</ul>
+<h2 id="key-takeaways">Key takeaways</h2>
+<ul>
+<li>API integration connects systems through their official interfaces so data moves without retyping.</li>
+<li>Start with the business flow, then check each provider's documentation and plan requirements.</li>
+<li>One-way integrations are much simpler than two-way sync; choose carefully.</li>
+<li>Cost depends on systems, API quality, volume, error handling and compliance.</li>
+<li>Ask developers how they handle failures, duplicates, secrets and API changes.</li>
+</ul>
+<p>I'm Evans Ademilua (Evans Large), a full stack developer and CEO of Large Technologies, and API integration is at the centre of most systems I build. If you have two systems that should talk to each other, book a free call at <a href="/#book">my booking page</a>.</p><section class="bl-faq" aria-labelledby="faq-h"><h2 id="faq-h">Questions people ask</h2><details><summary>What is API integration in simple terms?</summary><p>API integration is connecting two pieces of software so they can exchange data or trigger actions automatically, using the official interface (the API) each one provides. It replaces copying information between systems by hand.</p></details><details><summary>How much does API integration cost?</summary><p>It depends on how many systems are involved, the quality of their documentation, how much data moves, how errors are handled and whether any service charges for API access. A simple one-way sync is a small job; a two-way sync between several systems is a project.</p></details><details><summary>Do I need a developer for API integration?</summary><p>Not always. Workflow tools like Zapier, Make and n8n handle many integrations without code. You need a developer for custom systems, high volume, complex rules, sensitive data or APIs with no ready-made connector.</p></details><details><summary>What is an API developer portal?</summary><p>It is the section of a company&#x27;s website where developers find API documentation, create keys, test requests and read about limits. A good developer portal makes integration faster and cheaper.</p></details></section>
+          <section class="bl-author">
+            <img src="/images/evans-headshot-320.jpg" alt="Evans Ademilua" width="88" height="88" loading="lazy">
+            <div><b>Written by Evans Ademilua</b><p>Full stack software developer, cybersecurity enthusiast and CEO of Large Technologies. Top Rated on Upwork. I build websites, web apps, AI automation and apps for businesses worldwide.</p>
+            <p><a href="/work/">See my work</a> &nbsp;|&nbsp; <a href="https://www.upwork.com/freelancers/~018567da5396e7b2fe" target="_blank" rel="noopener">Upwork reviews</a> &nbsp;|&nbsp; <a href="https://www.linkedin.com/in/evansademilua" target="_blank" rel="noopener">LinkedIn</a></p></div>
+          </section>
+          <section class="bl-cta"><h2>Want this built for your business?</h2><p>Tell me what you need. I will reply fast with a clear plan and a price that fits your budget.</p><a class="btn primary" href="/#book">Book a free call</a></section>
+        </div>
+      </div>
+    </article>
+    <section class="bl-related" aria-label="More articles"><h2>Keep reading</h2><div class="bl-grid"><a class="bl-card" href="/blog/chrome-extension-api-integration/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>Hire a Chrome Extension Developer or API Integration Expert</b><span class="bl-desc">A plain guide to hiring a Chrome extension developer or API developer, plus Google Sheets and Airtable automation, ethical web scraping, Bubble.io and Webflow help.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/webhooks-explained/" data-cat="Guides" style="--c:#22c4d6"><span class="bl-cat">Guides</span><b>Webhooks Explained for Business Owners</b><span class="bl-desc">Webhooks explained in plain English: what a webhook is, how it differs from an API, real business examples, safe setup and why webhooks sometimes fail.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/stripe-integration-guide/" data-cat="Guides" style="--c:#22c4d6"><span class="bl-cat">Guides</span><b>Stripe Integration Guide: Checkout and Subscriptions</b><span class="bl-desc">A plain English Stripe integration guide: Payment Links, Checkout or embedded forms, subscriptions, webhooks, testing, and the mistakes that cost businesses money.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/payment-integration-nigeria/" data-cat="Guides" style="--c:#22c4d6"><span class="bl-cat">Guides</span><b>Payment Integration in Nigeria: Paystack and Flutterwave</b><span class="bl-desc">Payment integration in Nigeria and Africa explained: Paystack vs Flutterwave, cards, bank transfer and USSD, international payments, webhooks and mistakes to avoid.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/ecommerce-website-guide/" data-cat="Websites" style="--c:#ffb347"><span class="bl-cat">Websites</span><b>Ecommerce Website Guide: Build an Online Store That Sells</b><span class="bl-desc">How to build an ecommerce website that sells: Shopify or WooCommerce vs custom, Stripe, Paystack and Flutterwave, subscriptions, checkout pages and costs.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/cybersecurity-small-business-website/" data-cat="Guides" style="--c:#22c4d6"><span class="bl-cat">Guides</span><b>Cybersecurity for a Small Business Website and App</b><span class="bl-desc">A plain guide to small business website security: safer logins, backups, updates, data protection and the common attacks to watch for, with a simple checklist.</span><span class="bl-meta">6 min read</span></a></div></section>
+  </main>
+  <footer class="bl-foot">
+    <span>Evans Ademilua, Large Technologies</span>
+    <span><a href="/">Home</a> &nbsp;|&nbsp; <a href="/blog/">Blog</a> &nbsp;|&nbsp; <a href="/work/">Previous works</a> &nbsp;|&nbsp; <a href="/tools/">Tools</a></span>
+  </footer>
+</div>
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>

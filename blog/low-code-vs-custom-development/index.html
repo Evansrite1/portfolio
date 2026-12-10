@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Low-Code vs Custom Development: How to Decide | Evans Ademilua</title>
+<meta name="description" content="Low-code vs custom development for business software: what low-code really means, platforms like Power Apps and Retool, costs, risks and when custom pays off.">
+<meta name="theme-color" content="#f7f4ef">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Evans Ademilua blog" href="/blog/feed.xml">
+<link rel="stylesheet" href="/css/site.css">
+<link rel="stylesheet" href="/css/blog.css">
+<script src="/js/theme.js"></script>
+<script src="/js/cursor.js" defer></script>
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://evansademilua.vercel.app/blog/low-code-vs-custom-development/">
+<meta name="author" content="Evans Ademilua">
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2026-12-10">
+<meta property="article:author" content="Evans Ademilua">
+<meta property="og:site_name" content="Evans Ademilua">
+<meta property="og:title" content="Low-Code vs Custom Development: How to Decide | Evans Ademilua">
+<meta property="og:description" content="Low-code vs custom development for business software: what low-code really means, platforms like Power Apps and Retool, costs, risks and when custom pays off.">
+<meta property="og:url" content="https://evansademilua.vercel.app/blog/low-code-vs-custom-development/">
+<meta property="og:image" content="https://evansademilua.vercel.app/images/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Evans Ademilua, full stack developer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Low-Code vs Custom Development: How to Decide | Evans Ademilua">
+<meta name="twitter:description" content="Low-code vs custom development for business software: what low-code really means, platforms like Power Apps and Retool, costs, risks and when custom pays off.">
+<meta name="twitter:image" content="https://evansademilua.vercel.app/images/og-image.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://evansademilua.vercel.app/#website","url":"https://evansademilua.vercel.app/","name":"Evans Ademilua","description":"Evans Ademilua, also known as Evans Large and Olufemi Evans Ademilua, is a full stack software developer, cybersecurity enthusiast and the CEO of Large Technologies, based in Lagos, Nigeria and working with clients worldwide. Top Rated on Upwork with 5-star client reviews, he builds websites, web apps, AI chatbots and agents, workflow automation, booking systems, client portals, dashboards, online stores, mobile and desktop apps and browser games for small businesses and startups, and runs his own apps including Presenter, a video editor and an audio studio.","inLanguage":"en","publisher":{"@id":"https://evansademilua.vercel.app/#person"}},{"@type":"Person","@id":"https://evansademilua.vercel.app/#person","name":"Evans Ademilua","alternateName":["Olufemi Ademilua","Olufemi Evans Ademilua","Evans Large"],"url":"https://evansademilua.vercel.app/","image":"https://evansademilua.vercel.app/images/evans-headshot.jpg","jobTitle":"Full Stack Software Developer, CEO of Large Technologies","description":"Evans Ademilua, also known as Evans Large and Olufemi Evans Ademilua, is a full stack software developer, cybersecurity enthusiast and the CEO of Large Technologies, based in Lagos, Nigeria and working with clients worldwide. Top Rated on Upwork with 5-star client reviews, he builds websites, web apps, AI chatbots and agents, workflow automation, booking systems, client portals, dashboards, online stores, mobile and desktop apps and browser games for small businesses and startups, and runs his own apps including Presenter, a video editor and an audio studio.","address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"worksFor":{"@id":"https://evansademilua.vercel.app/#org"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Obafemi Awolowo University"},"knowsAbout":["Full-stack web development","Web development","Web design","Video, PDF, image and QR code tools","Python","FastAPI","React","Next.js","TypeScript","PostgreSQL","Supabase","Workflow automation","n8n","Zapier","Make.com","LLM and AI integration","AI agents","AI chatbots","Bubble.io","Client portals","Booking systems","Dashboards","E-commerce","Payment integration","Mobile app development","Desktop app development","Electron","Browser games","Chrome extensions","API integration","Cybersecurity","Website design","SaaS and MVP development"],"sameAs":["https://www.linkedin.com/in/evansademilua","https://www.upwork.com/freelancers/~018567da5396e7b2fe","https://github.com/Evansrite1"]},{"@type":"Organization","@id":"https://evansademilua.vercel.app/#org","name":"Large Technologies","url":"https://evansademilua.vercel.app/","logo":"https://evansademilua.vercel.app/favicon-192.png","founder":{"@id":"https://evansademilua.vercel.app/#person"},"description":"Software studio led by Evans Ademilua that builds websites, web apps, AI automation, booking systems, client portals and dashboards for businesses worldwide.","sameAs":["https://www.linkedin.com/in/evansademilua","https://www.upwork.com/freelancers/~018567da5396e7b2fe","https://github.com/Evansrite1"]},{"@type":"ProfessionalService","@id":"https://evansademilua.vercel.app/#service","name":"Large Technologies: software development by Evans Ademilua","url":"https://evansademilua.vercel.app/","image":"https://evansademilua.vercel.app/images/og-image.jpg","provider":{"@id":"https://evansademilua.vercel.app/#person"},"parentOrganization":{"@id":"https://evansademilua.vercel.app/#org"},"address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"areaServed":"Worldwide","knowsLanguage":"en","serviceType":["Website design and development","Web app and SaaS development","AI chatbots and AI agents","Workflow and business automation (n8n, Zapier, Make)","Booking and appointment systems","Client portals and membership platforms","Custom dashboards and internal tools","E-commerce and payment integration","Mobile and desktop app development","Browser game development","Chrome extensions and API integrations","Website redesign and speed optimization"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"What Evans builds","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website design and development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Web app and SaaS development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI chatbots and AI agents"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Workflow and business automation (n8n, Zapier, Make)"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Booking and appointment systems"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Client portals and membership platforms"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Custom dashboards and internal tools"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"E-commerce and payment integration"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Mobile and desktop app development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Browser game development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Chrome extensions and API integrations"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website redesign and speed optimization"}}]}},{"@type":"BlogPosting","@id":"https://evansademilua.vercel.app/blog/low-code-vs-custom-development/#article","headline":"Low-Code vs Custom Development: How to Decide","description":"Low-code vs custom development for business software: what low-code really means, platforms like Power Apps and Retool, costs, risks and when custom pays off.","url":"https://evansademilua.vercel.app/blog/low-code-vs-custom-development/","mainEntityOfPage":"https://evansademilua.vercel.app/blog/low-code-vs-custom-development/","datePublished":"2026-12-10","dateModified":"2026-12-10","author":{"@id":"https://evansademilua.vercel.app/#person"},"publisher":{"@id":"https://evansademilua.vercel.app/#org"},"image":"https://evansademilua.vercel.app/images/og-image.jpg","articleSection":"Apps and systems","keywords":"low code vs custom development, low code vs no code, what is low code, low code platforms for business, power apps vs custom app, retool internal tools, custom software development, custom software vs off the shelf, custom web application development cost, custom crm development, admin dashboard development, admin panel development, custom dashboard for business, hire a developer for a project","wordCount":1152,"inLanguage":"en","isPartOf":{"@id":"https://evansademilua.vercel.app/blog/#blog"},"about":"Apps and systems","timeRequired":"PT5M","speakable":{"@type":"SpeakableSpecification","cssSelector":[".bl-lead",".bl-body > p:first-of-type","#key-takeaways + ul"]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://evansademilua.vercel.app/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://evansademilua.vercel.app/blog/"},{"@type":"ListItem","position":3,"name":"Apps and systems","item":"https://evansademilua.vercel.app/blog/topic/apps-and-systems/"},{"@type":"ListItem","position":4,"name":"Low-Code vs Custom Development: How to Decide","item":"https://evansademilua.vercel.app/blog/low-code-vs-custom-development/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the difference between low-code and no-code?","acceptedAnswer":{"@type":"Answer","text":"No-code tools are built for non-technical users and avoid code entirely. Low-code tools are built mainly for developers and technical staff, using visual builders for speed but allowing real code for custom logic and integrations."}},{"@type":"Question","name":"Is low-code cheaper than custom development?","acceptedAnswer":{"@type":"Answer","text":"Often cheaper and faster to build, especially for internal tools. But per-user licences and platform fees can make it more expensive over several years, particularly when many staff or external users need access."}},{"@type":"Question","name":"What are examples of low-code platforms?","acceptedAnswer":{"@type":"Answer","text":"Common examples include Microsoft Power Apps, Retool, OutSystems, Mendix, Appsmith and Budibase. They differ in pricing, hosting options and how much custom code they allow, so compare them against your needs."}},{"@type":"Question","name":"When is custom development better than low-code?","acceptedAnswer":{"@type":"Answer","text":"When the software is customer-facing, central to how you compete, needs a unique user experience, or will have many users whose licences would cost more than a custom build. Also when you need full control of code and hosting."}}]}]}</script>
+</head>
+<body>
+<div class="wrap">
+  <header class="site">
+    <a class="mark" href="/"><span class="name">Evans Ademilua</span></a>
+    <nav class="site" aria-label="Main">
+      <a href="/work/">Previous works</a>
+      <a href="/tools/">Tools</a>
+      <a href="/#book" class="nav-cta">Book a free call</a>
+    </nav>
+  </header>
+  <main id="main" class="bl-main">
+    <nav class="bl-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>/</span> <a href="/blog/">Blog</a> <span>/</span> <a href="/blog/topic/apps-and-systems/">Apps and systems</a></nav>
+    <article class="bl-article" style="--c:#9b6bff">
+      <header class="bl-head">
+        <span class="bl-cat">Apps and systems</span>
+        <h1>Low-Code vs Custom Development: How to Decide</h1>
+        <p class="bl-lead">Low-code vs custom development for business software: what low-code really means, platforms like Power Apps and Retool, costs, risks and when custom pays off.</p>
+        <p class="bl-by"><img src="/images/evans-headshot-320.jpg" alt="" width="40" height="40"><span><b>Evans Ademilua</b><br>10 December 2026 &middot; 5 min read</span></p>
+      </header>
+      <div class="bl-layout">
+        <aside class="bl-toc" aria-label="In this article"><b>In this article</b><ol><li><a href="#what-is-low-code-exactly">What is low-code, exactly?</a></li><li><a href="#what-are-common-low-code-platforms">What are common low-code platforms?</a></li><li><a href="#how-do-low-code-and-custom-development-compare">How do low-code and custom development compare?</a></li><li><a href="#when-should-a-business-choose-low-code">When should a business choose low-code?</a></li><li><a href="#when-should-a-business-choose-custom-development">When should a business choose custom development?</a></li><li><a href="#what-hidden-costs-come-with-low-code">What hidden costs come with low-code?</a></li><li><a href="#how-do-i-decide-a-practical-process">How do I decide? A practical process</a></li><li><a href="#can-i-mix-both-approaches">Can I mix both approaches?</a></li><li><a href="#what-mistakes-should-i-avoid">What mistakes should I avoid?</a></li><li><a href="#what-does-each-approach-look-like-in-practice">What does each approach look like in practice?</a></li><li><a href="#what-should-i-ask-whoever-builds-it">What should I ask whoever builds it?</a></li><li><a href="#key-takeaways">Key takeaways</a></li></ol></aside>
+        <div class="bl-body"><p>Low-code is usually the better choice for internal tools and admin screens that need to be built quickly, while custom development is better for customer-facing products, unique workflows and software with many users. Low-code sits between no-code tools and writing everything by hand. It speeds up the boring parts and still lets developers write code where it matters.</p>
+<h2 id="what-is-low-code-exactly">What is low-code, exactly?</h2>
+<p>Low-code platforms let developers and technical staff build apps with visual tools (drag-in tables, forms, buttons) while writing code for the parts that need it, such as custom logic, queries and integrations.</p>
+<p>The key difference from no-code: low-code assumes someone technical is involved. The visual builder saves time, but the platform expects you to write SQL, JavaScript or formulas when needed.</p>
+<h2 id="what-are-common-low-code-platforms">What are common low-code platforms?</h2>
+<p>Several established options, each aimed at slightly different situations. Check current pricing and licence terms, as they change.</p>
+<table>
+<thead>
+<tr>
+<th>Platform</th>
+<th>Typical use</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Microsoft Power Apps</td>
+<td>Internal apps for Microsoft 365 companies</td>
+<td>Strong with SharePoint, Excel, Dataverse; per-user licensing</td>
+</tr>
+<tr>
+<td>Retool</td>
+<td>Admin panels and internal dashboards</td>
+<td>Connects to databases and APIs quickly; cloud or self-hosted</td>
+</tr>
+<tr>
+<td>Appsmith and Budibase</td>
+<td>Internal tools, open source options</td>
+<td>Self-hosting possible</td>
+</tr>
+<tr>
+<td>OutSystems and Mendix</td>
+<td>Larger enterprise applications</td>
+<td>Enterprise pricing and governance</td>
+</tr>
+<tr>
+<td>Bubble, FlutterFlow (borderline)</td>
+<td>Apps by technical founders</td>
+<td>Often called no-code but used low-code style</td>
+</tr>
+</tbody>
+</table>
+<h2 id="how-do-low-code-and-custom-development-compare">How do low-code and custom development compare?</h2>
+<table>
+<thead>
+<tr>
+<th>Factor</th>
+<th>Low-code</th>
+<th>Custom development</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Speed to first version</td>
+<td>Fast</td>
+<td>Slower</td>
+</tr>
+<tr>
+<td>Upfront cost</td>
+<td>Lower</td>
+<td>Higher</td>
+</tr>
+<tr>
+<td>Licence or platform fees</td>
+<td>Ongoing, often per user</td>
+<td>None for the code itself</td>
+</tr>
+<tr>
+<td>User experience</td>
+<td>Functional, platform look</td>
+<td>Fully designed</td>
+</tr>
+<tr>
+<td>Complex logic</td>
+<td>Possible with code blocks</td>
+<td>Unlimited</td>
+</tr>
+<tr>
+<td>Scaling users</td>
+<td>Cost grows with seats</td>
+<td>Cost grows with hosting</td>
+</tr>
+<tr>
+<td>Lock-in</td>
+<td>Medium to high</td>
+<td>Low</td>
+</tr>
+<tr>
+<td>Best for</td>
+<td>Internal tools</td>
+<td>Products and core systems</td>
+</tr>
+</tbody>
+</table>
+<h2 id="when-should-a-business-choose-low-code">When should a business choose low-code?</h2>
+<p>When the users are your own staff, the app is mainly forms, tables and approvals, and speed matters more than looks.</p>
+<p>Good fits:</p>
+<ul>
+<li><strong>Admin panels</strong> over an existing database</li>
+<li><strong>Approval workflows</strong> for purchases, leave or expenses</li>
+<li><strong>Operations dashboards</strong> for a small internal team</li>
+<li><strong>Companies already deep in Microsoft 365,</strong> where Power Apps fits naturally</li>
+<li><strong>Temporary tools</strong> needed for a project or season</li>
+</ul>
+<h2 id="when-should-a-business-choose-custom-development">When should a business choose custom development?</h2>
+<p>When the software is part of your product, your brand or your competitive edge.</p>
+<p>Choose custom for:</p>
+<ul>
+<li><strong>Customer-facing apps and portals</strong> where design and experience shape trust</li>
+<li><strong>Systems with many users,</strong> where per-seat licences would add up</li>
+<li><strong>Unique processes</strong> that define how your business operates</li>
+<li><strong>Strict data or hosting requirements</strong></li>
+<li><strong>Products you plan to sell,</strong> such as a SaaS</li>
+</ul>
+<p>I'm Evans Ademilua (Evans Large), a full stack developer and CEO of Large Technologies. <a href="/work/caretrac/">CareTRAC</a> is a client portal where builders and homeowners share progress, photos, approvals and messages, built with a FastAPI backend and React frontend. Homeowners are customers, not staff, so a polished, purpose-built experience mattered more than build speed.</p>
+<h2 id="what-hidden-costs-come-with-low-code">What hidden costs come with low-code?</h2>
+<p>Mostly licensing and lock-in.</p>
+<ul>
+<li><strong>Per-user pricing.</strong> Ten staff is cheap; 200 staff or external users can be expensive.</li>
+<li><strong>Premium connectors.</strong> Some integrations cost extra on higher tiers.</li>
+<li><strong>Platform skills.</strong> You need people who know that specific platform.</li>
+<li><strong>Migration later.</strong> Moving off usually means rebuilding.</li>
+<li><strong>Governance.</strong> Without rules, staff build dozens of small apps nobody maintains.</li>
+</ul>
+<h2 id="how-do-i-decide-a-practical-process">How do I decide? A practical process</h2>
+<ol>
+<li><strong>Name the users.</strong> Staff only, or customers too?</li>
+<li><strong>Count them,</strong> now and in two years.</li>
+<li><strong>Price the licences</strong> for that count on the low-code platforms you are considering.</li>
+<li><strong>List the hard parts:</strong> integrations, calculations, permissions, offline use.</li>
+<li><strong>Ask how unique the process is.</strong> Standard processes suit platforms; unique ones suit custom.</li>
+<li><strong>Compare three-year totals:</strong> build plus licences plus maintenance, for both options.</li>
+<li><strong>Decide who maintains it</strong> and whether they know the platform or the code.</li>
+</ol>
+<h2 id="can-i-mix-both-approaches">Can I mix both approaches?</h2>
+<p>Yes, and many businesses should. A common pattern: a custom customer-facing app with its own database, plus a low-code admin panel (such as Retool) on top of the same database for staff. You get a polished experience for customers and quick internal tools for the team.</p>
+<p>If you are earlier on the spectrum and using pure no-code tools, my guide to <a href="/blog/no-code-limitations/">no-code limitations</a> lists the signs you have outgrown them. And for the broader buy-or-build question, see <a href="/blog/custom-software-vs-off-the-shelf/">custom software vs off the shelf</a>.</p>
+<h2 id="what-mistakes-should-i-avoid">What mistakes should I avoid?</h2>
+<ul>
+<li><strong>Building customer-facing products on internal-tool platforms</strong> and wondering why they look generic</li>
+<li><strong>Ignoring licence costs at scale</strong> when planning</li>
+<li><strong>Letting a single employee build critical tools</strong> with no documentation</li>
+<li><strong>Choosing custom for a simple internal form</strong> that a low-code tool would handle in a day</li>
+</ul>
+<h2 id="what-does-each-approach-look-like-in-practice">What does each approach look like in practice?</h2>
+<p>Take a small logistics company that needs a tool for drivers to log deliveries and for office staff to track them.</p>
+<p>With <strong>low-code</strong>, a developer could connect Retool or Power Apps to the company's database, build a table of deliveries, a form for status updates and a simple map view in a matter of days. Office staff would be happy. Drivers would use it on their phones, where it works but feels like an office tool squeezed onto a small screen.</p>
+<p>With <strong>custom development</strong>, the drivers get a purpose-built mobile web app with large buttons, offline support for patchy signal and photo uploads that compress automatically. Customers could also get a tracking page with the company's branding. It takes longer and costs more to build, but there are no per-user licences for 40 drivers and hundreds of customers.</p>
+<p>Many companies would do both: low-code for the office dashboard, custom for drivers and customers. Thinking about each group of users separately usually makes the decision obvious.</p>
+<h2 id="what-should-i-ask-whoever-builds-it">What should I ask whoever builds it?</h2>
+<p>Ask questions that expose the long-term cost and who controls the system. Good builders answer these without hesitation.</p>
+<ul>
+<li>How many user licences will we need in year one and year three, and what will they cost?</li>
+<li>If we stop paying the platform, what do we keep: data, logic, screens?</li>
+<li>Who else could maintain this if you were unavailable?</li>
+<li>Where is our data stored, and can we export all of it?</li>
+</ul>
+<h2 id="key-takeaways">Key takeaways</h2>
+<ul>
+<li>Low-code speeds up building with visual tools while allowing real code.</li>
+<li>It suits internal tools, admin panels and approval workflows.</li>
+<li>Custom development suits customer-facing products and unique, core systems.</li>
+<li>Per-user licences are the biggest hidden cost of low-code at scale.</li>
+<li>Mixing a custom app with a low-code admin panel is often the best of both.</li>
+</ul>
+<p>If you are deciding how to build a business system, <a href="/#book">book a free call</a> and I will help you weigh the options.</p><section class="bl-faq" aria-labelledby="faq-h"><h2 id="faq-h">Questions people ask</h2><details><summary>What is the difference between low-code and no-code?</summary><p>No-code tools are built for non-technical users and avoid code entirely. Low-code tools are built mainly for developers and technical staff, using visual builders for speed but allowing real code for custom logic and integrations.</p></details><details><summary>Is low-code cheaper than custom development?</summary><p>Often cheaper and faster to build, especially for internal tools. But per-user licences and platform fees can make it more expensive over several years, particularly when many staff or external users need access.</p></details><details><summary>What are examples of low-code platforms?</summary><p>Common examples include Microsoft Power Apps, Retool, OutSystems, Mendix, Appsmith and Budibase. They differ in pricing, hosting options and how much custom code they allow, so compare them against your needs.</p></details><details><summary>When is custom development better than low-code?</summary><p>When the software is customer-facing, central to how you compete, needs a unique user experience, or will have many users whose licences would cost more than a custom build. Also when you need full control of code and hosting.</p></details></section>
+          <section class="bl-author">
+            <img src="/images/evans-headshot-320.jpg" alt="Evans Ademilua" width="88" height="88" loading="lazy">
+            <div><b>Written by Evans Ademilua</b><p>Full stack software developer, cybersecurity enthusiast and CEO of Large Technologies. Top Rated on Upwork. I build websites, web apps, AI automation and apps for businesses worldwide.</p>
+            <p><a href="/work/">See my work</a> &nbsp;|&nbsp; <a href="https://www.upwork.com/freelancers/~018567da5396e7b2fe" target="_blank" rel="noopener">Upwork reviews</a> &nbsp;|&nbsp; <a href="https://www.linkedin.com/in/evansademilua" target="_blank" rel="noopener">LinkedIn</a></p></div>
+          </section>
+          <section class="bl-cta"><h2>Want this built for your business?</h2><p>Tell me what you need. I will reply fast with a clear plan and a price that fits your budget.</p><a class="btn primary" href="/#book">Book a free call</a></section>
+        </div>
+      </div>
+    </article>
+    <section class="bl-related" aria-label="More articles"><h2>Keep reading</h2><div class="bl-grid"><a class="bl-card" href="/blog/custom-software-vs-off-the-shelf/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>Custom Software vs Off-the-Shelf for Small Business</b><span class="bl-desc">Custom software vs off-the-shelf tools for small business: CRM, ERP, inventory, school, church and property management, and when a custom build pays off.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/no-code-limitations/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>No-Code Limitations: 9 Signs You Have Outgrown It</b><span class="bl-desc">The real limitations of no-code tools for business apps and websites, the signs you have outgrown them, and how to plan the next step without losing work.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/internal-tools-for-business/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>Internal Tools for Business: Replace the Spreadsheet</b><span class="bl-desc">Internal tools are custom apps your team uses to run daily work. Learn which internal tools pay off first, how to build them and when a spreadsheet is enough.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/custom-project-management-tool/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>Custom Project Management Tool: When Trello Is Not Enough</b><span class="bl-desc">A custom project management tool fits your workflow, stages and clients. Learn when off the shelf tools stop working, which features matter and how to plan.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/admin-panel-development/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>Admin Panel Development: The Back Office Your App Needs</b><span class="bl-desc">Admin panel development builds the back office where your team manages users, content, orders and settings. See must have features and the build options.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/custom-dashboard-small-business/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>Custom Dashboard for Business: What to Track and Build</b><span class="bl-desc">A practical guide to building a custom dashboard for your business: admin dashboards, data dashboards and internal tools, what to track, and what it costs.</span><span class="bl-meta">6 min read</span></a></div></section>
+  </main>
+  <footer class="bl-foot">
+    <span>Evans Ademilua, Large Technologies</span>
+    <span><a href="/">Home</a> &nbsp;|&nbsp; <a href="/blog/">Blog</a> &nbsp;|&nbsp; <a href="/work/">Previous works</a> &nbsp;|&nbsp; <a href="/tools/">Tools</a></span>
+  </footer>
+</div>
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>

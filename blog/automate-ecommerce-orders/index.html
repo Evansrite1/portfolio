@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to Automate Ecommerce Orders and Fulfilment | Evans Ademilua</title>
+<meta name="description" content="How to automate ecommerce orders: payment checks, fulfilment, stock sync, customer emails, fraud flags and reports, with a setup plan for small online stores.">
+<meta name="theme-color" content="#f7f4ef">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Evans Ademilua blog" href="/blog/feed.xml">
+<link rel="stylesheet" href="/css/site.css">
+<link rel="stylesheet" href="/css/blog.css">
+<script src="/js/theme.js"></script>
+<script src="/js/cursor.js" defer></script>
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://evansademilua.vercel.app/blog/automate-ecommerce-orders/">
+<meta name="author" content="Evans Ademilua">
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2026-12-10">
+<meta property="article:author" content="Evans Ademilua">
+<meta property="og:site_name" content="Evans Ademilua">
+<meta property="og:title" content="How to Automate Ecommerce Orders and Fulfilment | Evans Ademilua">
+<meta property="og:description" content="How to automate ecommerce orders: payment checks, fulfilment, stock sync, customer emails, fraud flags and reports, with a setup plan for small online stores.">
+<meta property="og:url" content="https://evansademilua.vercel.app/blog/automate-ecommerce-orders/">
+<meta property="og:image" content="https://evansademilua.vercel.app/images/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Evans Ademilua, full stack developer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How to Automate Ecommerce Orders and Fulfilment | Evans Ademilua">
+<meta name="twitter:description" content="How to automate ecommerce orders: payment checks, fulfilment, stock sync, customer emails, fraud flags and reports, with a setup plan for small online stores.">
+<meta name="twitter:image" content="https://evansademilua.vercel.app/images/og-image.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://evansademilua.vercel.app/#website","url":"https://evansademilua.vercel.app/","name":"Evans Ademilua","description":"Evans Ademilua, also known as Evans Large and Olufemi Evans Ademilua, is a full stack software developer, cybersecurity enthusiast and the CEO of Large Technologies, based in Lagos, Nigeria and working with clients worldwide. Top Rated on Upwork with 5-star client reviews, he builds websites, web apps, AI chatbots and agents, workflow automation, booking systems, client portals, dashboards, online stores, mobile and desktop apps and browser games for small businesses and startups, and runs his own apps including Presenter, a video editor and an audio studio.","inLanguage":"en","publisher":{"@id":"https://evansademilua.vercel.app/#person"}},{"@type":"Person","@id":"https://evansademilua.vercel.app/#person","name":"Evans Ademilua","alternateName":["Olufemi Ademilua","Olufemi Evans Ademilua","Evans Large"],"url":"https://evansademilua.vercel.app/","image":"https://evansademilua.vercel.app/images/evans-headshot.jpg","jobTitle":"Full Stack Software Developer, CEO of Large Technologies","description":"Evans Ademilua, also known as Evans Large and Olufemi Evans Ademilua, is a full stack software developer, cybersecurity enthusiast and the CEO of Large Technologies, based in Lagos, Nigeria and working with clients worldwide. Top Rated on Upwork with 5-star client reviews, he builds websites, web apps, AI chatbots and agents, workflow automation, booking systems, client portals, dashboards, online stores, mobile and desktop apps and browser games for small businesses and startups, and runs his own apps including Presenter, a video editor and an audio studio.","address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"worksFor":{"@id":"https://evansademilua.vercel.app/#org"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Obafemi Awolowo University"},"knowsAbout":["Full-stack web development","Web development","Web design","Video, PDF, image and QR code tools","Python","FastAPI","React","Next.js","TypeScript","PostgreSQL","Supabase","Workflow automation","n8n","Zapier","Make.com","LLM and AI integration","AI agents","AI chatbots","Bubble.io","Client portals","Booking systems","Dashboards","E-commerce","Payment integration","Mobile app development","Desktop app development","Electron","Browser games","Chrome extensions","API integration","Cybersecurity","Website design","SaaS and MVP development"],"sameAs":["https://www.linkedin.com/in/evansademilua","https://www.upwork.com/freelancers/~018567da5396e7b2fe","https://github.com/Evansrite1"]},{"@type":"Organization","@id":"https://evansademilua.vercel.app/#org","name":"Large Technologies","url":"https://evansademilua.vercel.app/","logo":"https://evansademilua.vercel.app/favicon-192.png","founder":{"@id":"https://evansademilua.vercel.app/#person"},"description":"Software studio led by Evans Ademilua that builds websites, web apps, AI automation, booking systems, client portals and dashboards for businesses worldwide.","sameAs":["https://www.linkedin.com/in/evansademilua","https://www.upwork.com/freelancers/~018567da5396e7b2fe","https://github.com/Evansrite1"]},{"@type":"ProfessionalService","@id":"https://evansademilua.vercel.app/#service","name":"Large Technologies: software development by Evans Ademilua","url":"https://evansademilua.vercel.app/","image":"https://evansademilua.vercel.app/images/og-image.jpg","provider":{"@id":"https://evansademilua.vercel.app/#person"},"parentOrganization":{"@id":"https://evansademilua.vercel.app/#org"},"address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"areaServed":"Worldwide","knowsLanguage":"en","serviceType":["Website design and development","Web app and SaaS development","AI chatbots and AI agents","Workflow and business automation (n8n, Zapier, Make)","Booking and appointment systems","Client portals and membership platforms","Custom dashboards and internal tools","E-commerce and payment integration","Mobile and desktop app development","Browser game development","Chrome extensions and API integrations","Website redesign and speed optimization"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"What Evans builds","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website design and development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Web app and SaaS development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI chatbots and AI agents"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Workflow and business automation (n8n, Zapier, Make)"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Booking and appointment systems"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Client portals and membership platforms"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Custom dashboards and internal tools"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"E-commerce and payment integration"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Mobile and desktop app development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Browser game development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Chrome extensions and API integrations"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website redesign and speed optimization"}}]}},{"@type":"BlogPosting","@id":"https://evansademilua.vercel.app/blog/automate-ecommerce-orders/#article","headline":"How to Automate Ecommerce Orders and Fulfilment","description":"How to automate ecommerce orders: payment checks, fulfilment, stock sync, customer emails, fraud flags and reports, with a setup plan for small online stores.","url":"https://evansademilua.vercel.app/blog/automate-ecommerce-orders/","mainEntityOfPage":"https://evansademilua.vercel.app/blog/automate-ecommerce-orders/","datePublished":"2026-12-10","dateModified":"2026-12-10","author":{"@id":"https://evansademilua.vercel.app/#person"},"publisher":{"@id":"https://evansademilua.vercel.app/#org"},"image":"https://evansademilua.vercel.app/images/og-image.jpg","articleSection":"AI and automation","keywords":"ecommerce website, online store for small business, best online store platforms for small business, ecommerce developer, api integration for shopify, api integration for logistics, api integration for payment, api integration for payment gateway, ai automation agency for ecommerce, workflow automation, process automation for small business, business process automation in retail, workflow automation tools, ecommerce website development","wordCount":1106,"inLanguage":"en","isPartOf":{"@id":"https://evansademilua.vercel.app/blog/#blog"},"about":"AI and automation","timeRequired":"PT5M","speakable":{"@type":"SpeakableSpecification","cssSelector":[".bl-lead",".bl-body > p:first-of-type","#key-takeaways + ul"]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://evansademilua.vercel.app/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://evansademilua.vercel.app/blog/"},{"@type":"ListItem","position":3,"name":"AI and automation","item":"https://evansademilua.vercel.app/blog/topic/ai-and-automation/"},{"@type":"ListItem","position":4,"name":"How to Automate Ecommerce Orders and Fulfilment","item":"https://evansademilua.vercel.app/blog/automate-ecommerce-orders/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What ecommerce order tasks can be automated?","acceptedAnswer":{"@type":"Answer","text":"Payment confirmation, order routing to fulfilment, stock updates, shipping labels, tracking emails, review requests, low-stock alerts and sales reports can all be automated. Fraud review, returns decisions and unusual orders usually still need a person."}},{"@type":"Question","name":"Does Shopify have built-in order automation?","acceptedAnswer":{"@type":"Answer","text":"Shopify includes automation features, including Shopify Flow on many plans, plus a large app store for fulfilment, shipping and email. Check which features your current plan includes before adding paid apps."}},{"@type":"Question","name":"How do I keep stock in sync across several sales channels?","acceptedAnswer":{"@type":"Answer","text":"Use one system as the source of truth for stock, and connect every channel to it so each sale reduces the same number. Inventory apps, your store platform or a custom integration can do this."}},{"@type":"Question","name":"When does a store need custom order automation?","acceptedAnswer":{"@type":"Answer","text":"When orders need rules your platform cannot express, such as complex bundles, multiple warehouses, B2B pricing, or a fulfilment partner without a ready-made integration."}}]}]}</script>
+</head>
+<body>
+<div class="wrap">
+  <header class="site">
+    <a class="mark" href="/"><span class="name">Evans Ademilua</span></a>
+    <nav class="site" aria-label="Main">
+      <a href="/work/">Previous works</a>
+      <a href="/tools/">Tools</a>
+      <a href="/#book" class="nav-cta">Book a free call</a>
+    </nav>
+  </header>
+  <main id="main" class="bl-main">
+    <nav class="bl-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>/</span> <a href="/blog/">Blog</a> <span>/</span> <a href="/blog/topic/ai-and-automation/">AI and automation</a></nav>
+    <article class="bl-article" style="--c:#ff5b52">
+      <header class="bl-head">
+        <span class="bl-cat">AI and automation</span>
+        <h1>How to Automate Ecommerce Orders and Fulfilment</h1>
+        <p class="bl-lead">How to automate ecommerce orders: payment checks, fulfilment, stock sync, customer emails, fraud flags and reports, with a setup plan for small online stores.</p>
+        <p class="bl-by"><img src="/images/evans-headshot-320.jpg" alt="" width="40" height="40"><span><b>Evans Ademilua</b><br>10 December 2026 &middot; 5 min read</span></p>
+      </header>
+      <div class="bl-layout">
+        <aside class="bl-toc" aria-label="In this article"><b>In this article</b><ol><li><a href="#what-happens-to-an-order-step-by-step">What happens to an order, step by step?</a></li><li><a href="#how-do-i-automate-order-processing-step-by-step">How do I automate order processing step by step?</a></li><li><a href="#how-do-i-keep-stock-accurate-across-channels">How do I keep stock accurate across channels?</a></li><li><a href="#which-order-exceptions-should-a-person-review">Which order exceptions should a person review?</a></li><li><a href="#what-customer-messages-should-be-automated">What customer messages should be automated?</a></li><li><a href="#when-does-a-store-need-custom-order-automation">When does a store need custom order automation?</a></li><li><a href="#what-ecommerce-automation-mistakes-should-i-avoid">What ecommerce automation mistakes should I avoid?</a></li><li><a href="#key-takeaways">Key takeaways</a></li></ol></aside>
+        <div class="bl-body"><p>To automate ecommerce orders, connect your store to your payment provider, fulfilment process, stock records and customer messaging so that each paid order is checked, sent to whoever packs it, deducted from stock and tracked to the customer's door without anyone copying details by hand. Most store platforms do part of this already; the gaps are usually around fulfilment partners, multiple channels and exceptions.</p>
+<h2 id="what-happens-to-an-order-step-by-step">What happens to an order, step by step?</h2>
+<p>An order passes through the same stages every time, which is why it automates well. Here is the typical journey and what can run on its own at each step.</p>
+<table>
+<thead>
+<tr>
+<th>Stage</th>
+<th>What happens</th>
+<th>Automate?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Checkout</td>
+<td>Payment taken, order created</td>
+<td>Platform handles it</td>
+</tr>
+<tr>
+<td>Payment check</td>
+<td>Confirm payment captured, check fraud signals</td>
+<td>Yes, with manual review for flagged orders</td>
+</tr>
+<tr>
+<td>Routing</td>
+<td>Send to in-house packing, a 3PL or a dropship supplier</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Stock</td>
+<td>Reduce stock on every channel</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Shipping</td>
+<td>Create label, book courier, get tracking number</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Customer updates</td>
+<td>Confirmation, shipped, out for delivery, delivered</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>After delivery</td>
+<td>Review request, cross-sell, support follow-up</td>
+<td>Yes, with care</td>
+</tr>
+<tr>
+<td>Returns and refunds</td>
+<td>Approve, issue label, refund</td>
+<td>Partly</td>
+</tr>
+<tr>
+<td>Reporting</td>
+<td>Daily or weekly sales summary</td>
+<td>Yes</td>
+</tr>
+</tbody>
+</table>
+<h2 id="how-do-i-automate-order-processing-step-by-step">How do I automate order processing step by step?</h2>
+<p>Start with your platform's built-in features, then fill the gaps one at a time, beginning with the step that causes the most mistakes today.</p>
+<ol>
+<li><strong>Map your current order flow.</strong> Write down every action from "order paid" to "customer happy", including who does it and in which tool.</li>
+<li><strong>Turn on built-in features.</strong> Order confirmation emails, shipping notifications, low-stock alerts and basic fulfilment settings are often already there but switched off.</li>
+<li><strong>Connect fulfilment.</strong> If you use a 3PL (third-party logistics warehouse) or a dropship supplier, connect them through their app or API so orders flow to them automatically. This is where API integration for logistics matters most.</li>
+<li><strong>Automate shipping labels.</strong> Use a shipping app or your courier's integration to create labels and pull tracking numbers back into the order.</li>
+<li><strong>Sync stock.</strong> Decide which system holds the true stock count. Connect every channel to it.</li>
+<li><strong>Add exception rules.</strong> Flag orders that need a person: high value, mismatched billing and shipping countries, unusual quantities, addresses that fail validation.</li>
+<li><strong>Automate post-purchase messages.</strong> Shipping updates, delivery confirmation, a review request a few days later.</li>
+<li><strong>Set up a daily summary.</strong> Orders, revenue, refunds, flagged orders and items running low, sent each morning.</li>
+<li><strong>Test with real orders.</strong> Place test orders for each path: normal, flagged, out of stock, international.</li>
+</ol>
+<h2 id="how-do-i-keep-stock-accurate-across-channels">How do I keep stock accurate across channels?</h2>
+<p>Keep one source of truth for stock and make every channel read from and write to it. Overselling usually happens when two channels each think they own the count.</p>
+<p>Practical options:</p>
+<ul>
+<li><strong>Your store platform as the master.</strong> Fine when most sales happen there and other channels connect through official integrations.</li>
+<li><strong>An inventory management app.</strong> Better when you sell on several marketplaces and your own site.</li>
+<li><strong>A custom inventory system.</strong> Worth it when you have multiple warehouses, bundles or manufacturing steps. I cover that choice in <a href="/blog/inventory-management-system/">Inventory Management System for Shops and Warehouses</a>.</li>
+</ul>
+<p>Also set a safety buffer. If a channel syncs every few minutes rather than instantly, hold back a small number of units on fast-selling items so two simultaneous orders do not take the last one twice.</p>
+<h2 id="which-order-exceptions-should-a-person-review">Which order exceptions should a person review?</h2>
+<p>A person should review orders that carry fraud risk, cannot be fulfilled as placed, or look unusual for your store. Automation's job is to spot them and pause them, not to decide.</p>
+<p>Common flags:</p>
+<ul>
+<li>Order value far above your normal range.</li>
+<li>Billing and shipping in different countries, plus a new customer.</li>
+<li>Many failed payment attempts before success.</li>
+<li>Same card or address on several orders in a short time.</li>
+<li>Item out of stock after sync, or an address the courier cannot validate.</li>
+</ul>
+<p>Send flagged orders to a "review" status and alert the right person. Most payment providers, including Stripe, provide fraud signals you can use as part of these rules; see <a href="/blog/stripe-integration-guide/">Stripe Integration Guide: Checkout and Subscriptions</a> for more on payment setup.</p>
+<h2 id="what-customer-messages-should-be-automated">What customer messages should be automated?</h2>
+<p>Automate the messages that answer "where is my order?" before the customer has to ask. They cut support messages and build trust.</p>
+<p>The core set:</p>
+<ul>
+<li><strong>Order confirmation:</strong> what they bought, what it cost, when to expect it.</li>
+<li><strong>Shipped:</strong> tracking link and courier name.</li>
+<li><strong>Delay notice:</strong> if an item is held up, tell them before they notice.</li>
+<li><strong>Delivered:</strong> a short check that everything arrived well.</li>
+<li><strong>Review request:</strong> a few days after delivery, not on the day of dispatch.</li>
+</ul>
+<p>Keep marketing out of these messages, or keep it small. Customers read order emails carefully; do not bury the tracking link under promotions.</p>
+<h2 id="when-does-a-store-need-custom-order-automation">When does a store need custom order automation?</h2>
+<p>A store needs custom automation when its rules do not fit the platform: complex bundles, subscriptions with unusual terms, B2B pricing, several warehouses, or a fulfilment partner with no ready-made integration.</p>
+<p>Signs you have reached that point:</p>
+<ul>
+<li>Staff export orders to a spreadsheet every day to send to someone.</li>
+<li>Your apps conflict with each other and nobody knows which one changed an order.</li>
+<li>Monthly app subscriptions add up to more than a custom integration would cost to maintain.</li>
+</ul>
+<p>Chill Wireless (<a href="/work/chillwireless/">see it</a>) is a live phone plan store I built that carries the whole sales conversation to checkout. Sales journeys like that, which do not fit a standard product page, are where custom work makes the most sense.</p>
+<h2 id="what-ecommerce-automation-mistakes-should-i-avoid">What ecommerce automation mistakes should I avoid?</h2>
+<p>The common mistakes are stacking too many apps, no exception handling, and messages that fire at the wrong time.</p>
+<ul>
+<li>Five apps all touching the same order, with conflicting rules.</li>
+<li>No alert when the fulfilment connection fails, so orders sit unpacked.</li>
+<li>Review requests sent before the parcel arrives.</li>
+<li>Stock synced one way only, so returns never add back to stock.</li>
+<li>No test orders after a platform or app update.</li>
+</ul>
+<h2 id="key-takeaways">Key takeaways</h2>
+<ul>
+<li>Map your order journey from payment to review before adding apps.</li>
+<li>Turn on your platform's built-in automation first, then fill gaps.</li>
+<li>Keep one source of truth for stock and a small safety buffer on fast sellers.</li>
+<li>Let automation flag risky or unusual orders; let a person decide.</li>
+<li>Go custom when your rules or partners do not fit the platform.</li>
+</ul>
+<p>I'm Evans Ademilua (Evans Large), a full stack developer and CEO of Large Technologies, and I build store integrations and custom ecommerce flows. If orders still pass through a spreadsheet on their way to being shipped, book a free call at <a href="/#book">my booking page</a>.</p><section class="bl-faq" aria-labelledby="faq-h"><h2 id="faq-h">Questions people ask</h2><details><summary>What ecommerce order tasks can be automated?</summary><p>Payment confirmation, order routing to fulfilment, stock updates, shipping labels, tracking emails, review requests, low-stock alerts and sales reports can all be automated. Fraud review, returns decisions and unusual orders usually still need a person.</p></details><details><summary>Does Shopify have built-in order automation?</summary><p>Shopify includes automation features, including Shopify Flow on many plans, plus a large app store for fulfilment, shipping and email. Check which features your current plan includes before adding paid apps.</p></details><details><summary>How do I keep stock in sync across several sales channels?</summary><p>Use one system as the source of truth for stock, and connect every channel to it so each sale reduces the same number. Inventory apps, your store platform or a custom integration can do this.</p></details><details><summary>When does a store need custom order automation?</summary><p>When orders need rules your platform cannot express, such as complex bundles, multiple warehouses, B2B pricing, or a fulfilment partner without a ready-made integration.</p></details></section>
+          <section class="bl-author">
+            <img src="/images/evans-headshot-320.jpg" alt="Evans Ademilua" width="88" height="88" loading="lazy">
+            <div><b>Written by Evans Ademilua</b><p>Full stack software developer, cybersecurity enthusiast and CEO of Large Technologies. Top Rated on Upwork. I build websites, web apps, AI automation and apps for businesses worldwide.</p>
+            <p><a href="/work/">See my work</a> &nbsp;|&nbsp; <a href="https://www.upwork.com/freelancers/~018567da5396e7b2fe" target="_blank" rel="noopener">Upwork reviews</a> &nbsp;|&nbsp; <a href="https://www.linkedin.com/in/evansademilua" target="_blank" rel="noopener">LinkedIn</a></p></div>
+          </section>
+          <section class="bl-cta"><h2>Want this built for your business?</h2><p>Tell me what you need. I will reply fast with a clear plan and a price that fits your budget.</p><a class="btn primary" href="/#book">Book a free call</a></section>
+        </div>
+      </div>
+    </article>
+    <section class="bl-related" aria-label="More articles"><h2>Keep reading</h2><div class="bl-grid"><a class="bl-card" href="/blog/n8n-vs-zapier-vs-make/" data-cat="AI and automation" style="--c:#ff5b52"><span class="bl-cat">AI and automation</span><b>n8n vs Zapier vs Make: Which Automation Tool to Choose</b><span class="bl-desc">A practical comparison of n8n vs Zapier vs Make for business automation, CRM and lead generation workflows, and when to hire an n8n developer or Zapier expert.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/chrome-extension-api-integration/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>Hire a Chrome Extension Developer or API Integration Expert</b><span class="bl-desc">A plain guide to hiring a Chrome extension developer or API developer, plus Google Sheets and Airtable automation, ethical web scraping, Bubble.io and Webflow help.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/email-marketing-automation/" data-cat="AI and automation" style="--c:#ff5b52"><span class="bl-cat">AI and automation</span><b>Email Marketing Automation for Small Businesses</b><span class="bl-desc">Email marketing automation for small businesses: the first sequences to build, segmentation, SPF, DKIM and DMARC basics, AI use and the mistakes to avoid.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/whatsapp-chatbot-business/" data-cat="AI and automation" style="--c:#ff5b52"><span class="bl-cat">AI and automation</span><b>WhatsApp Chatbot for Business: Orders, Bookings, Support</b><span class="bl-desc">How a WhatsApp chatbot for business handles orders, bookings and support, how the WhatsApp Business API works, what it costs, and the rules to follow.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/lead-generation-automation/" data-cat="AI and automation" style="--c:#ff5b52"><span class="bl-cat">AI and automation</span><b>Lead Generation Automation: Never Lose an Enquiry</b><span class="bl-desc">A practical guide to lead generation automation: capture every enquiry, reply fast, follow up on time and keep your CRM updated without copy and paste.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/ecommerce-website-guide/" data-cat="Websites" style="--c:#ffb347"><span class="bl-cat">Websites</span><b>Ecommerce Website Guide: Build an Online Store That Sells</b><span class="bl-desc">How to build an ecommerce website that sells: Shopify or WooCommerce vs custom, Stripe, Paystack and Flutterwave, subscriptions, checkout pages and costs.</span><span class="bl-meta">6 min read</span></a></div></section>
+  </main>
+  <footer class="bl-foot">
+    <span>Evans Ademilua, Large Technologies</span>
+    <span><a href="/">Home</a> &nbsp;|&nbsp; <a href="/blog/">Blog</a> &nbsp;|&nbsp; <a href="/work/">Previous works</a> &nbsp;|&nbsp; <a href="/tools/">Tools</a></span>
+  </footer>
+</div>
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>

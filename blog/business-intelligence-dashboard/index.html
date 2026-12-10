@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Business Intelligence Dashboard: A Small Business Guide | Evans Ademilua</title>
+<meta name="description" content="What a business intelligence dashboard is, how data flows from your tools into one view, Power BI vs Looker Studio vs custom, and how to build trust in it.">
+<meta name="theme-color" content="#f7f4ef">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Evans Ademilua blog" href="/blog/feed.xml">
+<link rel="stylesheet" href="/css/site.css">
+<link rel="stylesheet" href="/css/blog.css">
+<script src="/js/theme.js"></script>
+<script src="/js/cursor.js" defer></script>
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://evansademilua.vercel.app/blog/business-intelligence-dashboard/">
+<meta name="author" content="Evans Ademilua">
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2026-12-10">
+<meta property="article:author" content="Evans Ademilua">
+<meta property="og:site_name" content="Evans Ademilua">
+<meta property="og:title" content="Business Intelligence Dashboard: A Small Business Guide | Evans Ademilua">
+<meta property="og:description" content="What a business intelligence dashboard is, how data flows from your tools into one view, Power BI vs Looker Studio vs custom, and how to build trust in it.">
+<meta property="og:url" content="https://evansademilua.vercel.app/blog/business-intelligence-dashboard/">
+<meta property="og:image" content="https://evansademilua.vercel.app/images/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Evans Ademilua, full stack developer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Business Intelligence Dashboard: A Small Business Guide | Evans Ademilua">
+<meta name="twitter:description" content="What a business intelligence dashboard is, how data flows from your tools into one view, Power BI vs Looker Studio vs custom, and how to build trust in it.">
+<meta name="twitter:image" content="https://evansademilua.vercel.app/images/og-image.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://evansademilua.vercel.app/#website","url":"https://evansademilua.vercel.app/","name":"Evans Ademilua","description":"Evans Ademilua, also known as Evans Large and Olufemi Evans Ademilua, is a full stack software developer, cybersecurity enthusiast and the CEO of Large Technologies, based in Lagos, Nigeria and working with clients worldwide. Top Rated on Upwork with 5-star client reviews, he builds websites, web apps, AI chatbots and agents, workflow automation, booking systems, client portals, dashboards, online stores, mobile and desktop apps and browser games for small businesses and startups, and runs his own apps including Presenter, a video editor and an audio studio.","inLanguage":"en","publisher":{"@id":"https://evansademilua.vercel.app/#person"}},{"@type":"Person","@id":"https://evansademilua.vercel.app/#person","name":"Evans Ademilua","alternateName":["Olufemi Ademilua","Olufemi Evans Ademilua","Evans Large"],"url":"https://evansademilua.vercel.app/","image":"https://evansademilua.vercel.app/images/evans-headshot.jpg","jobTitle":"Full Stack Software Developer, CEO of Large Technologies","description":"Evans Ademilua, also known as Evans Large and Olufemi Evans Ademilua, is a full stack software developer, cybersecurity enthusiast and the CEO of Large Technologies, based in Lagos, Nigeria and working with clients worldwide. Top Rated on Upwork with 5-star client reviews, he builds websites, web apps, AI chatbots and agents, workflow automation, booking systems, client portals, dashboards, online stores, mobile and desktop apps and browser games for small businesses and startups, and runs his own apps including Presenter, a video editor and an audio studio.","address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"worksFor":{"@id":"https://evansademilua.vercel.app/#org"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Obafemi Awolowo University"},"knowsAbout":["Full-stack web development","Web development","Web design","Video, PDF, image and QR code tools","Python","FastAPI","React","Next.js","TypeScript","PostgreSQL","Supabase","Workflow automation","n8n","Zapier","Make.com","LLM and AI integration","AI agents","AI chatbots","Bubble.io","Client portals","Booking systems","Dashboards","E-commerce","Payment integration","Mobile app development","Desktop app development","Electron","Browser games","Chrome extensions","API integration","Cybersecurity","Website design","SaaS and MVP development"],"sameAs":["https://www.linkedin.com/in/evansademilua","https://www.upwork.com/freelancers/~018567da5396e7b2fe","https://github.com/Evansrite1"]},{"@type":"Organization","@id":"https://evansademilua.vercel.app/#org","name":"Large Technologies","url":"https://evansademilua.vercel.app/","logo":"https://evansademilua.vercel.app/favicon-192.png","founder":{"@id":"https://evansademilua.vercel.app/#person"},"description":"Software studio led by Evans Ademilua that builds websites, web apps, AI automation, booking systems, client portals and dashboards for businesses worldwide.","sameAs":["https://www.linkedin.com/in/evansademilua","https://www.upwork.com/freelancers/~018567da5396e7b2fe","https://github.com/Evansrite1"]},{"@type":"ProfessionalService","@id":"https://evansademilua.vercel.app/#service","name":"Large Technologies: software development by Evans Ademilua","url":"https://evansademilua.vercel.app/","image":"https://evansademilua.vercel.app/images/og-image.jpg","provider":{"@id":"https://evansademilua.vercel.app/#person"},"parentOrganization":{"@id":"https://evansademilua.vercel.app/#org"},"address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"areaServed":"Worldwide","knowsLanguage":"en","serviceType":["Website design and development","Web app and SaaS development","AI chatbots and AI agents","Workflow and business automation (n8n, Zapier, Make)","Booking and appointment systems","Client portals and membership platforms","Custom dashboards and internal tools","E-commerce and payment integration","Mobile and desktop app development","Browser game development","Chrome extensions and API integrations","Website redesign and speed optimization"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"What Evans builds","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website design and development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Web app and SaaS development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI chatbots and AI agents"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Workflow and business automation (n8n, Zapier, Make)"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Booking and appointment systems"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Client portals and membership platforms"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Custom dashboards and internal tools"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"E-commerce and payment integration"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Mobile and desktop app development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Browser game development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Chrome extensions and API integrations"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website redesign and speed optimization"}}]}},{"@type":"BlogPosting","@id":"https://evansademilua.vercel.app/blog/business-intelligence-dashboard/#article","headline":"Business Intelligence Dashboard: A Small Business Guide","description":"What a business intelligence dashboard is, how data flows from your tools into one view, Power BI vs Looker Studio vs custom, and how to build trust in it.","url":"https://evansademilua.vercel.app/blog/business-intelligence-dashboard/","mainEntityOfPage":"https://evansademilua.vercel.app/blog/business-intelligence-dashboard/","datePublished":"2026-12-10","dateModified":"2026-12-10","author":{"@id":"https://evansademilua.vercel.app/#person"},"publisher":{"@id":"https://evansademilua.vercel.app/#org"},"image":"https://evansademilua.vercel.app/images/og-image.jpg","articleSection":"Apps and systems","keywords":"business intelligence dashboard, bi dashboard for small business, power bi dashboard cost, business dashboard software, business dashboard google, business dashboard excel, looker studio, api integration snowflake, api integration for business analyst, data warehouse small business, custom dashboard for business, api integration","wordCount":1049,"inLanguage":"en","isPartOf":{"@id":"https://evansademilua.vercel.app/blog/#blog"},"about":"Apps and systems","timeRequired":"PT5M","speakable":{"@type":"SpeakableSpecification","cssSelector":[".bl-lead",".bl-body > p:first-of-type","#key-takeaways + ul"]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://evansademilua.vercel.app/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://evansademilua.vercel.app/blog/"},{"@type":"ListItem","position":3,"name":"Apps and systems","item":"https://evansademilua.vercel.app/blog/topic/apps-and-systems/"},{"@type":"ListItem","position":4,"name":"Business Intelligence Dashboard: A Small Business Guide","item":"https://evansademilua.vercel.app/blog/business-intelligence-dashboard/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is a business intelligence dashboard?","acceptedAnswer":{"@type":"Answer","text":"A business intelligence (BI) dashboard combines data from several business systems, such as sales, payments, marketing and operations, into one set of charts and tables that help you spot trends and make decisions."}},{"@type":"Question","name":"Is Power BI or Looker Studio better for a small business?","acceptedAnswer":{"@type":"Answer","text":"Looker Studio is free and connects easily to Google tools, so it suits businesses on Google Workspace and Google Analytics. Power BI fits Microsoft-based businesses and offers stronger data modelling. Both work well when data is already clean."}},{"@type":"Question","name":"How much does a BI dashboard cost?","acceptedAnswer":{"@type":"Answer","text":"Cost depends on the number of data sources, how clean the data is, licence fees for the BI tool, whether you need a data warehouse, and how many reports are built. Connecting and cleaning data is usually the largest part of the work."}},{"@type":"Question","name":"Do I need a data warehouse for business intelligence?","acceptedAnswer":{"@type":"Answer","text":"Not at first. Many small businesses connect a BI tool directly to a few sources. A warehouse becomes worth it when you combine many sources, need history that the source tools do not keep, or reports become slow."}}]}]}</script>
+</head>
+<body>
+<div class="wrap">
+  <header class="site">
+    <a class="mark" href="/"><span class="name">Evans Ademilua</span></a>
+    <nav class="site" aria-label="Main">
+      <a href="/work/">Previous works</a>
+      <a href="/tools/">Tools</a>
+      <a href="/#book" class="nav-cta">Book a free call</a>
+    </nav>
+  </header>
+  <main id="main" class="bl-main">
+    <nav class="bl-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>/</span> <a href="/blog/">Blog</a> <span>/</span> <a href="/blog/topic/apps-and-systems/">Apps and systems</a></nav>
+    <article class="bl-article" style="--c:#9b6bff">
+      <header class="bl-head">
+        <span class="bl-cat">Apps and systems</span>
+        <h1>Business Intelligence Dashboard: A Small Business Guide</h1>
+        <p class="bl-lead">What a business intelligence dashboard is, how data flows from your tools into one view, Power BI vs Looker Studio vs custom, and how to build trust in it.</p>
+        <p class="bl-by"><img src="/images/evans-headshot-320.jpg" alt="" width="40" height="40"><span><b>Evans Ademilua</b><br>10 December 2026 &middot; 5 min read</span></p>
+      </header>
+      <div class="bl-layout">
+        <aside class="bl-toc" aria-label="In this article"><b>In this article</b><ol><li><a href="#how-is-a-bi-dashboard-different-from-an-ordinary-dashboard">How is a BI dashboard different from an ordinary dashboard?</a></li><li><a href="#how-does-data-get-into-a-business-intelligence-dashboard">How does data get into a business intelligence dashboard?</a></li><li><a href="#which-bi-tool-should-a-small-business-choose">Which BI tool should a small business choose?</a></li><li><a href="#what-should-a-small-business-bi-dashboard-show">What should a small business BI dashboard show?</a></li><li><a href="#why-do-people-stop-trusting-bi-dashboards">Why do people stop trusting BI dashboards?</a></li><li><a href="#do-you-need-a-data-warehouse">Do you need a data warehouse?</a></li><li><a href="#a-real-example-from-operations-to-insight">A real example from operations to insight</a></li><li><a href="#key-takeaways">Key takeaways</a></li></ol></aside>
+        <div class="bl-body"><p>A business intelligence dashboard pulls data from several of your business systems, such as sales, payments, marketing, bookings and operations, into one place and turns it into charts and tables that show what is working, what is not and what is changing. Where a simple dashboard shows today's numbers from one tool, BI connects sources so you can answer questions across them, like which marketing channel brings customers who actually pay.</p>
+<p>This guide explains how BI works for a small business, the tools available, and how to avoid building something nobody trusts.</p>
+<h2 id="how-is-a-bi-dashboard-different-from-an-ordinary-dashboard">How is a BI dashboard different from an ordinary dashboard?</h2>
+<p>An ordinary dashboard usually shows live numbers from one system for daily work. A BI dashboard combines several sources, keeps history, and is built for analysis: comparing periods, spotting trends and answering "why" questions.</p>
+<p>Both are useful. My guide to the <a href="/blog/custom-dashboard-small-business/">custom dashboard for small business</a> covers operational dashboards that staff use to do their jobs. BI sits one level up, helping owners and managers decide where to put money and time.</p>
+<h2 id="how-does-data-get-into-a-business-intelligence-dashboard">How does data get into a business intelligence dashboard?</h2>
+<p>Data flows through four layers: sources, connection, storage and modelling, then the dashboard itself. Small setups can skip storage at first; larger ones depend on it.</p>
+<ol>
+<li><strong>Sources:</strong> your accounting software, payment provider, CRM, booking system, website analytics, ad accounts, spreadsheets and your own app's database.</li>
+<li><strong>Connection:</strong> connectors or API integration jobs that copy data out on a schedule.</li>
+<li><strong>Storage and modelling:</strong> a database or data warehouse where data is cleaned, joined and given agreed definitions.</li>
+<li><strong>Dashboard:</strong> the BI tool that turns modelled data into charts, filters and scheduled reports.</li>
+</ol>
+<p>When people talk about API integration for Snowflake or BigQuery, they mean step two feeding step three: moving data from business tools into a warehouse where it can be combined.</p>
+<h2 id="which-bi-tool-should-a-small-business-choose">Which BI tool should a small business choose?</h2>
+<p>Pick the tool that matches your existing ecosystem and skills. Looker Studio suits Google-based businesses, Power BI suits Microsoft-based ones, and open-source tools like Metabase suit teams with their own database and a developer.</p>
+<table>
+<thead>
+<tr>
+<th>Tool</th>
+<th>Strengths</th>
+<th>Limits</th>
+<th>Cost model</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Looker Studio</td>
+<td>Free, easy with Google Analytics, Sheets and Ads</td>
+<td>Slows with large or messy data; limited modelling</td>
+<td>Free; paid Pro tier available</td>
+</tr>
+<tr>
+<td>Power BI</td>
+<td>Strong modelling, Excel-friendly, Microsoft 365 fit</td>
+<td>Windows-centric authoring; learning curve</td>
+<td>Per-user licences</td>
+</tr>
+<tr>
+<td>Tableau</td>
+<td>Powerful visual analysis</td>
+<td>Higher cost, more than most small firms need</td>
+<td>Per-user licences</td>
+</tr>
+<tr>
+<td>Metabase and similar open source</td>
+<td>Works directly on your database, self-hostable</td>
+<td>Needs technical setup</td>
+<td>Free self-hosted, paid cloud</td>
+</tr>
+<tr>
+<td>Custom-built dashboard</td>
+<td>Exactly fits your workflow, embeds in your app</td>
+<td>Development time</td>
+<td>Build and hosting</td>
+</tr>
+<tr>
+<td>Business dashboard in Excel</td>
+<td>Familiar, flexible</td>
+<td>Manual refresh, fragile, hard to share safely</td>
+<td>Existing licences</td>
+</tr>
+</tbody>
+</table>
+<p>Power BI dashboard cost is mostly licences plus the time to connect and model data. That time is where most BI budgets really go, whichever tool you pick.</p>
+<h2 id="what-should-a-small-business-bi-dashboard-show">What should a small business BI dashboard show?</h2>
+<p>Show the few measures that link effort to results: where customers come from, what they buy, what it costs to win them, how long they stay and where money is made or lost. Each chart should answer a question someone actually asks.</p>
+<p>Useful BI questions for a small business:</p>
+<ul>
+<li>Which channel (search, social, referrals, ads) produces paying customers, not just visitors?</li>
+<li>Which products or services make the most profit after costs, not just the most revenue?</li>
+<li>How does this month compare with the same month last year?</li>
+<li>Which locations, staff or teams are improving, and which are slipping?</li>
+<li>How long does a typical customer stay, and when do they usually leave?</li>
+</ul>
+<p>For ideas on specific measures by business type, see my guide to <a href="/blog/kpi-dashboard-examples/">KPI dashboard examples</a>.</p>
+<h2 id="why-do-people-stop-trusting-bi-dashboards">Why do people stop trusting BI dashboards?</h2>
+<p>Because the numbers do not match what they see elsewhere. Different definitions, stale data and silent errors make people go back to their own spreadsheets. Trust is a design requirement, not a bonus.</p>
+<p>How to protect trust:</p>
+<ol>
+<li><strong>Write down definitions.</strong> What counts as a "customer", "active", "revenue" (before or after refunds and tax)? Put the definitions on the dashboard.</li>
+<li><strong>Show when data was last refreshed.</strong> A timestamp prevents decisions based on yesterday's numbers mistaken for today's.</li>
+<li><strong>Reconcile with the source.</strong> Check that monthly revenue matches the accounting system before anyone relies on the chart.</li>
+<li><strong>Assign an owner</strong> for each data source who fixes it when it breaks.</li>
+<li><strong>Control access.</strong> Salary or margin data should be visible only to the right people.</li>
+</ol>
+<h2 id="do-you-need-a-data-warehouse">Do you need a data warehouse?</h2>
+<p>Not at the start. A warehouse earns its place when you combine many sources, need history the source tools do not keep, or reports become too slow running against live systems. Until then, direct connections and a well-designed database are enough.</p>
+<p>Many small businesses do well with a middle path: a single PostgreSQL database that collects the key data from each tool nightly, with the BI tool reading from it. It is cheaper than a full warehouse and much more reliable than dashboards built on live spreadsheets.</p>
+<h2 id="a-real-example-from-operations-to-insight">A real example from operations to insight</h2>
+<p>The <a href="/work/sky-team-ife/">Sky Team Ife operations dashboard</a> collects attendance and weekly reports from multiple locations into one Supabase database and shows rankings across them. Because the data goes in once, in a consistent shape, comparing locations becomes a reliable question rather than a weekly merging exercise. That consistency is the foundation any BI layer needs.</p>
+<p>I'm Evans Ademilua (Evans Large), a full stack developer and CEO of Large Technologies. In my experience, BI projects succeed or fail on the data underneath far more than on the charts on top.</p>
+<h2 id="key-takeaways">Key takeaways</h2>
+<ul>
+<li>A BI dashboard combines several data sources to answer cross-business questions.</li>
+<li>Data flows from sources, through connections and modelling, to the dashboard.</li>
+<li>Choose Looker Studio, Power BI or open-source tools based on your ecosystem and skills.</li>
+<li>Agreed definitions, refresh times and reconciliation are what make people trust it.</li>
+<li>Start with direct connections or one central database; add a warehouse only when needed.</li>
+</ul>
+<p>If you want to turn scattered business data into numbers you can act on, <a href="/#book">book a free call</a>.</p><section class="bl-faq" aria-labelledby="faq-h"><h2 id="faq-h">Questions people ask</h2><details><summary>What is a business intelligence dashboard?</summary><p>A business intelligence (BI) dashboard combines data from several business systems, such as sales, payments, marketing and operations, into one set of charts and tables that help you spot trends and make decisions.</p></details><details><summary>Is Power BI or Looker Studio better for a small business?</summary><p>Looker Studio is free and connects easily to Google tools, so it suits businesses on Google Workspace and Google Analytics. Power BI fits Microsoft-based businesses and offers stronger data modelling. Both work well when data is already clean.</p></details><details><summary>How much does a BI dashboard cost?</summary><p>Cost depends on the number of data sources, how clean the data is, licence fees for the BI tool, whether you need a data warehouse, and how many reports are built. Connecting and cleaning data is usually the largest part of the work.</p></details><details><summary>Do I need a data warehouse for business intelligence?</summary><p>Not at first. Many small businesses connect a BI tool directly to a few sources. A warehouse becomes worth it when you combine many sources, need history that the source tools do not keep, or reports become slow.</p></details></section>
+          <section class="bl-author">
+            <img src="/images/evans-headshot-320.jpg" alt="Evans Ademilua" width="88" height="88" loading="lazy">
+            <div><b>Written by Evans Ademilua</b><p>Full stack software developer, cybersecurity enthusiast and CEO of Large Technologies. Top Rated on Upwork. I build websites, web apps, AI automation and apps for businesses worldwide.</p>
+            <p><a href="/work/">See my work</a> &nbsp;|&nbsp; <a href="https://www.upwork.com/freelancers/~018567da5396e7b2fe" target="_blank" rel="noopener">Upwork reviews</a> &nbsp;|&nbsp; <a href="https://www.linkedin.com/in/evansademilua" target="_blank" rel="noopener">LinkedIn</a></p></div>
+          </section>
+          <section class="bl-cta"><h2>Want this built for your business?</h2><p>Tell me what you need. I will reply fast with a clear plan and a price that fits your budget.</p><a class="btn primary" href="/#book">Book a free call</a></section>
+        </div>
+      </div>
+    </article>
+    <section class="bl-related" aria-label="More articles"><h2>Keep reading</h2><div class="bl-grid"><a class="bl-card" href="/blog/custom-dashboard-small-business/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>Custom Dashboard for Business: What to Track and Build</b><span class="bl-desc">A practical guide to building a custom dashboard for your business: admin dashboards, data dashboards and internal tools, what to track, and what it costs.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/automate-reports/" data-cat="AI and automation" style="--c:#ff5b52"><span class="bl-cat">AI and automation</span><b>How to Automate Business Reports (Weekly and Monthly)</b><span class="bl-desc">How to automate business reports: picking the numbers, pulling data from your tools, weekly schedules, AI summaries and when a live dashboard is the better fit.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/custom-software-vs-off-the-shelf/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>Custom Software vs Off-the-Shelf for Small Business</b><span class="bl-desc">Custom software vs off-the-shelf tools for small business: CRM, ERP, inventory, school, church and property management, and when a custom build pays off.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/legacy-software-modernization/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>Legacy Software Modernization: Rebuild, Refactor or Replace</b><span class="bl-desc">Legacy software modernization for business owners: signs your system holds you back, the options from refactor to replace, lowering risk and what drives cost.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/customer-feedback-system/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>Customer Feedback System: Collect, Act and Get Reviews</b><span class="bl-desc">A customer feedback system collects ratings at the right moment, alerts staff to problems and invites reviews fairly. Here is how to set one up and use it.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/custom-payroll-system/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>Custom Payroll System: When It Makes Sense to Build</b><span class="bl-desc">A custom payroll system calculates pay, deductions and payslips around your own rules. Learn when building beats payroll software and how to plan it safely.</span><span class="bl-meta">5 min read</span></a></div></section>
+  </main>
+  <footer class="bl-foot">
+    <span>Evans Ademilua, Large Technologies</span>
+    <span><a href="/">Home</a> &nbsp;|&nbsp; <a href="/blog/">Blog</a> &nbsp;|&nbsp; <a href="/work/">Previous works</a> &nbsp;|&nbsp; <a href="/tools/">Tools</a></span>
+  </footer>
+</div>
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>

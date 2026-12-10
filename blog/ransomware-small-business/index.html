@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ransomware Protection for Small Business: A Plain Guide | Evans Ademilua</title>
+<meta name="description" content="How ransomware reaches small businesses, the defences that matter most, why offline backups decide the outcome, and a plan for the first hours of an attack.">
+<meta name="theme-color" content="#f7f4ef">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Evans Ademilua blog" href="/blog/feed.xml">
+<link rel="stylesheet" href="/css/site.css">
+<link rel="stylesheet" href="/css/blog.css">
+<script src="/js/theme.js"></script>
+<script src="/js/cursor.js" defer></script>
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://evansademilua.vercel.app/blog/ransomware-small-business/">
+<meta name="author" content="Evans Ademilua">
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2026-12-10">
+<meta property="article:author" content="Evans Ademilua">
+<meta property="og:site_name" content="Evans Ademilua">
+<meta property="og:title" content="Ransomware Protection for Small Business: A Plain Guide | Evans Ademilua">
+<meta property="og:description" content="How ransomware reaches small businesses, the defences that matter most, why offline backups decide the outcome, and a plan for the first hours of an attack.">
+<meta property="og:url" content="https://evansademilua.vercel.app/blog/ransomware-small-business/">
+<meta property="og:image" content="https://evansademilua.vercel.app/images/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Evans Ademilua, full stack developer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Ransomware Protection for Small Business: A Plain Guide | Evans Ademilua">
+<meta name="twitter:description" content="How ransomware reaches small businesses, the defences that matter most, why offline backups decide the outcome, and a plan for the first hours of an attack.">
+<meta name="twitter:image" content="https://evansademilua.vercel.app/images/og-image.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://evansademilua.vercel.app/#website","url":"https://evansademilua.vercel.app/","name":"Evans Ademilua","description":"Evans Ademilua, also known as Evans Large and Olufemi Evans Ademilua, is a full stack software developer, cybersecurity enthusiast and the CEO of Large Technologies, based in Lagos, Nigeria and working with clients worldwide. Top Rated on Upwork with 5-star client reviews, he builds websites, web apps, AI chatbots and agents, workflow automation, booking systems, client portals, dashboards, online stores, mobile and desktop apps and browser games for small businesses and startups, and runs his own apps including Presenter, a video editor and an audio studio.","inLanguage":"en","publisher":{"@id":"https://evansademilua.vercel.app/#person"}},{"@type":"Person","@id":"https://evansademilua.vercel.app/#person","name":"Evans Ademilua","alternateName":["Olufemi Ademilua","Olufemi Evans Ademilua","Evans Large"],"url":"https://evansademilua.vercel.app/","image":"https://evansademilua.vercel.app/images/evans-headshot.jpg","jobTitle":"Full Stack Software Developer, CEO of Large Technologies","description":"Evans Ademilua, also known as Evans Large and Olufemi Evans Ademilua, is a full stack software developer, cybersecurity enthusiast and the CEO of Large Technologies, based in Lagos, Nigeria and working with clients worldwide. Top Rated on Upwork with 5-star client reviews, he builds websites, web apps, AI chatbots and agents, workflow automation, booking systems, client portals, dashboards, online stores, mobile and desktop apps and browser games for small businesses and startups, and runs his own apps including Presenter, a video editor and an audio studio.","address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"worksFor":{"@id":"https://evansademilua.vercel.app/#org"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Obafemi Awolowo University"},"knowsAbout":["Full-stack web development","Web development","Web design","Video, PDF, image and QR code tools","Python","FastAPI","React","Next.js","TypeScript","PostgreSQL","Supabase","Workflow automation","n8n","Zapier","Make.com","LLM and AI integration","AI agents","AI chatbots","Bubble.io","Client portals","Booking systems","Dashboards","E-commerce","Payment integration","Mobile app development","Desktop app development","Electron","Browser games","Chrome extensions","API integration","Cybersecurity","Website design","SaaS and MVP development"],"sameAs":["https://www.linkedin.com/in/evansademilua","https://www.upwork.com/freelancers/~018567da5396e7b2fe","https://github.com/Evansrite1"]},{"@type":"Organization","@id":"https://evansademilua.vercel.app/#org","name":"Large Technologies","url":"https://evansademilua.vercel.app/","logo":"https://evansademilua.vercel.app/favicon-192.png","founder":{"@id":"https://evansademilua.vercel.app/#person"},"description":"Software studio led by Evans Ademilua that builds websites, web apps, AI automation, booking systems, client portals and dashboards for businesses worldwide.","sameAs":["https://www.linkedin.com/in/evansademilua","https://www.upwork.com/freelancers/~018567da5396e7b2fe","https://github.com/Evansrite1"]},{"@type":"ProfessionalService","@id":"https://evansademilua.vercel.app/#service","name":"Large Technologies: software development by Evans Ademilua","url":"https://evansademilua.vercel.app/","image":"https://evansademilua.vercel.app/images/og-image.jpg","provider":{"@id":"https://evansademilua.vercel.app/#person"},"parentOrganization":{"@id":"https://evansademilua.vercel.app/#org"},"address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"areaServed":"Worldwide","knowsLanguage":"en","serviceType":["Website design and development","Web app and SaaS development","AI chatbots and AI agents","Workflow and business automation (n8n, Zapier, Make)","Booking and appointment systems","Client portals and membership platforms","Custom dashboards and internal tools","E-commerce and payment integration","Mobile and desktop app development","Browser game development","Chrome extensions and API integrations","Website redesign and speed optimization"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"What Evans builds","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website design and development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Web app and SaaS development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI chatbots and AI agents"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Workflow and business automation (n8n, Zapier, Make)"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Booking and appointment systems"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Client portals and membership platforms"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Custom dashboards and internal tools"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"E-commerce and payment integration"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Mobile and desktop app development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Browser game development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Chrome extensions and API integrations"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website redesign and speed optimization"}}]}},{"@type":"BlogPosting","@id":"https://evansademilua.vercel.app/blog/ransomware-small-business/#article","headline":"Ransomware Protection for Small Business: A Plain Guide","description":"How ransomware reaches small businesses, the defences that matter most, why offline backups decide the outcome, and a plan for the first hours of an attack.","url":"https://evansademilua.vercel.app/blog/ransomware-small-business/","mainEntityOfPage":"https://evansademilua.vercel.app/blog/ransomware-small-business/","datePublished":"2026-12-10","dateModified":"2026-12-10","author":{"@id":"https://evansademilua.vercel.app/#person"},"publisher":{"@id":"https://evansademilua.vercel.app/#org"},"image":"https://evansademilua.vercel.app/images/og-image.jpg","articleSection":"Guides","keywords":"ransomware small business, ransomware protection, ransomware attack what to do, backups against ransomware, offline backup, small business cybersecurity, website for small business, custom web application","wordCount":1127,"inLanguage":"en","isPartOf":{"@id":"https://evansademilua.vercel.app/blog/#blog"},"about":"Guides","timeRequired":"PT5M","speakable":{"@type":"SpeakableSpecification","cssSelector":[".bl-lead",".bl-body > p:first-of-type","#key-takeaways + ul"]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://evansademilua.vercel.app/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://evansademilua.vercel.app/blog/"},{"@type":"ListItem","position":3,"name":"Guides","item":"https://evansademilua.vercel.app/blog/topic/guides/"},{"@type":"ListItem","position":4,"name":"Ransomware Protection for Small Business: A Plain Guide","item":"https://evansademilua.vercel.app/blog/ransomware-small-business/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is ransomware?","acceptedAnswer":{"@type":"Answer","text":"Ransomware is malicious software that locks or encrypts a business's files and systems, then demands payment to restore access. Many groups also copy data first and threaten to publish it."}},{"@type":"Question","name":"How does ransomware get into a small business?","acceptedAnswer":{"@type":"Answer","text":"The most common routes are phishing emails, stolen or weak passwords on remote access tools, and unpatched software exposed to the internet. Closing those three routes prevents most incidents."}},{"@type":"Question","name":"Should a small business pay a ransomware demand?","acceptedAnswer":{"@type":"Answer","text":"Law enforcement agencies generally advise against paying, because payment does not guarantee your files come back or that stolen data is deleted, and it may be illegal in some cases. The real answer is to have backups that make paying unnecessary, and to get professional and legal advice during an incident."}},{"@type":"Question","name":"Will cloud storage protect me from ransomware?","acceptedAnswer":{"@type":"Answer","text":"Not automatically. Synced folders can sync the encrypted files too. Look for version history you can roll back, and keep at least one backup that ransomware cannot reach or change."}}]}]}</script>
+</head>
+<body>
+<div class="wrap">
+  <header class="site">
+    <a class="mark" href="/"><span class="name">Evans Ademilua</span></a>
+    <nav class="site" aria-label="Main">
+      <a href="/work/">Previous works</a>
+      <a href="/tools/">Tools</a>
+      <a href="/#book" class="nav-cta">Book a free call</a>
+    </nav>
+  </header>
+  <main id="main" class="bl-main">
+    <nav class="bl-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>/</span> <a href="/blog/">Blog</a> <span>/</span> <a href="/blog/topic/guides/">Guides</a></nav>
+    <article class="bl-article" style="--c:#22c4d6">
+      <header class="bl-head">
+        <span class="bl-cat">Guides</span>
+        <h1>Ransomware Protection for Small Business: A Plain Guide</h1>
+        <p class="bl-lead">How ransomware reaches small businesses, the defences that matter most, why offline backups decide the outcome, and a plan for the first hours of an attack.</p>
+        <p class="bl-by"><img src="/images/evans-headshot-320.jpg" alt="" width="40" height="40"><span><b>Evans Ademilua</b><br>10 December 2026 &middot; 5 min read</span></p>
+      </header>
+      <div class="bl-layout">
+        <aside class="bl-toc" aria-label="In this article"><b>In this article</b><ol><li><a href="#how-does-a-ransomware-attack-happen">How does a ransomware attack happen?</a></li><li><a href="#how-does-ransomware-get-into-a-small-business">How does ransomware get into a small business?</a></li><li><a href="#what-is-the-best-ransomware-protection-for-a-small-business">What is the best ransomware protection for a small business?</a></li><li><a href="#why-do-backups-matter-so-much-against-ransomware">Why do backups matter so much against ransomware?</a></li><li><a href="#what-about-your-website-and-web-apps">What about your website and web apps?</a></li><li><a href="#what-should-you-do-in-the-first-hours-of-a-ransomware-attack">What should you do in the first hours of a ransomware attack?</a></li><li><a href="#key-takeaways">Key takeaways</a></li></ol></aside>
+        <div class="bl-body"><p>Ransomware is malicious software that encrypts a business's files so they cannot be opened, then demands money for the key, and often threatens to leak stolen data as well. Small businesses are hit because they usually have fewer defences and cannot afford long downtime, which makes them more likely to pay.</p>
+<p>The defence is not exotic. It is closing the common ways in and, above all, having backups that ransomware cannot touch, so that an attack becomes a bad week instead of the end of the business.</p>
+<h2 id="how-does-a-ransomware-attack-happen">How does a ransomware attack happen?</h2>
+<p>Most attacks follow the same pattern: an attacker gets in through a phishing email, a stolen password or an unpatched system, spends time quietly spreading and finding backups, then encrypts everything at once, often at night or over a weekend.</p>
+<p>That middle step is why basic hygiene matters so much. Attackers often look for and delete backups they can reach before they launch the encryption. A backup sitting on the same network, with the same admin password, is likely to be lost along with everything else.</p>
+<h2 id="how-does-ransomware-get-into-a-small-business">How does ransomware get into a small business?</h2>
+<p>The three most common doors are phishing messages, weak or reused passwords on remote access, and old software with known holes. Shutting those three doors is the core of ransomware protection.</p>
+<table>
+<thead>
+<tr>
+<th>Entry route</th>
+<th>Example</th>
+<th>Main defence</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Phishing</td>
+<td>An "invoice" attachment that installs malware</td>
+<td>Staff awareness, email filtering, limited admin rights</td>
+</tr>
+<tr>
+<td>Stolen passwords</td>
+<td>Leaked password reused on a remote desktop login</td>
+<td>Unique passwords, two-factor login, no exposed remote desktop</td>
+</tr>
+<tr>
+<td>Unpatched software</td>
+<td>An old VPN, router or server with a known flaw</td>
+<td>Automatic updates, replacing unsupported equipment</td>
+</tr>
+<tr>
+<td>Supplier access</td>
+<td>An IT provider's account is compromised</td>
+<td>Separate accounts for suppliers, 2FA, review their access</td>
+</tr>
+<tr>
+<td>Pirated or untrusted software</td>
+<td>"Free" cracked software with malware bundled</td>
+<td>Only install from official sources</td>
+</tr>
+</tbody>
+</table>
+<p>If you have not read it yet, my <a href="/blog/phishing-small-business/">phishing guide for small business</a> covers the first route in detail.</p>
+<h2 id="what-is-the-best-ransomware-protection-for-a-small-business">What is the best ransomware protection for a small business?</h2>
+<p>Offline or immutable backups, two-factor login on every remote and admin account, prompt updates, and staff who do not have admin rights on their everyday computers. Antivirus helps, but backups decide whether you recover.</p>
+<p>Work through these defences in order:</p>
+<ol>
+<li><strong>Backups ransomware cannot reach.</strong> At least one copy that is offline, or stored with a provider that offers immutability (it cannot be changed or deleted for a set period, even by an admin).</li>
+<li><strong>Two-factor login</strong> on email, remote access, cloud consoles and backup accounts.</li>
+<li><strong>No remote desktop open to the internet.</strong> If staff need remote access, use a properly configured VPN or a managed remote tool with 2FA.</li>
+<li><strong>Updates on everything,</strong> including routers, firewalls and network storage boxes, not just laptops.</li>
+<li><strong>Ordinary accounts for daily work.</strong> Staff should not browse and read email as administrators.</li>
+<li><strong>Endpoint protection</strong> (modern antivirus) on every computer, kept active.</li>
+<li><strong>Separate admin credentials for backups,</strong> so stealing one admin password does not hand over the backups too.</li>
+</ol>
+<h2 id="why-do-backups-matter-so-much-against-ransomware">Why do backups matter so much against ransomware?</h2>
+<p>Because a clean, recent backup lets you restore without paying. Without one, you are choosing between paying criminals with no guarantee and rebuilding from scratch.</p>
+<p>Three questions to ask about your backups today:</p>
+<ul>
+<li>If every computer and server on our network were encrypted right now, which backup copy would survive?</li>
+<li>How old would the restored data be: an hour, a day, a week?</li>
+<li>How long would it take to restore everything, and have we ever timed it?</li>
+</ul>
+<p>If you are not sure of the answers, start with my guide to <a href="/blog/data-backup-small-business/">data backup for small business</a>, which explains the 3-2-1 rule and how to test a restore.</p>
+<h2 id="what-about-your-website-and-web-apps">What about your website and web apps?</h2>
+<p>Websites and cloud apps are usually less exposed to classic ransomware than office networks, but the database behind them can still be stolen or wiped, and the hosting account can be taken over. Protect them with 2FA on hosting, separate backups and least-privilege database access.</p>
+<p>For a custom web application, ask your developer:</p>
+<ul>
+<li>Are database backups automatic, stored with a different provider or account, and kept for several weeks?</li>
+<li>Could someone with the app's own database password delete the backups? (They should not be able to.)</li>
+<li>Is the hosting and cloud account protected with 2FA, with only named people as owners?</li>
+</ul>
+<p>I'm Evans Ademilua (Evans Large), a full stack developer and CEO of Large Technologies. On the systems I build, such as the <a href="/work/sky-team-ife/">Sky Team Ife operations dashboard</a>, access rules sit in the database itself, so a user only reaches the records they are allowed to. That limits how much damage one compromised account can do.</p>
+<h2 id="what-should-you-do-in-the-first-hours-of-a-ransomware-attack">What should you do in the first hours of a ransomware attack?</h2>
+<p>Isolate affected machines from the network without switching them off, call for professional help, preserve evidence, and do not rush to restore until you know how the attacker got in. Restoring onto a still-compromised network can lead to a second attack.</p>
+<p>A first-hours checklist to print and keep offline:</p>
+<ol>
+<li><strong>Disconnect</strong> affected computers from Wi-Fi and cables. Leave them powered on if you can, as memory can hold useful evidence.</li>
+<li><strong>Do not delete anything</strong> and do not contact the attackers yourself.</li>
+<li><strong>Call your IT provider or an incident response firm,</strong> and your cyber insurer if you have a policy (many insurers have a hotline and approved responders).</li>
+<li><strong>Report it</strong> to your national cybercrime or police reporting service. Reporting also helps others.</li>
+<li><strong>Check whether personal data was involved.</strong> Many data protection laws require you to notify a regulator within a short window, often 72 hours.</li>
+<li><strong>Check free decryptors.</strong> The No More Ransom project, run by law enforcement and security companies, publishes free decryption tools for some ransomware families.</li>
+<li><strong>Rebuild cleanly</strong> once the entry point is found and closed, then restore from a backup taken before the attacker got in.</li>
+<li><strong>Change all passwords</strong> from clean devices and review who has admin access.</li>
+</ol>
+<p>Keep a printed copy of this list and key phone numbers, because during an attack your files and email may be unavailable.</p>
+<h2 id="key-takeaways">Key takeaways</h2>
+<ul>
+<li>Ransomware usually enters through phishing, reused passwords or unpatched systems.</li>
+<li>At least one backup must be offline or immutable, with separate credentials.</li>
+<li>Two-factor login on remote access, email and backup accounts closes the easiest doors.</li>
+<li>Plan the first hours now and keep the plan on paper.</li>
+<li>Paying does not guarantee recovery; good backups make paying unnecessary.</li>
+</ul>
+<p>If you would like a review of how your website, app and backups would hold up in an attack, <a href="/#book">book a free call</a>.</p><section class="bl-faq" aria-labelledby="faq-h"><h2 id="faq-h">Questions people ask</h2><details><summary>What is ransomware?</summary><p>Ransomware is malicious software that locks or encrypts a business&#x27;s files and systems, then demands payment to restore access. Many groups also copy data first and threaten to publish it.</p></details><details><summary>How does ransomware get into a small business?</summary><p>The most common routes are phishing emails, stolen or weak passwords on remote access tools, and unpatched software exposed to the internet. Closing those three routes prevents most incidents.</p></details><details><summary>Should a small business pay a ransomware demand?</summary><p>Law enforcement agencies generally advise against paying, because payment does not guarantee your files come back or that stolen data is deleted, and it may be illegal in some cases. The real answer is to have backups that make paying unnecessary, and to get professional and legal advice during an incident.</p></details><details><summary>Will cloud storage protect me from ransomware?</summary><p>Not automatically. Synced folders can sync the encrypted files too. Look for version history you can roll back, and keep at least one backup that ransomware cannot reach or change.</p></details></section>
+          <section class="bl-author">
+            <img src="/images/evans-headshot-320.jpg" alt="Evans Ademilua" width="88" height="88" loading="lazy">
+            <div><b>Written by Evans Ademilua</b><p>Full stack software developer, cybersecurity enthusiast and CEO of Large Technologies. Top Rated on Upwork. I build websites, web apps, AI automation and apps for businesses worldwide.</p>
+            <p><a href="/work/">See my work</a> &nbsp;|&nbsp; <a href="https://www.upwork.com/freelancers/~018567da5396e7b2fe" target="_blank" rel="noopener">Upwork reviews</a> &nbsp;|&nbsp; <a href="https://www.linkedin.com/in/evansademilua" target="_blank" rel="noopener">LinkedIn</a></p></div>
+          </section>
+          <section class="bl-cta"><h2>Want this built for your business?</h2><p>Tell me what you need. I will reply fast with a clear plan and a price that fits your budget.</p><a class="btn primary" href="/#book">Book a free call</a></section>
+        </div>
+      </div>
+    </article>
+    <section class="bl-related" aria-label="More articles"><h2>Keep reading</h2><div class="bl-grid"><a class="bl-card" href="/blog/cybersecurity-small-business-website/" data-cat="Guides" style="--c:#22c4d6"><span class="bl-cat">Guides</span><b>Cybersecurity for a Small Business Website and App</b><span class="bl-desc">A plain guide to small business website security: safer logins, backups, updates, data protection and the common attacks to watch for, with a simple checklist.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/ndpr-nigeria-data-protection/" data-cat="Guides" style="--c:#22c4d6"><span class="bl-cat">Guides</span><b>NDPR and the Nigeria Data Protection Act: A Guide</b><span class="bl-desc">A practical guide to NDPR and the Nigeria Data Protection Act 2023: who it covers, the core duties, breach reporting within 72 hours and a compliance checklist.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/disaster-recovery-plan/" data-cat="Guides" style="--c:#22c4d6"><span class="bl-cat">Guides</span><b>Disaster Recovery Plan for Small Business: A Template</b><span class="bl-desc">How to write a disaster recovery plan for a small business: RTO and RPO in plain words, ranking systems, a one-page template and how to test it with a drill.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/data-backup-small-business/" data-cat="Guides" style="--c:#22c4d6"><span class="bl-cat">Guides</span><b>Data Backup for Small Business: The 3-2-1 Plan</b><span class="bl-desc">A practical data backup plan for small business: what to back up, the 3-2-1 rule, how often to run backups, cloud vs local storage, and how to test a restore.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/stripe-integration-guide/" data-cat="Guides" style="--c:#22c4d6"><span class="bl-cat">Guides</span><b>Stripe Integration Guide: Checkout and Subscriptions</b><span class="bl-desc">A plain English Stripe integration guide: Payment Links, Checkout or embedded forms, subscriptions, webhooks, testing, and the mistakes that cost businesses money.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/two-factor-authentication-for-business/" data-cat="Guides" style="--c:#22c4d6"><span class="bl-cat">Guides</span><b>Two-Factor Authentication for Business: How to Roll It Out</b><span class="bl-desc">Two-factor authentication for business explained: the types of 2FA, which accounts to protect first, how to roll it out to staff and how to handle lost phones.</span><span class="bl-meta">5 min read</span></a></div></section>
+  </main>
+  <footer class="bl-foot">
+    <span>Evans Ademilua, Large Technologies</span>
+    <span><a href="/">Home</a> &nbsp;|&nbsp; <a href="/blog/">Blog</a> &nbsp;|&nbsp; <a href="/work/">Previous works</a> &nbsp;|&nbsp; <a href="/tools/">Tools</a></span>
+  </footer>
+</div>
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>

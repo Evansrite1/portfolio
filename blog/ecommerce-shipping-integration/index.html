@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ecommerce Shipping Integration: Rates, Labels, Tracking | Evans Ademilua</title>
+<meta name="description" content="Ecommerce shipping integration explained: live rates at checkout, labels, tracking, local delivery zones, carrier and aggregator APIs, returns and cost drivers.">
+<meta name="theme-color" content="#f7f4ef">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Evans Ademilua blog" href="/blog/feed.xml">
+<link rel="stylesheet" href="/css/site.css">
+<link rel="stylesheet" href="/css/blog.css">
+<script src="/js/theme.js"></script>
+<script src="/js/cursor.js" defer></script>
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://evansademilua.vercel.app/blog/ecommerce-shipping-integration/">
+<meta name="author" content="Evans Ademilua">
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2026-12-10">
+<meta property="article:author" content="Evans Ademilua">
+<meta property="og:site_name" content="Evans Ademilua">
+<meta property="og:title" content="Ecommerce Shipping Integration: Rates, Labels, Tracking | Evans Ademilua">
+<meta property="og:description" content="Ecommerce shipping integration explained: live rates at checkout, labels, tracking, local delivery zones, carrier and aggregator APIs, returns and cost drivers.">
+<meta property="og:url" content="https://evansademilua.vercel.app/blog/ecommerce-shipping-integration/">
+<meta property="og:image" content="https://evansademilua.vercel.app/images/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Evans Ademilua, full stack developer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Ecommerce Shipping Integration: Rates, Labels, Tracking | Evans Ademilua">
+<meta name="twitter:description" content="Ecommerce shipping integration explained: live rates at checkout, labels, tracking, local delivery zones, carrier and aggregator APIs, returns and cost drivers.">
+<meta name="twitter:image" content="https://evansademilua.vercel.app/images/og-image.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://evansademilua.vercel.app/#website","url":"https://evansademilua.vercel.app/","name":"Evans Ademilua","description":"Evans Ademilua, also known as Evans Large and Olufemi Evans Ademilua, is a full stack software developer, cybersecurity enthusiast and the CEO of Large Technologies, based in Lagos, Nigeria and working with clients worldwide. Top Rated on Upwork with 5-star client reviews, he builds websites, web apps, AI chatbots and agents, workflow automation, booking systems, client portals, dashboards, online stores, mobile and desktop apps and browser games for small businesses and startups, and runs his own apps including Presenter, a video editor and an audio studio.","inLanguage":"en","publisher":{"@id":"https://evansademilua.vercel.app/#person"}},{"@type":"Person","@id":"https://evansademilua.vercel.app/#person","name":"Evans Ademilua","alternateName":["Olufemi Ademilua","Olufemi Evans Ademilua","Evans Large"],"url":"https://evansademilua.vercel.app/","image":"https://evansademilua.vercel.app/images/evans-headshot.jpg","jobTitle":"Full Stack Software Developer, CEO of Large Technologies","description":"Evans Ademilua, also known as Evans Large and Olufemi Evans Ademilua, is a full stack software developer, cybersecurity enthusiast and the CEO of Large Technologies, based in Lagos, Nigeria and working with clients worldwide. Top Rated on Upwork with 5-star client reviews, he builds websites, web apps, AI chatbots and agents, workflow automation, booking systems, client portals, dashboards, online stores, mobile and desktop apps and browser games for small businesses and startups, and runs his own apps including Presenter, a video editor and an audio studio.","address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"worksFor":{"@id":"https://evansademilua.vercel.app/#org"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Obafemi Awolowo University"},"knowsAbout":["Full-stack web development","Web development","Web design","Video, PDF, image and QR code tools","Python","FastAPI","React","Next.js","TypeScript","PostgreSQL","Supabase","Workflow automation","n8n","Zapier","Make.com","LLM and AI integration","AI agents","AI chatbots","Bubble.io","Client portals","Booking systems","Dashboards","E-commerce","Payment integration","Mobile app development","Desktop app development","Electron","Browser games","Chrome extensions","API integration","Cybersecurity","Website design","SaaS and MVP development"],"sameAs":["https://www.linkedin.com/in/evansademilua","https://www.upwork.com/freelancers/~018567da5396e7b2fe","https://github.com/Evansrite1"]},{"@type":"Organization","@id":"https://evansademilua.vercel.app/#org","name":"Large Technologies","url":"https://evansademilua.vercel.app/","logo":"https://evansademilua.vercel.app/favicon-192.png","founder":{"@id":"https://evansademilua.vercel.app/#person"},"description":"Software studio led by Evans Ademilua that builds websites, web apps, AI automation, booking systems, client portals and dashboards for businesses worldwide.","sameAs":["https://www.linkedin.com/in/evansademilua","https://www.upwork.com/freelancers/~018567da5396e7b2fe","https://github.com/Evansrite1"]},{"@type":"ProfessionalService","@id":"https://evansademilua.vercel.app/#service","name":"Large Technologies: software development by Evans Ademilua","url":"https://evansademilua.vercel.app/","image":"https://evansademilua.vercel.app/images/og-image.jpg","provider":{"@id":"https://evansademilua.vercel.app/#person"},"parentOrganization":{"@id":"https://evansademilua.vercel.app/#org"},"address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"areaServed":"Worldwide","knowsLanguage":"en","serviceType":["Website design and development","Web app and SaaS development","AI chatbots and AI agents","Workflow and business automation (n8n, Zapier, Make)","Booking and appointment systems","Client portals and membership platforms","Custom dashboards and internal tools","E-commerce and payment integration","Mobile and desktop app development","Browser game development","Chrome extensions and API integrations","Website redesign and speed optimization"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"What Evans builds","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website design and development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Web app and SaaS development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI chatbots and AI agents"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Workflow and business automation (n8n, Zapier, Make)"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Booking and appointment systems"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Client portals and membership platforms"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Custom dashboards and internal tools"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"E-commerce and payment integration"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Mobile and desktop app development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Browser game development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Chrome extensions and API integrations"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website redesign and speed optimization"}}]}},{"@type":"BlogPosting","@id":"https://evansademilua.vercel.app/blog/ecommerce-shipping-integration/#article","headline":"Ecommerce Shipping Integration: Rates, Labels, Tracking","description":"Ecommerce shipping integration explained: live rates at checkout, labels, tracking, local delivery zones, carrier and aggregator APIs, returns and cost drivers.","url":"https://evansademilua.vercel.app/blog/ecommerce-shipping-integration/","mainEntityOfPage":"https://evansademilua.vercel.app/blog/ecommerce-shipping-integration/","datePublished":"2026-12-10","dateModified":"2026-12-10","author":{"@id":"https://evansademilua.vercel.app/#person"},"publisher":{"@id":"https://evansademilua.vercel.app/#org"},"image":"https://evansademilua.vercel.app/images/og-image.jpg","articleSection":"Apps and systems","keywords":"ecommerce shipping integration, shipping api integration, api integration for logistics, api integration, api integration for website, api integration for shopify, api integration cost, ecommerce website development, ecommerce development cost, online store for small business, ecommerce developer, inventory management, custom ecommerce website cost","wordCount":1030,"inLanguage":"en","isPartOf":{"@id":"https://evansademilua.vercel.app/blog/#blog"},"about":"Apps and systems","timeRequired":"PT5M","speakable":{"@type":"SpeakableSpecification","cssSelector":[".bl-lead",".bl-body > p:first-of-type","#key-takeaways + ul"]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://evansademilua.vercel.app/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://evansademilua.vercel.app/blog/"},{"@type":"ListItem","position":3,"name":"Apps and systems","item":"https://evansademilua.vercel.app/blog/topic/apps-and-systems/"},{"@type":"ListItem","position":4,"name":"Ecommerce Shipping Integration: Rates, Labels, Tracking","item":"https://evansademilua.vercel.app/blog/ecommerce-shipping-integration/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is a shipping integration?","acceptedAnswer":{"@type":"Answer","text":"A shipping integration connects your store to carriers or delivery services so it can show delivery prices at checkout, create shipping labels or delivery requests, and send tracking updates to customers automatically."}},{"@type":"Question","name":"Should I show live shipping rates or flat rates?","acceptedAnswer":{"@type":"Answer","text":"Flat rates or simple zones are easier for customers to understand and work for many small stores. Live rates are better when parcel sizes and destinations vary a lot, such as heavy items or international shipping."}},{"@type":"Question","name":"Can I integrate local delivery companies, not just big carriers?","acceptedAnswer":{"@type":"Answer","text":"Often yes, if the delivery company offers an API or connects through an aggregator. Where there is no API, a simple order export or automated message to the dispatcher can still save time."}},{"@type":"Question","name":"Who pays for failed deliveries and returns?","acceptedAnswer":{"@type":"Answer","text":"That is a business decision, but it must be in your delivery and returns policy. Many stores cover returns for faulty items and charge for change-of-mind returns. Your shipping setup should track these costs so you can price them in."}}]}]}</script>
+</head>
+<body>
+<div class="wrap">
+  <header class="site">
+    <a class="mark" href="/"><span class="name">Evans Ademilua</span></a>
+    <nav class="site" aria-label="Main">
+      <a href="/work/">Previous works</a>
+      <a href="/tools/">Tools</a>
+      <a href="/#book" class="nav-cta">Book a free call</a>
+    </nav>
+  </header>
+  <main id="main" class="bl-main">
+    <nav class="bl-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>/</span> <a href="/blog/">Blog</a> <span>/</span> <a href="/blog/topic/apps-and-systems/">Apps and systems</a></nav>
+    <article class="bl-article" style="--c:#9b6bff">
+      <header class="bl-head">
+        <span class="bl-cat">Apps and systems</span>
+        <h1>Ecommerce Shipping Integration: Rates, Labels, Tracking</h1>
+        <p class="bl-lead">Ecommerce shipping integration explained: live rates at checkout, labels, tracking, local delivery zones, carrier and aggregator APIs, returns and cost drivers.</p>
+        <p class="bl-by"><img src="/images/evans-headshot-320.jpg" alt="" width="40" height="40"><span><b>Evans Ademilua</b><br>10 December 2026 &middot; 5 min read</span></p>
+      </header>
+      <div class="bl-layout">
+        <aside class="bl-toc" aria-label="In this article"><b>In this article</b><ol><li><a href="#what-does-a-shipping-integration-actually-do">What does a shipping integration actually do?</a></li><li><a href="#how-should-i-charge-for-shipping">How should I charge for shipping?</a></li><li><a href="#which-carriers-and-services-can-i-connect-to">Which carriers and services can I connect to?</a></li><li><a href="#how-does-a-shipping-integration-work-step-by-step">How does a shipping integration work step by step?</a></li><li><a href="#how-do-i-handle-international-shipping">How do I handle international shipping?</a></li><li><a href="#how-do-returns-fit-into-shipping-integration">How do returns fit into shipping integration?</a></li><li><a href="#how-does-shipping-connect-to-stock">How does shipping connect to stock?</a></li><li><a href="#what-does-a-shipping-integration-cost">What does a shipping integration cost?</a></li><li><a href="#common-shipping-integration-mistakes">Common shipping integration mistakes</a></li><li><a href="#what-do-i-need-ready-before-integrating-shipping">What do I need ready before integrating shipping?</a></li><li><a href="#key-takeaways">Key takeaways</a></li></ol></aside>
+        <div class="bl-body"><p>Ecommerce shipping integration connects your online store to carriers and delivery services so the store can calculate delivery prices at checkout, create labels or delivery bookings, and send tracking updates without anyone copying addresses by hand. For a small store, it turns shipping from an hour of daily admin into a few clicks.</p>
+<p>I'm Evans Ademilua (Evans Large), a full stack developer and CEO of Large Technologies. I build store systems and integrations, and shipping is the part owners most often still do manually long after everything else is automated.</p>
+<h2 id="what-does-a-shipping-integration-actually-do">What does a shipping integration actually do?</h2>
+<p>A shipping integration does four jobs: works out delivery cost at checkout, sends the order to the carrier, produces a label or pickup request, and passes tracking information back to the customer and your order system.</p>
+<p>Without it, a typical day looks like: copy each address into the courier's website, pay, print labels, then paste tracking numbers into emails or WhatsApp. With it, staff pick and pack while the system handles the rest.</p>
+<h2 id="how-should-i-charge-for-shipping">How should I charge for shipping?</h2>
+<p>Choose the simplest pricing that still covers your costs. Many small stores do well with flat rates by zone, plus free delivery above an order value. Live carrier rates suit stores with varied parcel sizes or international buyers.</p>
+<table>
+<thead>
+<tr>
+<th>Approach</th>
+<th>How it works</th>
+<th>Best for</th>
+<th>Downside</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Free shipping</td>
+<td>Built into product price</td>
+<td>Light, similar items</td>
+<td>Higher product prices</td>
+</tr>
+<tr>
+<td>Flat rate</td>
+<td>One price per order</td>
+<td>Small, uniform products</td>
+<td>Loses money on heavy orders</td>
+</tr>
+<tr>
+<td>Zone rates</td>
+<td>Price by area or city</td>
+<td>Local and national delivery</td>
+<td>Needs maintaining</td>
+</tr>
+<tr>
+<td>Weight based</td>
+<td>Price by total weight</td>
+<td>Varied products</td>
+<td>Needs accurate weights</td>
+</tr>
+<tr>
+<td>Live carrier rates</td>
+<td>Carrier API quotes at checkout</td>
+<td>International, heavy, bulky</td>
+<td>More setup, needs dimensions</td>
+</tr>
+<tr>
+<td>Free above a threshold</td>
+<td>Free over a set cart value</td>
+<td>Raising order size</td>
+<td>Margin on small orders</td>
+</tr>
+</tbody>
+</table>
+<p>Whatever you pick, show it before checkout. Surprise delivery costs are a leading cause of abandoned carts, which I cover in the <a href="/blog/ecommerce-checkout-optimization/">checkout optimization guide</a>.</p>
+<h2 id="which-carriers-and-services-can-i-connect-to">Which carriers and services can I connect to?</h2>
+<p>You can connect directly to large carriers such as UPS, FedEx and DHL through their APIs, or use a shipping aggregator such as Shippo, EasyPost or ShipStation that connects many carriers through one integration. Shopify and WooCommerce also have shipping apps and plugins.</p>
+<p>In Nigeria and other African markets, local logistics companies and delivery aggregators increasingly offer APIs for booking pickups and tracking. Check what your preferred delivery partner supports. If they have no API, an automated order sheet or message to their dispatcher still saves time.</p>
+<p>For local same-day delivery by riders, the integration may be a simple dispatch request with the address, phone number and a pickup time.</p>
+<h2 id="how-does-a-shipping-integration-work-step-by-step">How does a shipping integration work step by step?</h2>
+<ol>
+<li><strong>Products get weights and sizes.</strong> Live rates and labels need them.</li>
+<li><strong>Checkout requests rates.</strong> The store sends the address and parcel details to the carrier or aggregator and shows options.</li>
+<li><strong>The customer picks a delivery option</strong> and pays.</li>
+<li><strong>The order triggers a shipment.</strong> The system books the shipment and gets a label or delivery reference.</li>
+<li><strong>Staff print the label</strong> and pack the order.</li>
+<li><strong>Tracking flows back.</strong> Carrier webhooks or regular checks update the order status.</li>
+<li><strong>The customer gets updates</strong> by email, SMS or WhatsApp.</li>
+<li><strong>Exceptions alert your team</strong>, such as failed delivery or address problems.</li>
+</ol>
+<h2 id="how-do-i-handle-international-shipping">How do I handle international shipping?</h2>
+<p>International shipping adds customs forms, duties and taxes, restricted items and longer delivery times. Integrations can generate customs paperwork and, with some services, collect duties at checkout so the customer is not surprised by fees at the door.</p>
+<p>Be clear on your product pages who pays duties. Buyers who get an unexpected customs bill often refuse the parcel, and you pay for the return.</p>
+<h2 id="how-do-returns-fit-into-shipping-integration">How do returns fit into shipping integration?</h2>
+<p>Returns should be part of the same system: a returns form, a return label or drop-off instructions, tracking of the return parcel, and an automatic refund or exchange once it arrives. Handling returns by email alone becomes messy quickly.</p>
+<p>Track returns reasons. If many returns are for "wrong size", the fix is a better size guide, not a better returns process.</p>
+<h2 id="how-does-shipping-connect-to-stock">How does shipping connect to stock?</h2>
+<p>Shipping should update stock when an order is packed, and returns should add stock back when inspected. If you sell on several channels, a central stock system prevents overselling. My guide to <a href="/blog/inventory-management-system/">inventory management systems</a> explains that part.</p>
+<h2 id="what-does-a-shipping-integration-cost">What does a shipping integration cost?</h2>
+<p>Cost depends on your platform, the number of carriers, whether you need live rates or simple zones, international paperwork, and how returns work. Platform apps are cheapest to start. Custom integrations cost more but fit unusual delivery rules or local carriers.</p>
+<p>Running costs include carrier charges, aggregator fees or subscriptions, and label printing. Factor them into your pricing.</p>
+<h2 id="common-shipping-integration-mistakes">Common shipping integration mistakes</h2>
+<ul>
+<li>Missing product weights, so rates are wrong</li>
+<li>Offering too many delivery options and confusing buyers</li>
+<li>Not testing addresses from every zone you serve</li>
+<li>No alert when a delivery fails</li>
+<li>Tracking links that go to a carrier site in the wrong language</li>
+<li>Forgetting that holidays change carrier delivery times</li>
+</ul>
+<h2 id="what-do-i-need-ready-before-integrating-shipping">What do I need ready before integrating shipping?</h2>
+<p>Have accurate weights and package sizes for every product, a list of the zones or countries you deliver to, your chosen carriers or couriers with business accounts, and a written delivery and returns policy. Without these, the integration has nothing reliable to work from.</p>
+<p>Also decide who packs orders, when pickups happen each day, and who handles failed deliveries. The software automates the process you choose; it cannot decide it for you.</p>
+<h2 id="key-takeaways">Key takeaways</h2>
+<ul>
+<li>Shipping integration automates rates, labels and tracking.</li>
+<li>Use simple flat or zone rates unless parcels vary a lot.</li>
+<li>Aggregators connect many carriers through one integration.</li>
+<li>Local couriers can often be connected even without big carrier APIs.</li>
+<li>Build returns and stock updates into the same flow.</li>
+</ul>
+<p>If you are still copying addresses into courier websites every day, <a href="/#book">book a free call</a>. I will look at how you ship and suggest the simplest integration that saves your team the most time.</p><section class="bl-faq" aria-labelledby="faq-h"><h2 id="faq-h">Questions people ask</h2><details><summary>What is a shipping integration?</summary><p>A shipping integration connects your store to carriers or delivery services so it can show delivery prices at checkout, create shipping labels or delivery requests, and send tracking updates to customers automatically.</p></details><details><summary>Should I show live shipping rates or flat rates?</summary><p>Flat rates or simple zones are easier for customers to understand and work for many small stores. Live rates are better when parcel sizes and destinations vary a lot, such as heavy items or international shipping.</p></details><details><summary>Can I integrate local delivery companies, not just big carriers?</summary><p>Often yes, if the delivery company offers an API or connects through an aggregator. Where there is no API, a simple order export or automated message to the dispatcher can still save time.</p></details><details><summary>Who pays for failed deliveries and returns?</summary><p>That is a business decision, but it must be in your delivery and returns policy. Many stores cover returns for faulty items and charge for change-of-mind returns. Your shipping setup should track these costs so you can price them in.</p></details></section>
+          <section class="bl-author">
+            <img src="/images/evans-headshot-320.jpg" alt="Evans Ademilua" width="88" height="88" loading="lazy">
+            <div><b>Written by Evans Ademilua</b><p>Full stack software developer, cybersecurity enthusiast and CEO of Large Technologies. Top Rated on Upwork. I build websites, web apps, AI automation and apps for businesses worldwide.</p>
+            <p><a href="/work/">See my work</a> &nbsp;|&nbsp; <a href="https://www.upwork.com/freelancers/~018567da5396e7b2fe" target="_blank" rel="noopener">Upwork reviews</a> &nbsp;|&nbsp; <a href="https://www.linkedin.com/in/evansademilua" target="_blank" rel="noopener">LinkedIn</a></p></div>
+          </section>
+          <section class="bl-cta"><h2>Want this built for your business?</h2><p>Tell me what you need. I will reply fast with a clear plan and a price that fits your budget.</p><a class="btn primary" href="/#book">Book a free call</a></section>
+        </div>
+      </div>
+    </article>
+    <section class="bl-related" aria-label="More articles"><h2>Keep reading</h2><div class="bl-grid"><a class="bl-card" href="/blog/inventory-management-system/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>Inventory Management System for Shops and Warehouses</b><span class="bl-desc">How an inventory management system works for shops and warehouses: stock tracking, barcodes, reorder alerts, and ready made tools versus custom software.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/shopify-vs-custom-store/" data-cat="Websites" style="--c:#ffb347"><span class="bl-cat">Websites</span><b>Shopify vs Custom Store: Which Should You Build?</b><span class="bl-desc">Shopify vs custom store, plus WooCommerce: real running costs, what apps hide, when custom ecommerce pays off, and how to hire a Shopify developer well.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/ecommerce-website-guide/" data-cat="Websites" style="--c:#ffb347"><span class="bl-cat">Websites</span><b>Ecommerce Website Guide: Build an Online Store That Sells</b><span class="bl-desc">How to build an ecommerce website that sells: Shopify or WooCommerce vs custom, Stripe, Paystack and Flutterwave, subscriptions, checkout pages and costs.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/dropshipping-store-setup/" data-cat="Guides" style="--c:#22c4d6"><span class="bl-cat">Guides</span><b>Dropshipping Store Setup: An Honest Step by Step Guide</b><span class="bl-desc">Dropshipping store setup explained honestly: choosing products and suppliers, platform, payments, delivery times, returns, payment processor risks and costs.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/custom-pos-system/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>Custom POS System: Should Your Shop Build Its Own?</b><span class="bl-desc">A custom POS system is point of sale software built around how your shop sells. Compare it with ready made POS and see the key features and hardware needs.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/stripe-integration-guide/" data-cat="Guides" style="--c:#22c4d6"><span class="bl-cat">Guides</span><b>Stripe Integration Guide: Checkout and Subscriptions</b><span class="bl-desc">A plain English Stripe integration guide: Payment Links, Checkout or embedded forms, subscriptions, webhooks, testing, and the mistakes that cost businesses money.</span><span class="bl-meta">6 min read</span></a></div></section>
+  </main>
+  <footer class="bl-foot">
+    <span>Evans Ademilua, Large Technologies</span>
+    <span><a href="/">Home</a> &nbsp;|&nbsp; <a href="/blog/">Blog</a> &nbsp;|&nbsp; <a href="/work/">Previous works</a> &nbsp;|&nbsp; <a href="/tools/">Tools</a></span>
+  </footer>
+</div>
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Disaster Recovery Plan for Small Business: A Template | Evans Ademilua</title>
+<meta name="description" content="How to write a disaster recovery plan for a small business: RTO and RPO in plain words, ranking systems, a one-page template and how to test it with a drill.">
+<meta name="theme-color" content="#f7f4ef">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Evans Ademilua blog" href="/blog/feed.xml">
+<link rel="stylesheet" href="/css/site.css">
+<link rel="stylesheet" href="/css/blog.css">
+<script src="/js/theme.js"></script>
+<script src="/js/cursor.js" defer></script>
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://evansademilua.vercel.app/blog/disaster-recovery-plan/">
+<meta name="author" content="Evans Ademilua">
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2026-12-10">
+<meta property="article:author" content="Evans Ademilua">
+<meta property="og:site_name" content="Evans Ademilua">
+<meta property="og:title" content="Disaster Recovery Plan for Small Business: A Template | Evans Ademilua">
+<meta property="og:description" content="How to write a disaster recovery plan for a small business: RTO and RPO in plain words, ranking systems, a one-page template and how to test it with a drill.">
+<meta property="og:url" content="https://evansademilua.vercel.app/blog/disaster-recovery-plan/">
+<meta property="og:image" content="https://evansademilua.vercel.app/images/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Evans Ademilua, full stack developer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Disaster Recovery Plan for Small Business: A Template | Evans Ademilua">
+<meta name="twitter:description" content="How to write a disaster recovery plan for a small business: RTO and RPO in plain words, ranking systems, a one-page template and how to test it with a drill.">
+<meta name="twitter:image" content="https://evansademilua.vercel.app/images/og-image.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://evansademilua.vercel.app/#website","url":"https://evansademilua.vercel.app/","name":"Evans Ademilua","description":"Evans Ademilua, also known as Evans Large and Olufemi Evans Ademilua, is a full stack software developer, cybersecurity enthusiast and the CEO of Large Technologies, based in Lagos, Nigeria and working with clients worldwide. Top Rated on Upwork with 5-star client reviews, he builds websites, web apps, AI chatbots and agents, workflow automation, booking systems, client portals, dashboards, online stores, mobile and desktop apps and browser games for small businesses and startups, and runs his own apps including Presenter, a video editor and an audio studio.","inLanguage":"en","publisher":{"@id":"https://evansademilua.vercel.app/#person"}},{"@type":"Person","@id":"https://evansademilua.vercel.app/#person","name":"Evans Ademilua","alternateName":["Olufemi Ademilua","Olufemi Evans Ademilua","Evans Large"],"url":"https://evansademilua.vercel.app/","image":"https://evansademilua.vercel.app/images/evans-headshot.jpg","jobTitle":"Full Stack Software Developer, CEO of Large Technologies","description":"Evans Ademilua, also known as Evans Large and Olufemi Evans Ademilua, is a full stack software developer, cybersecurity enthusiast and the CEO of Large Technologies, based in Lagos, Nigeria and working with clients worldwide. Top Rated on Upwork with 5-star client reviews, he builds websites, web apps, AI chatbots and agents, workflow automation, booking systems, client portals, dashboards, online stores, mobile and desktop apps and browser games for small businesses and startups, and runs his own apps including Presenter, a video editor and an audio studio.","address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"worksFor":{"@id":"https://evansademilua.vercel.app/#org"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Obafemi Awolowo University"},"knowsAbout":["Full-stack web development","Web development","Web design","Video, PDF, image and QR code tools","Python","FastAPI","React","Next.js","TypeScript","PostgreSQL","Supabase","Workflow automation","n8n","Zapier","Make.com","LLM and AI integration","AI agents","AI chatbots","Bubble.io","Client portals","Booking systems","Dashboards","E-commerce","Payment integration","Mobile app development","Desktop app development","Electron","Browser games","Chrome extensions","API integration","Cybersecurity","Website design","SaaS and MVP development"],"sameAs":["https://www.linkedin.com/in/evansademilua","https://www.upwork.com/freelancers/~018567da5396e7b2fe","https://github.com/Evansrite1"]},{"@type":"Organization","@id":"https://evansademilua.vercel.app/#org","name":"Large Technologies","url":"https://evansademilua.vercel.app/","logo":"https://evansademilua.vercel.app/favicon-192.png","founder":{"@id":"https://evansademilua.vercel.app/#person"},"description":"Software studio led by Evans Ademilua that builds websites, web apps, AI automation, booking systems, client portals and dashboards for businesses worldwide.","sameAs":["https://www.linkedin.com/in/evansademilua","https://www.upwork.com/freelancers/~018567da5396e7b2fe","https://github.com/Evansrite1"]},{"@type":"ProfessionalService","@id":"https://evansademilua.vercel.app/#service","name":"Large Technologies: software development by Evans Ademilua","url":"https://evansademilua.vercel.app/","image":"https://evansademilua.vercel.app/images/og-image.jpg","provider":{"@id":"https://evansademilua.vercel.app/#person"},"parentOrganization":{"@id":"https://evansademilua.vercel.app/#org"},"address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"areaServed":"Worldwide","knowsLanguage":"en","serviceType":["Website design and development","Web app and SaaS development","AI chatbots and AI agents","Workflow and business automation (n8n, Zapier, Make)","Booking and appointment systems","Client portals and membership platforms","Custom dashboards and internal tools","E-commerce and payment integration","Mobile and desktop app development","Browser game development","Chrome extensions and API integrations","Website redesign and speed optimization"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"What Evans builds","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website design and development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Web app and SaaS development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI chatbots and AI agents"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Workflow and business automation (n8n, Zapier, Make)"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Booking and appointment systems"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Client portals and membership platforms"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Custom dashboards and internal tools"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"E-commerce and payment integration"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Mobile and desktop app development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Browser game development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Chrome extensions and API integrations"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website redesign and speed optimization"}}]}},{"@type":"BlogPosting","@id":"https://evansademilua.vercel.app/blog/disaster-recovery-plan/#article","headline":"Disaster Recovery Plan for Small Business: A Template","description":"How to write a disaster recovery plan for a small business: RTO and RPO in plain words, ranking systems, a one-page template and how to test it with a drill.","url":"https://evansademilua.vercel.app/blog/disaster-recovery-plan/","mainEntityOfPage":"https://evansademilua.vercel.app/blog/disaster-recovery-plan/","datePublished":"2026-12-10","dateModified":"2026-12-10","author":{"@id":"https://evansademilua.vercel.app/#person"},"publisher":{"@id":"https://evansademilua.vercel.app/#org"},"image":"https://evansademilua.vercel.app/images/og-image.jpg","articleSection":"Guides","keywords":"disaster recovery plan, disaster recovery plan for small business, business continuity plan, rto and rpo, it disaster recovery, backup and recovery, website downtime, custom web application, web app development, website maintenance cost for small business","wordCount":1189,"inLanguage":"en","isPartOf":{"@id":"https://evansademilua.vercel.app/blog/#blog"},"about":"Guides","timeRequired":"PT5M","speakable":{"@type":"SpeakableSpecification","cssSelector":[".bl-lead",".bl-body > p:first-of-type","#key-takeaways + ul"]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://evansademilua.vercel.app/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://evansademilua.vercel.app/blog/"},{"@type":"ListItem","position":3,"name":"Guides","item":"https://evansademilua.vercel.app/blog/topic/guides/"},{"@type":"ListItem","position":4,"name":"Disaster Recovery Plan for Small Business: A Template","item":"https://evansademilua.vercel.app/blog/disaster-recovery-plan/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is a disaster recovery plan?","acceptedAnswer":{"@type":"Answer","text":"A disaster recovery plan is a written guide for getting your critical systems and data back after a serious disruption, such as a cyberattack, hardware failure, data loss or outage, including who does what and in what order."}},{"@type":"Question","name":"What are RTO and RPO?","acceptedAnswer":{"@type":"Answer","text":"RTO (recovery time objective) is the longest a system can be down before the harm is unacceptable. RPO (recovery point objective) is how much recent data you can afford to lose, measured in time. They set how fast and how often you must back up and recover."}},{"@type":"Question","name":"What is the difference between disaster recovery and business continuity?","acceptedAnswer":{"@type":"Answer","text":"Disaster recovery focuses on restoring IT systems and data. Business continuity is broader: how the whole business keeps serving customers during a disruption, including people, premises, suppliers and communication."}},{"@type":"Question","name":"How often should a disaster recovery plan be tested?","acceptedAnswer":{"@type":"Answer","text":"At least once a year with a tabletop walk-through, plus regular restore tests of backups. Update the plan after any major system change, new supplier or real incident."}}]}]}</script>
+</head>
+<body>
+<div class="wrap">
+  <header class="site">
+    <a class="mark" href="/"><span class="name">Evans Ademilua</span></a>
+    <nav class="site" aria-label="Main">
+      <a href="/work/">Previous works</a>
+      <a href="/tools/">Tools</a>
+      <a href="/#book" class="nav-cta">Book a free call</a>
+    </nav>
+  </header>
+  <main id="main" class="bl-main">
+    <nav class="bl-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>/</span> <a href="/blog/">Blog</a> <span>/</span> <a href="/blog/topic/guides/">Guides</a></nav>
+    <article class="bl-article" style="--c:#22c4d6">
+      <header class="bl-head">
+        <span class="bl-cat">Guides</span>
+        <h1>Disaster Recovery Plan for Small Business: A Template</h1>
+        <p class="bl-lead">How to write a disaster recovery plan for a small business: RTO and RPO in plain words, ranking systems, a one-page template and how to test it with a drill.</p>
+        <p class="bl-by"><img src="/images/evans-headshot-320.jpg" alt="" width="40" height="40"><span><b>Evans Ademilua</b><br>10 December 2026 &middot; 5 min read</span></p>
+      </header>
+      <div class="bl-layout">
+        <aside class="bl-toc" aria-label="In this article"><b>In this article</b><ol><li><a href="#why-does-a-small-business-need-a-disaster-recovery-plan">Why does a small business need a disaster recovery plan?</a></li><li><a href="#what-are-rto-and-rpo-in-plain-words">What are RTO and RPO, in plain words?</a></li><li><a href="#how-do-you-decide-which-systems-to-recover-first">How do you decide which systems to recover first?</a></li><li><a href="#what-should-a-disaster-recovery-plan-include">What should a disaster recovery plan include?</a></li><li><a href="#how-do-backups-fit-into-disaster-recovery">How do backups fit into disaster recovery?</a></li><li><a href="#what-about-websites-and-web-apps">What about websites and web apps?</a></li><li><a href="#how-do-you-test-a-disaster-recovery-plan">How do you test a disaster recovery plan?</a></li><li><a href="#key-takeaways">Key takeaways</a></li></ol></aside>
+        <div class="bl-body"><p>A disaster recovery plan is a short written guide that tells your team how to get critical systems and data back after a serious disruption, such as ransomware, a failed server, a hosting outage or an accidentally deleted database: what to restore first, who does it, how long it should take, and who to tell. For a small business, a clear two or three page plan beats a thick binder nobody reads.</p>
+<p>The plan exists to answer questions in advance, because during an incident everyone is stressed, systems may be down and the person who knows the answers may be unreachable.</p>
+<h2 id="why-does-a-small-business-need-a-disaster-recovery-plan">Why does a small business need a disaster recovery plan?</h2>
+<p>Because recovering without a plan is slow, chaotic and expensive. A plan turns hours of confusion into a checklist, and it reveals gaps, like backups that cannot be restored quickly, while you still have time to fix them.</p>
+<p>Common disasters for small businesses are not dramatic:</p>
+<ul>
+<li>A website update breaks the database.</li>
+<li>A staff laptop with the only copy of important files is stolen.</li>
+<li>Ransomware encrypts the shared drive.</li>
+<li>The hosting provider has a long outage.</li>
+<li>A domain expires and takes the website and email offline.</li>
+<li>An admin deletes records by mistake.</li>
+</ul>
+<h2 id="what-are-rto-and-rpo-in-plain-words">What are RTO and RPO, in plain words?</h2>
+<p>RTO, the recovery time objective, is how long a system can be down before the damage becomes unacceptable. RPO, the recovery point objective, is how much recent data you can afford to lose. Together they decide how you back up and how quickly you must be able to restore.</p>
+<p>Examples:</p>
+<ul>
+<li>An online store that loses sales every minute might set an RTO of 4 hours and an RPO of 15 minutes.</li>
+<li>A brochure website might accept an RTO of 2 days and an RPO of 1 week, because content rarely changes.</li>
+<li>Accounting data might tolerate a day of downtime but almost no data loss.</li>
+</ul>
+<p>Lower numbers cost more: faster recovery and smaller data loss need better backups, standby systems or both. Setting them honestly, system by system, keeps you from overspending on unimportant systems and underspending on vital ones.</p>
+<h2 id="how-do-you-decide-which-systems-to-recover-first">How do you decide which systems to recover first?</h2>
+<p>List every system the business relies on, ask what happens if each is unavailable for an hour, a day and a week, and rank them. That ranking becomes the order of recovery.</p>
+<table>
+<thead>
+<tr>
+<th>System</th>
+<th>Impact if down for a day</th>
+<th>RTO</th>
+<th>RPO</th>
+<th>Priority</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Business email</td>
+<td>Cannot reach customers or suppliers</td>
+<td>4 hours</td>
+<td>1 hour</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Online store or booking system</td>
+<td>Lost sales and bookings</td>
+<td>4 hours</td>
+<td>15 minutes</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Client portal or web app</td>
+<td>Clients cannot see updates or approve work</td>
+<td>8 hours</td>
+<td>1 hour</td>
+<td>2</td>
+</tr>
+<tr>
+<td>Accounting software</td>
+<td>Invoices and payments delayed</td>
+<td>1 day</td>
+<td>1 day</td>
+<td>2</td>
+</tr>
+<tr>
+<td>Marketing website</td>
+<td>Fewer new enquiries</td>
+<td>1 day</td>
+<td>1 week</td>
+<td>3</td>
+</tr>
+<tr>
+<td>Shared drive</td>
+<td>Staff slowed down</td>
+<td>1 day</td>
+<td>1 day</td>
+<td>3</td>
+</tr>
+</tbody>
+</table>
+<p>Your numbers will differ. The value is in having the conversation and writing the answers down.</p>
+<h2 id="what-should-a-disaster-recovery-plan-include">What should a disaster recovery plan include?</h2>
+<p>A useful plan covers scope, contacts, roles, the system priority list with RTO and RPO, recovery steps for each critical system, where backups are and how to restore them, communication templates and the testing schedule.</p>
+<p>A one-page template you can copy:</p>
+<ol>
+<li><strong>Purpose and scope:</strong> which systems and locations the plan covers.</li>
+<li><strong>Who declares a disaster:</strong> the named person, and their backup, who decides to activate the plan.</li>
+<li><strong>Contact list:</strong> staff, developer, hosting provider, internet provider, insurer, bank, with phone numbers. Keep a printed copy.</li>
+<li><strong>Roles:</strong> who restores systems, who talks to customers, who talks to suppliers and insurers.</li>
+<li><strong>System priority list:</strong> the table above, with RTO and RPO for each.</li>
+<li><strong>Recovery steps:</strong> for each priority one system, the steps to restore it, or a link to the runbook.</li>
+<li><strong>Backup locations:</strong> where each backup is, how to reach it and who has access.</li>
+<li><strong>Communication templates:</strong> short messages for customers, staff and suppliers, ready to adapt.</li>
+<li><strong>After-incident review:</strong> a reminder to record what happened and update the plan.</li>
+<li><strong>Test schedule and version date.</strong></li>
+</ol>
+<p>Detailed step-by-step instructions belong in an operations runbook, which I describe in my guide to <a href="/blog/software-documentation/">software documentation</a>.</p>
+<h2 id="how-do-backups-fit-into-disaster-recovery">How do backups fit into disaster recovery?</h2>
+<p>Backups are the raw material of recovery. Your RPO decides how often they must run, and your RTO decides how quickly they must restore. A plan that assumes a backup works without testing it is a plan built on hope.</p>
+<p>Make sure that backups:</p>
+<ul>
+<li>Run at least as often as each system's RPO.</li>
+<li>Are stored separately from the system they protect, with at least one copy that ransomware cannot alter.</li>
+<li>Have been restored in a test, with the time recorded, so you know your real RTO.</li>
+</ul>
+<p>My guide to <a href="/blog/data-backup-small-business/">data backup for small business</a> covers the 3-2-1 rule and restore testing in detail.</p>
+<h2 id="what-about-websites-and-web-apps">What about websites and web apps?</h2>
+<p>For websites and custom web applications, recovery usually means restoring the code, the database and stored files to working hosting, then pointing the domain at it. Ask your developer to document and test exactly how long that takes.</p>
+<p>Questions to put to your developer or host:</p>
+<ol>
+<li>If our hosting account disappeared today, how would we rebuild the site elsewhere, and how long would it take?</li>
+<li>Is the code stored in a repository the business owns?</li>
+<li>How far back can the database be restored, and to what point in time?</li>
+<li>Who has access to the domain's DNS settings to redirect traffic?</li>
+<li>Is there monitoring that alerts us when the site goes down?</li>
+</ol>
+<p>These answers also tell you what your uptime promises are really worth; see my guide to <a href="/blog/uptime-sla-explained/">uptime and SLAs explained</a>.</p>
+<h2 id="how-do-you-test-a-disaster-recovery-plan">How do you test a disaster recovery plan?</h2>
+<p>Run a tabletop exercise once a year: gather the team, describe a realistic scenario, and walk through the plan step by step, noting every gap. Pair it with real restore tests of backups through the year.</p>
+<p>Example tabletop scenario: "It is Monday 8am. The shared drive is encrypted and staff cannot open files. The website is still up." Then ask: who is called first? Where is the contact list? Which backup do we restore? How do we tell customers about delays? Each hesitation is an item to fix.</p>
+<p>I'm Evans Ademilua (Evans Large), a full stack developer and CEO of Large Technologies, and I encourage every client to run at least one restore test before they need it for real.</p>
+<h2 id="key-takeaways">Key takeaways</h2>
+<ul>
+<li>A disaster recovery plan answers the hard questions before the disaster.</li>
+<li>Set RTO (how long you can be down) and RPO (how much data you can lose) for each system.</li>
+<li>Rank systems and restore in that order.</li>
+<li>Keep the plan short, printed and paired with tested backups and a runbook.</li>
+<li>Test yearly with a tabletop exercise and update after every change or incident.</li>
+</ul>
+<p>If you want help writing a recovery plan for your website, app and data, or testing whether your backups would hold up, <a href="/#book">book a free call</a>.</p><section class="bl-faq" aria-labelledby="faq-h"><h2 id="faq-h">Questions people ask</h2><details><summary>What is a disaster recovery plan?</summary><p>A disaster recovery plan is a written guide for getting your critical systems and data back after a serious disruption, such as a cyberattack, hardware failure, data loss or outage, including who does what and in what order.</p></details><details><summary>What are RTO and RPO?</summary><p>RTO (recovery time objective) is the longest a system can be down before the harm is unacceptable. RPO (recovery point objective) is how much recent data you can afford to lose, measured in time. They set how fast and how often you must back up and recover.</p></details><details><summary>What is the difference between disaster recovery and business continuity?</summary><p>Disaster recovery focuses on restoring IT systems and data. Business continuity is broader: how the whole business keeps serving customers during a disruption, including people, premises, suppliers and communication.</p></details><details><summary>How often should a disaster recovery plan be tested?</summary><p>At least once a year with a tabletop walk-through, plus regular restore tests of backups. Update the plan after any major system change, new supplier or real incident.</p></details></section>
+          <section class="bl-author">
+            <img src="/images/evans-headshot-320.jpg" alt="Evans Ademilua" width="88" height="88" loading="lazy">
+            <div><b>Written by Evans Ademilua</b><p>Full stack software developer, cybersecurity enthusiast and CEO of Large Technologies. Top Rated on Upwork. I build websites, web apps, AI automation and apps for businesses worldwide.</p>
+            <p><a href="/work/">See my work</a> &nbsp;|&nbsp; <a href="https://www.upwork.com/freelancers/~018567da5396e7b2fe" target="_blank" rel="noopener">Upwork reviews</a> &nbsp;|&nbsp; <a href="https://www.linkedin.com/in/evansademilua" target="_blank" rel="noopener">LinkedIn</a></p></div>
+          </section>
+          <section class="bl-cta"><h2>Want this built for your business?</h2><p>Tell me what you need. I will reply fast with a clear plan and a price that fits your budget.</p><a class="btn primary" href="/#book">Book a free call</a></section>
+        </div>
+      </div>
+    </article>
+    <section class="bl-related" aria-label="More articles"><h2>Keep reading</h2><div class="bl-grid"><a class="bl-card" href="/blog/cybersecurity-small-business-website/" data-cat="Guides" style="--c:#22c4d6"><span class="bl-cat">Guides</span><b>Cybersecurity for a Small Business Website and App</b><span class="bl-desc">A plain guide to small business website security: safer logins, backups, updates, data protection and the common attacks to watch for, with a simple checklist.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/data-backup-small-business/" data-cat="Guides" style="--c:#22c4d6"><span class="bl-cat">Guides</span><b>Data Backup for Small Business: The 3-2-1 Plan</b><span class="bl-desc">A practical data backup plan for small business: what to back up, the 3-2-1 rule, how often to run backups, cloud vs local storage, and how to test a restore.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/stripe-integration-guide/" data-cat="Guides" style="--c:#22c4d6"><span class="bl-cat">Guides</span><b>Stripe Integration Guide: Checkout and Subscriptions</b><span class="bl-desc">A plain English Stripe integration guide: Payment Links, Checkout or embedded forms, subscriptions, webhooks, testing, and the mistakes that cost businesses money.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/uptime-sla-explained/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>Uptime and SLA Explained: What 99.9% Really Means</b><span class="bl-desc">Uptime and SLAs explained: what 99%, 99.9% and 99.99% mean in real downtime, what an SLA should include, how credits work and how to monitor your own site.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/ux-designer-vs-developer/" data-cat="Guides" style="--c:#22c4d6"><span class="bl-cat">Guides</span><b>UX Designer vs Developer: Who Do You Need?</b><span class="bl-desc">UX designer vs developer: what each one does, how UX, UI and development differ, when a small business needs a designer, a developer or both on a project.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/two-factor-authentication-for-business/" data-cat="Guides" style="--c:#22c4d6"><span class="bl-cat">Guides</span><b>Two-Factor Authentication for Business: How to Roll It Out</b><span class="bl-desc">Two-factor authentication for business explained: the types of 2FA, which accounts to protect first, how to roll it out to staff and how to handle lost phones.</span><span class="bl-meta">5 min read</span></a></div></section>
+  </main>
+  <footer class="bl-foot">
+    <span>Evans Ademilua, Large Technologies</span>
+    <span><a href="/">Home</a> &nbsp;|&nbsp; <a href="/blog/">Blog</a> &nbsp;|&nbsp; <a href="/work/">Previous works</a> &nbsp;|&nbsp; <a href="/tools/">Tools</a></span>
+  </footer>
+</div>
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>

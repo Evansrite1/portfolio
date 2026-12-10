@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cloudflare for Small Business: What It Does and Setup | Evans Ademilua</title>
+<meta name="description" content="Cloudflare for small business in plain words: DNS, CDN, free SSL, firewall and bot protection, what the free plan covers, setup steps and common mistakes.">
+<meta name="theme-color" content="#f7f4ef">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Evans Ademilua blog" href="/blog/feed.xml">
+<link rel="stylesheet" href="/css/site.css">
+<link rel="stylesheet" href="/css/blog.css">
+<script src="/js/theme.js"></script>
+<script src="/js/cursor.js" defer></script>
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://evansademilua.vercel.app/blog/cloudflare-for-small-business/">
+<meta name="author" content="Evans Ademilua">
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2026-12-10">
+<meta property="article:author" content="Evans Ademilua">
+<meta property="og:site_name" content="Evans Ademilua">
+<meta property="og:title" content="Cloudflare for Small Business: What It Does and Setup | Evans Ademilua">
+<meta property="og:description" content="Cloudflare for small business in plain words: DNS, CDN, free SSL, firewall and bot protection, what the free plan covers, setup steps and common mistakes.">
+<meta property="og:url" content="https://evansademilua.vercel.app/blog/cloudflare-for-small-business/">
+<meta property="og:image" content="https://evansademilua.vercel.app/images/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Evans Ademilua, full stack developer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Cloudflare for Small Business: What It Does and Setup | Evans Ademilua">
+<meta name="twitter:description" content="Cloudflare for small business in plain words: DNS, CDN, free SSL, firewall and bot protection, what the free plan covers, setup steps and common mistakes.">
+<meta name="twitter:image" content="https://evansademilua.vercel.app/images/og-image.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://evansademilua.vercel.app/#website","url":"https://evansademilua.vercel.app/","name":"Evans Ademilua","description":"Evans Ademilua, also known as Evans Large and Olufemi Evans Ademilua, is a full stack software developer, cybersecurity enthusiast and the CEO of Large Technologies, based in Lagos, Nigeria and working with clients worldwide. Top Rated on Upwork with 5-star client reviews, he builds websites, web apps, AI chatbots and agents, workflow automation, booking systems, client portals, dashboards, online stores, mobile and desktop apps and browser games for small businesses and startups, and runs his own apps including Presenter, a video editor and an audio studio.","inLanguage":"en","publisher":{"@id":"https://evansademilua.vercel.app/#person"}},{"@type":"Person","@id":"https://evansademilua.vercel.app/#person","name":"Evans Ademilua","alternateName":["Olufemi Ademilua","Olufemi Evans Ademilua","Evans Large"],"url":"https://evansademilua.vercel.app/","image":"https://evansademilua.vercel.app/images/evans-headshot.jpg","jobTitle":"Full Stack Software Developer, CEO of Large Technologies","description":"Evans Ademilua, also known as Evans Large and Olufemi Evans Ademilua, is a full stack software developer, cybersecurity enthusiast and the CEO of Large Technologies, based in Lagos, Nigeria and working with clients worldwide. Top Rated on Upwork with 5-star client reviews, he builds websites, web apps, AI chatbots and agents, workflow automation, booking systems, client portals, dashboards, online stores, mobile and desktop apps and browser games for small businesses and startups, and runs his own apps including Presenter, a video editor and an audio studio.","address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"worksFor":{"@id":"https://evansademilua.vercel.app/#org"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Obafemi Awolowo University"},"knowsAbout":["Full-stack web development","Web development","Web design","Video, PDF, image and QR code tools","Python","FastAPI","React","Next.js","TypeScript","PostgreSQL","Supabase","Workflow automation","n8n","Zapier","Make.com","LLM and AI integration","AI agents","AI chatbots","Bubble.io","Client portals","Booking systems","Dashboards","E-commerce","Payment integration","Mobile app development","Desktop app development","Electron","Browser games","Chrome extensions","API integration","Cybersecurity","Website design","SaaS and MVP development"],"sameAs":["https://www.linkedin.com/in/evansademilua","https://www.upwork.com/freelancers/~018567da5396e7b2fe","https://github.com/Evansrite1"]},{"@type":"Organization","@id":"https://evansademilua.vercel.app/#org","name":"Large Technologies","url":"https://evansademilua.vercel.app/","logo":"https://evansademilua.vercel.app/favicon-192.png","founder":{"@id":"https://evansademilua.vercel.app/#person"},"description":"Software studio led by Evans Ademilua that builds websites, web apps, AI automation, booking systems, client portals and dashboards for businesses worldwide.","sameAs":["https://www.linkedin.com/in/evansademilua","https://www.upwork.com/freelancers/~018567da5396e7b2fe","https://github.com/Evansrite1"]},{"@type":"ProfessionalService","@id":"https://evansademilua.vercel.app/#service","name":"Large Technologies: software development by Evans Ademilua","url":"https://evansademilua.vercel.app/","image":"https://evansademilua.vercel.app/images/og-image.jpg","provider":{"@id":"https://evansademilua.vercel.app/#person"},"parentOrganization":{"@id":"https://evansademilua.vercel.app/#org"},"address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"areaServed":"Worldwide","knowsLanguage":"en","serviceType":["Website design and development","Web app and SaaS development","AI chatbots and AI agents","Workflow and business automation (n8n, Zapier, Make)","Booking and appointment systems","Client portals and membership platforms","Custom dashboards and internal tools","E-commerce and payment integration","Mobile and desktop app development","Browser game development","Chrome extensions and API integrations","Website redesign and speed optimization"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"What Evans builds","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website design and development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Web app and SaaS development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI chatbots and AI agents"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Workflow and business automation (n8n, Zapier, Make)"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Booking and appointment systems"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Client portals and membership platforms"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Custom dashboards and internal tools"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"E-commerce and payment integration"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Mobile and desktop app development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Browser game development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Chrome extensions and API integrations"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website redesign and speed optimization"}}]}},{"@type":"BlogPosting","@id":"https://evansademilua.vercel.app/blog/cloudflare-for-small-business/#article","headline":"Cloudflare for Small Business: What It Does and Setup","description":"Cloudflare for small business in plain words: DNS, CDN, free SSL, firewall and bot protection, what the free plan covers, setup steps and common mistakes.","url":"https://evansademilua.vercel.app/blog/cloudflare-for-small-business/","mainEntityOfPage":"https://evansademilua.vercel.app/blog/cloudflare-for-small-business/","datePublished":"2026-12-10","dateModified":"2026-12-10","author":{"@id":"https://evansademilua.vercel.app/#person"},"publisher":{"@id":"https://evansademilua.vercel.app/#org"},"image":"https://evansademilua.vercel.app/images/og-image.jpg","articleSection":"Guides","keywords":"cloudflare for small business, what does cloudflare do, is cloudflare free, cloudflare setup for website, cloudflare cdn, cloudflare dns, cloudflare ssl, cloudflare firewall, cloudflare registrar, website security for small business, custom website domain, custom website hosting, website maintenance cost for small business, website speed","wordCount":1081,"inLanguage":"en","isPartOf":{"@id":"https://evansademilua.vercel.app/blog/#blog"},"about":"Guides","timeRequired":"PT5M","speakable":{"@type":"SpeakableSpecification","cssSelector":[".bl-lead",".bl-body > p:first-of-type","#key-takeaways + ul"]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://evansademilua.vercel.app/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://evansademilua.vercel.app/blog/"},{"@type":"ListItem","position":3,"name":"Guides","item":"https://evansademilua.vercel.app/blog/topic/guides/"},{"@type":"ListItem","position":4,"name":"Cloudflare for Small Business: What It Does and Setup","item":"https://evansademilua.vercel.app/blog/cloudflare-for-small-business/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What does Cloudflare do for a website?","acceptedAnswer":{"@type":"Answer","text":"Cloudflare sits between your visitors and your web host. It manages your DNS, serves cached copies of files from locations near visitors, provides free SSL, and filters out attacks and bad bots before they reach your server."}},{"@type":"Question","name":"Is Cloudflare's free plan enough for a small business?","acceptedAnswer":{"@type":"Answer","text":"For many small business sites, yes. The free plan includes DNS, a global CDN, SSL certificates, protection against common large-scale attacks and basic firewall features. Paid plans add more advanced security rules, image tools and support."}},{"@type":"Question","name":"Will Cloudflare make my website faster?","acceptedAnswer":{"@type":"Answer","text":"Usually, especially for visitors far from your server, because images, scripts and styles are served from nearby locations. It cannot fix a slow server or heavy pages on its own, so combine it with good hosting and optimisation."}},{"@type":"Question","name":"Can Cloudflare break my website?","acceptedAnswer":{"@type":"Answer","text":"It can if set up wrongly. The most common problems are an incorrect SSL mode causing redirect loops, missing DNS records breaking email, and caching settings that show stale or private pages. Careful setup avoids these."}}]}]}</script>
+</head>
+<body>
+<div class="wrap">
+  <header class="site">
+    <a class="mark" href="/"><span class="name">Evans Ademilua</span></a>
+    <nav class="site" aria-label="Main">
+      <a href="/work/">Previous works</a>
+      <a href="/tools/">Tools</a>
+      <a href="/#book" class="nav-cta">Book a free call</a>
+    </nav>
+  </header>
+  <main id="main" class="bl-main">
+    <nav class="bl-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>/</span> <a href="/blog/">Blog</a> <span>/</span> <a href="/blog/topic/guides/">Guides</a></nav>
+    <article class="bl-article" style="--c:#22c4d6">
+      <header class="bl-head">
+        <span class="bl-cat">Guides</span>
+        <h1>Cloudflare for Small Business: What It Does and Setup</h1>
+        <p class="bl-lead">Cloudflare for small business in plain words: DNS, CDN, free SSL, firewall and bot protection, what the free plan covers, setup steps and common mistakes.</p>
+        <p class="bl-by"><img src="/images/evans-headshot-320.jpg" alt="" width="40" height="40"><span><b>Evans Ademilua</b><br>10 December 2026 &middot; 5 min read</span></p>
+      </header>
+      <div class="bl-layout">
+        <aside class="bl-toc" aria-label="In this article"><b>In this article</b><ol><li><a href="#what-does-cloudflare-actually-do">What does Cloudflare actually do?</a></li><li><a href="#what-does-the-free-plan-include-and-when-should-i-pay">What does the free plan include, and when should I pay?</a></li><li><a href="#how-do-i-set-up-cloudflare-step-by-step">How do I set up Cloudflare step by step?</a></li><li><a href="#does-cloudflare-make-a-website-faster">Does Cloudflare make a website faster?</a></li><li><a href="#how-does-cloudflare-help-with-security">How does Cloudflare help with security?</a></li><li><a href="#what-mistakes-break-sites-on-cloudflare">What mistakes break sites on Cloudflare?</a></li><li><a href="#should-every-small-business-use-cloudflare">Should every small business use Cloudflare?</a></li><li><a href="#what-should-i-check-after-switching-to-cloudflare">What should I check after switching to Cloudflare?</a></li><li><a href="#key-takeaways">Key takeaways</a></li></ol></aside>
+        <div class="bl-body"><p>Cloudflare is a service that sits between your website and its visitors, handling your DNS, speeding up delivery through its global network, adding free SSL and blocking attacks and bad bots before they reach your server. For many small businesses, its free plan adds a real layer of speed and security for no monthly cost. Here is what it does, what to switch on and what to avoid.</p>
+<h2 id="what-does-cloudflare-actually-do">What does Cloudflare actually do?</h2>
+<p>When your domain uses Cloudflare, visitors connect to Cloudflare's network first, and Cloudflare passes clean traffic on to your host. That position lets it cache files, filter attacks and manage certificates.</p>
+<p>The main features small businesses use:</p>
+<ul>
+<li><strong>DNS:</strong> fast, reliable management of where your domain and email point</li>
+<li><strong>CDN:</strong> copies of images, CSS and scripts served from locations near each visitor</li>
+<li><strong>SSL/TLS:</strong> free certificates so your site loads over HTTPS</li>
+<li><strong>DDoS protection:</strong> absorbing floods of traffic meant to knock sites offline</li>
+<li><strong>Firewall and bot rules:</strong> blocking common attacks, suspicious countries or abusive bots</li>
+<li><strong>Turnstile:</strong> a free, privacy-friendlier alternative to traditional CAPTCHA on forms</li>
+<li><strong>Registrar:</strong> domain registration at cost for supported domain types</li>
+<li><strong>Pages and Workers:</strong> hosting for static sites and small serverless functions</li>
+<li><strong>Email Routing:</strong> free forwarding from addresses on your domain to an existing inbox (forwarding only, not full mailboxes)</li>
+</ul>
+<h2 id="what-does-the-free-plan-include-and-when-should-i-pay">What does the free plan include, and when should I pay?</h2>
+<p>The free plan covers what most small business sites need. Paid plans add more advanced controls. Check current plan details, as features move between tiers.</p>
+<table>
+<thead>
+<tr>
+<th>Need</th>
+<th>Free plan</th>
+<th>Consider paid when</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>DNS management</td>
+<td>Yes</td>
+<td>Rarely needed</td>
+</tr>
+<tr>
+<td>CDN caching</td>
+<td>Yes</td>
+<td>You need advanced image optimisation or more cache control</td>
+</tr>
+<tr>
+<td>SSL certificates</td>
+<td>Yes</td>
+<td>You need custom certificates</td>
+</tr>
+<tr>
+<td>DDoS protection</td>
+<td>Yes</td>
+<td>Rarely needed for small sites</td>
+</tr>
+<tr>
+<td>Firewall rules</td>
+<td>A limited number of custom rules plus basic managed protection</td>
+<td>You face targeted attacks or need full managed rule sets</td>
+</tr>
+<tr>
+<td>Bot protection</td>
+<td>Basic</td>
+<td>Bots are scraping or abusing forms at scale</td>
+</tr>
+<tr>
+<td>Support</td>
+<td>Community and docs</td>
+<td>You need faster responses</td>
+</tr>
+</tbody>
+</table>
+<h2 id="how-do-i-set-up-cloudflare-step-by-step">How do I set up Cloudflare step by step?</h2>
+<p>Take it slowly, because the main risk is missing a DNS record, especially for email.</p>
+<ol>
+<li><strong>Write down your current DNS records</strong> from your registrar or host: website, email (MX, SPF, DKIM, DMARC), and any verification records.</li>
+<li><strong>Create a Cloudflare account</strong> in the business's name and add your domain.</li>
+<li><strong>Review the imported DNS records</strong> against your list and add anything missing.</li>
+<li><strong>Decide which records are proxied</strong> (orange cloud). Website records usually are; email-related records must not be.</li>
+<li><strong>Change your nameservers</strong> at your registrar to the two Cloudflare gives you.</li>
+<li><strong>Set SSL/TLS mode to Full (strict)</strong> if your host has a valid certificate. Avoid "Flexible" on sites that already redirect to HTTPS, as it often causes redirect loops.</li>
+<li><strong>Turn on "Always Use HTTPS"</strong> once the site loads correctly over HTTPS.</li>
+<li><strong>Check caching</strong> so that login, cart, checkout and account pages are not cached.</li>
+<li><strong>Add basic security rules,</strong> such as challenging bots on login pages.</li>
+<li><strong>Test everything:</strong> pages, forms, checkout, email sending and receiving.</li>
+</ol>
+<h2 id="does-cloudflare-make-a-website-faster">Does Cloudflare make a website faster?</h2>
+<p>It often helps, especially for visitors far from your server and for image-heavy pages. But it cannot fix slow server responses or bloated pages. If your site is slow because of hosting or heavy plugins, fix those too. For WordPress, my guide on how to <a href="/blog/fix-slow-wordpress-site/">fix a slow WordPress site</a> covers the server-side work, and <a href="/blog/core-web-vitals-explained/">Core Web Vitals explained</a> shows how to measure the result.</p>
+<h2 id="how-does-cloudflare-help-with-security">How does Cloudflare help with security?</h2>
+<p>It blocks a lot of automated attack traffic before it reaches your site, hides your server's direct address from casual attackers, and makes it easy to add rules like rate-limiting login attempts.</p>
+<p>It is a strong layer, not a complete solution. You still need updates, strong logins with two-factor authentication and backups. If a site behind Cloudflare is hacked through an outdated plugin, Cloudflare will not undo that. My <a href="/blog/hacked-website-recovery/">hacked website recovery</a> guide covers what to do in that case.</p>
+<h2 id="what-mistakes-break-sites-on-cloudflare">What mistakes break sites on Cloudflare?</h2>
+<p>These are the problems I see most often:</p>
+<ul>
+<li><strong>Email stops working</strong> because MX or related records were not copied, or were proxied</li>
+<li><strong>Too many redirects</strong> because SSL mode is "Flexible" while the host forces HTTPS</li>
+<li><strong>Customers see each other's carts or stale pages</strong> because dynamic pages were cached</li>
+<li><strong>Admin areas get blocked</strong> by overly strict firewall rules</li>
+<li><strong>The account is in a former developer's name,</strong> making changes impossible later</li>
+</ul>
+<p>I'm Evans Ademilua (Evans Large), a full stack developer, cybersecurity enthusiast and CEO of Large Technologies. Before moving any domain onto Cloudflare, I export the existing DNS records first, because a missing email record is a silent failure that can cost a business days of lost messages.</p>
+<h2 id="should-every-small-business-use-cloudflare">Should every small business use Cloudflare?</h2>
+<p>Not necessarily. If you use a website builder like Wix, Squarespace or Shopify, they already provide CDN, SSL and protection, and adding Cloudflare in front can complicate things. Cloudflare is most useful for sites on your own hosting, such as WordPress or custom builds, and for managing DNS cleanly across several services.</p>
+<h2 id="what-should-i-check-after-switching-to-cloudflare">What should I check after switching to Cloudflare?</h2>
+<p>Check that everything that worked before still works, and keep an eye on it for a few days while DNS changes spread.</p>
+<p>A short post-switch checklist:</p>
+<ul>
+<li>The website loads over HTTPS with no browser warnings on several devices</li>
+<li>Contact forms send, and the emails arrive</li>
+<li>Business email sends and receives, including to and from Gmail and Outlook</li>
+<li>Login, cart and checkout work for a test account</li>
+<li>Any subdomains (for example a client portal or booking page) still load</li>
+<li>Analytics is still recording visits</li>
+<li>Search Console shows no new crawl errors after a week</li>
+</ul>
+<p>Also check who has access to the Cloudflare account and turn on two-factor authentication. The account controls your DNS, so whoever can log in can redirect your website and email.</p>
+<h2 id="key-takeaways">Key takeaways</h2>
+<ul>
+<li>Cloudflare provides DNS, CDN, free SSL and protection from attacks and bots.</li>
+<li>The free plan is enough for many small business sites.</li>
+<li>Copy every DNS record before switching, and never proxy email records.</li>
+<li>Use Full (strict) SSL mode and avoid caching dynamic pages.</li>
+<li>It is a strong security layer, not a substitute for updates and backups.</li>
+</ul>
+<p>If you want Cloudflare set up without breaking email or checkout, <a href="/#book">book a free call</a>.</p><section class="bl-faq" aria-labelledby="faq-h"><h2 id="faq-h">Questions people ask</h2><details><summary>What does Cloudflare do for a website?</summary><p>Cloudflare sits between your visitors and your web host. It manages your DNS, serves cached copies of files from locations near visitors, provides free SSL, and filters out attacks and bad bots before they reach your server.</p></details><details><summary>Is Cloudflare&#x27;s free plan enough for a small business?</summary><p>For many small business sites, yes. The free plan includes DNS, a global CDN, SSL certificates, protection against common large-scale attacks and basic firewall features. Paid plans add more advanced security rules, image tools and support.</p></details><details><summary>Will Cloudflare make my website faster?</summary><p>Usually, especially for visitors far from your server, because images, scripts and styles are served from nearby locations. It cannot fix a slow server or heavy pages on its own, so combine it with good hosting and optimisation.</p></details><details><summary>Can Cloudflare break my website?</summary><p>It can if set up wrongly. The most common problems are an incorrect SSL mode causing redirect loops, missing DNS records breaking email, and caching settings that show stale or private pages. Careful setup avoids these.</p></details></section>
+          <section class="bl-author">
+            <img src="/images/evans-headshot-320.jpg" alt="Evans Ademilua" width="88" height="88" loading="lazy">
+            <div><b>Written by Evans Ademilua</b><p>Full stack software developer, cybersecurity enthusiast and CEO of Large Technologies. Top Rated on Upwork. I build websites, web apps, AI automation and apps for businesses worldwide.</p>
+            <p><a href="/work/">See my work</a> &nbsp;|&nbsp; <a href="https://www.upwork.com/freelancers/~018567da5396e7b2fe" target="_blank" rel="noopener">Upwork reviews</a> &nbsp;|&nbsp; <a href="https://www.linkedin.com/in/evansademilua" target="_blank" rel="noopener">LinkedIn</a></p></div>
+          </section>
+          <section class="bl-cta"><h2>Want this built for your business?</h2><p>Tell me what you need. I will reply fast with a clear plan and a price that fits your budget.</p><a class="btn primary" href="/#book">Book a free call</a></section>
+        </div>
+      </div>
+    </article>
+    <section class="bl-related" aria-label="More articles"><h2>Keep reading</h2><div class="bl-grid"><a class="bl-card" href="/blog/website-down-what-to-do/" data-cat="Guides" style="--c:#22c4d6"><span class="bl-cat">Guides</span><b>Website Down? What to Do in the First 30 Minutes</b><span class="bl-desc">Website down? A calm step by step guide: confirm the outage, check domain, DNS, hosting and SSL, read the error, and prevent it happening next time.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/website-redesign-checklist/" data-cat="Websites" style="--c:#ffb347"><span class="bl-cat">Websites</span><b>Website Redesign Checklist: Signs, Speed, SEO, Cost</b><span class="bl-desc">A website redesign checklist: signs your site needs one, how to fix a slow or broken site, speed and SEO basics, safe migration and what drives redesign cost.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/website-uptime-monitoring/" data-cat="Guides" style="--c:#22c4d6"><span class="bl-cat">Guides</span><b>Website Uptime Monitoring: Know Before Customers Do</b><span class="bl-desc">Website uptime monitoring for small businesses: what it checks, free and paid tools, what to monitor beyond the home page, and what uptime numbers mean.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/website-analytics-setup/" data-cat="Guides" style="--c:#22c4d6"><span class="bl-cat">Guides</span><b>Website Analytics Setup: What to Track and How</b><span class="bl-desc">A simple website analytics setup for small businesses: GA4, Search Console, tracking enquiries as key events, consent, and the numbers worth checking.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/ssl-certificate-explained/" data-cat="Websites" style="--c:#ffb347"><span class="bl-cat">Websites</span><b>SSL Certificate Explained: Does Your Website Need One?</b><span class="bl-desc">SSL certificate explained for business owners: what it does, why browsers say Not secure, free vs paid certificates, how to set it up and common HTTPS problems.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/fix-slow-wordpress-site/" data-cat="Guides" style="--c:#22c4d6"><span class="bl-cat">Guides</span><b>How to Fix a Slow WordPress Site, Step by Step</b><span class="bl-desc">How to fix a slow WordPress site: measure first, then fix hosting, caching, images, plugins, themes and the database in the order that gives the biggest gains.</span><span class="bl-meta">5 min read</span></a></div></section>
+  </main>
+  <footer class="bl-foot">
+    <span>Evans Ademilua, Large Technologies</span>
+    <span><a href="/">Home</a> &nbsp;|&nbsp; <a href="/blog/">Blog</a> &nbsp;|&nbsp; <a href="/work/">Previous works</a> &nbsp;|&nbsp; <a href="/tools/">Tools</a></span>
+  </footer>
+</div>
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>

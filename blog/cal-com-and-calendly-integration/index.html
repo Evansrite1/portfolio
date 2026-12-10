@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cal.com and Calendly Integration: Connect Your Bookings | Evans Ademilua</title>
+<meta name="description" content="How to integrate Cal.com and Calendly with your website, CRM, payments and team chat: embeds, webhooks, routing forms and which booking tool to choose.">
+<meta name="theme-color" content="#f7f4ef">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Evans Ademilua blog" href="/blog/feed.xml">
+<link rel="stylesheet" href="/css/site.css">
+<link rel="stylesheet" href="/css/blog.css">
+<script src="/js/theme.js"></script>
+<script src="/js/cursor.js" defer></script>
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://evansademilua.vercel.app/blog/cal-com-and-calendly-integration/">
+<meta name="author" content="Evans Ademilua">
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2026-12-10">
+<meta property="article:author" content="Evans Ademilua">
+<meta property="og:site_name" content="Evans Ademilua">
+<meta property="og:title" content="Cal.com and Calendly Integration: Connect Your Bookings | Evans Ademilua">
+<meta property="og:description" content="How to integrate Cal.com and Calendly with your website, CRM, payments and team chat: embeds, webhooks, routing forms and which booking tool to choose.">
+<meta property="og:url" content="https://evansademilua.vercel.app/blog/cal-com-and-calendly-integration/">
+<meta property="og:image" content="https://evansademilua.vercel.app/images/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Evans Ademilua, full stack developer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Cal.com and Calendly Integration: Connect Your Bookings | Evans Ademilua">
+<meta name="twitter:description" content="How to integrate Cal.com and Calendly with your website, CRM, payments and team chat: embeds, webhooks, routing forms and which booking tool to choose.">
+<meta name="twitter:image" content="https://evansademilua.vercel.app/images/og-image.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://evansademilua.vercel.app/#website","url":"https://evansademilua.vercel.app/","name":"Evans Ademilua","description":"Evans Ademilua, also known as Evans Large and Olufemi Evans Ademilua, is a full stack software developer, cybersecurity enthusiast and the CEO of Large Technologies, based in Lagos, Nigeria and working with clients worldwide. Top Rated on Upwork with 5-star client reviews, he builds websites, web apps, AI chatbots and agents, workflow automation, booking systems, client portals, dashboards, online stores, mobile and desktop apps and browser games for small businesses and startups, and runs his own apps including Presenter, a video editor and an audio studio.","inLanguage":"en","publisher":{"@id":"https://evansademilua.vercel.app/#person"}},{"@type":"Person","@id":"https://evansademilua.vercel.app/#person","name":"Evans Ademilua","alternateName":["Olufemi Ademilua","Olufemi Evans Ademilua","Evans Large"],"url":"https://evansademilua.vercel.app/","image":"https://evansademilua.vercel.app/images/evans-headshot.jpg","jobTitle":"Full Stack Software Developer, CEO of Large Technologies","description":"Evans Ademilua, also known as Evans Large and Olufemi Evans Ademilua, is a full stack software developer, cybersecurity enthusiast and the CEO of Large Technologies, based in Lagos, Nigeria and working with clients worldwide. Top Rated on Upwork with 5-star client reviews, he builds websites, web apps, AI chatbots and agents, workflow automation, booking systems, client portals, dashboards, online stores, mobile and desktop apps and browser games for small businesses and startups, and runs his own apps including Presenter, a video editor and an audio studio.","address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"worksFor":{"@id":"https://evansademilua.vercel.app/#org"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Obafemi Awolowo University"},"knowsAbout":["Full-stack web development","Web development","Web design","Video, PDF, image and QR code tools","Python","FastAPI","React","Next.js","TypeScript","PostgreSQL","Supabase","Workflow automation","n8n","Zapier","Make.com","LLM and AI integration","AI agents","AI chatbots","Bubble.io","Client portals","Booking systems","Dashboards","E-commerce","Payment integration","Mobile app development","Desktop app development","Electron","Browser games","Chrome extensions","API integration","Cybersecurity","Website design","SaaS and MVP development"],"sameAs":["https://www.linkedin.com/in/evansademilua","https://www.upwork.com/freelancers/~018567da5396e7b2fe","https://github.com/Evansrite1"]},{"@type":"Organization","@id":"https://evansademilua.vercel.app/#org","name":"Large Technologies","url":"https://evansademilua.vercel.app/","logo":"https://evansademilua.vercel.app/favicon-192.png","founder":{"@id":"https://evansademilua.vercel.app/#person"},"description":"Software studio led by Evans Ademilua that builds websites, web apps, AI automation, booking systems, client portals and dashboards for businesses worldwide.","sameAs":["https://www.linkedin.com/in/evansademilua","https://www.upwork.com/freelancers/~018567da5396e7b2fe","https://github.com/Evansrite1"]},{"@type":"ProfessionalService","@id":"https://evansademilua.vercel.app/#service","name":"Large Technologies: software development by Evans Ademilua","url":"https://evansademilua.vercel.app/","image":"https://evansademilua.vercel.app/images/og-image.jpg","provider":{"@id":"https://evansademilua.vercel.app/#person"},"parentOrganization":{"@id":"https://evansademilua.vercel.app/#org"},"address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"areaServed":"Worldwide","knowsLanguage":"en","serviceType":["Website design and development","Web app and SaaS development","AI chatbots and AI agents","Workflow and business automation (n8n, Zapier, Make)","Booking and appointment systems","Client portals and membership platforms","Custom dashboards and internal tools","E-commerce and payment integration","Mobile and desktop app development","Browser game development","Chrome extensions and API integrations","Website redesign and speed optimization"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"What Evans builds","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website design and development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Web app and SaaS development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI chatbots and AI agents"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Workflow and business automation (n8n, Zapier, Make)"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Booking and appointment systems"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Client portals and membership platforms"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Custom dashboards and internal tools"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"E-commerce and payment integration"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Mobile and desktop app development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Browser game development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Chrome extensions and API integrations"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website redesign and speed optimization"}}]}},{"@type":"BlogPosting","@id":"https://evansademilua.vercel.app/blog/cal-com-and-calendly-integration/#article","headline":"Cal.com and Calendly Integration: Connect Your Bookings","description":"How to integrate Cal.com and Calendly with your website, CRM, payments and team chat: embeds, webhooks, routing forms and which booking tool to choose.","url":"https://evansademilua.vercel.app/blog/cal-com-and-calendly-integration/","mainEntityOfPage":"https://evansademilua.vercel.app/blog/cal-com-and-calendly-integration/","datePublished":"2026-12-10","dateModified":"2026-12-10","author":{"@id":"https://evansademilua.vercel.app/#person"},"publisher":{"@id":"https://evansademilua.vercel.app/#org"},"image":"https://evansademilua.vercel.app/images/og-image.jpg","articleSection":"AI and automation","keywords":"api integration, api integration for website, api integration for payment, workflow automation, workflow automation tools, process automation for small business, ai automation for small businesses, crm development, custom crm, website for small business, ai automation setup for small businesses, ai automation agency for local businesses","wordCount":1014,"inLanguage":"en","isPartOf":{"@id":"https://evansademilua.vercel.app/blog/#blog"},"about":"AI and automation","timeRequired":"PT5M","speakable":{"@type":"SpeakableSpecification","cssSelector":[".bl-lead",".bl-body > p:first-of-type","#key-takeaways + ul"]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://evansademilua.vercel.app/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://evansademilua.vercel.app/blog/"},{"@type":"ListItem","position":3,"name":"AI and automation","item":"https://evansademilua.vercel.app/blog/topic/ai-and-automation/"},{"@type":"ListItem","position":4,"name":"Cal.com and Calendly Integration: Connect Your Bookings","item":"https://evansademilua.vercel.app/blog/cal-com-and-calendly-integration/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Should I use Cal.com or Calendly?","acceptedAnswer":{"@type":"Answer","text":"Both handle booking well. Calendly is very polished and widely known. Cal.com is open source, can be self-hosted and is flexible for developers. Compare current plans, since features like webhooks, routing and team scheduling vary by tier."}},{"@type":"Question","name":"How do I add Cal.com or Calendly to my website?","acceptedAnswer":{"@type":"Answer","text":"Both offer embed codes for an inline calendar, a pop-up or a floating button. Paste the code into your page, or use a plugin for your website builder, then test it on mobile."}},{"@type":"Question","name":"Can bookings go straight into my CRM?","acceptedAnswer":{"@type":"Answer","text":"Yes. Both tools have direct integrations with popular CRMs, and both can send webhooks so a workflow tool or custom code can create or update contacts and deals on every booking, reschedule and cancellation."}},{"@type":"Question","name":"Can I take payment when someone books?","acceptedAnswer":{"@type":"Answer","text":"Both tools can collect payment at booking through supported payment integrations such as Stripe, depending on your plan. This suits paid consultations and reduces no-shows."}}]}]}</script>
+</head>
+<body>
+<div class="wrap">
+  <header class="site">
+    <a class="mark" href="/"><span class="name">Evans Ademilua</span></a>
+    <nav class="site" aria-label="Main">
+      <a href="/work/">Previous works</a>
+      <a href="/tools/">Tools</a>
+      <a href="/#book" class="nav-cta">Book a free call</a>
+    </nav>
+  </header>
+  <main id="main" class="bl-main">
+    <nav class="bl-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>/</span> <a href="/blog/">Blog</a> <span>/</span> <a href="/blog/topic/ai-and-automation/">AI and automation</a></nav>
+    <article class="bl-article" style="--c:#ff5b52">
+      <header class="bl-head">
+        <span class="bl-cat">AI and automation</span>
+        <h1>Cal.com and Calendly Integration: Connect Your Bookings</h1>
+        <p class="bl-lead">How to integrate Cal.com and Calendly with your website, CRM, payments and team chat: embeds, webhooks, routing forms and which booking tool to choose.</p>
+        <p class="bl-by"><img src="/images/evans-headshot-320.jpg" alt="" width="40" height="40"><span><b>Evans Ademilua</b><br>10 December 2026 &middot; 5 min read</span></p>
+      </header>
+      <div class="bl-layout">
+        <aside class="bl-toc" aria-label="In this article"><b>In this article</b><ol><li><a href="#calcom-or-calendly-which-should-i-choose">Cal.com or Calendly: which should I choose?</a></li><li><a href="#how-do-i-embed-a-booking-calendar-on-my-website">How do I embed a booking calendar on my website?</a></li><li><a href="#what-can-a-booking-integration-do">What can a booking integration do?</a></li><li><a href="#how-do-i-set-up-the-integration-step-by-step">How do I set up the integration step by step?</a></li><li><a href="#what-are-routing-forms-and-when-do-i-need-them">What are routing forms and when do I need them?</a></li><li><a href="#should-i-build-a-custom-booking-system-instead">Should I build a custom booking system instead?</a></li><li><a href="#what-booking-integration-mistakes-should-i-avoid">What booking integration mistakes should I avoid?</a></li><li><a href="#key-takeaways">Key takeaways</a></li></ol></aside>
+        <div class="bl-body"><p>Cal.com and Calendly integration means connecting your booking tool to the rest of your business (website, CRM, payments, calendar, team chat and reminders) so a booking automatically creates the contact, alerts the right person and starts the follow-up. Both tools offer website embeds, ready-made integrations and webhooks, which together cover almost every setup a small business needs.</p>
+<h2 id="calcom-or-calendly-which-should-i-choose">Cal.com or Calendly: which should I choose?</h2>
+<p>Choose Calendly for a polished, widely recognised tool with minimal setup, and Cal.com if you want open source, self-hosting or deeper developer control. Both handle standard scheduling well.</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Calendly</th>
+<th>Cal.com</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ease of setup</td>
+<td>Very easy</td>
+<td>Easy</td>
+</tr>
+<tr>
+<td>Open source</td>
+<td>No</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Self-hosting</td>
+<td>No</td>
+<td>Possible</td>
+</tr>
+<tr>
+<td>Website embeds</td>
+<td>Inline, pop-up, button</td>
+<td>Inline, pop-up, button</td>
+</tr>
+<tr>
+<td>Webhooks</td>
+<td>Available on some plans</td>
+<td>Available</td>
+</tr>
+<tr>
+<td>Routing forms</td>
+<td>Available on some plans</td>
+<td>Available</td>
+</tr>
+<tr>
+<td>Payments at booking</td>
+<td>Supported integrations</td>
+<td>Supported integrations</td>
+</tr>
+<tr>
+<td>Best for</td>
+<td>Teams wanting a familiar, hosted tool</td>
+<td>Teams wanting flexibility or control of data</td>
+</tr>
+</tbody>
+</table>
+<p>Plans and features change, so check each tool's current pricing page for webhooks, routing and team features before you commit.</p>
+<h2 id="how-do-i-embed-a-booking-calendar-on-my-website">How do I embed a booking calendar on my website?</h2>
+<p>Copy the embed code from your booking tool and paste it into your page, choosing inline, pop-up or floating button. Most website builders also have plugins that do this for you.</p>
+<p>Which style to use:</p>
+<ul>
+<li><strong>Inline:</strong> the calendar sits on the page. Best for a dedicated "Book a call" page.</li>
+<li><strong>Pop-up on click:</strong> a button opens the calendar. Best for adding booking to many pages without clutter.</li>
+<li><strong>Floating button:</strong> always visible in a corner. Useful for service businesses where booking is the main action.</li>
+</ul>
+<p>Check it on a phone. Booking calendars are often cramped on small screens, and most bookings happen on mobile.</p>
+<h2 id="what-can-a-booking-integration-do">What can a booking integration do?</h2>
+<p>A booking integration can create CRM records, alert your team, take payment, send reminders and start onboarding. Here is what a complete flow looks like.</p>
+<ol>
+<li><strong>Visitor books</strong> on your site through the embedded calendar.</li>
+<li><strong>Calendar event created</strong> in your Google or Microsoft calendar with the video link.</li>
+<li><strong>Payment taken</strong> if it is a paid consultation.</li>
+<li><strong>CRM updated:</strong> contact created or matched by email, deal created at "call booked".</li>
+<li><strong>Team alerted</strong> in Slack, Telegram or email with the booking details and the visitor's answers.</li>
+<li><strong>Reminders sent</strong> by email or SMS before the call.</li>
+<li><strong>Reschedules and cancellations</strong> update the CRM, calendar and alerts.</li>
+<li><strong>After the call,</strong> a follow-up task or email starts based on the outcome.</li>
+</ol>
+<p>On the Common Ground Engineering site (<a href="/work/cge/">see it</a>), visitors book a call on the page through Cal.com and the team gets a Telegram message at once. That single connection means a booking is never sitting unseen.</p>
+<h2 id="how-do-i-set-up-the-integration-step-by-step">How do I set up the integration step by step?</h2>
+<p>Start with the ready-made integrations, then use webhooks for anything they do not cover.</p>
+<ol>
+<li><strong>Connect your calendars</strong> so the tool only offers genuinely free times. Include every calendar you use.</li>
+<li><strong>Set up event types:</strong> length, buffers before and after, minimum notice, maximum bookings per day.</li>
+<li><strong>Add booking questions.</strong> Ask only what helps you prepare: company, what they need, budget range if relevant.</li>
+<li><strong>Connect video conferencing</strong> so each booking gets its own link.</li>
+<li><strong>Turn on built-in integrations</strong> for your CRM, payments and reminders where available.</li>
+<li><strong>Add webhooks for the rest.</strong> Subscribe to booking created, rescheduled and cancelled events, and send them to a workflow tool or your own server.</li>
+<li><strong>Map the data.</strong> Booking answers into CRM fields, event type into deal type, and the UTM source from your page if the tool passes it through.</li>
+<li><strong>Test all three events:</strong> book, reschedule and cancel. Check each system updates correctly.</li>
+</ol>
+<p>If webhooks are new to you, <a href="/blog/webhooks-explained/">Webhooks Explained for Business Owners</a> explains how they work and how to secure them.</p>
+<h2 id="what-are-routing-forms-and-when-do-i-need-them">What are routing forms and when do I need them?</h2>
+<p>Routing forms ask a few questions before showing a calendar, then send the visitor to the right person or event type. You need them when different enquiries should reach different people.</p>
+<p>Examples:</p>
+<ul>
+<li>A consultancy routes "new project" enquiries to sales and "existing client" to account managers.</li>
+<li>A clinic routes new patients to a longer first appointment.</li>
+<li>An agency routes small budgets to a discovery call and large ones to a senior partner.</li>
+<li>Visitors who are clearly not a fit see a helpful page instead of a calendar.</li>
+</ul>
+<p>Routing forms save time for both sides. Keep them to three or four questions.</p>
+<h2 id="should-i-build-a-custom-booking-system-instead">Should I build a custom booking system instead?</h2>
+<p>Build a custom booking system only when your scheduling rules do not fit these tools: complex resources like rooms and equipment, multi-step services, deposits with special rules, or booking that is the core of your product.</p>
+<p>For most consultants, agencies and service businesses, Cal.com or Calendly plus a few integrations is enough. If you are weighing it up, the booking system guide at <a href="/blog/booking-system-for-business/">Booking System for Business: Build, Buy or Blend?</a> covers the trade-offs.</p>
+<h2 id="what-booking-integration-mistakes-should-i-avoid">What booking integration mistakes should I avoid?</h2>
+<p>The common mistakes are double bookings, ignoring reschedules and asking too many questions.</p>
+<ul>
+<li>Not connecting every calendar, so personal events get booked over.</li>
+<li>Integrations that handle new bookings but not reschedules or cancellations.</li>
+<li>Ten booking questions that put people off.</li>
+<li>No buffer time between calls.</li>
+<li>Time zone confusion in confirmation emails or alerts.</li>
+<li>No alert to the team, so bookings are noticed only on the day.</li>
+</ul>
+<h2 id="key-takeaways">Key takeaways</h2>
+<ul>
+<li>Calendly is the most familiar hosted option; Cal.com adds open source and self-hosting.</li>
+<li>Embed booking where visitors decide, and check it on mobile.</li>
+<li>Connect calendars, CRM, payments, alerts and reminders so every booking starts a flow.</li>
+<li>Handle reschedules and cancellations as carefully as new bookings.</li>
+<li>Use routing forms to send each visitor to the right person.</li>
+</ul>
+<p>I'm Evans Ademilua (Evans Large), a full stack developer and CEO of Large Technologies, and I connect booking tools to websites, CRMs and team chat. If bookings still need copying into other systems, book a free call at <a href="/#book">my booking page</a>.</p><section class="bl-faq" aria-labelledby="faq-h"><h2 id="faq-h">Questions people ask</h2><details><summary>Should I use Cal.com or Calendly?</summary><p>Both handle booking well. Calendly is very polished and widely known. Cal.com is open source, can be self-hosted and is flexible for developers. Compare current plans, since features like webhooks, routing and team scheduling vary by tier.</p></details><details><summary>How do I add Cal.com or Calendly to my website?</summary><p>Both offer embed codes for an inline calendar, a pop-up or a floating button. Paste the code into your page, or use a plugin for your website builder, then test it on mobile.</p></details><details><summary>Can bookings go straight into my CRM?</summary><p>Yes. Both tools have direct integrations with popular CRMs, and both can send webhooks so a workflow tool or custom code can create or update contacts and deals on every booking, reschedule and cancellation.</p></details><details><summary>Can I take payment when someone books?</summary><p>Both tools can collect payment at booking through supported payment integrations such as Stripe, depending on your plan. This suits paid consultations and reduces no-shows.</p></details></section>
+          <section class="bl-author">
+            <img src="/images/evans-headshot-320.jpg" alt="Evans Ademilua" width="88" height="88" loading="lazy">
+            <div><b>Written by Evans Ademilua</b><p>Full stack software developer, cybersecurity enthusiast and CEO of Large Technologies. Top Rated on Upwork. I build websites, web apps, AI automation and apps for businesses worldwide.</p>
+            <p><a href="/work/">See my work</a> &nbsp;|&nbsp; <a href="https://www.upwork.com/freelancers/~018567da5396e7b2fe" target="_blank" rel="noopener">Upwork reviews</a> &nbsp;|&nbsp; <a href="https://www.linkedin.com/in/evansademilua" target="_blank" rel="noopener">LinkedIn</a></p></div>
+          </section>
+          <section class="bl-cta"><h2>Want this built for your business?</h2><p>Tell me what you need. I will reply fast with a clear plan and a price that fits your budget.</p><a class="btn primary" href="/#book">Book a free call</a></section>
+        </div>
+      </div>
+    </article>
+    <section class="bl-related" aria-label="More articles"><h2>Keep reading</h2><div class="bl-grid"><a class="bl-card" href="/blog/n8n-vs-zapier-vs-make/" data-cat="AI and automation" style="--c:#ff5b52"><span class="bl-cat">AI and automation</span><b>n8n vs Zapier vs Make: Which Automation Tool to Choose</b><span class="bl-desc">A practical comparison of n8n vs Zapier vs Make for business automation, CRM and lead generation workflows, and when to hire an n8n developer or Zapier expert.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/lead-generation-automation/" data-cat="AI and automation" style="--c:#ff5b52"><span class="bl-cat">AI and automation</span><b>Lead Generation Automation: Never Lose an Enquiry</b><span class="bl-desc">A practical guide to lead generation automation: capture every enquiry, reply fast, follow up on time and keep your CRM updated without copy and paste.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/sms-notifications-for-business/" data-cat="AI and automation" style="--c:#ff5b52"><span class="bl-cat">AI and automation</span><b>SMS Notifications for Business: Setup, Rules and Costs</b><span class="bl-desc">How to set up SMS notifications for business: which texts to send, choosing a provider, US 10DLC and sender rules, consent, costs and message templates.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/hubspot-integration/" data-cat="AI and automation" style="--c:#ff5b52"><span class="bl-cat">AI and automation</span><b>HubSpot Integration Guide for Small Businesses</b><span class="bl-desc">A HubSpot integration guide: connecting forms, websites, booking and payments through native apps, workflow tools or the API, while keeping CRM data clean.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/automate-lead-follow-up/" data-cat="AI and automation" style="--c:#ff5b52"><span class="bl-cat">AI and automation</span><b>How to Automate Lead Follow-Up Without Sounding Robotic</b><span class="bl-desc">How to automate lead follow-up: the first reply, a sensible follow-up sequence, when to stop, where AI helps, and how to keep every message sounding human.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/automate-ecommerce-orders/" data-cat="AI and automation" style="--c:#ff5b52"><span class="bl-cat">AI and automation</span><b>How to Automate Ecommerce Orders and Fulfilment</b><span class="bl-desc">How to automate ecommerce orders: payment checks, fulfilment, stock sync, customer emails, fraud flags and reports, with a setup plan for small online stores.</span><span class="bl-meta">5 min read</span></a></div></section>
+  </main>
+  <footer class="bl-foot">
+    <span>Evans Ademilua, Large Technologies</span>
+    <span><a href="/">Home</a> &nbsp;|&nbsp; <a href="/blog/">Blog</a> &nbsp;|&nbsp; <a href="/work/">Previous works</a> &nbsp;|&nbsp; <a href="/tools/">Tools</a></span>
+  </footer>
+</div>
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Document Processing and OCR for Business | Evans Ademilua</title>
+<meta name="description" content="How AI document processing and OCR read invoices, forms, IDs and contracts into structured data, how accurate it is, the review steps and the cost drivers.">
+<meta name="theme-color" content="#f7f4ef">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Evans Ademilua blog" href="/blog/feed.xml">
+<link rel="stylesheet" href="/css/site.css">
+<link rel="stylesheet" href="/css/blog.css">
+<script src="/js/theme.js"></script>
+<script src="/js/cursor.js" defer></script>
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://evansademilua.vercel.app/blog/ai-document-processing-ocr/">
+<meta name="author" content="Evans Ademilua">
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2026-12-10">
+<meta property="article:author" content="Evans Ademilua">
+<meta property="og:site_name" content="Evans Ademilua">
+<meta property="og:title" content="AI Document Processing and OCR for Business | Evans Ademilua">
+<meta property="og:description" content="How AI document processing and OCR read invoices, forms, IDs and contracts into structured data, how accurate it is, the review steps and the cost drivers.">
+<meta property="og:url" content="https://evansademilua.vercel.app/blog/ai-document-processing-ocr/">
+<meta property="og:image" content="https://evansademilua.vercel.app/images/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Evans Ademilua, full stack developer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AI Document Processing and OCR for Business | Evans Ademilua">
+<meta name="twitter:description" content="How AI document processing and OCR read invoices, forms, IDs and contracts into structured data, how accurate it is, the review steps and the cost drivers.">
+<meta name="twitter:image" content="https://evansademilua.vercel.app/images/og-image.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://evansademilua.vercel.app/#website","url":"https://evansademilua.vercel.app/","name":"Evans Ademilua","description":"Evans Ademilua, also known as Evans Large and Olufemi Evans Ademilua, is a full stack software developer, cybersecurity enthusiast and the CEO of Large Technologies, based in Lagos, Nigeria and working with clients worldwide. Top Rated on Upwork with 5-star client reviews, he builds websites, web apps, AI chatbots and agents, workflow automation, booking systems, client portals, dashboards, online stores, mobile and desktop apps and browser games for small businesses and startups, and runs his own apps including Presenter, a video editor and an audio studio.","inLanguage":"en","publisher":{"@id":"https://evansademilua.vercel.app/#person"}},{"@type":"Person","@id":"https://evansademilua.vercel.app/#person","name":"Evans Ademilua","alternateName":["Olufemi Ademilua","Olufemi Evans Ademilua","Evans Large"],"url":"https://evansademilua.vercel.app/","image":"https://evansademilua.vercel.app/images/evans-headshot.jpg","jobTitle":"Full Stack Software Developer, CEO of Large Technologies","description":"Evans Ademilua, also known as Evans Large and Olufemi Evans Ademilua, is a full stack software developer, cybersecurity enthusiast and the CEO of Large Technologies, based in Lagos, Nigeria and working with clients worldwide. Top Rated on Upwork with 5-star client reviews, he builds websites, web apps, AI chatbots and agents, workflow automation, booking systems, client portals, dashboards, online stores, mobile and desktop apps and browser games for small businesses and startups, and runs his own apps including Presenter, a video editor and an audio studio.","address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"worksFor":{"@id":"https://evansademilua.vercel.app/#org"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Obafemi Awolowo University"},"knowsAbout":["Full-stack web development","Web development","Web design","Video, PDF, image and QR code tools","Python","FastAPI","React","Next.js","TypeScript","PostgreSQL","Supabase","Workflow automation","n8n","Zapier","Make.com","LLM and AI integration","AI agents","AI chatbots","Bubble.io","Client portals","Booking systems","Dashboards","E-commerce","Payment integration","Mobile app development","Desktop app development","Electron","Browser games","Chrome extensions","API integration","Cybersecurity","Website design","SaaS and MVP development"],"sameAs":["https://www.linkedin.com/in/evansademilua","https://www.upwork.com/freelancers/~018567da5396e7b2fe","https://github.com/Evansrite1"]},{"@type":"Organization","@id":"https://evansademilua.vercel.app/#org","name":"Large Technologies","url":"https://evansademilua.vercel.app/","logo":"https://evansademilua.vercel.app/favicon-192.png","founder":{"@id":"https://evansademilua.vercel.app/#person"},"description":"Software studio led by Evans Ademilua that builds websites, web apps, AI automation, booking systems, client portals and dashboards for businesses worldwide.","sameAs":["https://www.linkedin.com/in/evansademilua","https://www.upwork.com/freelancers/~018567da5396e7b2fe","https://github.com/Evansrite1"]},{"@type":"ProfessionalService","@id":"https://evansademilua.vercel.app/#service","name":"Large Technologies: software development by Evans Ademilua","url":"https://evansademilua.vercel.app/","image":"https://evansademilua.vercel.app/images/og-image.jpg","provider":{"@id":"https://evansademilua.vercel.app/#person"},"parentOrganization":{"@id":"https://evansademilua.vercel.app/#org"},"address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"areaServed":"Worldwide","knowsLanguage":"en","serviceType":["Website design and development","Web app and SaaS development","AI chatbots and AI agents","Workflow and business automation (n8n, Zapier, Make)","Booking and appointment systems","Client portals and membership platforms","Custom dashboards and internal tools","E-commerce and payment integration","Mobile and desktop app development","Browser game development","Chrome extensions and API integrations","Website redesign and speed optimization"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"What Evans builds","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website design and development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Web app and SaaS development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI chatbots and AI agents"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Workflow and business automation (n8n, Zapier, Make)"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Booking and appointment systems"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Client portals and membership platforms"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Custom dashboards and internal tools"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"E-commerce and payment integration"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Mobile and desktop app development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Browser game development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Chrome extensions and API integrations"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website redesign and speed optimization"}}]}},{"@type":"BlogPosting","@id":"https://evansademilua.vercel.app/blog/ai-document-processing-ocr/#article","headline":"AI Document Processing and OCR for Business","description":"How AI document processing and OCR read invoices, forms, IDs and contracts into structured data, how accurate it is, the review steps and the cost drivers.","url":"https://evansademilua.vercel.app/blog/ai-document-processing-ocr/","mainEntityOfPage":"https://evansademilua.vercel.app/blog/ai-document-processing-ocr/","datePublished":"2026-12-10","dateModified":"2026-12-10","author":{"@id":"https://evansademilua.vercel.app/#person"},"publisher":{"@id":"https://evansademilua.vercel.app/#org"},"image":"https://evansademilua.vercel.app/images/og-image.jpg","articleSection":"AI and automation","keywords":"ai document processing, ai ocr, ocr for business, intelligent document processing, ai data extraction from pdf, extract data from invoices, ai invoice processing, automate data entry, document automation, ai form processing, business process automation with ai, ai workflow automation for small business, process automation for small business, build ai agent for accounting","wordCount":1044,"inLanguage":"en","isPartOf":{"@id":"https://evansademilua.vercel.app/blog/#blog"},"about":"AI and automation","timeRequired":"PT5M","speakable":{"@type":"SpeakableSpecification","cssSelector":[".bl-lead",".bl-body > p:first-of-type","#key-takeaways + ul"]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://evansademilua.vercel.app/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://evansademilua.vercel.app/blog/"},{"@type":"ListItem","position":3,"name":"AI and automation","item":"https://evansademilua.vercel.app/blog/topic/ai-and-automation/"},{"@type":"ListItem","position":4,"name":"AI Document Processing and OCR for Business","item":"https://evansademilua.vercel.app/blog/ai-document-processing-ocr/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the difference between OCR and AI document processing?","acceptedAnswer":{"@type":"Answer","text":"OCR turns an image of text into machine-readable text. AI document processing goes further: it understands which text is the invoice number, the total or the due date, and outputs structured data your systems can use."}},{"@type":"Question","name":"How accurate is AI document extraction?","acceptedAnswer":{"@type":"Answer","text":"On clear, typed documents it is usually very good. Accuracy drops with poor scans, handwriting, unusual layouts and tables that span pages. A review step for low-confidence fields keeps errors out of your systems."}},{"@type":"Question","name":"Can AI read handwriting?","acceptedAnswer":{"@type":"Answer","text":"Modern AI models can read a lot of clear handwriting, but results vary widely with quality. For forms that are mainly handwritten, test with a real sample of at least 50 documents before relying on it."}},{"@type":"Question","name":"Is it safe to process IDs and contracts with AI?","acceptedAnswer":{"@type":"Answer","text":"It can be, if the vendor's data terms, storage location and retention suit the documents. ID documents, health records and contracts need stricter handling, limited access and deletion rules."}}]}]}</script>
+</head>
+<body>
+<div class="wrap">
+  <header class="site">
+    <a class="mark" href="/"><span class="name">Evans Ademilua</span></a>
+    <nav class="site" aria-label="Main">
+      <a href="/work/">Previous works</a>
+      <a href="/tools/">Tools</a>
+      <a href="/#book" class="nav-cta">Book a free call</a>
+    </nav>
+  </header>
+  <main id="main" class="bl-main">
+    <nav class="bl-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>/</span> <a href="/blog/">Blog</a> <span>/</span> <a href="/blog/topic/ai-and-automation/">AI and automation</a></nav>
+    <article class="bl-article" style="--c:#ff5b52">
+      <header class="bl-head">
+        <span class="bl-cat">AI and automation</span>
+        <h1>AI Document Processing and OCR for Business</h1>
+        <p class="bl-lead">How AI document processing and OCR read invoices, forms, IDs and contracts into structured data, how accurate it is, the review steps and the cost drivers.</p>
+        <p class="bl-by"><img src="/images/evans-headshot-320.jpg" alt="" width="40" height="40"><span><b>Evans Ademilua</b><br>10 December 2026 &middot; 5 min read</span></p>
+      </header>
+      <div class="bl-layout">
+        <aside class="bl-toc" aria-label="In this article"><b>In this article</b><ol><li><a href="#what-is-ai-document-processing">What is AI document processing?</a></li><li><a href="#how-is-it-different-from-plain-ocr">How is it different from plain OCR?</a></li><li><a href="#what-documents-can-ai-process-well">What documents can AI process well?</a></li><li><a href="#how-do-you-keep-errors-out-of-your-systems">How do you keep errors out of your systems?</a></li><li><a href="#how-to-set-up-ai-document-processing">How to set up AI document processing</a></li><li><a href="#built-in-dedicated-tool-or-custom-pipeline">Built-in, dedicated tool or custom pipeline?</a></li><li><a href="#what-drives-the-cost">What drives the cost?</a></li><li><a href="#privacy-and-retention">Privacy and retention</a></li><li><a href="#mistakes-to-avoid">Mistakes to avoid</a></li><li><a href="#how-do-you-measure-accuracy-properly">How do you measure accuracy properly?</a></li><li><a href="#key-takeaways">Key takeaways</a></li></ol></aside>
+        <div class="bl-body"><p>AI document processing reads documents such as invoices, receipts, forms, purchase orders and contracts, and turns them into structured data your systems can use, so nobody has to retype them. OCR (optical character recognition) is the first step that turns an image into text; AI then works out what each piece of text means. This guide explains how it works, where it is reliable, and how to set it up so mistakes do not reach your accounts or customer records.</p>
+<h2 id="what-is-ai-document-processing">What is AI document processing?</h2>
+<p>It is software that takes a document in any common format and outputs the fields you care about, such as supplier name, date, total, tax and line items, as clean data. Modern AI models can do both the reading and the understanding in one step.</p>
+<p>The output might be:</p>
+<ul>
+<li>A row in a spreadsheet.</li>
+<li>A draft bill in your accounting software.</li>
+<li>A new record in your CRM or database.</li>
+<li>A flag for a person to check.</li>
+</ul>
+<h2 id="how-is-it-different-from-plain-ocr">How is it different from plain OCR?</h2>
+<p>Plain OCR gives you a block of text. AI document processing gives you labelled answers. That difference matters because suppliers put the invoice number in different places, call it different things, and use different layouts.</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Plain OCR</th>
+<th>AI document processing</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Output</td>
+<td>Raw text</td>
+<td>Named fields and tables</td>
+</tr>
+<tr>
+<td>Varied layouts</td>
+<td>Needs templates per layout</td>
+<td>Handles many layouts without templates</td>
+</tr>
+<tr>
+<td>Handwriting</td>
+<td>Weak</td>
+<td>Better, still variable</td>
+</tr>
+<tr>
+<td>Validation</td>
+<td>None</td>
+<td>Can check totals, dates, formats</td>
+</tr>
+<tr>
+<td>Best for</td>
+<td>Making scans searchable</td>
+<td>Data entry automation</td>
+</tr>
+</tbody>
+</table>
+<h2 id="what-documents-can-ai-process-well">What documents can AI process well?</h2>
+<p>Typed, reasonably clear business documents are processed well. Quality drops with poor scans, handwriting, stamps over text and complex multi-page tables.</p>
+<p>Common good fits:</p>
+<ul>
+<li><strong>Invoices and bills</strong> from many suppliers.</li>
+<li><strong>Receipts</strong> photographed on a phone.</li>
+<li><strong>Purchase orders and delivery notes.</strong></li>
+<li><strong>Application and intake forms.</strong></li>
+<li><strong>Bank statements</strong> for categorisation help.</li>
+<li><strong>Contracts,</strong> for summaries and key dates, with a person reading the full document.</li>
+<li><strong>ID documents,</strong> where you have a lawful need and proper safeguards.</li>
+</ul>
+<h2 id="how-do-you-keep-errors-out-of-your-systems">How do you keep errors out of your systems?</h2>
+<p>Use validation rules and a review step. The AI should check its own output against simple rules, and send anything uncertain to a person.</p>
+<p>Validation rules that catch most errors:</p>
+<ul>
+<li>Line items add up to the subtotal; subtotal plus tax equals total.</li>
+<li>Dates are real dates and due dates are after invoice dates.</li>
+<li>Supplier matches a known supplier list.</li>
+<li>Invoice number is not a duplicate.</li>
+<li>Currency matches what you expect for that supplier.</li>
+<li>Required fields are not empty.</li>
+</ul>
+<p>Anything failing a rule, or marked low confidence, goes to a review queue. Everything else can flow through, with spot checks.</p>
+<h2 id="how-to-set-up-ai-document-processing">How to set up AI document processing</h2>
+<ol>
+<li><strong>Pick one document type</strong> with high volume, usually supplier invoices.</li>
+<li><strong>Gather 50 real samples,</strong> including the worst ones: blurry photos, odd layouts.</li>
+<li><strong>List the fields you need,</strong> and where each one goes in your system.</li>
+<li><strong>Choose the route:</strong> a feature in your existing software, a dedicated document tool, or a custom pipeline.</li>
+<li><strong>Set a single intake point,</strong> such as one email address or upload page.</li>
+<li><strong>Add validation rules and a review queue.</strong></li>
+<li><strong>Test on your 50 samples</strong> and measure field accuracy, not just "it looked fine".</li>
+<li><strong>Go live with full review for two weeks,</strong> then switch to review-on-exception.</li>
+</ol>
+<p>For invoices specifically, <a href="/blog/automate-invoices-and-emails/">Automate Invoices, Reminders and Follow-Up Emails</a> shows the full flow from inbox to accounts.</p>
+<h2 id="built-in-dedicated-tool-or-custom-pipeline">Built-in, dedicated tool or custom pipeline?</h2>
+<p>Accounting and expense software often reads receipts and bills already. Dedicated document processing products cover more document types and offer review screens. A custom pipeline, built with an AI model's API and an automation tool, fits when you have unusual documents, need the data in your own system, or want full control of where files go.</p>
+<p>A custom pipeline usually includes: an intake (email or upload), file storage, the AI extraction step with a defined output format, validation, a review screen, and the write into your system. If you plan to let an agent act on the results, read <a href="/blog/ai-agent-for-business/">AI Agent for Business: What It Is and What It Can Do</a> first.</p>
+<h2 id="what-drives-the-cost">What drives the cost?</h2>
+<table>
+<thead>
+<tr>
+<th>Cost driver</th>
+<th>Why it matters</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Number of document types</td>
+<td>Each needs its own fields, tests and rules</td>
+</tr>
+<tr>
+<td>Document quality</td>
+<td>Poor scans need more review and fallbacks</td>
+</tr>
+<tr>
+<td>Volume</td>
+<td>AI services usually charge per page or per use</td>
+</tr>
+<tr>
+<td>Destination systems</td>
+<td>Each integration takes build and testing time</td>
+</tr>
+<tr>
+<td>Review screen</td>
+<td>A proper interface costs more than a spreadsheet queue</td>
+</tr>
+<tr>
+<td>Security needs</td>
+<td>IDs, health or legal documents need stricter storage and access</td>
+</tr>
+</tbody>
+</table>
+<h2 id="privacy-and-retention">Privacy and retention</h2>
+<p>Documents carry personal and financial data. Decide how long you keep the original files and the extracted data, who can see them, and whether the AI vendor stores or trains on them. For IDs and health records, check the specific laws that apply and keep access narrow.</p>
+<h2 id="mistakes-to-avoid">Mistakes to avoid</h2>
+<ul>
+<li>Testing on clean samples only.</li>
+<li>No duplicate check, which leads to paying the same bill twice.</li>
+<li>Writing straight into accounts with no review queue.</li>
+<li>Keeping every document forever "just in case".</li>
+</ul>
+<h2 id="how-do-you-measure-accuracy-properly">How do you measure accuracy properly?</h2>
+<p>Measure per field, not per document. A document with nine correct fields and a wrong total is not "mostly right"; the total is what matters. For your test set, record for each field whether it was correct, wrong or missing. This shows you which fields need validation rules or review, such as totals and dates, and which can flow straight through, such as supplier name once it matches your supplier list. Re-run the same test after any change to the tool, the model or your document types, because accuracy can shift.</p>
+<h2 id="key-takeaways">Key takeaways</h2>
+<ul>
+<li>OCR reads text; AI document processing understands it and outputs structured fields.</li>
+<li>Typed documents work very well; handwriting and poor scans need testing.</li>
+<li>Validation rules plus a review queue keep errors out of your systems.</li>
+<li>Start with one high-volume document type and 50 real samples.</li>
+<li>Decide retention and access rules before you go live.</li>
+</ul>
+<p>I'm Evans Ademilua (Evans Large), a full stack developer and CEO of Large Technologies, and I also build tools like a PDF converter, which you can try in <a href="/tools/">my tools and apps</a>. If your team is retyping documents every week, book a free call at <a href="/#book">my booking page</a> and we can scope an extraction flow for your worst pile.</p><section class="bl-faq" aria-labelledby="faq-h"><h2 id="faq-h">Questions people ask</h2><details><summary>What is the difference between OCR and AI document processing?</summary><p>OCR turns an image of text into machine-readable text. AI document processing goes further: it understands which text is the invoice number, the total or the due date, and outputs structured data your systems can use.</p></details><details><summary>How accurate is AI document extraction?</summary><p>On clear, typed documents it is usually very good. Accuracy drops with poor scans, handwriting, unusual layouts and tables that span pages. A review step for low-confidence fields keeps errors out of your systems.</p></details><details><summary>Can AI read handwriting?</summary><p>Modern AI models can read a lot of clear handwriting, but results vary widely with quality. For forms that are mainly handwritten, test with a real sample of at least 50 documents before relying on it.</p></details><details><summary>Is it safe to process IDs and contracts with AI?</summary><p>It can be, if the vendor&#x27;s data terms, storage location and retention suit the documents. ID documents, health records and contracts need stricter handling, limited access and deletion rules.</p></details></section>
+          <section class="bl-author">
+            <img src="/images/evans-headshot-320.jpg" alt="Evans Ademilua" width="88" height="88" loading="lazy">
+            <div><b>Written by Evans Ademilua</b><p>Full stack software developer, cybersecurity enthusiast and CEO of Large Technologies. Top Rated on Upwork. I build websites, web apps, AI automation and apps for businesses worldwide.</p>
+            <p><a href="/work/">See my work</a> &nbsp;|&nbsp; <a href="https://www.upwork.com/freelancers/~018567da5396e7b2fe" target="_blank" rel="noopener">Upwork reviews</a> &nbsp;|&nbsp; <a href="https://www.linkedin.com/in/evansademilua" target="_blank" rel="noopener">LinkedIn</a></p></div>
+          </section>
+          <section class="bl-cta"><h2>Want this built for your business?</h2><p>Tell me what you need. I will reply fast with a clear plan and a price that fits your budget.</p><a class="btn primary" href="/#book">Book a free call</a></section>
+        </div>
+      </div>
+    </article>
+    <section class="bl-related" aria-label="More articles"><h2>Keep reading</h2><div class="bl-grid"><a class="bl-card" href="/blog/ai-for-accounting-and-bookkeeping/" data-cat="AI and automation" style="--c:#ff5b52"><span class="bl-cat">AI and automation</span><b>AI for Accounting and Bookkeeping: What to Automate</b><span class="bl-desc">How AI for accounting and bookkeeping helps small businesses: receipt capture, categorising, reconciliation help and reports, plus the checks you need.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/invoice-reminder-automation/" data-cat="AI and automation" style="--c:#ff5b52"><span class="bl-cat">AI and automation</span><b>Invoice Reminder Automation: Get Paid Without Chasing</b><span class="bl-desc">How to set up invoice reminder automation: schedules by client type, wording for each stage, partial payments, disputes, late fees and tracking the results.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/quickbooks-and-xero-integration/" data-cat="AI and automation" style="--c:#ff5b52"><span class="bl-cat">AI and automation</span><b>QuickBooks and Xero Integration: A Practical Guide</b><span class="bl-desc">How QuickBooks and Xero integration works: syncing invoices, payments, store sales and expenses, apps versus custom API work, and keeping the books clean.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/automate-data-entry/" data-cat="AI and automation" style="--c:#ff5b52"><span class="bl-cat">AI and automation</span><b>How to Automate Data Entry in a Small Business</b><span class="bl-desc">How to automate data entry: online forms, integrations, AI document extraction and validation rules, where to start and when a person should still review.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/n8n-vs-zapier-vs-make/" data-cat="AI and automation" style="--c:#ff5b52"><span class="bl-cat">AI and automation</span><b>n8n vs Zapier vs Make: Which Automation Tool to Choose</b><span class="bl-desc">A practical comparison of n8n vs Zapier vs Make for business automation, CRM and lead generation workflows, and when to hire an n8n developer or Zapier expert.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/rag-chatbot-company-documents/" data-cat="AI and automation" style="--c:#ff5b52"><span class="bl-cat">AI and automation</span><b>RAG Chatbot: An AI That Answers From Your Documents</b><span class="bl-desc">How a RAG chatbot answers questions from your company documents, how to keep it accurate and private, what it costs, and how to build one step by step.</span><span class="bl-meta">6 min read</span></a></div></section>
+  </main>
+  <footer class="bl-foot">
+    <span>Evans Ademilua, Large Technologies</span>
+    <span><a href="/">Home</a> &nbsp;|&nbsp; <a href="/blog/">Blog</a> &nbsp;|&nbsp; <a href="/work/">Previous works</a> &nbsp;|&nbsp; <a href="/tools/">Tools</a></span>
+  </footer>
+</div>
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>

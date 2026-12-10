@@ -163,7 +163,20 @@ def _blog_posts():
 
 
 BLOG = _blog_posts()
-PUBLIC_PAGES += [('/blog/', '0.8')] + [('/blog/%s/' % b[0], '0.7') for b in BLOG]
+def _blog_topics():
+    cats = []
+    for f in glob.glob(os.path.join(ROOT, 'blog', '_src', '*.md')):
+        if os.path.basename(f).startswith('_'):
+            continue
+        for l in open(f, encoding='utf-8').read().split('\n---', 1)[0].splitlines():
+            if l.startswith('category:'):
+                c = re.sub(r'[^a-z0-9]+', '-', l.split(':', 1)[1].strip().lower()).strip('-')
+                if c not in cats:
+                    cats.append(c)
+    return sorted(cats)
+
+
+PUBLIC_PAGES += [('/blog/', '0.8')] + [('/blog/topic/%s/' % c, '0.6') for c in _blog_topics()] + [('/blog/%s/' % b[0], '0.7') for b in BLOG]
 
 LLMS = '''# Evans Ademilua
 

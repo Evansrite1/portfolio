@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Website Backup Strategy: How to Never Lose Your Site | Evans Ademilua</title>
+<meta name="description" content="A practical website backup strategy for small businesses: what to back up, how often, where to store copies, the 3-2-1 rule and testing your restores.">
+<meta name="theme-color" content="#f7f4ef">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Evans Ademilua blog" href="/blog/feed.xml">
+<link rel="stylesheet" href="/css/site.css">
+<link rel="stylesheet" href="/css/blog.css">
+<script src="/js/theme.js"></script>
+<script src="/js/cursor.js" defer></script>
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://evansademilua.vercel.app/blog/website-backup-strategy/">
+<meta name="author" content="Evans Ademilua">
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2026-12-10">
+<meta property="article:author" content="Evans Ademilua">
+<meta property="og:site_name" content="Evans Ademilua">
+<meta property="og:title" content="Website Backup Strategy: How to Never Lose Your Site | Evans Ademilua">
+<meta property="og:description" content="A practical website backup strategy for small businesses: what to back up, how often, where to store copies, the 3-2-1 rule and testing your restores.">
+<meta property="og:url" content="https://evansademilua.vercel.app/blog/website-backup-strategy/">
+<meta property="og:image" content="https://evansademilua.vercel.app/images/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Evans Ademilua, full stack developer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Website Backup Strategy: How to Never Lose Your Site | Evans Ademilua">
+<meta name="twitter:description" content="A practical website backup strategy for small businesses: what to back up, how often, where to store copies, the 3-2-1 rule and testing your restores.">
+<meta name="twitter:image" content="https://evansademilua.vercel.app/images/og-image.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://evansademilua.vercel.app/#website","url":"https://evansademilua.vercel.app/","name":"Evans Ademilua","description":"Evans Ademilua, also known as Evans Large and Olufemi Evans Ademilua, is a full stack software developer, cybersecurity enthusiast and the CEO of Large Technologies, based in Lagos, Nigeria and working with clients worldwide. Top Rated on Upwork with 5-star client reviews, he builds websites, web apps, AI chatbots and agents, workflow automation, booking systems, client portals, dashboards, online stores, mobile and desktop apps and browser games for small businesses and startups, and runs his own apps including Presenter, a video editor and an audio studio.","inLanguage":"en","publisher":{"@id":"https://evansademilua.vercel.app/#person"}},{"@type":"Person","@id":"https://evansademilua.vercel.app/#person","name":"Evans Ademilua","alternateName":["Olufemi Ademilua","Olufemi Evans Ademilua","Evans Large"],"url":"https://evansademilua.vercel.app/","image":"https://evansademilua.vercel.app/images/evans-headshot.jpg","jobTitle":"Full Stack Software Developer, CEO of Large Technologies","description":"Evans Ademilua, also known as Evans Large and Olufemi Evans Ademilua, is a full stack software developer, cybersecurity enthusiast and the CEO of Large Technologies, based in Lagos, Nigeria and working with clients worldwide. Top Rated on Upwork with 5-star client reviews, he builds websites, web apps, AI chatbots and agents, workflow automation, booking systems, client portals, dashboards, online stores, mobile and desktop apps and browser games for small businesses and startups, and runs his own apps including Presenter, a video editor and an audio studio.","address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"worksFor":{"@id":"https://evansademilua.vercel.app/#org"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Obafemi Awolowo University"},"knowsAbout":["Full-stack web development","Web development","Web design","Video, PDF, image and QR code tools","Python","FastAPI","React","Next.js","TypeScript","PostgreSQL","Supabase","Workflow automation","n8n","Zapier","Make.com","LLM and AI integration","AI agents","AI chatbots","Bubble.io","Client portals","Booking systems","Dashboards","E-commerce","Payment integration","Mobile app development","Desktop app development","Electron","Browser games","Chrome extensions","API integration","Cybersecurity","Website design","SaaS and MVP development"],"sameAs":["https://www.linkedin.com/in/evansademilua","https://www.upwork.com/freelancers/~018567da5396e7b2fe","https://github.com/Evansrite1"]},{"@type":"Organization","@id":"https://evansademilua.vercel.app/#org","name":"Large Technologies","url":"https://evansademilua.vercel.app/","logo":"https://evansademilua.vercel.app/favicon-192.png","founder":{"@id":"https://evansademilua.vercel.app/#person"},"description":"Software studio led by Evans Ademilua that builds websites, web apps, AI automation, booking systems, client portals and dashboards for businesses worldwide.","sameAs":["https://www.linkedin.com/in/evansademilua","https://www.upwork.com/freelancers/~018567da5396e7b2fe","https://github.com/Evansrite1"]},{"@type":"ProfessionalService","@id":"https://evansademilua.vercel.app/#service","name":"Large Technologies: software development by Evans Ademilua","url":"https://evansademilua.vercel.app/","image":"https://evansademilua.vercel.app/images/og-image.jpg","provider":{"@id":"https://evansademilua.vercel.app/#person"},"parentOrganization":{"@id":"https://evansademilua.vercel.app/#org"},"address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"areaServed":"Worldwide","knowsLanguage":"en","serviceType":["Website design and development","Web app and SaaS development","AI chatbots and AI agents","Workflow and business automation (n8n, Zapier, Make)","Booking and appointment systems","Client portals and membership platforms","Custom dashboards and internal tools","E-commerce and payment integration","Mobile and desktop app development","Browser game development","Chrome extensions and API integrations","Website redesign and speed optimization"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"What Evans builds","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website design and development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Web app and SaaS development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI chatbots and AI agents"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Workflow and business automation (n8n, Zapier, Make)"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Booking and appointment systems"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Client portals and membership platforms"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Custom dashboards and internal tools"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"E-commerce and payment integration"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Mobile and desktop app development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Browser game development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Chrome extensions and API integrations"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website redesign and speed optimization"}}]}},{"@type":"BlogPosting","@id":"https://evansademilua.vercel.app/blog/website-backup-strategy/#article","headline":"Website Backup Strategy: How to Never Lose Your Site","description":"A practical website backup strategy for small businesses: what to back up, how often, where to store copies, the 3-2-1 rule and testing your restores.","url":"https://evansademilua.vercel.app/blog/website-backup-strategy/","mainEntityOfPage":"https://evansademilua.vercel.app/blog/website-backup-strategy/","datePublished":"2026-12-10","dateModified":"2026-12-10","author":{"@id":"https://evansademilua.vercel.app/#person"},"publisher":{"@id":"https://evansademilua.vercel.app/#org"},"image":"https://evansademilua.vercel.app/images/og-image.jpg","articleSection":"Guides","keywords":"website backup strategy, how to back up a website, how often should i back up my website, 3-2-1 backup rule, wordpress backup, website backup service, restore website from backup, database backup, website maintenance cost for small business, website for small business owners, online store for small business, client portal for small business","wordCount":1097,"inLanguage":"en","isPartOf":{"@id":"https://evansademilua.vercel.app/blog/#blog"},"about":"Guides","timeRequired":"PT5M","speakable":{"@type":"SpeakableSpecification","cssSelector":[".bl-lead",".bl-body > p:first-of-type","#key-takeaways + ul"]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://evansademilua.vercel.app/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://evansademilua.vercel.app/blog/"},{"@type":"ListItem","position":3,"name":"Guides","item":"https://evansademilua.vercel.app/blog/topic/guides/"},{"@type":"ListItem","position":4,"name":"Website Backup Strategy: How to Never Lose Your Site","item":"https://evansademilua.vercel.app/blog/website-backup-strategy/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How often should I back up my website?","acceptedAnswer":{"@type":"Answer","text":"Match it to how often your data changes. A brochure site that changes monthly can be backed up weekly, while an online store, booking system or client portal needs at least daily backups, and sometimes more often."}},{"@type":"Question","name":"Is my hosting company's backup enough?","acceptedAnswer":{"@type":"Answer","text":"It is a helpful first layer, but not enough on its own. Host backups may be kept for a short time, stored on the same infrastructure, or lost if your account is suspended. Keep at least one copy somewhere you control."}},{"@type":"Question","name":"What is the 3-2-1 backup rule?","acceptedAnswer":{"@type":"Answer","text":"Keep three copies of your data, on two different kinds of storage, with one copy kept off-site. For websites, that usually means the live site, a host backup, and an automatic copy in separate cloud storage."}},{"@type":"Question","name":"How do I know my backup works?","acceptedAnswer":{"@type":"Answer","text":"Restore it. Every few months, restore a backup to a staging site or test environment and check that pages, images, forms and data are all there. A backup you have never restored is not proven."}}]}]}</script>
+</head>
+<body>
+<div class="wrap">
+  <header class="site">
+    <a class="mark" href="/"><span class="name">Evans Ademilua</span></a>
+    <nav class="site" aria-label="Main">
+      <a href="/work/">Previous works</a>
+      <a href="/tools/">Tools</a>
+      <a href="/#book" class="nav-cta">Book a free call</a>
+    </nav>
+  </header>
+  <main id="main" class="bl-main">
+    <nav class="bl-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>/</span> <a href="/blog/">Blog</a> <span>/</span> <a href="/blog/topic/guides/">Guides</a></nav>
+    <article class="bl-article" style="--c:#22c4d6">
+      <header class="bl-head">
+        <span class="bl-cat">Guides</span>
+        <h1>Website Backup Strategy: How to Never Lose Your Site</h1>
+        <p class="bl-lead">A practical website backup strategy for small businesses: what to back up, how often, where to store copies, the 3-2-1 rule and testing your restores.</p>
+        <p class="bl-by"><img src="/images/evans-headshot-320.jpg" alt="" width="40" height="40"><span><b>Evans Ademilua</b><br>10 December 2026 &middot; 5 min read</span></p>
+      </header>
+      <div class="bl-layout">
+        <aside class="bl-toc" aria-label="In this article"><b>In this article</b><ol><li><a href="#why-do-websites-need-backups-if-the-host-already-has-them">Why do websites need backups if the host already has them?</a></li><li><a href="#what-exactly-should-be-backed-up">What exactly should be backed up?</a></li><li><a href="#how-often-should-i-back-up-my-website">How often should I back up my website?</a></li><li><a href="#what-is-the-3-2-1-backup-rule-for-websites">What is the 3-2-1 backup rule for websites?</a></li><li><a href="#how-do-i-set-up-website-backups-step-by-step">How do I set up website backups step by step?</a></li><li><a href="#how-should-backups-work-on-different-platforms">How should backups work on different platforms?</a></li><li><a href="#what-mistakes-make-backups-useless">What mistakes make backups useless?</a></li><li><a href="#what-does-a-restore-look-like-in-an-emergency">What does a restore look like in an emergency?</a></li><li><a href="#how-much-do-backups-cost">How much do backups cost?</a></li><li><a href="#key-takeaways">Key takeaways</a></li></ol></aside>
+        <div class="bl-body"><p>A good website backup strategy means automatic backups of both files and database, at a frequency that matches how often your data changes, stored in at least one place separate from your host, and tested by actually restoring them. Most businesses discover their backups were incomplete only when they need them. This guide helps you find out now instead.</p>
+<h2 id="why-do-websites-need-backups-if-the-host-already-has-them">Why do websites need backups if the host already has them?</h2>
+<p>Because host backups can be short-lived, stored on the same systems as your site, missing your database, or unavailable if your account is suspended or the host has a major failure. Your own off-site copy is insurance against all of those.</p>
+<p>Real reasons people need backups:</p>
+<ul>
+<li>A plugin or code update breaks the site</li>
+<li>A hack that needs a clean restore point</li>
+<li>Someone deletes a page, product or customer record by mistake</li>
+<li>A billing problem gets the hosting account suspended</li>
+<li>Moving to a new host or developer</li>
+</ul>
+<h2 id="what-exactly-should-be-backed-up">What exactly should be backed up?</h2>
+<p>Everything needed to rebuild the site exactly as it was, not just the files you can see.</p>
+<table>
+<thead>
+<tr>
+<th>Part</th>
+<th>What it contains</th>
+<th>Often forgotten?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Website files</td>
+<td>Code, theme, plugins, configuration</td>
+<td>Sometimes the config file</td>
+</tr>
+<tr>
+<td>Database</td>
+<td>Pages, posts, products, orders, users, settings</td>
+<td>Yes, the most common gap</td>
+</tr>
+<tr>
+<td>Uploads and media</td>
+<td>Images, PDFs, videos</td>
+<td>Sometimes, because of size</td>
+</tr>
+<tr>
+<td>Email</td>
+<td>Mailboxes, if hosted on the same server</td>
+<td>Very often</td>
+</tr>
+<tr>
+<td>DNS records</td>
+<td>Where the domain points, email records</td>
+<td>Almost always</td>
+</tr>
+<tr>
+<td>Third-party data</td>
+<td>Form submissions, CRM, payment records</td>
+<td>Often assumed safe</td>
+</tr>
+<tr>
+<td>Code repository</td>
+<td>Source code for custom sites</td>
+<td>Should be in Git</td>
+</tr>
+</tbody>
+</table>
+<h2 id="how-often-should-i-back-up-my-website">How often should I back up my website?</h2>
+<p>As often as you can afford to lose data. Ask: "If the site broke right now, how much work or how many orders could I bear to re-enter?"</p>
+<ul>
+<li><strong>Brochure site, changes monthly:</strong> weekly backups, plus one before every change</li>
+<li><strong>Blog updated a few times a week:</strong> daily backups</li>
+<li><strong>Online store or bookings:</strong> daily at minimum; busy stores may need more frequent database backups</li>
+<li><strong>Client portal or app with constant changes:</strong> frequent automated database backups or continuous backups if your database provider offers them</li>
+</ul>
+<p>Keep history, not just the latest copy. Some problems, especially hacks, are noticed weeks later, so you need restore points from before they started. A common pattern is daily copies for a few weeks plus monthly copies for several months.</p>
+<h2 id="what-is-the-3-2-1-backup-rule-for-websites">What is the 3-2-1 backup rule for websites?</h2>
+<p>Keep three copies of your data, on two different types of storage, with one copy off-site. It is an old IT rule that still works.</p>
+<p>For a typical small business site:</p>
+<ol>
+<li><strong>Copy one:</strong> the live site itself.</li>
+<li><strong>Copy two:</strong> your host's automatic backups.</li>
+<li><strong>Copy three:</strong> an automatic backup sent to separate cloud storage you control, such as an Amazon S3, Backblaze B2, Google Drive or Dropbox account in the business's name.</li>
+</ol>
+<h2 id="how-do-i-set-up-website-backups-step-by-step">How do I set up website backups step by step?</h2>
+<ol>
+<li><strong>List every part</strong> from the table above that applies to your site.</li>
+<li><strong>Check what your host backs up,</strong> how often and for how long, and whether the database is included.</li>
+<li><strong>Choose an off-site backup method.</strong> On WordPress, a reputable backup plugin or a host feature that sends copies to external storage. On custom sites, scheduled database dumps and file copies, with code in a Git repository.</li>
+<li><strong>Create the storage account in the business's name,</strong> not a freelancer's.</li>
+<li><strong>Set the schedule</strong> based on how often data changes.</li>
+<li><strong>Set retention:</strong> how many daily, weekly and monthly copies to keep.</li>
+<li><strong>Turn on failure alerts</strong> so you know if a backup does not run.</li>
+<li><strong>Export DNS records</strong> and save them with your backups.</li>
+<li><strong>Test a restore</strong> to a staging site and write down the steps.</li>
+<li><strong>Repeat the test</strong> every few months, and after any major change.</li>
+</ol>
+<h2 id="how-should-backups-work-on-different-platforms">How should backups work on different platforms?</h2>
+<p>The approach changes depending on what you are running.</p>
+<ul>
+<li><strong>WordPress and WooCommerce:</strong> backup plugin or host tool, files plus database, sent off-site. Back up before every update. See <a href="/blog/wordpress-security/">WordPress security</a> for related habits.</li>
+<li><strong>Website builders (Wix, Squarespace, Shopify, Webflow):</strong> the platform backs up its own systems, but you cannot always download a full copy. Export what you can (products, orders, contacts, blog posts) regularly, and keep your own copies of images and text.</li>
+<li><strong>Custom sites and apps:</strong> code in a Git repository, automatic database backups from your database provider, files in storage with versioning, and an off-site export.</li>
+</ul>
+<p>I'm Evans Ademilua (Evans Large), a full stack developer and CEO of Large Technologies. On the systems I build, such as <a href="/work/sky-team-ife/">Sky Team Ife</a>, a live operations dashboard on Supabase, the data matters far more than the code, because the code can be redeployed but weekly reports and attendance records cannot be recreated.</p>
+<h2 id="what-mistakes-make-backups-useless">What mistakes make backups useless?</h2>
+<ul>
+<li><strong>Backing up files but not the database</strong></li>
+<li><strong>Storing backups on the same server</strong> as the site</li>
+<li><strong>Keeping only one copy,</strong> which gets overwritten by a broken or hacked version</li>
+<li><strong>Never testing a restore</strong></li>
+<li><strong>Backups stored in a former developer's account</strong></li>
+<li><strong>No alert when backups fail,</strong> so they silently stopped months ago</li>
+</ul>
+<h2 id="what-does-a-restore-look-like-in-an-emergency">What does a restore look like in an emergency?</h2>
+<p>Calm and quick, if you practised. Pick the most recent clean backup, restore it to staging first if time allows, check it, then restore to live. After a hack, also fix the original weakness before going live again, as described in <a href="/blog/hacked-website-recovery/">hacked website recovery</a>.</p>
+<h2 id="how-much-do-backups-cost">How much do backups cost?</h2>
+<p>Usually very little compared with the cost of losing data. Many hosts include basic backups, reputable backup plugins have free or low-cost tiers, and cloud storage for a small site is inexpensive. Check current pricing for the services you choose.</p>
+<p>The real cost is setup time and the occasional restore test. An hour or two to set up properly and half an hour every few months to test is a small price for being able to recover from almost anything.</p>
+<h2 id="key-takeaways">Key takeaways</h2>
+<ul>
+<li>Back up files, database, media and DNS records, not just what you can see.</li>
+<li>Match backup frequency to how often your data changes.</li>
+<li>Follow 3-2-1: three copies, two storage types, one off-site.</li>
+<li>Keep history so you can restore from before a problem started.</li>
+<li>Test restores every few months, or you do not really have a backup.</li>
+</ul>
+<p>If you are not sure your backups would actually save you, <a href="/#book">book a free call</a> and we can check your setup.</p><section class="bl-faq" aria-labelledby="faq-h"><h2 id="faq-h">Questions people ask</h2><details><summary>How often should I back up my website?</summary><p>Match it to how often your data changes. A brochure site that changes monthly can be backed up weekly, while an online store, booking system or client portal needs at least daily backups, and sometimes more often.</p></details><details><summary>Is my hosting company&#x27;s backup enough?</summary><p>It is a helpful first layer, but not enough on its own. Host backups may be kept for a short time, stored on the same infrastructure, or lost if your account is suspended. Keep at least one copy somewhere you control.</p></details><details><summary>What is the 3-2-1 backup rule?</summary><p>Keep three copies of your data, on two different kinds of storage, with one copy kept off-site. For websites, that usually means the live site, a host backup, and an automatic copy in separate cloud storage.</p></details><details><summary>How do I know my backup works?</summary><p>Restore it. Every few months, restore a backup to a staging site or test environment and check that pages, images, forms and data are all there. A backup you have never restored is not proven.</p></details></section>
+          <section class="bl-author">
+            <img src="/images/evans-headshot-320.jpg" alt="Evans Ademilua" width="88" height="88" loading="lazy">
+            <div><b>Written by Evans Ademilua</b><p>Full stack software developer, cybersecurity enthusiast and CEO of Large Technologies. Top Rated on Upwork. I build websites, web apps, AI automation and apps for businesses worldwide.</p>
+            <p><a href="/work/">See my work</a> &nbsp;|&nbsp; <a href="https://www.upwork.com/freelancers/~018567da5396e7b2fe" target="_blank" rel="noopener">Upwork reviews</a> &nbsp;|&nbsp; <a href="https://www.linkedin.com/in/evansademilua" target="_blank" rel="noopener">LinkedIn</a></p></div>
+          </section>
+          <section class="bl-cta"><h2>Want this built for your business?</h2><p>Tell me what you need. I will reply fast with a clear plan and a price that fits your budget.</p><a class="btn primary" href="/#book">Book a free call</a></section>
+        </div>
+      </div>
+    </article>
+    <section class="bl-related" aria-label="More articles"><h2>Keep reading</h2><div class="bl-grid"><a class="bl-card" href="/blog/cybersecurity-small-business-website/" data-cat="Guides" style="--c:#22c4d6"><span class="bl-cat">Guides</span><b>Cybersecurity for a Small Business Website and App</b><span class="bl-desc">A plain guide to small business website security: safer logins, backups, updates, data protection and the common attacks to watch for, with a simple checklist.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/website-uptime-monitoring/" data-cat="Guides" style="--c:#22c4d6"><span class="bl-cat">Guides</span><b>Website Uptime Monitoring: Know Before Customers Do</b><span class="bl-desc">Website uptime monitoring for small businesses: what it checks, free and paid tools, what to monitor beyond the home page, and what uptime numbers mean.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/hacked-website-recovery/" data-cat="Guides" style="--c:#22c4d6"><span class="bl-cat">Guides</span><b>Hacked Website Recovery: A Step by Step Plan</b><span class="bl-desc">Hacked website recovery for business owners: signs of a hack, what to do first, how to clean or restore the site, remove Google warnings and prevent repeats.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/data-backup-small-business/" data-cat="Guides" style="--c:#22c4d6"><span class="bl-cat">Guides</span><b>Data Backup for Small Business: The 3-2-1 Plan</b><span class="bl-desc">A practical data backup plan for small business: what to back up, the 3-2-1 rule, how often to run backups, cloud vs local storage, and how to test a restore.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/wordpress-security/" data-cat="Guides" style="--c:#22c4d6"><span class="bl-cat">Guides</span><b>WordPress Security: A Practical Checklist for Owners</b><span class="bl-desc">WordPress security for business owners: why WordPress sites get hacked, the settings and habits that prevent it, and a simple monthly security checklist.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/technical-seo-checklist/" data-cat="Guides" style="--c:#22c4d6"><span class="bl-cat">Guides</span><b>Technical SEO Checklist for Small Business Websites</b><span class="bl-desc">A technical SEO checklist for small business websites: crawling, indexing, sitemaps, redirects, canonicals, speed and structured data, explained step by step.</span><span class="bl-meta">5 min read</span></a></div></section>
+  </main>
+  <footer class="bl-foot">
+    <span>Evans Ademilua, Large Technologies</span>
+    <span><a href="/">Home</a> &nbsp;|&nbsp; <a href="/blog/">Blog</a> &nbsp;|&nbsp; <a href="/work/">Previous works</a> &nbsp;|&nbsp; <a href="/tools/">Tools</a></span>
+  </footer>
+</div>
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>

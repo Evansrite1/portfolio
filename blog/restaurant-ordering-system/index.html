@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Restaurant Ordering System: Commission Free Online Orders | Evans Ademilua</title>
+<meta name="description" content="A restaurant ordering system lets customers order and pay online for pickup, delivery or dine in. See the features, kitchen workflow and when to build it.">
+<meta name="theme-color" content="#f7f4ef">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Evans Ademilua blog" href="/blog/feed.xml">
+<link rel="stylesheet" href="/css/site.css">
+<link rel="stylesheet" href="/css/blog.css">
+<script src="/js/theme.js"></script>
+<script src="/js/cursor.js" defer></script>
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://evansademilua.vercel.app/blog/restaurant-ordering-system/">
+<meta name="author" content="Evans Ademilua">
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2026-12-10">
+<meta property="article:author" content="Evans Ademilua">
+<meta property="og:site_name" content="Evans Ademilua">
+<meta property="og:title" content="Restaurant Ordering System: Commission Free Online Orders | Evans Ademilua">
+<meta property="og:description" content="A restaurant ordering system lets customers order and pay online for pickup, delivery or dine in. See the features, kitchen workflow and when to build it.">
+<meta property="og:url" content="https://evansademilua.vercel.app/blog/restaurant-ordering-system/">
+<meta property="og:image" content="https://evansademilua.vercel.app/images/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Evans Ademilua, full stack developer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Restaurant Ordering System: Commission Free Online Orders | Evans Ademilua">
+<meta name="twitter:description" content="A restaurant ordering system lets customers order and pay online for pickup, delivery or dine in. See the features, kitchen workflow and when to build it.">
+<meta name="twitter:image" content="https://evansademilua.vercel.app/images/og-image.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://evansademilua.vercel.app/#website","url":"https://evansademilua.vercel.app/","name":"Evans Ademilua","description":"Evans Ademilua, also known as Evans Large and Olufemi Evans Ademilua, is a full stack software developer, cybersecurity enthusiast and the CEO of Large Technologies, based in Lagos, Nigeria and working with clients worldwide. Top Rated on Upwork with 5-star client reviews, he builds websites, web apps, AI chatbots and agents, workflow automation, booking systems, client portals, dashboards, online stores, mobile and desktop apps and browser games for small businesses and startups, and runs his own apps including Presenter, a video editor and an audio studio.","inLanguage":"en","publisher":{"@id":"https://evansademilua.vercel.app/#person"}},{"@type":"Person","@id":"https://evansademilua.vercel.app/#person","name":"Evans Ademilua","alternateName":["Olufemi Ademilua","Olufemi Evans Ademilua","Evans Large"],"url":"https://evansademilua.vercel.app/","image":"https://evansademilua.vercel.app/images/evans-headshot.jpg","jobTitle":"Full Stack Software Developer, CEO of Large Technologies","description":"Evans Ademilua, also known as Evans Large and Olufemi Evans Ademilua, is a full stack software developer, cybersecurity enthusiast and the CEO of Large Technologies, based in Lagos, Nigeria and working with clients worldwide. Top Rated on Upwork with 5-star client reviews, he builds websites, web apps, AI chatbots and agents, workflow automation, booking systems, client portals, dashboards, online stores, mobile and desktop apps and browser games for small businesses and startups, and runs his own apps including Presenter, a video editor and an audio studio.","address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"worksFor":{"@id":"https://evansademilua.vercel.app/#org"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Obafemi Awolowo University"},"knowsAbout":["Full-stack web development","Web development","Web design","Video, PDF, image and QR code tools","Python","FastAPI","React","Next.js","TypeScript","PostgreSQL","Supabase","Workflow automation","n8n","Zapier","Make.com","LLM and AI integration","AI agents","AI chatbots","Bubble.io","Client portals","Booking systems","Dashboards","E-commerce","Payment integration","Mobile app development","Desktop app development","Electron","Browser games","Chrome extensions","API integration","Cybersecurity","Website design","SaaS and MVP development"],"sameAs":["https://www.linkedin.com/in/evansademilua","https://www.upwork.com/freelancers/~018567da5396e7b2fe","https://github.com/Evansrite1"]},{"@type":"Organization","@id":"https://evansademilua.vercel.app/#org","name":"Large Technologies","url":"https://evansademilua.vercel.app/","logo":"https://evansademilua.vercel.app/favicon-192.png","founder":{"@id":"https://evansademilua.vercel.app/#person"},"description":"Software studio led by Evans Ademilua that builds websites, web apps, AI automation, booking systems, client portals and dashboards for businesses worldwide.","sameAs":["https://www.linkedin.com/in/evansademilua","https://www.upwork.com/freelancers/~018567da5396e7b2fe","https://github.com/Evansrite1"]},{"@type":"ProfessionalService","@id":"https://evansademilua.vercel.app/#service","name":"Large Technologies: software development by Evans Ademilua","url":"https://evansademilua.vercel.app/","image":"https://evansademilua.vercel.app/images/og-image.jpg","provider":{"@id":"https://evansademilua.vercel.app/#person"},"parentOrganization":{"@id":"https://evansademilua.vercel.app/#org"},"address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"areaServed":"Worldwide","knowsLanguage":"en","serviceType":["Website design and development","Web app and SaaS development","AI chatbots and AI agents","Workflow and business automation (n8n, Zapier, Make)","Booking and appointment systems","Client portals and membership platforms","Custom dashboards and internal tools","E-commerce and payment integration","Mobile and desktop app development","Browser game development","Chrome extensions and API integrations","Website redesign and speed optimization"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"What Evans builds","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website design and development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Web app and SaaS development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI chatbots and AI agents"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Workflow and business automation (n8n, Zapier, Make)"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Booking and appointment systems"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Client portals and membership platforms"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Custom dashboards and internal tools"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"E-commerce and payment integration"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Mobile and desktop app development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Browser game development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Chrome extensions and API integrations"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website redesign and speed optimization"}}]}},{"@type":"BlogPosting","@id":"https://evansademilua.vercel.app/blog/restaurant-ordering-system/#article","headline":"Restaurant Ordering System: Commission Free Online Orders","description":"A restaurant ordering system lets customers order and pay online for pickup, delivery or dine in. See the features, kitchen workflow and when to build it.","url":"https://evansademilua.vercel.app/blog/restaurant-ordering-system/","mainEntityOfPage":"https://evansademilua.vercel.app/blog/restaurant-ordering-system/","datePublished":"2026-12-10","dateModified":"2026-12-10","author":{"@id":"https://evansademilua.vercel.app/#person"},"publisher":{"@id":"https://evansademilua.vercel.app/#org"},"image":"https://evansademilua.vercel.app/images/og-image.jpg","articleSection":"Apps and systems","keywords":"restaurant ordering system, online ordering system for restaurants, commission free online ordering, qr code menu ordering, restaurant website, website design for restaurants, whatsapp ordering, api integration for payment, api integration for whatsapp, ecommerce website, custom web application, mobile app development for small business, create an app for small business","wordCount":1044,"inLanguage":"en","isPartOf":{"@id":"https://evansademilua.vercel.app/blog/#blog"},"about":"Apps and systems","timeRequired":"PT5M","speakable":{"@type":"SpeakableSpecification","cssSelector":[".bl-lead",".bl-body > p:first-of-type","#key-takeaways + ul"]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://evansademilua.vercel.app/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://evansademilua.vercel.app/blog/"},{"@type":"ListItem","position":3,"name":"Apps and systems","item":"https://evansademilua.vercel.app/blog/topic/apps-and-systems/"},{"@type":"ListItem","position":4,"name":"Restaurant Ordering System: Commission Free Online Orders","item":"https://evansademilua.vercel.app/blog/restaurant-ordering-system/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is a restaurant ordering system?","acceptedAnswer":{"@type":"Answer","text":"It is software that lets customers browse your menu, customise items, pay and choose pickup, delivery or dine in, then sends the order straight to your kitchen and staff."}},{"@type":"Question","name":"Do I need my own ordering system if I am on delivery apps?","acceptedAnswer":{"@type":"Answer","text":"Delivery apps bring new customers but charge commission on each order. Your own ordering system lets regular customers order directly at a lower cost to you, so many restaurants use both."}},{"@type":"Question","name":"Can customers order by scanning a QR code at the table?","acceptedAnswer":{"@type":"Answer","text":"Yes. A QR code on the table can open your menu on the customer's phone, linked to the table number, so they order and sometimes pay without waiting for staff."}},{"@type":"Question","name":"How do orders reach the kitchen?","acceptedAnswer":{"@type":"Answer","text":"Orders can print on a kitchen printer, appear on a kitchen display screen, or both. Staff can also get alerts on a tablet, Telegram or WhatsApp when a new order arrives."}}]}]}</script>
+</head>
+<body>
+<div class="wrap">
+  <header class="site">
+    <a class="mark" href="/"><span class="name">Evans Ademilua</span></a>
+    <nav class="site" aria-label="Main">
+      <a href="/work/">Previous works</a>
+      <a href="/tools/">Tools</a>
+      <a href="/#book" class="nav-cta">Book a free call</a>
+    </nav>
+  </header>
+  <main id="main" class="bl-main">
+    <nav class="bl-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>/</span> <a href="/blog/">Blog</a> <span>/</span> <a href="/blog/topic/apps-and-systems/">Apps and systems</a></nav>
+    <article class="bl-article" style="--c:#9b6bff">
+      <header class="bl-head">
+        <span class="bl-cat">Apps and systems</span>
+        <h1>Restaurant Ordering System: Commission Free Online Orders</h1>
+        <p class="bl-lead">A restaurant ordering system lets customers order and pay online for pickup, delivery or dine in. See the features, kitchen workflow and when to build it.</p>
+        <p class="bl-by"><img src="/images/evans-headshot-320.jpg" alt="" width="40" height="40"><span><b>Evans Ademilua</b><br>10 December 2026 &middot; 5 min read</span></p>
+      </header>
+      <div class="bl-layout">
+        <aside class="bl-toc" aria-label="In this article"><b>In this article</b><ol><li><a href="#how-does-an-online-ordering-system-for-restaurants-work">How does an online ordering system for restaurants work?</a></li><li><a href="#why-not-just-use-delivery-apps">Why not just use delivery apps?</a></li><li><a href="#which-features-does-a-restaurant-ordering-system-need">Which features does a restaurant ordering system need?</a></li><li><a href="#how-does-qr-code-table-ordering-work">How does QR code table ordering work?</a></li><li><a href="#can-customers-order-through-whatsapp">Can customers order through WhatsApp?</a></li><li><a href="#how-should-orders-reach-the-kitchen">How should orders reach the kitchen?</a></li><li><a href="#should-i-use-an-ordering-platform-or-build-my-own">Should I use an ordering platform or build my own?</a></li><li><a href="#mistakes-to-avoid">Mistakes to avoid</a></li><li><a href="#key-takeaways">Key takeaways</a></li></ol></aside>
+        <div class="bl-body"><p>A restaurant ordering system lets customers browse your menu, customise their food, pay online and choose pickup, delivery or table service, while every order lands directly in your kitchen. Having your own system means regular customers can order from you without a delivery app taking a cut of every sale. This guide explains how these systems work, which features matter in a real kitchen, and when to build your own.</p>
+<h2 id="how-does-an-online-ordering-system-for-restaurants-work">How does an online ordering system for restaurants work?</h2>
+<p>The customer orders on your website, app or a QR code menu, pays or chooses cash, and the order is sent to the kitchen and front of house instantly. Your team confirms it, cooks it and marks it ready or out for delivery.</p>
+<p>A typical flow:</p>
+<ol>
+<li>Customer opens your menu (website, QR code, link in your Instagram bio or WhatsApp)</li>
+<li>Picks items and options (size, extras, spice level, notes)</li>
+<li>Chooses pickup, delivery or dine in and a time</li>
+<li>Pays online or chooses pay on collection</li>
+<li>Order appears on the kitchen printer or screen</li>
+<li>Customer gets confirmation and status updates</li>
+<li>Order is marked complete and recorded in reports</li>
+</ol>
+<h2 id="why-not-just-use-delivery-apps">Why not just use delivery apps?</h2>
+<p>Delivery apps are useful for reach, but every order through them carries commission and the customer relationship belongs to the platform. Your own system is for the customers who already know you.</p>
+<table>
+<thead>
+<tr>
+<th>Factor</th>
+<th>Delivery marketplace</th>
+<th>Your own ordering system</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>New customer discovery</td>
+<td>Strong</td>
+<td>Weak, needs your marketing</td>
+</tr>
+<tr>
+<td>Cost per order</td>
+<td>Commission on each order</td>
+<td>Payment fees plus your running costs</td>
+</tr>
+<tr>
+<td>Customer data</td>
+<td>Mostly kept by the platform</td>
+<td>Yours, for offers and loyalty</td>
+</tr>
+<tr>
+<td>Branding</td>
+<td>Their app, their rules</td>
+<td>Your brand throughout</td>
+</tr>
+<tr>
+<td>Delivery drivers</td>
+<td>Provided</td>
+<td>Your own or a delivery partner</td>
+</tr>
+<tr>
+<td>Menu and pricing control</td>
+<td>Limited by platform rules</td>
+<td>Full</td>
+</tr>
+</tbody>
+</table>
+<p>Many restaurants list on marketplaces to be found, then use packaging inserts, receipts and social posts to move repeat customers to their own ordering page.</p>
+<h2 id="which-features-does-a-restaurant-ordering-system-need">Which features does a restaurant ordering system need?</h2>
+<p>It needs a menu that is easy to manage, a checkout that works on any phone, and a kitchen workflow that never loses an order. Those three matter more than anything else.</p>
+<p><strong>Customer side</strong></p>
+<ul>
+<li>Fast mobile menu with photos, categories and search</li>
+<li>Modifiers: sizes, extras, removals, combos</li>
+<li>Pickup, delivery and dine in options with time slots</li>
+<li>Delivery zones and fees by distance or area</li>
+<li>Online payment plus cash on delivery where common</li>
+<li>Order tracking and notifications by SMS, email or WhatsApp</li>
+</ul>
+<p><strong>Kitchen and staff side</strong></p>
+<ul>
+<li>Instant order alerts with sound</li>
+<li>Kitchen printer or kitchen display system</li>
+<li>Prep time control (busy mode that extends wait times)</li>
+<li>Item availability toggle for "sold out today"</li>
+<li>Order status updates from preparing to ready to delivered</li>
+</ul>
+<p><strong>Owner side</strong></p>
+<ul>
+<li>Menu editor that does not need a developer</li>
+<li>Opening hours and holiday closures</li>
+<li>Sales reports by item, hour and channel</li>
+<li>Customer list for offers and loyalty</li>
+</ul>
+<h2 id="how-does-qr-code-table-ordering-work">How does QR code table ordering work?</h2>
+<p>Each table gets its own QR code. Scanning it opens your menu already linked to that table number, so the order goes to the kitchen with the right table attached. Customers can order more rounds without waving for staff.</p>
+<p>Things to decide:</p>
+<ul>
+<li>Pay at the end with staff, or pay as you order online</li>
+<li>One bill per table or split bills</li>
+<li>Whether staff must approve orders before they reach the kitchen</li>
+</ul>
+<p>You can make test QR codes for your tables with the free QR code generator in my <a href="/tools/">tools</a> while you plan the setup.</p>
+<h2 id="can-customers-order-through-whatsapp">Can customers order through WhatsApp?</h2>
+<p>Yes. Many restaurants already take orders on WhatsApp by hand, which is slow and error prone. A structured flow can send customers a menu link, collect the order and payment, then post a clean summary to the kitchen. My guide to a <a href="/blog/whatsapp-chatbot-business/">WhatsApp chatbot for business</a> explains how ordering bots work.</p>
+<h2 id="how-should-orders-reach-the-kitchen">How should orders reach the kitchen?</h2>
+<p>Orders should arrive in a format the kitchen already understands, with modifiers and notes clearly visible, and with an alert nobody can miss. A missed order is a lost customer.</p>
+<p>Options:</p>
+<ul>
+<li><strong>Kitchen printer:</strong> simple, familiar, works well for small kitchens</li>
+<li><strong>Kitchen display screen:</strong> shows order age, colour codes late orders, easy to bump when done</li>
+<li><strong>Staff alerts:</strong> a message to a tablet, Telegram or WhatsApp group</li>
+</ul>
+<p>On the <a href="/work/cge/">Common Ground Engineering site</a>, a call booked on the page triggers an instant Telegram message to the team. The same kind of instant alert is what you want when a new order comes in.</p>
+<h2 id="should-i-use-an-ordering-platform-or-build-my-own">Should I use an ordering platform or build my own?</h2>
+<p>Use an existing ordering platform if your menu and delivery setup are standard and the monthly fee is reasonable. Build your own when you run several branches with different menus, need custom delivery logic, want loyalty and ordering in one app, or want to avoid long term per order fees.</p>
+<p>Questions to ask before deciding:</p>
+<ul>
+<li>How many orders per week, and what does each platform charge per order?</li>
+<li>Do you need different menus and prices by branch or time of day?</li>
+<li>Will you deliver yourself or through a partner?</li>
+<li>Do you want your own app in the app stores, or is a mobile website enough?</li>
+</ul>
+<p>For most restaurants, a fast mobile web ordering page is enough; an app becomes worth it when you have strong repeat customers and loyalty rewards.</p>
+<h2 id="mistakes-to-avoid">Mistakes to avoid</h2>
+<ul>
+<li><strong>A slow, image heavy menu</strong> that takes ages to load on mobile data.</li>
+<li><strong>Menus that are out of date,</strong> so customers order dishes you no longer serve.</li>
+<li><strong>No sold out toggle,</strong> leading to cancelled orders.</li>
+<li><strong>Kitchen alerts that are easy to miss</strong> during a rush.</li>
+<li><strong>Hiding delivery fees</strong> until the last step.</li>
+</ul>
+<h2 id="key-takeaways">Key takeaways</h2>
+<ul>
+<li>Your own ordering system lets regular customers order without marketplace commission.</li>
+<li>Use marketplaces for discovery and your own system for repeat orders.</li>
+<li>Fast mobile menus, clear modifiers and reliable kitchen alerts matter most.</li>
+<li>QR table ordering and WhatsApp ordering are practical additions.</li>
+<li>Build custom when branches, delivery logic or loyalty go beyond standard tools.</li>
+</ul>
+<p>I'm Evans Ademilua (Evans Large), a full stack developer and CEO of Large Technologies. If you want customers ordering directly from you, <a href="/#book">book a free call</a> and we can plan an ordering setup that fits your kitchen and your budget.</p><section class="bl-faq" aria-labelledby="faq-h"><h2 id="faq-h">Questions people ask</h2><details><summary>What is a restaurant ordering system?</summary><p>It is software that lets customers browse your menu, customise items, pay and choose pickup, delivery or dine in, then sends the order straight to your kitchen and staff.</p></details><details><summary>Do I need my own ordering system if I am on delivery apps?</summary><p>Delivery apps bring new customers but charge commission on each order. Your own ordering system lets regular customers order directly at a lower cost to you, so many restaurants use both.</p></details><details><summary>Can customers order by scanning a QR code at the table?</summary><p>Yes. A QR code on the table can open your menu on the customer&#x27;s phone, linked to the table number, so they order and sometimes pay without waiting for staff.</p></details><details><summary>How do orders reach the kitchen?</summary><p>Orders can print on a kitchen printer, appear on a kitchen display screen, or both. Staff can also get alerts on a tablet, Telegram or WhatsApp when a new order arrives.</p></details></section>
+          <section class="bl-author">
+            <img src="/images/evans-headshot-320.jpg" alt="Evans Ademilua" width="88" height="88" loading="lazy">
+            <div><b>Written by Evans Ademilua</b><p>Full stack software developer, cybersecurity enthusiast and CEO of Large Technologies. Top Rated on Upwork. I build websites, web apps, AI automation and apps for businesses worldwide.</p>
+            <p><a href="/work/">See my work</a> &nbsp;|&nbsp; <a href="https://www.upwork.com/freelancers/~018567da5396e7b2fe" target="_blank" rel="noopener">Upwork reviews</a> &nbsp;|&nbsp; <a href="https://www.linkedin.com/in/evansademilua" target="_blank" rel="noopener">LinkedIn</a></p></div>
+          </section>
+          <section class="bl-cta"><h2>Want this built for your business?</h2><p>Tell me what you need. I will reply fast with a clear plan and a price that fits your budget.</p><a class="btn primary" href="/#book">Book a free call</a></section>
+        </div>
+      </div>
+    </article>
+    <section class="bl-related" aria-label="More articles"><h2>Keep reading</h2><div class="bl-grid"><a class="bl-card" href="/blog/event-ticketing-system/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>Event Ticketing System: Sell Tickets Without Big Fees</b><span class="bl-desc">An event ticketing system sells tickets online, sends QR code tickets and checks guests in at the door. Compare platforms with your own system and features.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/booking-system-for-business/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>Booking System for Business: Build, Buy or Blend?</b><span class="bl-desc">How to choose an online booking system for a business: salons, clinics, hotels, gyms and consultants. Scheduling, payments, reminders, and when to build custom.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/gym-management-software/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>Gym Management Software: Members, Classes and Payments</b><span class="bl-desc">Gym management software handles memberships, class bookings, check ins, payments and trainer schedules. See key features, build or buy options and switching.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/hotel-booking-system/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>Hotel Booking System: Direct Bookings for Small Hotels</b><span class="bl-desc">A hotel booking system lets guests book rooms on your own website, pay securely and avoid double bookings. See what small hotels and short lets really need.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/field-service-management-app/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>Field Service Management App: Jobs, Techs and Invoices</b><span class="bl-desc">A field service management app schedules jobs, dispatches technicians, records work on site and turns jobs into invoices. See features and rollout steps.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/clinic-management-system/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>Clinic Management System: Patients, Visits and Billing</b><span class="bl-desc">A clinic management system handles appointments, patient records, consultations, billing and reports. See core modules, privacy duties and how to choose.</span><span class="bl-meta">5 min read</span></a></div></section>
+  </main>
+  <footer class="bl-foot">
+    <span>Evans Ademilua, Large Technologies</span>
+    <span><a href="/">Home</a> &nbsp;|&nbsp; <a href="/blog/">Blog</a> &nbsp;|&nbsp; <a href="/work/">Previous works</a> &nbsp;|&nbsp; <a href="/tools/">Tools</a></span>
+  </footer>
+</div>
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>

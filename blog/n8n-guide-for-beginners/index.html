@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>n8n Guide for Beginners: Build Your First Workflow | Evans Ademilua</title>
+<meta name="description" content="An n8n guide for beginners: what nodes, triggers and credentials are, how to build your first workflow step by step, and the habits that stop it breaking.">
+<meta name="theme-color" content="#f7f4ef">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Evans Ademilua blog" href="/blog/feed.xml">
+<link rel="stylesheet" href="/css/site.css">
+<link rel="stylesheet" href="/css/blog.css">
+<script src="/js/theme.js"></script>
+<script src="/js/cursor.js" defer></script>
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://evansademilua.vercel.app/blog/n8n-guide-for-beginners/">
+<meta name="author" content="Evans Ademilua">
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2026-12-10">
+<meta property="article:author" content="Evans Ademilua">
+<meta property="og:site_name" content="Evans Ademilua">
+<meta property="og:title" content="n8n Guide for Beginners: Build Your First Workflow | Evans Ademilua">
+<meta property="og:description" content="An n8n guide for beginners: what nodes, triggers and credentials are, how to build your first workflow step by step, and the habits that stop it breaking.">
+<meta property="og:url" content="https://evansademilua.vercel.app/blog/n8n-guide-for-beginners/">
+<meta property="og:image" content="https://evansademilua.vercel.app/images/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Evans Ademilua, full stack developer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="n8n Guide for Beginners: Build Your First Workflow | Evans Ademilua">
+<meta name="twitter:description" content="An n8n guide for beginners: what nodes, triggers and credentials are, how to build your first workflow step by step, and the habits that stop it breaking.">
+<meta name="twitter:image" content="https://evansademilua.vercel.app/images/og-image.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://evansademilua.vercel.app/#website","url":"https://evansademilua.vercel.app/","name":"Evans Ademilua","description":"Evans Ademilua, also known as Evans Large and Olufemi Evans Ademilua, is a full stack software developer, cybersecurity enthusiast and the CEO of Large Technologies, based in Lagos, Nigeria and working with clients worldwide. Top Rated on Upwork with 5-star client reviews, he builds websites, web apps, AI chatbots and agents, workflow automation, booking systems, client portals, dashboards, online stores, mobile and desktop apps and browser games for small businesses and startups, and runs his own apps including Presenter, a video editor and an audio studio.","inLanguage":"en","publisher":{"@id":"https://evansademilua.vercel.app/#person"}},{"@type":"Person","@id":"https://evansademilua.vercel.app/#person","name":"Evans Ademilua","alternateName":["Olufemi Ademilua","Olufemi Evans Ademilua","Evans Large"],"url":"https://evansademilua.vercel.app/","image":"https://evansademilua.vercel.app/images/evans-headshot.jpg","jobTitle":"Full Stack Software Developer, CEO of Large Technologies","description":"Evans Ademilua, also known as Evans Large and Olufemi Evans Ademilua, is a full stack software developer, cybersecurity enthusiast and the CEO of Large Technologies, based in Lagos, Nigeria and working with clients worldwide. Top Rated on Upwork with 5-star client reviews, he builds websites, web apps, AI chatbots and agents, workflow automation, booking systems, client portals, dashboards, online stores, mobile and desktop apps and browser games for small businesses and startups, and runs his own apps including Presenter, a video editor and an audio studio.","address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"worksFor":{"@id":"https://evansademilua.vercel.app/#org"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Obafemi Awolowo University"},"knowsAbout":["Full-stack web development","Web development","Web design","Video, PDF, image and QR code tools","Python","FastAPI","React","Next.js","TypeScript","PostgreSQL","Supabase","Workflow automation","n8n","Zapier","Make.com","LLM and AI integration","AI agents","AI chatbots","Bubble.io","Client portals","Booking systems","Dashboards","E-commerce","Payment integration","Mobile app development","Desktop app development","Electron","Browser games","Chrome extensions","API integration","Cybersecurity","Website design","SaaS and MVP development"],"sameAs":["https://www.linkedin.com/in/evansademilua","https://www.upwork.com/freelancers/~018567da5396e7b2fe","https://github.com/Evansrite1"]},{"@type":"Organization","@id":"https://evansademilua.vercel.app/#org","name":"Large Technologies","url":"https://evansademilua.vercel.app/","logo":"https://evansademilua.vercel.app/favicon-192.png","founder":{"@id":"https://evansademilua.vercel.app/#person"},"description":"Software studio led by Evans Ademilua that builds websites, web apps, AI automation, booking systems, client portals and dashboards for businesses worldwide.","sameAs":["https://www.linkedin.com/in/evansademilua","https://www.upwork.com/freelancers/~018567da5396e7b2fe","https://github.com/Evansrite1"]},{"@type":"ProfessionalService","@id":"https://evansademilua.vercel.app/#service","name":"Large Technologies: software development by Evans Ademilua","url":"https://evansademilua.vercel.app/","image":"https://evansademilua.vercel.app/images/og-image.jpg","provider":{"@id":"https://evansademilua.vercel.app/#person"},"parentOrganization":{"@id":"https://evansademilua.vercel.app/#org"},"address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"areaServed":"Worldwide","knowsLanguage":"en","serviceType":["Website design and development","Web app and SaaS development","AI chatbots and AI agents","Workflow and business automation (n8n, Zapier, Make)","Booking and appointment systems","Client portals and membership platforms","Custom dashboards and internal tools","E-commerce and payment integration","Mobile and desktop app development","Browser game development","Chrome extensions and API integrations","Website redesign and speed optimization"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"What Evans builds","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website design and development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Web app and SaaS development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI chatbots and AI agents"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Workflow and business automation (n8n, Zapier, Make)"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Booking and appointment systems"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Client portals and membership platforms"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Custom dashboards and internal tools"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"E-commerce and payment integration"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Mobile and desktop app development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Browser game development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Chrome extensions and API integrations"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website redesign and speed optimization"}}]}},{"@type":"BlogPosting","@id":"https://evansademilua.vercel.app/blog/n8n-guide-for-beginners/#article","headline":"n8n Guide for Beginners: Build Your First Workflow","description":"An n8n guide for beginners: what nodes, triggers and credentials are, how to build your first workflow step by step, and the habits that stop it breaking.","url":"https://evansademilua.vercel.app/blog/n8n-guide-for-beginners/","mainEntityOfPage":"https://evansademilua.vercel.app/blog/n8n-guide-for-beginners/","datePublished":"2026-12-10","dateModified":"2026-12-10","author":{"@id":"https://evansademilua.vercel.app/#person"},"publisher":{"@id":"https://evansademilua.vercel.app/#org"},"image":"https://evansademilua.vercel.app/images/og-image.jpg","articleSection":"AI and automation","keywords":"n8n developer, n8n developer agent, workflow automation, workflow automation tools, workflow automation software, workflow automation ai, workflow automation platforms, process automation for small business, ai workflow automation for small business, ai automation setup for small businesses, ai automation tools for small businesses, api integration, api integration for website, api integration for ai, build saas with n8n, business process automation with ai agents, workflow automation specialist","wordCount":1357,"inLanguage":"en","isPartOf":{"@id":"https://evansademilua.vercel.app/blog/#blog"},"about":"AI and automation","timeRequired":"PT6M","speakable":{"@type":"SpeakableSpecification","cssSelector":[".bl-lead",".bl-body > p:first-of-type","#key-takeaways + ul"]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://evansademilua.vercel.app/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://evansademilua.vercel.app/blog/"},{"@type":"ListItem","position":3,"name":"AI and automation","item":"https://evansademilua.vercel.app/blog/topic/ai-and-automation/"},{"@type":"ListItem","position":4,"name":"n8n Guide for Beginners: Build Your First Workflow","item":"https://evansademilua.vercel.app/blog/n8n-guide-for-beginners/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is n8n hard to learn for a beginner?","acceptedAnswer":{"@type":"Answer","text":"n8n is learnable without coding if you start with one simple workflow. The ideas you need are triggers, nodes, credentials and expressions. Custom code is optional and only needed for unusual jobs."}},{"@type":"Question","name":"Do I need to self-host n8n to get started?","acceptedAnswer":{"@type":"Answer","text":"No. The easiest start is n8n's cloud version, which needs no server. Self-hosting makes sense later if you want lower running costs at volume or need data on your own server."}},{"@type":"Question","name":"What should my first n8n workflow be?","acceptedAnswer":{"@type":"Answer","text":"Pick something small that already happens often, such as sending a Slack or Telegram alert when a website form is submitted. It teaches triggers, data mapping and testing in under an hour."}},{"@type":"Question","name":"Can n8n use AI?","acceptedAnswer":{"@type":"Answer","text":"Yes. n8n has AI nodes, including agent nodes that can call tools, read data and decide what to do next. Start with simple AI steps such as summarising or sorting text before building agents."}},{"@type":"Question","name":"When should I hire an n8n developer?","acceptedAnswer":{"@type":"Answer","text":"Hire help when a workflow touches money, customer data or several apps, when you need self-hosting set up securely, or when failures would go unnoticed and cost you sales."}}]}]}</script>
+</head>
+<body>
+<div class="wrap">
+  <header class="site">
+    <a class="mark" href="/"><span class="name">Evans Ademilua</span></a>
+    <nav class="site" aria-label="Main">
+      <a href="/work/">Previous works</a>
+      <a href="/tools/">Tools</a>
+      <a href="/#book" class="nav-cta">Book a free call</a>
+    </nav>
+  </header>
+  <main id="main" class="bl-main">
+    <nav class="bl-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>/</span> <a href="/blog/">Blog</a> <span>/</span> <a href="/blog/topic/ai-and-automation/">AI and automation</a></nav>
+    <article class="bl-article" style="--c:#ff5b52">
+      <header class="bl-head">
+        <span class="bl-cat">AI and automation</span>
+        <h1>n8n Guide for Beginners: Build Your First Workflow</h1>
+        <p class="bl-lead">An n8n guide for beginners: what nodes, triggers and credentials are, how to build your first workflow step by step, and the habits that stop it breaking.</p>
+        <p class="bl-by"><img src="/images/evans-headshot-320.jpg" alt="" width="40" height="40"><span><b>Evans Ademilua</b><br>10 December 2026 &middot; 6 min read</span></p>
+      </header>
+      <div class="bl-layout">
+        <aside class="bl-toc" aria-label="In this article"><b>In this article</b><ol><li><a href="#what-is-n8n-in-plain-words">What is n8n, in plain words?</a></li><li><a href="#what-are-the-key-words-you-need-to-know">What are the key words you need to know?</a></li><li><a href="#how-do-i-build-my-first-n8n-workflow">How do I build my first n8n workflow?</a></li><li><a href="#which-nodes-will-i-use-most">Which nodes will I use most?</a></li><li><a href="#how-do-ai-steps-and-agents-work-in-n8n">How do AI steps and agents work in n8n?</a></li><li><a href="#what-mistakes-do-beginners-make-in-n8n">What mistakes do beginners make in n8n?</a></li><li><a href="#cloud-or-self-hosted-which-should-a-beginner-pick">Cloud or self-hosted: which should a beginner pick?</a></li><li><a href="#can-you-build-a-product-on-n8n">Can you build a product on n8n?</a></li><li><a href="#key-takeaways">Key takeaways</a></li></ol></aside>
+        <div class="bl-body"><p>n8n is a workflow automation tool that connects your apps so that when something happens in one (a form is filled, an email arrives, a payment lands), a chain of steps runs automatically in others. You build those chains on a visual canvas, and you can use n8n in their cloud or on your own server. This n8n guide for beginners walks you through the ideas, then a first workflow you can build today.</p>
+<p>If you are still deciding which tool to use at all, read <a href="/blog/n8n-vs-zapier-vs-make/">n8n vs Zapier vs Make: Which Automation Tool to Choose</a> first. This article assumes you have picked n8n and want to get going.</p>
+<h2 id="what-is-n8n-in-plain-words">What is n8n, in plain words?</h2>
+<p>n8n is a canvas where you connect boxes called nodes, and each node does one job, such as reading a form, filtering data or sending a message. Data flows left to right from one node to the next.</p>
+<p>Think of it as a recipe card for your computer. The first node is the trigger (what starts the recipe). Every node after it is a step. When the trigger fires, n8n runs every step in order and records the result as an execution, which you can open later to see exactly what happened.</p>
+<h2 id="what-are-the-key-words-you-need-to-know">What are the key words you need to know?</h2>
+<p>You only need six terms to read any n8n workflow, and once they click, the editor stops feeling technical.</p>
+<table>
+<thead>
+<tr>
+<th>Term</th>
+<th>What it means</th>
+<th>Everyday example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Workflow</td>
+<td>The whole chain of steps</td>
+<td>"New enquiry to Slack alert"</td>
+</tr>
+<tr>
+<td>Trigger node</td>
+<td>The event that starts it</td>
+<td>A form submission, a schedule, a webhook</td>
+</tr>
+<tr>
+<td>Node</td>
+<td>One step that does one job</td>
+<td>Add a row to Google Sheets</td>
+</tr>
+<tr>
+<td>Credential</td>
+<td>A saved, encrypted login for an app</td>
+<td>Your Gmail or Slack connection</td>
+</tr>
+<tr>
+<td>Expression</td>
+<td>A small formula that pulls data from earlier steps</td>
+<td>Using the customer's name from the form</td>
+</tr>
+<tr>
+<td>Execution</td>
+<td>One run of the workflow, with its data</td>
+<td>Tuesday 10:14, success</td>
+</tr>
+</tbody>
+</table>
+<p>A useful habit: when a node confuses you, run the workflow and click the node to see the exact data that went in and came out. Most beginner problems are solved by looking rather than guessing.</p>
+<h2 id="how-do-i-build-my-first-n8n-workflow">How do I build my first n8n workflow?</h2>
+<p>Start with a workflow that sends an alert to your phone when someone fills in a form on your website. It is small, useful, and teaches every core skill.</p>
+<ol>
+<li><strong>Create an account.</strong> Sign up for n8n cloud, or use an existing self-hosted install if someone set one up for you.</li>
+<li><strong>Add a trigger.</strong> Create a new workflow and add a Webhook node or your form tool's trigger node (many form builders have one). Copy the test URL it gives you.</li>
+<li><strong>Send test data.</strong> Point your form at the test URL, or submit the form once. The trigger should show the fields it received: name, email, message.</li>
+<li><strong>Add a filter.</strong> Add an IF node that checks the email field is not empty. This stops spam or broken submissions moving forward.</li>
+<li><strong>Add the action.</strong> On the "true" branch, add a Slack, Telegram or email node. Connect your credential, then use expressions to write a message like "New enquiry from {name}: {message}".</li>
+<li><strong>Test the whole thing.</strong> Click "Test workflow" and submit the form again. Check the message arrives and looks right.</li>
+<li><strong>Activate it.</strong> Switch the workflow to active. Remember that webhook triggers have a test URL and a production URL; your form must point at the production one once you go live.</li>
+</ol>
+<p>That last point trips up many beginners: the workflow works in testing, then nothing happens live because the form still points at the test address.</p>
+<p>This is the same pattern behind the Common Ground Engineering site (<a href="/work/cge/">see it</a>), where a booked call on the page sends the team a Telegram message straight away. Small, but nothing waits in an inbox.</p>
+<h2 id="which-nodes-will-i-use-most">Which nodes will I use most?</h2>
+<p>A handful of core nodes cover most small business workflows, and learning them well matters more than knowing hundreds of app integrations.</p>
+<ul>
+<li><strong>Schedule Trigger:</strong> runs a workflow every hour, day or week. Good for reports and checks.</li>
+<li><strong>Webhook:</strong> gives you a URL that other tools can send data to. The universal trigger. It is the most flexible way to start a workflow.</li>
+<li><strong>IF and Switch:</strong> make decisions. IF has two paths; Switch has many.</li>
+<li><strong>Edit Fields (Set):</strong> reshape data, rename fields, add fixed values.</li>
+<li><strong>HTTP Request:</strong> talk to any app with an API, even if n8n has no ready-made node for it. This is how n8n reaches tools outside its library.</li>
+<li><strong>Merge:</strong> combine data from two branches.</li>
+<li><strong>Wait:</strong> pause for minutes or days, or until someone responds.</li>
+<li><strong>Code:</strong> run a few lines of JavaScript or Python when nothing else fits.</li>
+</ul>
+<h2 id="how-do-ai-steps-and-agents-work-in-n8n">How do AI steps and agents work in n8n?</h2>
+<p>n8n has AI nodes that send text to a language model and return an answer, plus agent nodes that can choose which tools to use to finish a task. Start with the simple kind.</p>
+<p>Good first AI steps:</p>
+<ul>
+<li>Summarise a long enquiry into two lines before it goes to Slack.</li>
+<li>Sort incoming messages into "sales", "support" or "spam".</li>
+<li>Pull a name, date and budget out of a free-text email.</li>
+</ul>
+<p>Agents are more powerful and less predictable. An n8n developer agent setup might read an email, look up the customer in your CRM, check an order, then draft a reply. That is impressive, but it needs careful testing, limits on what the agent can touch, and a human check before anything goes to a customer.</p>
+<h2 id="what-mistakes-do-beginners-make-in-n8n">What mistakes do beginners make in n8n?</h2>
+<p>Most beginner mistakes are about testing, naming and forgetting that live workflows need watching.</p>
+<ul>
+<li><strong>Leaving the test URL in place.</strong> Check it every time.</li>
+<li><strong>No error workflow.</strong> n8n lets you set an error workflow that runs when another fails. Point it at a Slack or email alert. Otherwise failures are silent.</li>
+<li><strong>Vague names.</strong> "Workflow 7" and "HTTP Request3" mean nothing in three months. Name nodes after what they do.</li>
+<li><strong>Building one giant workflow.</strong> Split big jobs into smaller workflows that call each other. They are easier to test and fix.</li>
+<li><strong>Pasting secrets into nodes.</strong> Keep API keys in credentials, not typed into text fields where anyone with access can read them.</li>
+<li><strong>Never checking executions.</strong> Open the executions list weekly for the first month. You will spot odd data before it becomes a problem.</li>
+</ul>
+<h2 id="cloud-or-self-hosted-which-should-a-beginner-pick">Cloud or self-hosted: which should a beginner pick?</h2>
+<p>For a beginner, n8n cloud is usually the right start because there is no server to manage. Self-hosting is a later decision based on volume, cost and data rules.</p>
+<p>Self-hosting can lower costs for heavy use and keeps data under your control, but you own updates, backups and security. I cover it step by step in <a href="/blog/self-host-n8n/">How to Self-Host n8n Safely: A Business Owner's Guide</a>. Check current pricing and licence terms first.</p>
+<h2 id="can-you-build-a-product-on-n8n">Can you build a product on n8n?</h2>
+<p>You can, and some founders build SaaS with n8n as the engine for an early version. It is a fast way to test whether customers want something before paying for a full codebase.</p>
+<p>The trade-offs: the licence has conditions for some commercial uses, and a product with many customers usually outgrows a visual tool. Treat it as a prototype route.</p>
+<h2 id="key-takeaways">Key takeaways</h2>
+<ul>
+<li>n8n connects apps through workflows made of a trigger plus nodes, and every run is saved as an execution you can inspect.</li>
+<li>Build a small, useful first workflow, such as a form alert, to learn triggers, expressions and testing.</li>
+<li>Always switch to the production webhook URL and set an error workflow before you rely on anything.</li>
+<li>Start AI with summarising and sorting; treat agents as a later step with limits and human review.</li>
+<li>Begin on n8n cloud and only self-host when volume or data rules justify it.</li>
+</ul>
+<p>I'm Evans Ademilua (Evans Large), a full stack developer and CEO of Large Technologies, and n8n automation is part of the client work I do on Upwork. If you have built a first workflow and want help making it reliable, or want a second pair of eyes before it handles real customers, book a free call at <a href="/#book">my booking page</a>.</p><section class="bl-faq" aria-labelledby="faq-h"><h2 id="faq-h">Questions people ask</h2><details><summary>Is n8n hard to learn for a beginner?</summary><p>n8n is learnable without coding if you start with one simple workflow. The ideas you need are triggers, nodes, credentials and expressions. Custom code is optional and only needed for unusual jobs.</p></details><details><summary>Do I need to self-host n8n to get started?</summary><p>No. The easiest start is n8n&#x27;s cloud version, which needs no server. Self-hosting makes sense later if you want lower running costs at volume or need data on your own server.</p></details><details><summary>What should my first n8n workflow be?</summary><p>Pick something small that already happens often, such as sending a Slack or Telegram alert when a website form is submitted. It teaches triggers, data mapping and testing in under an hour.</p></details><details><summary>Can n8n use AI?</summary><p>Yes. n8n has AI nodes, including agent nodes that can call tools, read data and decide what to do next. Start with simple AI steps such as summarising or sorting text before building agents.</p></details><details><summary>When should I hire an n8n developer?</summary><p>Hire help when a workflow touches money, customer data or several apps, when you need self-hosting set up securely, or when failures would go unnoticed and cost you sales.</p></details></section>
+          <section class="bl-author">
+            <img src="/images/evans-headshot-320.jpg" alt="Evans Ademilua" width="88" height="88" loading="lazy">
+            <div><b>Written by Evans Ademilua</b><p>Full stack software developer, cybersecurity enthusiast and CEO of Large Technologies. Top Rated on Upwork. I build websites, web apps, AI automation and apps for businesses worldwide.</p>
+            <p><a href="/work/">See my work</a> &nbsp;|&nbsp; <a href="https://www.upwork.com/freelancers/~018567da5396e7b2fe" target="_blank" rel="noopener">Upwork reviews</a> &nbsp;|&nbsp; <a href="https://www.linkedin.com/in/evansademilua" target="_blank" rel="noopener">LinkedIn</a></p></div>
+          </section>
+          <section class="bl-cta"><h2>Want this built for your business?</h2><p>Tell me what you need. I will reply fast with a clear plan and a price that fits your budget.</p><a class="btn primary" href="/#book">Book a free call</a></section>
+        </div>
+      </div>
+    </article>
+    <section class="bl-related" aria-label="More articles"><h2>Keep reading</h2><div class="bl-grid"><a class="bl-card" href="/blog/n8n-vs-zapier-vs-make/" data-cat="AI and automation" style="--c:#ff5b52"><span class="bl-cat">AI and automation</span><b>n8n vs Zapier vs Make: Which Automation Tool to Choose</b><span class="bl-desc">A practical comparison of n8n vs Zapier vs Make for business automation, CRM and lead generation workflows, and when to hire an n8n developer or Zapier expert.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/self-host-n8n/" data-cat="AI and automation" style="--c:#ff5b52"><span class="bl-cat">AI and automation</span><b>How to Self-Host n8n Safely: A Business Owner&#x27;s Guide</b><span class="bl-desc">How to self-host n8n: when it makes sense, server and database choices, Docker setup, HTTPS, the encryption key, backups, updates and the real running costs.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/ai-automation-small-business/" data-cat="AI and automation" style="--c:#ff5b52"><span class="bl-cat">AI and automation</span><b>AI Automation for Small Business: What to Automate First</b><span class="bl-desc">A plain guide to AI automation for small business: which tasks to automate first, how workflow automation works, what drives cost, and the risks to watch.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/automation-security/" data-cat="AI and automation" style="--c:#ff5b52"><span class="bl-cat">AI and automation</span><b>Automation Security: Protect Your Workflows and Data</b><span class="bl-desc">Automation security for small businesses: protecting API keys, limiting access, securing webhooks, handling personal data and defending AI steps from injection.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/lead-generation-automation/" data-cat="AI and automation" style="--c:#ff5b52"><span class="bl-cat">AI and automation</span><b>Lead Generation Automation: Never Lose an Enquiry</b><span class="bl-desc">A practical guide to lead generation automation: capture every enquiry, reply fast, follow up on time and keep your CRM updated without copy and paste.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/openai-api-integration/" data-cat="AI and automation" style="--c:#ff5b52"><span class="bl-cat">AI and automation</span><b>OpenAI API Integration: Add AI to Your App or Website</b><span class="bl-desc">A plain guide to OpenAI API integration and other LLM APIs like Claude: how adding AI to an existing app works, what it costs to run, and how to protect data.</span><span class="bl-meta">7 min read</span></a></div></section>
+  </main>
+  <footer class="bl-foot">
+    <span>Evans Ademilua, Large Technologies</span>
+    <span><a href="/">Home</a> &nbsp;|&nbsp; <a href="/blog/">Blog</a> &nbsp;|&nbsp; <a href="/work/">Previous works</a> &nbsp;|&nbsp; <a href="/tools/">Tools</a></span>
+  </footer>
+</div>
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Employee Portal: Features, Examples and How to Build One | Evans Ademilua</title>
+<meta name="description" content="An employee portal is a private hub where staff find documents, requests, schedules and news. See which features matter, who needs one and how to build it.">
+<meta name="theme-color" content="#f7f4ef">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Evans Ademilua blog" href="/blog/feed.xml">
+<link rel="stylesheet" href="/css/site.css">
+<link rel="stylesheet" href="/css/blog.css">
+<script src="/js/theme.js"></script>
+<script src="/js/cursor.js" defer></script>
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://evansademilua.vercel.app/blog/employee-portal/">
+<meta name="author" content="Evans Ademilua">
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2026-12-10">
+<meta property="article:author" content="Evans Ademilua">
+<meta property="og:site_name" content="Evans Ademilua">
+<meta property="og:title" content="Employee Portal: Features, Examples and How to Build One | Evans Ademilua">
+<meta property="og:description" content="An employee portal is a private hub where staff find documents, requests, schedules and news. See which features matter, who needs one and how to build it.">
+<meta property="og:url" content="https://evansademilua.vercel.app/blog/employee-portal/">
+<meta property="og:image" content="https://evansademilua.vercel.app/images/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Evans Ademilua, full stack developer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Employee Portal: Features, Examples and How to Build One | Evans Ademilua">
+<meta name="twitter:description" content="An employee portal is a private hub where staff find documents, requests, schedules and news. See which features matter, who needs one and how to build it.">
+<meta name="twitter:image" content="https://evansademilua.vercel.app/images/og-image.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://evansademilua.vercel.app/#website","url":"https://evansademilua.vercel.app/","name":"Evans Ademilua","description":"Evans Ademilua, also known as Evans Large and Olufemi Evans Ademilua, is a full stack software developer, cybersecurity enthusiast and the CEO of Large Technologies, based in Lagos, Nigeria and working with clients worldwide. Top Rated on Upwork with 5-star client reviews, he builds websites, web apps, AI chatbots and agents, workflow automation, booking systems, client portals, dashboards, online stores, mobile and desktop apps and browser games for small businesses and startups, and runs his own apps including Presenter, a video editor and an audio studio.","inLanguage":"en","publisher":{"@id":"https://evansademilua.vercel.app/#person"}},{"@type":"Person","@id":"https://evansademilua.vercel.app/#person","name":"Evans Ademilua","alternateName":["Olufemi Ademilua","Olufemi Evans Ademilua","Evans Large"],"url":"https://evansademilua.vercel.app/","image":"https://evansademilua.vercel.app/images/evans-headshot.jpg","jobTitle":"Full Stack Software Developer, CEO of Large Technologies","description":"Evans Ademilua, also known as Evans Large and Olufemi Evans Ademilua, is a full stack software developer, cybersecurity enthusiast and the CEO of Large Technologies, based in Lagos, Nigeria and working with clients worldwide. Top Rated on Upwork with 5-star client reviews, he builds websites, web apps, AI chatbots and agents, workflow automation, booking systems, client portals, dashboards, online stores, mobile and desktop apps and browser games for small businesses and startups, and runs his own apps including Presenter, a video editor and an audio studio.","address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"worksFor":{"@id":"https://evansademilua.vercel.app/#org"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Obafemi Awolowo University"},"knowsAbout":["Full-stack web development","Web development","Web design","Video, PDF, image and QR code tools","Python","FastAPI","React","Next.js","TypeScript","PostgreSQL","Supabase","Workflow automation","n8n","Zapier","Make.com","LLM and AI integration","AI agents","AI chatbots","Bubble.io","Client portals","Booking systems","Dashboards","E-commerce","Payment integration","Mobile app development","Desktop app development","Electron","Browser games","Chrome extensions","API integration","Cybersecurity","Website design","SaaS and MVP development"],"sameAs":["https://www.linkedin.com/in/evansademilua","https://www.upwork.com/freelancers/~018567da5396e7b2fe","https://github.com/Evansrite1"]},{"@type":"Organization","@id":"https://evansademilua.vercel.app/#org","name":"Large Technologies","url":"https://evansademilua.vercel.app/","logo":"https://evansademilua.vercel.app/favicon-192.png","founder":{"@id":"https://evansademilua.vercel.app/#person"},"description":"Software studio led by Evans Ademilua that builds websites, web apps, AI automation, booking systems, client portals and dashboards for businesses worldwide.","sameAs":["https://www.linkedin.com/in/evansademilua","https://www.upwork.com/freelancers/~018567da5396e7b2fe","https://github.com/Evansrite1"]},{"@type":"ProfessionalService","@id":"https://evansademilua.vercel.app/#service","name":"Large Technologies: software development by Evans Ademilua","url":"https://evansademilua.vercel.app/","image":"https://evansademilua.vercel.app/images/og-image.jpg","provider":{"@id":"https://evansademilua.vercel.app/#person"},"parentOrganization":{"@id":"https://evansademilua.vercel.app/#org"},"address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"areaServed":"Worldwide","knowsLanguage":"en","serviceType":["Website design and development","Web app and SaaS development","AI chatbots and AI agents","Workflow and business automation (n8n, Zapier, Make)","Booking and appointment systems","Client portals and membership platforms","Custom dashboards and internal tools","E-commerce and payment integration","Mobile and desktop app development","Browser game development","Chrome extensions and API integrations","Website redesign and speed optimization"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"What Evans builds","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website design and development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Web app and SaaS development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI chatbots and AI agents"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Workflow and business automation (n8n, Zapier, Make)"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Booking and appointment systems"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Client portals and membership platforms"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Custom dashboards and internal tools"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"E-commerce and payment integration"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Mobile and desktop app development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Browser game development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Chrome extensions and API integrations"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website redesign and speed optimization"}}]}},{"@type":"BlogPosting","@id":"https://evansademilua.vercel.app/blog/employee-portal/#article","headline":"Employee Portal: Features, Examples and How to Build One","description":"An employee portal is a private hub where staff find documents, requests, schedules and news. See which features matter, who needs one and how to build it.","url":"https://evansademilua.vercel.app/blog/employee-portal/","mainEntityOfPage":"https://evansademilua.vercel.app/blog/employee-portal/","datePublished":"2026-12-10","dateModified":"2026-12-10","author":{"@id":"https://evansademilua.vercel.app/#person"},"publisher":{"@id":"https://evansademilua.vercel.app/#org"},"image":"https://evansademilua.vercel.app/images/og-image.jpg","articleSection":"Apps and systems","keywords":"employee portal, employee self service portal, staff portal, intranet for small business, custom web application, customer portal development, client portal app, admin panel development, admin dashboard development, custom web application development cost, web app development, create an app for small business, internal tools","wordCount":1071,"inLanguage":"en","isPartOf":{"@id":"https://evansademilua.vercel.app/blog/#blog"},"about":"Apps and systems","timeRequired":"PT5M","speakable":{"@type":"SpeakableSpecification","cssSelector":[".bl-lead",".bl-body > p:first-of-type","#key-takeaways + ul"]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://evansademilua.vercel.app/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://evansademilua.vercel.app/blog/"},{"@type":"ListItem","position":3,"name":"Apps and systems","item":"https://evansademilua.vercel.app/blog/topic/apps-and-systems/"},{"@type":"ListItem","position":4,"name":"Employee Portal: Features, Examples and How to Build One","item":"https://evansademilua.vercel.app/blog/employee-portal/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is an employee portal?","acceptedAnswer":{"@type":"Answer","text":"An employee portal is a private, logged in website or app where staff find company information and do routine tasks themselves, such as checking schedules, requesting leave, downloading payslips and reading announcements."}},{"@type":"Question","name":"What is the difference between an employee portal and an intranet?","acceptedAnswer":{"@type":"Answer","text":"The terms overlap. An intranet traditionally focuses on sharing news and documents, while an employee portal adds self service tasks such as leave requests, forms and personal records."}},{"@type":"Question","name":"Does a small business need an employee portal?","acceptedAnswer":{"@type":"Answer","text":"Not always. With a handful of staff, a shared drive and a group chat may be enough. A portal becomes worth it when staff work in shifts or locations, HR questions eat management time, or documents keep getting lost."}},{"@type":"Question","name":"Can an employee portal work on phones?","acceptedAnswer":{"@type":"Answer","text":"Yes, and it should. Many staff, especially in retail, hospitality, construction and healthcare, never sit at a desk, so a mobile friendly portal or a progressive web app is usually the right choice."}}]}]}</script>
+</head>
+<body>
+<div class="wrap">
+  <header class="site">
+    <a class="mark" href="/"><span class="name">Evans Ademilua</span></a>
+    <nav class="site" aria-label="Main">
+      <a href="/work/">Previous works</a>
+      <a href="/tools/">Tools</a>
+      <a href="/#book" class="nav-cta">Book a free call</a>
+    </nav>
+  </header>
+  <main id="main" class="bl-main">
+    <nav class="bl-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>/</span> <a href="/blog/">Blog</a> <span>/</span> <a href="/blog/topic/apps-and-systems/">Apps and systems</a></nav>
+    <article class="bl-article" style="--c:#9b6bff">
+      <header class="bl-head">
+        <span class="bl-cat">Apps and systems</span>
+        <h1>Employee Portal: Features, Examples and How to Build One</h1>
+        <p class="bl-lead">An employee portal is a private hub where staff find documents, requests, schedules and news. See which features matter, who needs one and how to build it.</p>
+        <p class="bl-by"><img src="/images/evans-headshot-320.jpg" alt="" width="40" height="40"><span><b>Evans Ademilua</b><br>10 December 2026 &middot; 5 min read</span></p>
+      </header>
+      <div class="bl-layout">
+        <aside class="bl-toc" aria-label="In this article"><b>In this article</b><ol><li><a href="#what-does-an-employee-portal-do">What does an employee portal do?</a></li><li><a href="#which-features-should-an-employee-portal-have">Which features should an employee portal have?</a></li><li><a href="#who-needs-an-employee-portal-most">Who needs an employee portal most?</a></li><li><a href="#should-i-buy-employee-portal-software-or-build-one">Should I buy employee portal software or build one?</a></li><li><a href="#how-is-an-employee-portal-different-from-a-client-portal">How is an employee portal different from a client portal?</a></li><li><a href="#what-makes-staff-actually-use-the-portal">What makes staff actually use the portal?</a></li><li><a href="#how-do-i-plan-an-employee-portal">How do I plan an employee portal?</a></li><li><a href="#security-and-privacy-considerations">Security and privacy considerations</a></li><li><a href="#mistakes-to-avoid">Mistakes to avoid</a></li><li><a href="#key-takeaways">Key takeaways</a></li></ol></aside>
+        <div class="bl-body"><p>An employee portal is a private website or app where staff log in to find what they need and handle routine tasks themselves: schedules, leave requests, payslips, policies, training and company news. It replaces the stream of "where is the form for..." messages that land on managers every day. This guide explains which features matter, which businesses benefit most and how to plan a portal people actually use.</p>
+<h2 id="what-does-an-employee-portal-do">What does an employee portal do?</h2>
+<p>An employee portal gives every staff member one place for information and requests that would otherwise go through a manager, HR or a messy shared drive. Its job is to make simple things self service.</p>
+<p>Typical jobs a portal takes over:</p>
+<ul>
+<li>"What shift am I on next week?"</li>
+<li>"Can I take Friday off?"</li>
+<li>"Where is the latest uniform policy?"</li>
+<li>"Can you resend my payslip from March?"</li>
+<li>"Who do I call if the delivery van breaks down?"</li>
+</ul>
+<p>Each of those questions is small. Multiply them by every employee, every week, and they become a real cost.</p>
+<h2 id="which-features-should-an-employee-portal-have">Which features should an employee portal have?</h2>
+<p>Start with the features that remove the most repeated questions in your business. The table below is a practical way to sort them.</p>
+<table>
+<thead>
+<tr>
+<th>Feature</th>
+<th>What it replaces</th>
+<th>Who benefits most</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Staff directory</td>
+<td>Phone lists in chats</td>
+<td>Growing teams, multiple sites</td>
+</tr>
+<tr>
+<td>Document library</td>
+<td>Shared drive chaos</td>
+<td>Everyone</td>
+</tr>
+<tr>
+<td>Announcements and news</td>
+<td>Group chat noise</td>
+<td>Teams across locations</td>
+</tr>
+<tr>
+<td>Leave and time off requests</td>
+<td>Paper forms, WhatsApp</td>
+<td>Shift based businesses</td>
+</tr>
+<tr>
+<td>Schedules and rotas</td>
+<td>Printed rotas, screenshots</td>
+<td>Retail, hospitality, care</td>
+</tr>
+<tr>
+<td>Payslips and tax documents</td>
+<td>HR emailing files</td>
+<td>Any business with payroll</td>
+</tr>
+<tr>
+<td>Onboarding checklists</td>
+<td>Verbal handovers</td>
+<td>Businesses hiring often</td>
+</tr>
+<tr>
+<td>Training and policy sign off</td>
+<td>"Did you read it?"</td>
+<td>Regulated industries</td>
+</tr>
+<tr>
+<td>Expense claims</td>
+<td>Receipts in envelopes</td>
+<td>Field and sales teams</td>
+</tr>
+</tbody>
+</table>
+<p>You do not need all of these on day one. Many good portals launch with a directory, documents, announcements and one request type, then grow.</p>
+<h2 id="who-needs-an-employee-portal-most">Who needs an employee portal most?</h2>
+<p>Businesses with staff spread across shifts or locations get the most from a portal, because those are the people a manager cannot just turn and talk to.</p>
+<p>Strong candidates include:</p>
+<ul>
+<li><strong>Retail chains and restaurants</strong> with rotating shifts</li>
+<li><strong>Care homes and clinics</strong> where policies and training must be signed off</li>
+<li><strong>Construction and field service companies</strong> whose teams are rarely in the office</li>
+<li><strong>Schools and churches</strong> with staff and volunteers</li>
+<li><strong>Organisations with several branches</strong> that need consistent information everywhere</li>
+</ul>
+<p>If all your staff sit in one room and ask each other questions, you probably do not need one yet.</p>
+<h2 id="should-i-buy-employee-portal-software-or-build-one">Should I buy employee portal software or build one?</h2>
+<p>Buy if your needs are standard and an HR platform already includes a decent portal. Build a custom employee portal when you need it to fit unusual processes, connect to your own systems or work for several organisations or locations with different rules.</p>
+<p>Off the shelf HR suites often include a portal for leave, payslips and documents. They are a good choice for standard office teams. A custom build makes more sense when:</p>
+<ul>
+<li>Your schedules, approvals or certifications follow rules no product supports</li>
+<li>You want the portal joined up with your own operations, CRM or job tracking</li>
+<li>You pay per employee and headcount is large or seasonal</li>
+<li>You need a strong brand experience for staff, for example in franchises</li>
+</ul>
+<p>Weigh the monthly fees of a product against the one time cost and fit of a custom build. If HR is your main need, read my guide to an <a href="/blog/hr-management-system/">HR management system</a>.</p>
+<h2 id="how-is-an-employee-portal-different-from-a-client-portal">How is an employee portal different from a client portal?</h2>
+<p>An employee portal serves your own team, while a client portal serves customers. The technology is similar: secure logins, permissions, documents and messages. The difference is whose work sits inside it.</p>
+<p>I built <a href="/work/caretrac/">CareTRAC</a>, a live client portal where builders and homeowners share progress, photos and approvals. The same building blocks (roles, permissions, file sharing, an activity record) power a good employee portal. My <a href="/blog/client-portal-guide/">client portal guide</a> covers the customer facing version.</p>
+<h2 id="what-makes-staff-actually-use-the-portal">What makes staff actually use the portal?</h2>
+<p>Staff use a portal when it is the fastest way to get something done. If asking a manager on WhatsApp is still quicker, the portal will be ignored.</p>
+<p>Things that drive adoption:</p>
+<ul>
+<li><strong>Easy login,</strong> ideally with company email or a phone friendly sign in</li>
+<li><strong>Mobile first design</strong> for people who are on their feet</li>
+<li><strong>Notifications</strong> when a request is approved or a new shift is posted</li>
+<li><strong>Search that works</strong> for documents and people</li>
+<li><strong>Managers redirecting requests</strong> to the portal consistently</li>
+</ul>
+<h2 id="how-do-i-plan-an-employee-portal">How do I plan an employee portal?</h2>
+<p>Plan around the questions staff ask today, not around a list of features from a brochure.</p>
+<ol>
+<li><strong>Collect real questions</strong> from managers' messages over two weeks.</li>
+<li><strong>Group them</strong> into information (documents, news) and tasks (requests, forms).</li>
+<li><strong>Pick the top three</strong> that cost the most time.</li>
+<li><strong>Define roles:</strong> staff, team leads, HR, admins, maybe contractors.</li>
+<li><strong>Decide what data is personal</strong> (payslips, contracts) and protect it carefully.</li>
+<li><strong>Choose login and mobile access</strong> that suit your workforce.</li>
+<li><strong>Launch to one team first,</strong> fix the friction, then roll out.</li>
+</ol>
+<h2 id="security-and-privacy-considerations">Security and privacy considerations</h2>
+<p>Employee portals hold personal data such as addresses, pay, contracts and sometimes health information, so security cannot be an afterthought. Strong passwords or single sign on, two step verification for admins, strict permissions and encrypted connections are the basics. Data protection laws in your country may also apply. My guide to cybersecurity for a small business website and app covers the essentials.</p>
+<h2 id="mistakes-to-avoid">Mistakes to avoid</h2>
+<ul>
+<li><strong>A dumping ground for documents</strong> with no structure or search.</li>
+<li><strong>Desktop only design</strong> for a workforce that lives on phones.</li>
+<li><strong>Leaving old versions of policies live,</strong> so staff follow the wrong one.</li>
+<li><strong>No owner.</strong> Someone must keep news and documents current.</li>
+<li><strong>Launching everything at once</strong> instead of the features staff need most.</li>
+</ul>
+<h2 id="key-takeaways">Key takeaways</h2>
+<ul>
+<li>An employee portal makes routine staff information and requests self service.</li>
+<li>Shift based and multi location teams gain the most.</li>
+<li>Start with the questions staff already ask managers.</li>
+<li>Build custom when your rules or integrations do not fit standard HR software.</li>
+<li>Mobile access, easy login and good permissions decide whether it is used.</li>
+</ul>
+<p>I'm Evans Ademilua (Evans Large), a full stack developer and CEO of Large Technologies. If your managers are buried in staff questions, <a href="/#book">book a free call</a> and we can sketch a portal that fits how your team actually works.</p><section class="bl-faq" aria-labelledby="faq-h"><h2 id="faq-h">Questions people ask</h2><details><summary>What is an employee portal?</summary><p>An employee portal is a private, logged in website or app where staff find company information and do routine tasks themselves, such as checking schedules, requesting leave, downloading payslips and reading announcements.</p></details><details><summary>What is the difference between an employee portal and an intranet?</summary><p>The terms overlap. An intranet traditionally focuses on sharing news and documents, while an employee portal adds self service tasks such as leave requests, forms and personal records.</p></details><details><summary>Does a small business need an employee portal?</summary><p>Not always. With a handful of staff, a shared drive and a group chat may be enough. A portal becomes worth it when staff work in shifts or locations, HR questions eat management time, or documents keep getting lost.</p></details><details><summary>Can an employee portal work on phones?</summary><p>Yes, and it should. Many staff, especially in retail, hospitality, construction and healthcare, never sit at a desk, so a mobile friendly portal or a progressive web app is usually the right choice.</p></details></section>
+          <section class="bl-author">
+            <img src="/images/evans-headshot-320.jpg" alt="Evans Ademilua" width="88" height="88" loading="lazy">
+            <div><b>Written by Evans Ademilua</b><p>Full stack software developer, cybersecurity enthusiast and CEO of Large Technologies. Top Rated on Upwork. I build websites, web apps, AI automation and apps for businesses worldwide.</p>
+            <p><a href="/work/">See my work</a> &nbsp;|&nbsp; <a href="https://www.upwork.com/freelancers/~018567da5396e7b2fe" target="_blank" rel="noopener">Upwork reviews</a> &nbsp;|&nbsp; <a href="https://www.linkedin.com/in/evansademilua" target="_blank" rel="noopener">LinkedIn</a></p></div>
+          </section>
+          <section class="bl-cta"><h2>Want this built for your business?</h2><p>Tell me what you need. I will reply fast with a clear plan and a price that fits your budget.</p><a class="btn primary" href="/#book">Book a free call</a></section>
+        </div>
+      </div>
+    </article>
+    <section class="bl-related" aria-label="More articles"><h2>Keep reading</h2><div class="bl-grid"><a class="bl-card" href="/blog/custom-project-management-tool/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>Custom Project Management Tool: When Trello Is Not Enough</b><span class="bl-desc">A custom project management tool fits your workflow, stages and clients. Learn when off the shelf tools stop working, which features matter and how to plan.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/custom-software-vs-off-the-shelf/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>Custom Software vs Off-the-Shelf for Small Business</b><span class="bl-desc">Custom software vs off-the-shelf tools for small business: CRM, ERP, inventory, school, church and property management, and when a custom build pays off.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/admin-panel-development/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>Admin Panel Development: The Back Office Your App Needs</b><span class="bl-desc">Admin panel development builds the back office where your team manages users, content, orders and settings. See must have features and the build options.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/client-portal-guide/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>Client Portal Guide: What It Is and When You Need One</b><span class="bl-desc">What a client portal or customer portal is, when a small business needs one, which features matter, and how membership sites and learning platforms fit in.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/internal-tools-for-business/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>Internal Tools for Business: Replace the Spreadsheet</b><span class="bl-desc">Internal tools are custom apps your team uses to run daily work. Learn which internal tools pay off first, how to build them and when a spreadsheet is enough.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/low-code-vs-custom-development/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>Low-Code vs Custom Development: How to Decide</b><span class="bl-desc">Low-code vs custom development for business software: what low-code really means, platforms like Power Apps and Retool, costs, risks and when custom pays off.</span><span class="bl-meta">5 min read</span></a></div></section>
+  </main>
+  <footer class="bl-foot">
+    <span>Evans Ademilua, Large Technologies</span>
+    <span><a href="/">Home</a> &nbsp;|&nbsp; <a href="/blog/">Blog</a> &nbsp;|&nbsp; <a href="/work/">Previous works</a> &nbsp;|&nbsp; <a href="/tools/">Tools</a></span>
+  </footer>
+</div>
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>

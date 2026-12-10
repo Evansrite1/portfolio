@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Replace Spreadsheets With a Database: When and How | Evans Ademilua</title>
+<meta name="description" content="When to replace spreadsheets with a database, what a database does better, how to design tables in plain words, which option fits, and how to switch safely.">
+<meta name="theme-color" content="#f7f4ef">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Evans Ademilua blog" href="/blog/feed.xml">
+<link rel="stylesheet" href="/css/site.css">
+<link rel="stylesheet" href="/css/blog.css">
+<script src="/js/theme.js"></script>
+<script src="/js/cursor.js" defer></script>
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://evansademilua.vercel.app/blog/replace-spreadsheets-with-a-database/">
+<meta name="author" content="Evans Ademilua">
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2026-12-10">
+<meta property="article:author" content="Evans Ademilua">
+<meta property="og:site_name" content="Evans Ademilua">
+<meta property="og:title" content="Replace Spreadsheets With a Database: When and How | Evans Ademilua">
+<meta property="og:description" content="When to replace spreadsheets with a database, what a database does better, how to design tables in plain words, which option fits, and how to switch safely.">
+<meta property="og:url" content="https://evansademilua.vercel.app/blog/replace-spreadsheets-with-a-database/">
+<meta property="og:image" content="https://evansademilua.vercel.app/images/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Evans Ademilua, full stack developer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Replace Spreadsheets With a Database: When and How | Evans Ademilua">
+<meta name="twitter:description" content="When to replace spreadsheets with a database, what a database does better, how to design tables in plain words, which option fits, and how to switch safely.">
+<meta name="twitter:image" content="https://evansademilua.vercel.app/images/og-image.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://evansademilua.vercel.app/#website","url":"https://evansademilua.vercel.app/","name":"Evans Ademilua","description":"Evans Ademilua, also known as Evans Large and Olufemi Evans Ademilua, is a full stack software developer, cybersecurity enthusiast and the CEO of Large Technologies, based in Lagos, Nigeria and working with clients worldwide. Top Rated on Upwork with 5-star client reviews, he builds websites, web apps, AI chatbots and agents, workflow automation, booking systems, client portals, dashboards, online stores, mobile and desktop apps and browser games for small businesses and startups, and runs his own apps including Presenter, a video editor and an audio studio.","inLanguage":"en","publisher":{"@id":"https://evansademilua.vercel.app/#person"}},{"@type":"Person","@id":"https://evansademilua.vercel.app/#person","name":"Evans Ademilua","alternateName":["Olufemi Ademilua","Olufemi Evans Ademilua","Evans Large"],"url":"https://evansademilua.vercel.app/","image":"https://evansademilua.vercel.app/images/evans-headshot.jpg","jobTitle":"Full Stack Software Developer, CEO of Large Technologies","description":"Evans Ademilua, also known as Evans Large and Olufemi Evans Ademilua, is a full stack software developer, cybersecurity enthusiast and the CEO of Large Technologies, based in Lagos, Nigeria and working with clients worldwide. Top Rated on Upwork with 5-star client reviews, he builds websites, web apps, AI chatbots and agents, workflow automation, booking systems, client portals, dashboards, online stores, mobile and desktop apps and browser games for small businesses and startups, and runs his own apps including Presenter, a video editor and an audio studio.","address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"worksFor":{"@id":"https://evansademilua.vercel.app/#org"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Obafemi Awolowo University"},"knowsAbout":["Full-stack web development","Web development","Web design","Video, PDF, image and QR code tools","Python","FastAPI","React","Next.js","TypeScript","PostgreSQL","Supabase","Workflow automation","n8n","Zapier","Make.com","LLM and AI integration","AI agents","AI chatbots","Bubble.io","Client portals","Booking systems","Dashboards","E-commerce","Payment integration","Mobile app development","Desktop app development","Electron","Browser games","Chrome extensions","API integration","Cybersecurity","Website design","SaaS and MVP development"],"sameAs":["https://www.linkedin.com/in/evansademilua","https://www.upwork.com/freelancers/~018567da5396e7b2fe","https://github.com/Evansrite1"]},{"@type":"Organization","@id":"https://evansademilua.vercel.app/#org","name":"Large Technologies","url":"https://evansademilua.vercel.app/","logo":"https://evansademilua.vercel.app/favicon-192.png","founder":{"@id":"https://evansademilua.vercel.app/#person"},"description":"Software studio led by Evans Ademilua that builds websites, web apps, AI automation, booking systems, client portals and dashboards for businesses worldwide.","sameAs":["https://www.linkedin.com/in/evansademilua","https://www.upwork.com/freelancers/~018567da5396e7b2fe","https://github.com/Evansrite1"]},{"@type":"ProfessionalService","@id":"https://evansademilua.vercel.app/#service","name":"Large Technologies: software development by Evans Ademilua","url":"https://evansademilua.vercel.app/","image":"https://evansademilua.vercel.app/images/og-image.jpg","provider":{"@id":"https://evansademilua.vercel.app/#person"},"parentOrganization":{"@id":"https://evansademilua.vercel.app/#org"},"address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"areaServed":"Worldwide","knowsLanguage":"en","serviceType":["Website design and development","Web app and SaaS development","AI chatbots and AI agents","Workflow and business automation (n8n, Zapier, Make)","Booking and appointment systems","Client portals and membership platforms","Custom dashboards and internal tools","E-commerce and payment integration","Mobile and desktop app development","Browser game development","Chrome extensions and API integrations","Website redesign and speed optimization"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"What Evans builds","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website design and development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Web app and SaaS development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI chatbots and AI agents"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Workflow and business automation (n8n, Zapier, Make)"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Booking and appointment systems"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Client portals and membership platforms"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Custom dashboards and internal tools"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"E-commerce and payment integration"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Mobile and desktop app development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Browser game development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Chrome extensions and API integrations"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website redesign and speed optimization"}}]}},{"@type":"BlogPosting","@id":"https://evansademilua.vercel.app/blog/replace-spreadsheets-with-a-database/#article","headline":"Replace Spreadsheets With a Database: When and How","description":"When to replace spreadsheets with a database, what a database does better, how to design tables in plain words, which option fits, and how to switch safely.","url":"https://evansademilua.vercel.app/blog/replace-spreadsheets-with-a-database/","mainEntityOfPage":"https://evansademilua.vercel.app/blog/replace-spreadsheets-with-a-database/","datePublished":"2026-12-10","dateModified":"2026-12-10","author":{"@id":"https://evansademilua.vercel.app/#person"},"publisher":{"@id":"https://evansademilua.vercel.app/#org"},"image":"https://evansademilua.vercel.app/images/og-image.jpg","articleSection":"Apps and systems","keywords":"replace spreadsheets with a database, spreadsheet vs database, database for small business, move from excel to database, business dashboard excel, custom crm, custom crm development, inventory database, custom web application, web app development, supabase, airtable","wordCount":1080,"inLanguage":"en","isPartOf":{"@id":"https://evansademilua.vercel.app/blog/#blog"},"about":"Apps and systems","timeRequired":"PT5M","speakable":{"@type":"SpeakableSpecification","cssSelector":[".bl-lead",".bl-body > p:first-of-type","#key-takeaways + ul"]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://evansademilua.vercel.app/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://evansademilua.vercel.app/blog/"},{"@type":"ListItem","position":3,"name":"Apps and systems","item":"https://evansademilua.vercel.app/blog/topic/apps-and-systems/"},{"@type":"ListItem","position":4,"name":"Replace Spreadsheets With a Database: When and How","item":"https://evansademilua.vercel.app/blog/replace-spreadsheets-with-a-database/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the difference between a spreadsheet and a database?","acceptedAnswer":{"@type":"Answer","text":"A spreadsheet is a grid where anything can go in any cell. A database stores data in linked tables with rules about what each field may contain, so many people and systems can use the same data at once without breaking it."}},{"@type":"Question","name":"When should a small business replace spreadsheets with a database?","acceptedAnswer":{"@type":"Answer","text":"When the same information is typed in several places, several people edit the data at once, mistakes keep creeping in, you need permissions, or other tools need to read and write the data automatically."}},{"@type":"Question","name":"Which database should a small business use?","acceptedAnswer":{"@type":"Answer","text":"For simple internal lists, a spreadsheet-style database such as Airtable is easy to start with. For core operations or customer-facing apps, a proper relational database such as PostgreSQL (for example through Supabase) gives more control, better security and lower costs as you grow."}},{"@type":"Question","name":"Will we lose Excel if we move to a database?","acceptedAnswer":{"@type":"Answer","text":"No. You can still export data to Excel or connect spreadsheets and reporting tools for analysis. The difference is that the database becomes the single source of truth."}}]}]}</script>
+</head>
+<body>
+<div class="wrap">
+  <header class="site">
+    <a class="mark" href="/"><span class="name">Evans Ademilua</span></a>
+    <nav class="site" aria-label="Main">
+      <a href="/work/">Previous works</a>
+      <a href="/tools/">Tools</a>
+      <a href="/#book" class="nav-cta">Book a free call</a>
+    </nav>
+  </header>
+  <main id="main" class="bl-main">
+    <nav class="bl-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>/</span> <a href="/blog/">Blog</a> <span>/</span> <a href="/blog/topic/apps-and-systems/">Apps and systems</a></nav>
+    <article class="bl-article" style="--c:#9b6bff">
+      <header class="bl-head">
+        <span class="bl-cat">Apps and systems</span>
+        <h1>Replace Spreadsheets With a Database: When and How</h1>
+        <p class="bl-lead">When to replace spreadsheets with a database, what a database does better, how to design tables in plain words, which option fits, and how to switch safely.</p>
+        <p class="bl-by"><img src="/images/evans-headshot-320.jpg" alt="" width="40" height="40"><span><b>Evans Ademilua</b><br>10 December 2026 &middot; 5 min read</span></p>
+      </header>
+      <div class="bl-layout">
+        <aside class="bl-toc" aria-label="In this article"><b>In this article</b><ol><li><a href="#what-does-a-database-do-that-a-spreadsheet-cannot">What does a database do that a spreadsheet cannot?</a></li><li><a href="#what-is-the-single-source-of-truth-and-why-does-it-matter">What is the &quot;single source of truth&quot; and why does it matter?</a></li><li><a href="#how-do-you-design-database-tables-from-a-spreadsheet">How do you design database tables from a spreadsheet?</a></li><li><a href="#which-database-option-fits-a-small-business">Which database option fits a small business?</a></li><li><a href="#a-real-example-of-a-database-replacing-spreadsheets">A real example of a database replacing spreadsheets</a></li><li><a href="#how-do-you-move-from-spreadsheets-to-a-database-safely">How do you move from spreadsheets to a database safely?</a></li><li><a href="#what-about-people-who-love-their-spreadsheets">What about people who love their spreadsheets?</a></li><li><a href="#key-takeaways">Key takeaways</a></li></ol></aside>
+        <div class="bl-body"><p>You should replace spreadsheets with a database when the same information is copied into several files, several people edit it at once, errors keep appearing, or other tools need to use the data automatically. A database stores your data once, in linked tables with rules, so everyone works from the same accurate records instead of their own copy.</p>
+<p>This is less dramatic than it sounds. You are not throwing Excel away. You are giving your data a proper home, and letting spreadsheets go back to what they are best at: analysis.</p>
+<h2 id="what-does-a-database-do-that-a-spreadsheet-cannot">What does a database do that a spreadsheet cannot?</h2>
+<p>A database enforces rules on the data, links related records instead of copying them, lets many people and systems work at once safely, controls who sees what, and keeps a reliable history. Spreadsheets can imitate some of this, but they break as soon as people get busy.</p>
+<table>
+<thead>
+<tr>
+<th>Need</th>
+<th>Spreadsheet</th>
+<th>Database</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Many people editing at once</td>
+<td>Conflicts and overwrites</td>
+<td>Built for it</td>
+</tr>
+<tr>
+<td>Stop bad data (wrong dates, blank required fields)</td>
+<td>Optional and easy to bypass</td>
+<td>Enforced on every record</td>
+</tr>
+<tr>
+<td>Link customers to orders</td>
+<td>Copy names between sheets</td>
+<td>One customer record, linked</td>
+</tr>
+<tr>
+<td>Different people see different data</td>
+<td>Separate copies</td>
+<td>Roles and row-level permissions</td>
+</tr>
+<tr>
+<td>Other tools reading and writing data</td>
+<td>Fragile</td>
+<td>Through an API</td>
+</tr>
+<tr>
+<td>Large volumes</td>
+<td>Slows down; Excel stops at just over a million rows per sheet</td>
+<td>Millions of records routinely</td>
+</tr>
+<tr>
+<td>Audit trail</td>
+<td>Limited</td>
+<td>Can log every change</td>
+</tr>
+</tbody>
+</table>
+<h2 id="what-is-the-single-source-of-truth-and-why-does-it-matter">What is the "single source of truth" and why does it matter?</h2>
+<p>It means every fact lives in exactly one place. A customer's phone number is stored once, and every screen, report and invoice reads it from there. Change it once and it is correct everywhere.</p>
+<p>In spreadsheets, the same customer often appears in the sales sheet, the jobs sheet and the invoice sheet, each slightly different. Nobody knows which one is right. That uncertainty is the real cost of spreadsheets, more than the occasional broken formula.</p>
+<h2 id="how-do-you-design-database-tables-from-a-spreadsheet">How do you design database tables from a spreadsheet?</h2>
+<p>Find the different "things" your spreadsheet tracks, give each its own table, and link them with IDs instead of repeating information. This process is called normalisation, but in practice it is common sense applied carefully.</p>
+<p>Take a typical jobs spreadsheet with these columns: customer name, customer phone, customer address, job date, job type, price, paid, payment date.</p>
+<p>That one sheet is really tracking three things:</p>
+<ol>
+<li><strong>Customers:</strong> name, phone, address. Stored once.</li>
+<li><strong>Jobs:</strong> date, type, price, and a link to the customer.</li>
+<li><strong>Payments:</strong> amount, date, method, and a link to the job.</li>
+</ol>
+<p>Now a customer with ten jobs has one record, not ten copies of their phone number. A job can have two part payments. And a report of "unpaid jobs this month" is a simple, reliable question instead of a fragile filter.</p>
+<p>Steps to design your own:</p>
+<ol>
+<li>List every column in your spreadsheets.</li>
+<li>Group columns by the thing they describe (customer, product, job, location, staff member).</li>
+<li>Give each group its own table with a unique ID.</li>
+<li>Where one thing belongs to another, add a link (a job links to a customer).</li>
+<li>Decide the type and rules for each field: text, number, date, a fixed list of choices, required or optional.</li>
+<li>Write down who should be able to see and change each table.</li>
+</ol>
+<h2 id="which-database-option-fits-a-small-business">Which database option fits a small business?</h2>
+<p>Spreadsheet-style databases such as Airtable suit simple internal lists. A relational database such as PostgreSQL, often through a managed service like Supabase, suits core operations and customer-facing apps. The right choice depends on how central the data is and who needs access.</p>
+<table>
+<thead>
+<tr>
+<th>Option</th>
+<th>Good for</th>
+<th>Watch out for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Airtable and similar</td>
+<td>Fast start, familiar grid view, small teams</td>
+<td>Per-user pricing, limits on records and permissions</td>
+</tr>
+<tr>
+<td>Google Sheets with AppSheet or similar</td>
+<td>Teams already on Google Workspace</td>
+<td>Still spreadsheet-shaped underneath</td>
+</tr>
+<tr>
+<td>Supabase (managed PostgreSQL)</td>
+<td>Custom apps, dashboards, portals, fine permissions</td>
+<td>Needs a developer to build screens</td>
+</tr>
+<tr>
+<td>A custom web application on PostgreSQL or MySQL</td>
+<td>Core operations, customers using it, integrations</td>
+<td>Bigger upfront build</td>
+</tr>
+</tbody>
+</table>
+<p>If you are weighing the two main relational databases, my comparison of <a href="/blog/postgres-vs-mysql/">Postgres vs MySQL</a> explains the differences in plain words.</p>
+<h2 id="a-real-example-of-a-database-replacing-spreadsheets">A real example of a database replacing spreadsheets</h2>
+<p>The <a href="/work/sky-team-ife/">Sky Team Ife operations dashboard</a> gives a multi-location organization one database for attendance, weekly reports and rankings, instead of a collection of spreadsheets. It runs on Supabase with row-level security, so each person only reaches the records they are allowed to, something a shared spreadsheet simply cannot enforce.</p>
+<h2 id="how-do-you-move-from-spreadsheets-to-a-database-safely">How do you move from spreadsheets to a database safely?</h2>
+<p>Design the tables first, clean the spreadsheet data, import it into a test copy, check counts and samples, then switch over on a planned date and make the old spreadsheets read-only. Do not keep both live, or you will soon have two sources of truth.</p>
+<p>Practical tips for the switch:</p>
+<ul>
+<li>Pick a quiet week for the cutover.</li>
+<li>Clean duplicates before importing, not after.</li>
+<li>Keep the old files as a read-only archive.</li>
+<li>Give people simple forms to add data, so they are not tempted back to the spreadsheet.</li>
+<li>Build the one report everyone used to make by hand, so they see the benefit on day one.</li>
+</ul>
+<p>My <a href="/blog/data-migration-guide/">data migration guide</a> covers the import, testing and cutover in more detail.</p>
+<h2 id="what-about-people-who-love-their-spreadsheets">What about people who love their spreadsheets?</h2>
+<p>Let them keep them for analysis. Connect Excel or Google Sheets to read from the database, or add an export button. A business dashboard in Excel still works well when it is fed clean data from one place instead of being the place where data lives.</p>
+<p>I'm Evans Ademilua (Evans Large), a full stack developer and CEO of Large Technologies. Whether the destination is a simple database, a custom CRM or a full custom web application, I start by sitting with the spreadsheets people actually use, because they show exactly how the business works.</p>
+<h2 id="key-takeaways">Key takeaways</h2>
+<ul>
+<li>Replace spreadsheets with a database when data is shared, copied or error-prone.</li>
+<li>A database stores each fact once and enforces rules on every record.</li>
+<li>Design tables around the "things" you track, linked by IDs.</li>
+<li>Start simple with tools like Airtable, or go relational with Supabase or a custom app for core operations.</li>
+<li>Keep spreadsheets for analysis, fed from the database.</li>
+</ul>
+<p>If your business runs on spreadsheets that are starting to creak, <a href="/#book">book a free call</a>.</p><section class="bl-faq" aria-labelledby="faq-h"><h2 id="faq-h">Questions people ask</h2><details><summary>What is the difference between a spreadsheet and a database?</summary><p>A spreadsheet is a grid where anything can go in any cell. A database stores data in linked tables with rules about what each field may contain, so many people and systems can use the same data at once without breaking it.</p></details><details><summary>When should a small business replace spreadsheets with a database?</summary><p>When the same information is typed in several places, several people edit the data at once, mistakes keep creeping in, you need permissions, or other tools need to read and write the data automatically.</p></details><details><summary>Which database should a small business use?</summary><p>For simple internal lists, a spreadsheet-style database such as Airtable is easy to start with. For core operations or customer-facing apps, a proper relational database such as PostgreSQL (for example through Supabase) gives more control, better security and lower costs as you grow.</p></details><details><summary>Will we lose Excel if we move to a database?</summary><p>No. You can still export data to Excel or connect spreadsheets and reporting tools for analysis. The difference is that the database becomes the single source of truth.</p></details></section>
+          <section class="bl-author">
+            <img src="/images/evans-headshot-320.jpg" alt="Evans Ademilua" width="88" height="88" loading="lazy">
+            <div><b>Written by Evans Ademilua</b><p>Full stack software developer, cybersecurity enthusiast and CEO of Large Technologies. Top Rated on Upwork. I build websites, web apps, AI automation and apps for businesses worldwide.</p>
+            <p><a href="/work/">See my work</a> &nbsp;|&nbsp; <a href="https://www.upwork.com/freelancers/~018567da5396e7b2fe" target="_blank" rel="noopener">Upwork reviews</a> &nbsp;|&nbsp; <a href="https://www.linkedin.com/in/evansademilua" target="_blank" rel="noopener">LinkedIn</a></p></div>
+          </section>
+          <section class="bl-cta"><h2>Want this built for your business?</h2><p>Tell me what you need. I will reply fast with a clear plan and a price that fits your budget.</p><a class="btn primary" href="/#book">Book a free call</a></section>
+        </div>
+      </div>
+    </article>
+    <section class="bl-related" aria-label="More articles"><h2>Keep reading</h2><div class="bl-grid"><a class="bl-card" href="/blog/airtable-as-a-database/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>Airtable as a Database: When It Works, When It Breaks</b><span class="bl-desc">Can you use Airtable as a database for your business or app? What it does well, record and API limits, security, costs and when to move to a real database.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/internal-tools-for-business/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>Internal Tools for Business: Replace the Spreadsheet</b><span class="bl-desc">Internal tools are custom apps your team uses to run daily work. Learn which internal tools pay off first, how to build them and when a spreadsheet is enough.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/custom-dashboard-small-business/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>Custom Dashboard for Business: What to Track and Build</b><span class="bl-desc">A practical guide to building a custom dashboard for your business: admin dashboards, data dashboards and internal tools, what to track, and what it costs.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/excel-to-web-app/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>Turn an Excel Spreadsheet Into a Web App: A Guide</b><span class="bl-desc">How to turn an Excel spreadsheet into a web app: signs you have outgrown Excel, the conversion steps, no-code vs custom options and what drives the cost.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/postgres-vs-mysql/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>Postgres vs MySQL: Which Database for Your Business App?</b><span class="bl-desc">PostgreSQL vs MySQL compared in plain words: features, speed, hosting, security and cost, plus a simple guide to which database suits your business app.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/property-management-software/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>Property Management Software for Landlords and Agencies</b><span class="bl-desc">How property management software helps landlords and agencies with rent, tenants, repairs and owner reports, and when a custom system is worth building.</span><span class="bl-meta">6 min read</span></a></div></section>
+  </main>
+  <footer class="bl-foot">
+    <span>Evans Ademilua, Large Technologies</span>
+    <span><a href="/">Home</a> &nbsp;|&nbsp; <a href="/blog/">Blog</a> &nbsp;|&nbsp; <a href="/work/">Previous works</a> &nbsp;|&nbsp; <a href="/tools/">Tools</a></span>
+  </footer>
+</div>
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>

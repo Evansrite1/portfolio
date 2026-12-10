@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to Build a Multi Vendor Marketplace Website | Evans Ademilua</title>
+<meta name="description" content="How to build a multi vendor marketplace: vendor onboarding, split payments, commissions, payouts, reviews, disputes, platforms vs custom and cost drivers.">
+<meta name="theme-color" content="#f7f4ef">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Evans Ademilua blog" href="/blog/feed.xml">
+<link rel="stylesheet" href="/css/site.css">
+<link rel="stylesheet" href="/css/blog.css">
+<script src="/js/theme.js"></script>
+<script src="/js/cursor.js" defer></script>
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://evansademilua.vercel.app/blog/multi-vendor-marketplace/">
+<meta name="author" content="Evans Ademilua">
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2026-12-10">
+<meta property="article:author" content="Evans Ademilua">
+<meta property="og:site_name" content="Evans Ademilua">
+<meta property="og:title" content="How to Build a Multi Vendor Marketplace Website | Evans Ademilua">
+<meta property="og:description" content="How to build a multi vendor marketplace: vendor onboarding, split payments, commissions, payouts, reviews, disputes, platforms vs custom and cost drivers.">
+<meta property="og:url" content="https://evansademilua.vercel.app/blog/multi-vendor-marketplace/">
+<meta property="og:image" content="https://evansademilua.vercel.app/images/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Evans Ademilua, full stack developer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How to Build a Multi Vendor Marketplace Website | Evans Ademilua">
+<meta name="twitter:description" content="How to build a multi vendor marketplace: vendor onboarding, split payments, commissions, payouts, reviews, disputes, platforms vs custom and cost drivers.">
+<meta name="twitter:image" content="https://evansademilua.vercel.app/images/og-image.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://evansademilua.vercel.app/#website","url":"https://evansademilua.vercel.app/","name":"Evans Ademilua","description":"Evans Ademilua, also known as Evans Large and Olufemi Evans Ademilua, is a full stack software developer, cybersecurity enthusiast and the CEO of Large Technologies, based in Lagos, Nigeria and working with clients worldwide. Top Rated on Upwork with 5-star client reviews, he builds websites, web apps, AI chatbots and agents, workflow automation, booking systems, client portals, dashboards, online stores, mobile and desktop apps and browser games for small businesses and startups, and runs his own apps including Presenter, a video editor and an audio studio.","inLanguage":"en","publisher":{"@id":"https://evansademilua.vercel.app/#person"}},{"@type":"Person","@id":"https://evansademilua.vercel.app/#person","name":"Evans Ademilua","alternateName":["Olufemi Ademilua","Olufemi Evans Ademilua","Evans Large"],"url":"https://evansademilua.vercel.app/","image":"https://evansademilua.vercel.app/images/evans-headshot.jpg","jobTitle":"Full Stack Software Developer, CEO of Large Technologies","description":"Evans Ademilua, also known as Evans Large and Olufemi Evans Ademilua, is a full stack software developer, cybersecurity enthusiast and the CEO of Large Technologies, based in Lagos, Nigeria and working with clients worldwide. Top Rated on Upwork with 5-star client reviews, he builds websites, web apps, AI chatbots and agents, workflow automation, booking systems, client portals, dashboards, online stores, mobile and desktop apps and browser games for small businesses and startups, and runs his own apps including Presenter, a video editor and an audio studio.","address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"worksFor":{"@id":"https://evansademilua.vercel.app/#org"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Obafemi Awolowo University"},"knowsAbout":["Full-stack web development","Web development","Web design","Video, PDF, image and QR code tools","Python","FastAPI","React","Next.js","TypeScript","PostgreSQL","Supabase","Workflow automation","n8n","Zapier","Make.com","LLM and AI integration","AI agents","AI chatbots","Bubble.io","Client portals","Booking systems","Dashboards","E-commerce","Payment integration","Mobile app development","Desktop app development","Electron","Browser games","Chrome extensions","API integration","Cybersecurity","Website design","SaaS and MVP development"],"sameAs":["https://www.linkedin.com/in/evansademilua","https://www.upwork.com/freelancers/~018567da5396e7b2fe","https://github.com/Evansrite1"]},{"@type":"Organization","@id":"https://evansademilua.vercel.app/#org","name":"Large Technologies","url":"https://evansademilua.vercel.app/","logo":"https://evansademilua.vercel.app/favicon-192.png","founder":{"@id":"https://evansademilua.vercel.app/#person"},"description":"Software studio led by Evans Ademilua that builds websites, web apps, AI automation, booking systems, client portals and dashboards for businesses worldwide.","sameAs":["https://www.linkedin.com/in/evansademilua","https://www.upwork.com/freelancers/~018567da5396e7b2fe","https://github.com/Evansrite1"]},{"@type":"ProfessionalService","@id":"https://evansademilua.vercel.app/#service","name":"Large Technologies: software development by Evans Ademilua","url":"https://evansademilua.vercel.app/","image":"https://evansademilua.vercel.app/images/og-image.jpg","provider":{"@id":"https://evansademilua.vercel.app/#person"},"parentOrganization":{"@id":"https://evansademilua.vercel.app/#org"},"address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"areaServed":"Worldwide","knowsLanguage":"en","serviceType":["Website design and development","Web app and SaaS development","AI chatbots and AI agents","Workflow and business automation (n8n, Zapier, Make)","Booking and appointment systems","Client portals and membership platforms","Custom dashboards and internal tools","E-commerce and payment integration","Mobile and desktop app development","Browser game development","Chrome extensions and API integrations","Website redesign and speed optimization"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"What Evans builds","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website design and development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Web app and SaaS development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI chatbots and AI agents"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Workflow and business automation (n8n, Zapier, Make)"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Booking and appointment systems"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Client portals and membership platforms"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Custom dashboards and internal tools"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"E-commerce and payment integration"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Mobile and desktop app development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Browser game development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Chrome extensions and API integrations"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website redesign and speed optimization"}}]}},{"@type":"BlogPosting","@id":"https://evansademilua.vercel.app/blog/multi-vendor-marketplace/#article","headline":"How to Build a Multi Vendor Marketplace Website","description":"How to build a multi vendor marketplace: vendor onboarding, split payments, commissions, payouts, reviews, disputes, platforms vs custom and cost drivers.","url":"https://evansademilua.vercel.app/blog/multi-vendor-marketplace/","mainEntityOfPage":"https://evansademilua.vercel.app/blog/multi-vendor-marketplace/","datePublished":"2026-12-10","dateModified":"2026-12-10","author":{"@id":"https://evansademilua.vercel.app/#person"},"publisher":{"@id":"https://evansademilua.vercel.app/#org"},"image":"https://evansademilua.vercel.app/images/og-image.jpg","articleSection":"Apps and systems","keywords":"multi vendor marketplace, build a marketplace website, marketplace development, ecommerce website development, custom ecommerce website cost, ecommerce development cost, ecommerce developers for hire, web app developers for hire, api integration for payment gateway, api integration for payment, saas developer for hire, custom software, ecommerce development company near me","wordCount":1008,"inLanguage":"en","isPartOf":{"@id":"https://evansademilua.vercel.app/blog/#blog"},"about":"Apps and systems","timeRequired":"PT5M","speakable":{"@type":"SpeakableSpecification","cssSelector":[".bl-lead",".bl-body > p:first-of-type","#key-takeaways + ul"]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://evansademilua.vercel.app/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://evansademilua.vercel.app/blog/"},{"@type":"ListItem","position":3,"name":"Apps and systems","item":"https://evansademilua.vercel.app/blog/topic/apps-and-systems/"},{"@type":"ListItem","position":4,"name":"How to Build a Multi Vendor Marketplace Website","item":"https://evansademilua.vercel.app/blog/multi-vendor-marketplace/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do marketplace payments get split between sellers and the platform?","acceptedAnswer":{"@type":"Answer","text":"Payment providers offer split payment features, such as Stripe Connect, Paystack subaccounts or Flutterwave subaccounts. The customer pays once, and the provider sends the seller's share to them and keeps your commission in your account."}},{"@type":"Question","name":"Should I build a marketplace from scratch?","acceptedAnswer":{"@type":"Answer","text":"Usually not at first. Marketplace platforms and plugins let you test whether buyers and sellers will actually use it. Build custom when your rules, payments or workflows outgrow what those tools allow."}},{"@type":"Question","name":"What is the hardest part of running a marketplace?","acceptedAnswer":{"@type":"Answer","text":"Getting enough sellers and buyers at the same time. The technology is solvable. Attracting both sides, keeping quality high and handling disputes fairly is where most marketplaces struggle."}},{"@type":"Question","name":"Do marketplace sellers need to be verified?","acceptedAnswer":{"@type":"Answer","text":"Yes, in most cases. Payment providers usually require identity and business checks before paying sellers, and verification protects buyers from fraud. Plan for this in the seller sign-up flow."}}]}]}</script>
+</head>
+<body>
+<div class="wrap">
+  <header class="site">
+    <a class="mark" href="/"><span class="name">Evans Ademilua</span></a>
+    <nav class="site" aria-label="Main">
+      <a href="/work/">Previous works</a>
+      <a href="/tools/">Tools</a>
+      <a href="/#book" class="nav-cta">Book a free call</a>
+    </nav>
+  </header>
+  <main id="main" class="bl-main">
+    <nav class="bl-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>/</span> <a href="/blog/">Blog</a> <span>/</span> <a href="/blog/topic/apps-and-systems/">Apps and systems</a></nav>
+    <article class="bl-article" style="--c:#9b6bff">
+      <header class="bl-head">
+        <span class="bl-cat">Apps and systems</span>
+        <h1>How to Build a Multi Vendor Marketplace Website</h1>
+        <p class="bl-lead">How to build a multi vendor marketplace: vendor onboarding, split payments, commissions, payouts, reviews, disputes, platforms vs custom and cost drivers.</p>
+        <p class="bl-by"><img src="/images/evans-headshot-320.jpg" alt="" width="40" height="40"><span><b>Evans Ademilua</b><br>10 December 2026 &middot; 5 min read</span></p>
+      </header>
+      <div class="bl-layout">
+        <aside class="bl-toc" aria-label="In this article"><b>In this article</b><ol><li><a href="#what-makes-a-marketplace-different-from-a-normal-online-store">What makes a marketplace different from a normal online store?</a></li><li><a href="#what-features-does-a-multi-vendor-marketplace-need">What features does a multi vendor marketplace need?</a></li><li><a href="#how-do-split-payments-and-payouts-work">How do split payments and payouts work?</a></li><li><a href="#how-should-i-set-commissions-and-fees">How should I set commissions and fees?</a></li><li><a href="#how-do-i-handle-disputes-and-quality">How do I handle disputes and quality?</a></li><li><a href="#should-i-use-a-platform-a-plugin-or-build-custom">Should I use a platform, a plugin or build custom?</a></li><li><a href="#how-do-i-build-a-marketplace-step-by-step">How do I build a marketplace step by step?</a></li><li><a href="#what-drives-the-cost-of-a-custom-marketplace">What drives the cost of a custom marketplace?</a></li><li><a href="#do-i-need-a-mobile-app-for-my-marketplace">Do I need a mobile app for my marketplace?</a></li><li><a href="#key-takeaways">Key takeaways</a></li></ol></aside>
+        <div class="bl-body"><p>To build a multi vendor marketplace, you need a store where many sellers list products, a payment setup that splits each sale between the seller and your commission, seller dashboards, payouts, and rules for reviews and disputes. You can launch on a marketplace platform or plugin to test the idea, then build custom once you know what buyers and sellers really need.</p>
+<p>I'm Evans Ademilua (Evans Large), a full stack developer and CEO of Large Technologies. I build web apps with multiple user roles, such as the <a href="/work/caretrac/">CareTRAC client portal</a> where builders and homeowners each see different things, and marketplaces follow the same logic with money added.</p>
+<h2 id="what-makes-a-marketplace-different-from-a-normal-online-store">What makes a marketplace different from a normal online store?</h2>
+<p>A marketplace has three groups of users instead of one: buyers, sellers and you as the operator. Each needs its own screens, permissions and notifications, and money flows to several parties from every sale.</p>
+<p>A normal store: you list products, customers buy, you get paid. A marketplace: sellers list products, customers buy, the payment is split, sellers fulfil, and you referee when something goes wrong.</p>
+<h2 id="what-features-does-a-multi-vendor-marketplace-need">What features does a multi vendor marketplace need?</h2>
+<p>At launch, a marketplace needs seller sign-up and verification, seller product listings, a shared catalogue and search, cart and checkout, split payments, seller order management, payouts, reviews and an admin panel.</p>
+<table>
+<thead>
+<tr>
+<th>Area</th>
+<th>Buyer side</th>
+<th>Seller side</th>
+<th>Admin side</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Accounts</td>
+<td>Sign up, order history</td>
+<td>Sign up, verification, profile</td>
+<td>Approve sellers, suspend accounts</td>
+</tr>
+<tr>
+<td>Products</td>
+<td>Browse, search, filter</td>
+<td>Add, edit, stock</td>
+<td>Moderate listings, categories</td>
+</tr>
+<tr>
+<td>Orders</td>
+<td>Checkout, tracking</td>
+<td>Accept, ship, update status</td>
+<td>View all, step in on problems</td>
+</tr>
+<tr>
+<td>Money</td>
+<td>Pay once</td>
+<td>See earnings, receive payouts</td>
+<td>Set commission, refunds, reports</td>
+</tr>
+<tr>
+<td>Trust</td>
+<td>Reviews, messaging</td>
+<td>Reply to reviews, messages</td>
+<td>Disputes, reports, bans</td>
+</tr>
+</tbody>
+</table>
+<p>Keep the first version small. Messaging, coupons per seller and advanced analytics can wait.</p>
+<h2 id="how-do-split-payments-and-payouts-work">How do split payments and payouts work?</h2>
+<p>Split payments work by connecting each seller to your payment provider as a sub-account. When a buyer pays, the provider divides the money: the seller's share goes to their account, and your commission stays in yours.</p>
+<p>Common options:</p>
+<ul>
+<li><strong>Stripe Connect</strong> in countries Stripe supports</li>
+<li><strong>Paystack subaccounts and split payments</strong> in Paystack markets</li>
+<li><strong>Flutterwave subaccounts</strong> across many African countries</li>
+</ul>
+<p>For one checkout with items from several sellers, the system either splits a single payment several ways or creates separate charges per seller. Decide early, because it affects refunds and reporting. My guide to <a href="/blog/payment-integration-nigeria/">payment integration in Nigeria</a> explains webhooks and verification, which are just as important here.</p>
+<h2 id="how-should-i-set-commissions-and-fees">How should I set commissions and fees?</h2>
+<p>Set commissions that cover your payment fees, your costs and a margin, while staying low enough that sellers still profit. Common models are a percentage per sale, a monthly seller subscription, a listing fee, or a mix.</p>
+<p>Decide who pays the payment processing fee: you, the seller, or split. Write it into the seller terms clearly, because confusion about fees is a top reason sellers leave.</p>
+<h2 id="how-do-i-handle-disputes-and-quality">How do I handle disputes and quality?</h2>
+<p>Handle disputes with written rules: what counts as not delivered, not as described, or damaged, how long sellers have to respond, and when you refund the buyer. Hold seller payouts for a short period after delivery so refunds are possible.</p>
+<p>Quality controls that help:</p>
+<ul>
+<li>Approve sellers before they go live</li>
+<li>Review the first few listings from each new seller</li>
+<li>Let buyers report listings</li>
+<li>Track seller response times and late shipments</li>
+<li>Remove sellers who repeatedly break the rules</li>
+</ul>
+<h2 id="should-i-use-a-platform-a-plugin-or-build-custom">Should I use a platform, a plugin or build custom?</h2>
+<p>Use a ready platform or plugin to test demand, then go custom when your business model needs it. Options include hosted marketplace builders, WooCommerce with a multi vendor plugin, and Shopify marketplace apps.</p>
+<p>Build custom when:</p>
+<ul>
+<li>Your rules do not fit standard tools (bookings, services, rentals, quotes)</li>
+<li>You need complex split payments or local payment methods</li>
+<li>You need deep integrations with logistics, accounting or your own app</li>
+<li>Platform fees grow larger than the cost of owning the software</li>
+</ul>
+<p>Weigh the yearly platform fees against the cost of building and maintaining your own.</p>
+<h2 id="how-do-i-build-a-marketplace-step-by-step">How do I build a marketplace step by step?</h2>
+<ol>
+<li><strong>Pick one niche and one city or region.</strong> A narrow marketplace fills faster.</li>
+<li><strong>Recruit your first sellers by hand</strong> before launching to buyers.</li>
+<li><strong>Launch on a platform or plugin</strong> with the core features only.</li>
+<li><strong>Set up split payments and test refunds</strong> with real small amounts.</li>
+<li><strong>Write seller terms and buyer policies.</strong></li>
+<li><strong>Watch what breaks</strong> and what sellers ask for repeatedly.</li>
+<li><strong>Build custom features</strong> only for proven needs.</li>
+</ol>
+<h2 id="what-drives-the-cost-of-a-custom-marketplace">What drives the cost of a custom marketplace?</h2>
+<p>The cost is driven by the number of user roles, payment complexity, how products or services are listed (physical goods, bookings, rentals), search and filtering, delivery integration, and mobile apps. A web marketplace is much cheaper than web plus iOS and Android apps.</p>
+<h2 id="do-i-need-a-mobile-app-for-my-marketplace">Do I need a mobile app for my marketplace?</h2>
+<p>Usually not at launch. A fast, mobile-friendly web marketplace reaches buyers and sellers on any phone without app store approval, and it is far cheaper to change while you are still learning. A progressive web app can even be added to the home screen.</p>
+<p>Build native apps when you have proof that people use the marketplace often, and when features such as push notifications, camera uploads for sellers or offline use clearly justify the extra cost. My comparison of <a href="/blog/pwa-vs-native-app/">PWA vs native apps</a> explains the trade-offs.</p>
+<h2 id="key-takeaways">Key takeaways</h2>
+<ul>
+<li>A marketplace serves buyers, sellers and you, each with their own screens.</li>
+<li>Use your provider's split payment features rather than moving money yourself.</li>
+<li>Write clear commission, payout and dispute rules from day one.</li>
+<li>Test the idea on a platform before a custom build.</li>
+<li>Getting both sellers and buyers matters more than the technology.</li>
+</ul>
+<p>If you are planning a marketplace and want to know what the first version really needs, <a href="/#book">book a free call</a>. I will help you cut it down to the parts that prove the idea.</p><section class="bl-faq" aria-labelledby="faq-h"><h2 id="faq-h">Questions people ask</h2><details><summary>How do marketplace payments get split between sellers and the platform?</summary><p>Payment providers offer split payment features, such as Stripe Connect, Paystack subaccounts or Flutterwave subaccounts. The customer pays once, and the provider sends the seller&#x27;s share to them and keeps your commission in your account.</p></details><details><summary>Should I build a marketplace from scratch?</summary><p>Usually not at first. Marketplace platforms and plugins let you test whether buyers and sellers will actually use it. Build custom when your rules, payments or workflows outgrow what those tools allow.</p></details><details><summary>What is the hardest part of running a marketplace?</summary><p>Getting enough sellers and buyers at the same time. The technology is solvable. Attracting both sides, keeping quality high and handling disputes fairly is where most marketplaces struggle.</p></details><details><summary>Do marketplace sellers need to be verified?</summary><p>Yes, in most cases. Payment providers usually require identity and business checks before paying sellers, and verification protects buyers from fraud. Plan for this in the seller sign-up flow.</p></details></section>
+          <section class="bl-author">
+            <img src="/images/evans-headshot-320.jpg" alt="Evans Ademilua" width="88" height="88" loading="lazy">
+            <div><b>Written by Evans Ademilua</b><p>Full stack software developer, cybersecurity enthusiast and CEO of Large Technologies. Top Rated on Upwork. I build websites, web apps, AI automation and apps for businesses worldwide.</p>
+            <p><a href="/work/">See my work</a> &nbsp;|&nbsp; <a href="https://www.upwork.com/freelancers/~018567da5396e7b2fe" target="_blank" rel="noopener">Upwork reviews</a> &nbsp;|&nbsp; <a href="https://www.linkedin.com/in/evansademilua" target="_blank" rel="noopener">LinkedIn</a></p></div>
+          </section>
+          <section class="bl-cta"><h2>Want this built for your business?</h2><p>Tell me what you need. I will reply fast with a clear plan and a price that fits your budget.</p><a class="btn primary" href="/#book">Book a free call</a></section>
+        </div>
+      </div>
+    </article>
+    <section class="bl-related" aria-label="More articles"><h2>Keep reading</h2><div class="bl-grid"><a class="bl-card" href="/blog/subscription-billing-guide/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>Subscription Billing Guide: Plans, Trials and Dunning</b><span class="bl-desc">Subscription billing explained for business owners: pricing plans, trials, proration, failed payment recovery, invoices, tax and choosing a billing tool.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/marketplace-platform-development/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>Marketplace Platform Development: A Founder&#x27;s Guide</b><span class="bl-desc">Marketplace platform development connects buyers and sellers in one place. Learn the core features, payment splits, trust tools and how to get first users.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/stripe-integration-guide/" data-cat="Guides" style="--c:#22c4d6"><span class="bl-cat">Guides</span><b>Stripe Integration Guide: Checkout and Subscriptions</b><span class="bl-desc">A plain English Stripe integration guide: Payment Links, Checkout or embedded forms, subscriptions, webhooks, testing, and the mistakes that cost businesses money.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/bubble-developer-guide/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>Bubble Developer Guide: Build, Fix or Move Your App</b><span class="bl-desc">A Bubble developer&#x27;s guide for founders: when Bubble.io fits, how to fix a slow or broken Bubble app, what to watch on cost, and when to move to custom code.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/custom-pos-system/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>Custom POS System: Should Your Shop Build Its Own?</b><span class="bl-desc">A custom POS system is point of sale software built around how your shop sells. Compare it with ready made POS and see the key features and hardware needs.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/custom-software-vs-off-the-shelf/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>Custom Software vs Off-the-Shelf for Small Business</b><span class="bl-desc">Custom software vs off-the-shelf tools for small business: CRM, ERP, inventory, school, church and property management, and when a custom build pays off.</span><span class="bl-meta">6 min read</span></a></div></section>
+  </main>
+  <footer class="bl-foot">
+    <span>Evans Ademilua, Large Technologies</span>
+    <span><a href="/">Home</a> &nbsp;|&nbsp; <a href="/blog/">Blog</a> &nbsp;|&nbsp; <a href="/work/">Previous works</a> &nbsp;|&nbsp; <a href="/tools/">Tools</a></span>
+  </footer>
+</div>
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>

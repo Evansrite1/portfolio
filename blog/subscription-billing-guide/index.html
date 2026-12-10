@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Subscription Billing Guide: Plans, Trials and Dunning | Evans Ademilua</title>
+<meta name="description" content="Subscription billing explained for business owners: pricing plans, trials, proration, failed payment recovery, invoices, tax and choosing a billing tool.">
+<meta name="theme-color" content="#f7f4ef">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Evans Ademilua blog" href="/blog/feed.xml">
+<link rel="stylesheet" href="/css/site.css">
+<link rel="stylesheet" href="/css/blog.css">
+<script src="/js/theme.js"></script>
+<script src="/js/cursor.js" defer></script>
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://evansademilua.vercel.app/blog/subscription-billing-guide/">
+<meta name="author" content="Evans Ademilua">
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2026-12-10">
+<meta property="article:author" content="Evans Ademilua">
+<meta property="og:site_name" content="Evans Ademilua">
+<meta property="og:title" content="Subscription Billing Guide: Plans, Trials and Dunning | Evans Ademilua">
+<meta property="og:description" content="Subscription billing explained for business owners: pricing plans, trials, proration, failed payment recovery, invoices, tax and choosing a billing tool.">
+<meta property="og:url" content="https://evansademilua.vercel.app/blog/subscription-billing-guide/">
+<meta property="og:image" content="https://evansademilua.vercel.app/images/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Evans Ademilua, full stack developer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Subscription Billing Guide: Plans, Trials and Dunning | Evans Ademilua">
+<meta name="twitter:description" content="Subscription billing explained for business owners: pricing plans, trials, proration, failed payment recovery, invoices, tax and choosing a billing tool.">
+<meta name="twitter:image" content="https://evansademilua.vercel.app/images/og-image.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://evansademilua.vercel.app/#website","url":"https://evansademilua.vercel.app/","name":"Evans Ademilua","description":"Evans Ademilua, also known as Evans Large and Olufemi Evans Ademilua, is a full stack software developer, cybersecurity enthusiast and the CEO of Large Technologies, based in Lagos, Nigeria and working with clients worldwide. Top Rated on Upwork with 5-star client reviews, he builds websites, web apps, AI chatbots and agents, workflow automation, booking systems, client portals, dashboards, online stores, mobile and desktop apps and browser games for small businesses and startups, and runs his own apps including Presenter, a video editor and an audio studio.","inLanguage":"en","publisher":{"@id":"https://evansademilua.vercel.app/#person"}},{"@type":"Person","@id":"https://evansademilua.vercel.app/#person","name":"Evans Ademilua","alternateName":["Olufemi Ademilua","Olufemi Evans Ademilua","Evans Large"],"url":"https://evansademilua.vercel.app/","image":"https://evansademilua.vercel.app/images/evans-headshot.jpg","jobTitle":"Full Stack Software Developer, CEO of Large Technologies","description":"Evans Ademilua, also known as Evans Large and Olufemi Evans Ademilua, is a full stack software developer, cybersecurity enthusiast and the CEO of Large Technologies, based in Lagos, Nigeria and working with clients worldwide. Top Rated on Upwork with 5-star client reviews, he builds websites, web apps, AI chatbots and agents, workflow automation, booking systems, client portals, dashboards, online stores, mobile and desktop apps and browser games for small businesses and startups, and runs his own apps including Presenter, a video editor and an audio studio.","address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"worksFor":{"@id":"https://evansademilua.vercel.app/#org"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Obafemi Awolowo University"},"knowsAbout":["Full-stack web development","Web development","Web design","Video, PDF, image and QR code tools","Python","FastAPI","React","Next.js","TypeScript","PostgreSQL","Supabase","Workflow automation","n8n","Zapier","Make.com","LLM and AI integration","AI agents","AI chatbots","Bubble.io","Client portals","Booking systems","Dashboards","E-commerce","Payment integration","Mobile app development","Desktop app development","Electron","Browser games","Chrome extensions","API integration","Cybersecurity","Website design","SaaS and MVP development"],"sameAs":["https://www.linkedin.com/in/evansademilua","https://www.upwork.com/freelancers/~018567da5396e7b2fe","https://github.com/Evansrite1"]},{"@type":"Organization","@id":"https://evansademilua.vercel.app/#org","name":"Large Technologies","url":"https://evansademilua.vercel.app/","logo":"https://evansademilua.vercel.app/favicon-192.png","founder":{"@id":"https://evansademilua.vercel.app/#person"},"description":"Software studio led by Evans Ademilua that builds websites, web apps, AI automation, booking systems, client portals and dashboards for businesses worldwide.","sameAs":["https://www.linkedin.com/in/evansademilua","https://www.upwork.com/freelancers/~018567da5396e7b2fe","https://github.com/Evansrite1"]},{"@type":"ProfessionalService","@id":"https://evansademilua.vercel.app/#service","name":"Large Technologies: software development by Evans Ademilua","url":"https://evansademilua.vercel.app/","image":"https://evansademilua.vercel.app/images/og-image.jpg","provider":{"@id":"https://evansademilua.vercel.app/#person"},"parentOrganization":{"@id":"https://evansademilua.vercel.app/#org"},"address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"areaServed":"Worldwide","knowsLanguage":"en","serviceType":["Website design and development","Web app and SaaS development","AI chatbots and AI agents","Workflow and business automation (n8n, Zapier, Make)","Booking and appointment systems","Client portals and membership platforms","Custom dashboards and internal tools","E-commerce and payment integration","Mobile and desktop app development","Browser game development","Chrome extensions and API integrations","Website redesign and speed optimization"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"What Evans builds","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website design and development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Web app and SaaS development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI chatbots and AI agents"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Workflow and business automation (n8n, Zapier, Make)"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Booking and appointment systems"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Client portals and membership platforms"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Custom dashboards and internal tools"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"E-commerce and payment integration"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Mobile and desktop app development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Browser game development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Chrome extensions and API integrations"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website redesign and speed optimization"}}]}},{"@type":"BlogPosting","@id":"https://evansademilua.vercel.app/blog/subscription-billing-guide/#article","headline":"Subscription Billing Guide: Plans, Trials and Dunning","description":"Subscription billing explained for business owners: pricing plans, trials, proration, failed payment recovery, invoices, tax and choosing a billing tool.","url":"https://evansademilua.vercel.app/blog/subscription-billing-guide/","mainEntityOfPage":"https://evansademilua.vercel.app/blog/subscription-billing-guide/","datePublished":"2026-12-10","dateModified":"2026-12-10","author":{"@id":"https://evansademilua.vercel.app/#person"},"publisher":{"@id":"https://evansademilua.vercel.app/#org"},"image":"https://evansademilua.vercel.app/images/og-image.jpg","articleSection":"Apps and systems","keywords":"subscription billing, recurring billing, saas billing, api integration for payment, api integration for payment gateway, api integration for e invoicing, saas developer for hire, web app developers for hire, ecommerce website development, website for small business sales, api integration cost, api developer, custom software","wordCount":1085,"inLanguage":"en","isPartOf":{"@id":"https://evansademilua.vercel.app/blog/#blog"},"about":"Apps and systems","timeRequired":"PT5M","speakable":{"@type":"SpeakableSpecification","cssSelector":[".bl-lead",".bl-body > p:first-of-type","#key-takeaways + ul"]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://evansademilua.vercel.app/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://evansademilua.vercel.app/blog/"},{"@type":"ListItem","position":3,"name":"Apps and systems","item":"https://evansademilua.vercel.app/blog/topic/apps-and-systems/"},{"@type":"ListItem","position":4,"name":"Subscription Billing Guide: Plans, Trials and Dunning","item":"https://evansademilua.vercel.app/blog/subscription-billing-guide/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is dunning in subscription billing?","acceptedAnswer":{"@type":"Answer","text":"Dunning is the process of recovering failed recurring payments. It combines automatic retries on smart schedules with emails or messages asking the customer to update their card, and a clear rule for when access is paused or cancelled."}},{"@type":"Question","name":"Should I offer a free trial with or without a card?","acceptedAnswer":{"@type":"Answer","text":"A trial without a card brings more sign-ups, while a trial with a card usually converts a higher share into paying customers. Test what fits your product. Products that need setup time often do better without a card upfront."}},{"@type":"Question","name":"What is proration?","acceptedAnswer":{"@type":"Answer","text":"Proration means charging or crediting the difference when a customer changes plan mid-cycle. If they upgrade halfway through a month, they pay roughly half the price difference for the rest of that month. Billing tools can calculate this automatically."}},{"@type":"Question","name":"Which tools handle subscription billing?","acceptedAnswer":{"@type":"Answer","text":"Stripe Billing, Paddle, Chargebee and similar tools are common internationally, while Paystack and Flutterwave support recurring payments in Africa. The right one depends on your country, your customers and how complex your pricing is."}}]}]}</script>
+</head>
+<body>
+<div class="wrap">
+  <header class="site">
+    <a class="mark" href="/"><span class="name">Evans Ademilua</span></a>
+    <nav class="site" aria-label="Main">
+      <a href="/work/">Previous works</a>
+      <a href="/tools/">Tools</a>
+      <a href="/#book" class="nav-cta">Book a free call</a>
+    </nav>
+  </header>
+  <main id="main" class="bl-main">
+    <nav class="bl-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>/</span> <a href="/blog/">Blog</a> <span>/</span> <a href="/blog/topic/apps-and-systems/">Apps and systems</a></nav>
+    <article class="bl-article" style="--c:#9b6bff">
+      <header class="bl-head">
+        <span class="bl-cat">Apps and systems</span>
+        <h1>Subscription Billing Guide: Plans, Trials and Dunning</h1>
+        <p class="bl-lead">Subscription billing explained for business owners: pricing plans, trials, proration, failed payment recovery, invoices, tax and choosing a billing tool.</p>
+        <p class="bl-by"><img src="/images/evans-headshot-320.jpg" alt="" width="40" height="40"><span><b>Evans Ademilua</b><br>10 December 2026 &middot; 5 min read</span></p>
+      </header>
+      <div class="bl-layout">
+        <aside class="bl-toc" aria-label="In this article"><b>In this article</b><ol><li><a href="#what-does-a-subscription-billing-system-actually-do">What does a subscription billing system actually do?</a></li><li><a href="#how-should-i-structure-my-subscription-plans">How should I structure my subscription plans?</a></li><li><a href="#how-do-trials-and-coupons-work">How do trials and coupons work?</a></li><li><a href="#why-do-subscription-payments-fail-and-how-do-i-recover-them">Why do subscription payments fail, and how do I recover them?</a></li><li><a href="#how-are-invoices-and-tax-handled">How are invoices and tax handled?</a></li><li><a href="#should-i-use-a-billing-tool-or-build-my-own">Should I use a billing tool or build my own?</a></li><li><a href="#what-should-a-billing-dashboard-show-you">What should a billing dashboard show you?</a></li><li><a href="#common-subscription-billing-mistakes">Common subscription billing mistakes</a></li><li><a href="#how-should-cancellations-work">How should cancellations work?</a></li><li><a href="#key-takeaways">Key takeaways</a></li></ol></aside>
+        <div class="bl-body"><p>Subscription billing is the system that charges customers automatically on a schedule, handles plan changes and trials, recovers failed payments and produces invoices. Getting it right matters more than the sign-up page, because most lost subscription revenue comes from billing problems, not from people deciding to leave.</p>
+<p>I'm Evans Ademilua (Evans Large), a full stack developer and CEO of Large Technologies. My earlier guide on <a href="/blog/subscription-website/">building a subscription website</a> covers logins and gated content; this one goes deep on the money side.</p>
+<h2 id="what-does-a-subscription-billing-system-actually-do">What does a subscription billing system actually do?</h2>
+<p>A subscription billing system stores each customer's plan, charges them on the right date, retries failed payments, applies upgrades, downgrades and discounts, issues invoices and tells your app whether each customer should have access.</p>
+<p>Think of it as six jobs:</p>
+<ol>
+<li><strong>Plans and prices</strong> (monthly, yearly, per seat, usage based)</li>
+<li><strong>Trials and coupons</strong></li>
+<li><strong>Recurring charges</strong> on the right day, in the right currency</li>
+<li><strong>Plan changes</strong> with proration</li>
+<li><strong>Failed payment recovery</strong> (dunning)</li>
+<li><strong>Invoices, receipts and tax</strong></li>
+</ol>
+<h2 id="how-should-i-structure-my-subscription-plans">How should I structure my subscription plans?</h2>
+<p>Start with two or three plans that differ by a clear value line, such as number of users, projects or features. Too many plans slows buyers down and makes your billing logic harder to maintain.</p>
+<p>Common pricing models:</p>
+<table>
+<thead>
+<tr>
+<th>Model</th>
+<th>How it charges</th>
+<th>Good for</th>
+<th>Watch out for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Flat rate</td>
+<td>One price per period</td>
+<td>Simple tools, memberships</td>
+<td>Heavy users pay the same as light ones</td>
+</tr>
+<tr>
+<td>Tiered</td>
+<td>Basic, Pro, Business</td>
+<td>Most SaaS</td>
+<td>Clear limits between tiers</td>
+</tr>
+<tr>
+<td>Per seat</td>
+<td>Price times users</td>
+<td>Team software</td>
+<td>Customers sharing logins</td>
+</tr>
+<tr>
+<td>Usage based</td>
+<td>Pay for what you use</td>
+<td>APIs, messaging, AI features</td>
+<td>Surprise bills, needs good usage tracking</td>
+</tr>
+<tr>
+<td>Hybrid</td>
+<td>Base fee plus usage</td>
+<td>Growing SaaS</td>
+<td>More complex invoices</td>
+</tr>
+</tbody>
+</table>
+<p>Yearly plans with a discount improve cash flow and reduce churn, because there are fewer renewal moments where a card can fail.</p>
+<h2 id="how-do-trials-and-coupons-work">How do trials and coupons work?</h2>
+<p>A trial gives free access for a period, after which the first charge happens automatically if a card is on file. Coupons reduce the price for a set time or forever. Both should be handled by the billing tool, not by manual edits.</p>
+<p>Decide in advance:</p>
+<ul>
+<li>Does the trial need a card?</li>
+<li>What happens on the last day if no card is added: pause, downgrade or delete?</li>
+<li>Do you send a reminder before the first charge? (You should. It prevents angry refunds.)</li>
+<li>Can coupons stack?</li>
+</ul>
+<h2 id="why-do-subscription-payments-fail-and-how-do-i-recover-them">Why do subscription payments fail, and how do I recover them?</h2>
+<p>Payments fail mostly because cards expire, are replaced, hit limits or are blocked by the bank. This is often called involuntary churn, and a good dunning process recovers a large part of it.</p>
+<p>A sensible dunning flow:</p>
+<ol>
+<li>Retry the charge automatically over several days, at different times.</li>
+<li>Email the customer after the first failure with a one-click link to update the card.</li>
+<li>Send a second, friendlier reminder a few days later.</li>
+<li>Show a banner inside the app for logged-in users.</li>
+<li>Pause access, rather than deleting data, after the final retry.</li>
+<li>Let them reactivate instantly when they pay.</li>
+</ol>
+<p>Card updater services offered by some providers refresh expired card details automatically, which quietly saves renewals.</p>
+<h2 id="how-are-invoices-and-tax-handled">How are invoices and tax handled?</h2>
+<p>Each charge should produce an invoice or receipt with your business details, the customer's details, the period covered and any tax. B2B customers often need their company name and tax number on it.</p>
+<p>Tax on subscriptions depends on where you and your customers are. EU and UK consumers are usually charged VAT based on their location for digital services, and some countries have e-invoicing rules for businesses, such as Saudi Arabia's ZATCA requirements. Tools with tax features, or a merchant of record like Paddle, reduce this work. This is practical guidance, not tax advice.</p>
+<h2 id="should-i-use-a-billing-tool-or-build-my-own">Should I use a billing tool or build my own?</h2>
+<p>Use a billing tool. Building subscription logic from scratch means rebuilding retries, proration, card updates and invoices that mature tools already do well. Your custom work should be the connection between the tool and your app.</p>
+<p>A typical setup:</p>
+<ul>
+<li>The billing tool holds plans, customers and payment methods.</li>
+<li>Your app listens to webhooks such as "payment succeeded", "payment failed" and "subscription cancelled".</li>
+<li>Your database stores a simple status per customer that controls access.</li>
+<li>A customer portal (built in or custom) lets people change plan, update card and download invoices.</li>
+</ul>
+<p>If you are in Africa, Paystack and Flutterwave both support recurring card charges; for international SaaS, Stripe Billing is a common choice, and my <a href="/blog/stripe-vs-paypal/">Stripe vs PayPal</a> comparison explains why. For the product side, see the <a href="/blog/saas-development-guide/">SaaS development guide</a>.</p>
+<h2 id="what-should-a-billing-dashboard-show-you">What should a billing dashboard show you?</h2>
+<p>At minimum: monthly recurring revenue, active subscribers by plan, new sign-ups, cancellations, failed payments in recovery and refunds. These tell you whether problems are in sales, product or billing.</p>
+<h2 id="common-subscription-billing-mistakes">Common subscription billing mistakes</h2>
+<ul>
+<li><strong>Granting access from the browser redirect</strong> instead of the webhook.</li>
+<li><strong>No reminder before trial ends</strong>, which causes disputes.</li>
+<li><strong>Deleting accounts on the first failed payment.</strong></li>
+<li><strong>Hard-coding prices in the app</strong>, so every price change needs a developer.</li>
+<li><strong>No easy cancel button</strong>, which pushes people to dispute the charge with their bank, and in some places breaks consumer rules.</li>
+<li><strong>Ignoring currency.</strong> Charging foreign customers in your currency can trigger bank declines and fees.</li>
+</ul>
+<h2 id="how-should-cancellations-work">How should cancellations work?</h2>
+<p>Cancellations should be easy, clear and recorded. Put a cancel option in the customer portal, confirm by email, and say exactly when access ends, usually at the end of the period already paid for.</p>
+<p>A short optional question about why they are leaving gives you useful data, and offering a pause or a cheaper plan can keep some customers. Never hide the cancel button. Customers who cannot find it often dispute the charge with their bank instead, which costs you a fee and can put your payment account at risk.</p>
+<h2 id="key-takeaways">Key takeaways</h2>
+<ul>
+<li>Billing problems, not unhappy customers, cause much subscription revenue loss.</li>
+<li>Keep plans few and clearly different; offer yearly options.</li>
+<li>Set up dunning with retries, reminders and pause rather than delete.</li>
+<li>Use a billing tool and connect it to your app through webhooks.</li>
+<li>Plan tax and invoices early, especially for EU, UK and Gulf customers.</li>
+</ul>
+<p>If you are launching a subscription product or your renewals keep failing, <a href="/#book">book a free call</a>. I will look at your plans and billing flow and tell you where money is leaking.</p><section class="bl-faq" aria-labelledby="faq-h"><h2 id="faq-h">Questions people ask</h2><details><summary>What is dunning in subscription billing?</summary><p>Dunning is the process of recovering failed recurring payments. It combines automatic retries on smart schedules with emails or messages asking the customer to update their card, and a clear rule for when access is paused or cancelled.</p></details><details><summary>Should I offer a free trial with or without a card?</summary><p>A trial without a card brings more sign-ups, while a trial with a card usually converts a higher share into paying customers. Test what fits your product. Products that need setup time often do better without a card upfront.</p></details><details><summary>What is proration?</summary><p>Proration means charging or crediting the difference when a customer changes plan mid-cycle. If they upgrade halfway through a month, they pay roughly half the price difference for the rest of that month. Billing tools can calculate this automatically.</p></details><details><summary>Which tools handle subscription billing?</summary><p>Stripe Billing, Paddle, Chargebee and similar tools are common internationally, while Paystack and Flutterwave support recurring payments in Africa. The right one depends on your country, your customers and how complex your pricing is.</p></details></section>
+          <section class="bl-author">
+            <img src="/images/evans-headshot-320.jpg" alt="Evans Ademilua" width="88" height="88" loading="lazy">
+            <div><b>Written by Evans Ademilua</b><p>Full stack software developer, cybersecurity enthusiast and CEO of Large Technologies. Top Rated on Upwork. I build websites, web apps, AI automation and apps for businesses worldwide.</p>
+            <p><a href="/work/">See my work</a> &nbsp;|&nbsp; <a href="https://www.upwork.com/freelancers/~018567da5396e7b2fe" target="_blank" rel="noopener">Upwork reviews</a> &nbsp;|&nbsp; <a href="https://www.linkedin.com/in/evansademilua" target="_blank" rel="noopener">LinkedIn</a></p></div>
+          </section>
+          <section class="bl-cta"><h2>Want this built for your business?</h2><p>Tell me what you need. I will reply fast with a clear plan and a price that fits your budget.</p><a class="btn primary" href="/#book">Book a free call</a></section>
+        </div>
+      </div>
+    </article>
+    <section class="bl-related" aria-label="More articles"><h2>Keep reading</h2><div class="bl-grid"><a class="bl-card" href="/blog/multi-vendor-marketplace/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>How to Build a Multi Vendor Marketplace Website</b><span class="bl-desc">How to build a multi vendor marketplace: vendor onboarding, split payments, commissions, payouts, reviews, disputes, platforms vs custom and cost drivers.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/stripe-integration-guide/" data-cat="Guides" style="--c:#22c4d6"><span class="bl-cat">Guides</span><b>Stripe Integration Guide: Checkout and Subscriptions</b><span class="bl-desc">A plain English Stripe integration guide: Payment Links, Checkout or embedded forms, subscriptions, webhooks, testing, and the mistakes that cost businesses money.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/bubble-developer-guide/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>Bubble Developer Guide: Build, Fix or Move Your App</b><span class="bl-desc">A Bubble developer&#x27;s guide for founders: when Bubble.io fits, how to fix a slow or broken Bubble app, what to watch on cost, and when to move to custom code.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/web-developer-saudi-arabia/" data-cat="Hiring a developer" style="--c:#2fbf71"><span class="bl-cat">Hiring a developer</span><b>Hiring a Web or App Developer for Saudi Arabia</b><span class="bl-desc">Hiring a web or app developer for a Saudi business: mada and STC Pay, Arabic first design, ZATCA e-invoicing, PDPL data rules, cost drivers and questions.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/membership-platform/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>Membership Platform for Clubs, Associations and Communities</b><span class="bl-desc">A membership platform manages members, renewals, tiers, events and member only content. See what clubs, associations and communities need and how to choose.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/marketplace-platform-development/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>Marketplace Platform Development: A Founder&#x27;s Guide</b><span class="bl-desc">Marketplace platform development connects buyers and sellers in one place. Learn the core features, payment splits, trust tools and how to get first users.</span><span class="bl-meta">5 min read</span></a></div></section>
+  </main>
+  <footer class="bl-foot">
+    <span>Evans Ademilua, Large Technologies</span>
+    <span><a href="/">Home</a> &nbsp;|&nbsp; <a href="/blog/">Blog</a> &nbsp;|&nbsp; <a href="/work/">Previous works</a> &nbsp;|&nbsp; <a href="/tools/">Tools</a></span>
+  </footer>
+</div>
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Serverless Explained: What It Means for Your Web App | Evans Ademilua</title>
+<meta name="description" content="Serverless explained in plain words: how serverless functions work, what they cost, where they shine, their real limits, and whether your app should use them.">
+<meta name="theme-color" content="#f7f4ef">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Evans Ademilua blog" href="/blog/feed.xml">
+<link rel="stylesheet" href="/css/site.css">
+<link rel="stylesheet" href="/css/blog.css">
+<script src="/js/theme.js"></script>
+<script src="/js/cursor.js" defer></script>
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://evansademilua.vercel.app/blog/serverless-explained/">
+<meta name="author" content="Evans Ademilua">
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2026-12-10">
+<meta property="article:author" content="Evans Ademilua">
+<meta property="og:site_name" content="Evans Ademilua">
+<meta property="og:title" content="Serverless Explained: What It Means for Your Web App | Evans Ademilua">
+<meta property="og:description" content="Serverless explained in plain words: how serverless functions work, what they cost, where they shine, their real limits, and whether your app should use them.">
+<meta property="og:url" content="https://evansademilua.vercel.app/blog/serverless-explained/">
+<meta property="og:image" content="https://evansademilua.vercel.app/images/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Evans Ademilua, full stack developer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Serverless Explained: What It Means for Your Web App | Evans Ademilua">
+<meta name="twitter:description" content="Serverless explained in plain words: how serverless functions work, what they cost, where they shine, their real limits, and whether your app should use them.">
+<meta name="twitter:image" content="https://evansademilua.vercel.app/images/og-image.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://evansademilua.vercel.app/#website","url":"https://evansademilua.vercel.app/","name":"Evans Ademilua","description":"Evans Ademilua, also known as Evans Large and Olufemi Evans Ademilua, is a full stack software developer, cybersecurity enthusiast and the CEO of Large Technologies, based in Lagos, Nigeria and working with clients worldwide. Top Rated on Upwork with 5-star client reviews, he builds websites, web apps, AI chatbots and agents, workflow automation, booking systems, client portals, dashboards, online stores, mobile and desktop apps and browser games for small businesses and startups, and runs his own apps including Presenter, a video editor and an audio studio.","inLanguage":"en","publisher":{"@id":"https://evansademilua.vercel.app/#person"}},{"@type":"Person","@id":"https://evansademilua.vercel.app/#person","name":"Evans Ademilua","alternateName":["Olufemi Ademilua","Olufemi Evans Ademilua","Evans Large"],"url":"https://evansademilua.vercel.app/","image":"https://evansademilua.vercel.app/images/evans-headshot.jpg","jobTitle":"Full Stack Software Developer, CEO of Large Technologies","description":"Evans Ademilua, also known as Evans Large and Olufemi Evans Ademilua, is a full stack software developer, cybersecurity enthusiast and the CEO of Large Technologies, based in Lagos, Nigeria and working with clients worldwide. Top Rated on Upwork with 5-star client reviews, he builds websites, web apps, AI chatbots and agents, workflow automation, booking systems, client portals, dashboards, online stores, mobile and desktop apps and browser games for small businesses and startups, and runs his own apps including Presenter, a video editor and an audio studio.","address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"worksFor":{"@id":"https://evansademilua.vercel.app/#org"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Obafemi Awolowo University"},"knowsAbout":["Full-stack web development","Web development","Web design","Video, PDF, image and QR code tools","Python","FastAPI","React","Next.js","TypeScript","PostgreSQL","Supabase","Workflow automation","n8n","Zapier","Make.com","LLM and AI integration","AI agents","AI chatbots","Bubble.io","Client portals","Booking systems","Dashboards","E-commerce","Payment integration","Mobile app development","Desktop app development","Electron","Browser games","Chrome extensions","API integration","Cybersecurity","Website design","SaaS and MVP development"],"sameAs":["https://www.linkedin.com/in/evansademilua","https://www.upwork.com/freelancers/~018567da5396e7b2fe","https://github.com/Evansrite1"]},{"@type":"Organization","@id":"https://evansademilua.vercel.app/#org","name":"Large Technologies","url":"https://evansademilua.vercel.app/","logo":"https://evansademilua.vercel.app/favicon-192.png","founder":{"@id":"https://evansademilua.vercel.app/#person"},"description":"Software studio led by Evans Ademilua that builds websites, web apps, AI automation, booking systems, client portals and dashboards for businesses worldwide.","sameAs":["https://www.linkedin.com/in/evansademilua","https://www.upwork.com/freelancers/~018567da5396e7b2fe","https://github.com/Evansrite1"]},{"@type":"ProfessionalService","@id":"https://evansademilua.vercel.app/#service","name":"Large Technologies: software development by Evans Ademilua","url":"https://evansademilua.vercel.app/","image":"https://evansademilua.vercel.app/images/og-image.jpg","provider":{"@id":"https://evansademilua.vercel.app/#person"},"parentOrganization":{"@id":"https://evansademilua.vercel.app/#org"},"address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"areaServed":"Worldwide","knowsLanguage":"en","serviceType":["Website design and development","Web app and SaaS development","AI chatbots and AI agents","Workflow and business automation (n8n, Zapier, Make)","Booking and appointment systems","Client portals and membership platforms","Custom dashboards and internal tools","E-commerce and payment integration","Mobile and desktop app development","Browser game development","Chrome extensions and API integrations","Website redesign and speed optimization"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"What Evans builds","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website design and development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Web app and SaaS development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI chatbots and AI agents"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Workflow and business automation (n8n, Zapier, Make)"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Booking and appointment systems"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Client portals and membership platforms"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Custom dashboards and internal tools"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"E-commerce and payment integration"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Mobile and desktop app development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Browser game development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Chrome extensions and API integrations"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website redesign and speed optimization"}}]}},{"@type":"BlogPosting","@id":"https://evansademilua.vercel.app/blog/serverless-explained/#article","headline":"Serverless Explained: What It Means for Your Web App","description":"Serverless explained in plain words: how serverless functions work, what they cost, where they shine, their real limits, and whether your app should use them.","url":"https://evansademilua.vercel.app/blog/serverless-explained/","mainEntityOfPage":"https://evansademilua.vercel.app/blog/serverless-explained/","datePublished":"2026-12-10","dateModified":"2026-12-10","author":{"@id":"https://evansademilua.vercel.app/#person"},"publisher":{"@id":"https://evansademilua.vercel.app/#org"},"image":"https://evansademilua.vercel.app/images/og-image.jpg","articleSection":"Apps and systems","keywords":"serverless explained, what is serverless, serverless functions, serverless vs server, serverless cost, aws lambda, edge functions, web app development, build a web app, build a web application, saas development, api integration, workflow automation","wordCount":1041,"inLanguage":"en","isPartOf":{"@id":"https://evansademilua.vercel.app/blog/#blog"},"about":"Apps and systems","timeRequired":"PT5M","speakable":{"@type":"SpeakableSpecification","cssSelector":[".bl-lead",".bl-body > p:first-of-type","#key-takeaways + ul"]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://evansademilua.vercel.app/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://evansademilua.vercel.app/blog/"},{"@type":"ListItem","position":3,"name":"Apps and systems","item":"https://evansademilua.vercel.app/blog/topic/apps-and-systems/"},{"@type":"ListItem","position":4,"name":"Serverless Explained: What It Means for Your Web App","item":"https://evansademilua.vercel.app/blog/serverless-explained/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What does serverless mean?","acceptedAnswer":{"@type":"Answer","text":"Serverless means your code runs on servers managed entirely by a cloud provider. You do not set up, patch or scale them; you upload code, it runs when triggered, and you usually pay only for the time it runs."}},{"@type":"Question","name":"Is serverless cheaper than a normal server?","acceptedAnswer":{"@type":"Answer","text":"For apps with uneven or low traffic, usually yes, because you pay nothing while idle. For constant, heavy workloads, an always-on server can be cheaper. The answer depends on your traffic pattern."}},{"@type":"Question","name":"What are the downsides of serverless?","acceptedAnswer":{"@type":"Answer","text":"Cold starts can add a short delay to the first request after idle time, functions have time and memory limits, long-running jobs need other tools, and costs can be harder to predict when traffic spikes."}},{"@type":"Question","name":"Is serverless secure?","acceptedAnswer":{"@type":"Answer","text":"The provider handles server patching, which removes a whole category of work. You are still responsible for your code, permissions, secrets and data, exactly as with any other app."}}]}]}</script>
+</head>
+<body>
+<div class="wrap">
+  <header class="site">
+    <a class="mark" href="/"><span class="name">Evans Ademilua</span></a>
+    <nav class="site" aria-label="Main">
+      <a href="/work/">Previous works</a>
+      <a href="/tools/">Tools</a>
+      <a href="/#book" class="nav-cta">Book a free call</a>
+    </nav>
+  </header>
+  <main id="main" class="bl-main">
+    <nav class="bl-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>/</span> <a href="/blog/">Blog</a> <span>/</span> <a href="/blog/topic/apps-and-systems/">Apps and systems</a></nav>
+    <article class="bl-article" style="--c:#9b6bff">
+      <header class="bl-head">
+        <span class="bl-cat">Apps and systems</span>
+        <h1>Serverless Explained: What It Means for Your Web App</h1>
+        <p class="bl-lead">Serverless explained in plain words: how serverless functions work, what they cost, where they shine, their real limits, and whether your app should use them.</p>
+        <p class="bl-by"><img src="/images/evans-headshot-320.jpg" alt="" width="40" height="40"><span><b>Evans Ademilua</b><br>10 December 2026 &middot; 5 min read</span></p>
+      </header>
+      <div class="bl-layout">
+        <aside class="bl-toc" aria-label="In this article"><b>In this article</b><ol><li><a href="#how-does-serverless-work">How does serverless work?</a></li><li><a href="#what-is-the-difference-between-serverless-and-a-traditional-server">What is the difference between serverless and a traditional server?</a></li><li><a href="#what-is-serverless-good-for-in-a-small-business-app">What is serverless good for in a small business app?</a></li><li><a href="#what-are-the-limits-of-serverless">What are the limits of serverless?</a></li><li><a href="#how-much-does-serverless-cost">How much does serverless cost?</a></li><li><a href="#should-your-website-or-web-app-use-serverless">Should your website or web app use serverless?</a></li><li><a href="#key-takeaways">Key takeaways</a></li></ol></aside>
+        <div class="bl-body"><p>Serverless means your app's code runs on servers that a cloud provider manages completely: you write functions, the provider runs them when something triggers them, scales them automatically and usually charges only for the time they actually run. There are still servers, you just never see, patch or size them.</p>
+<p>For many small business websites and web apps, serverless is a sensible default. For some workloads it is the wrong tool. This guide explains the difference in plain words.</p>
+<h2 id="how-does-serverless-work">How does serverless work?</h2>
+<p>You write small pieces of code called functions, each doing one job, such as "save this booking" or "send this receipt". Each function is triggered by an event: a web request, a scheduled time, a file upload or a message from another system.</p>
+<p>When the event happens, the provider starts the function, runs it, and shuts it down when it is done. If a thousand events arrive at once, the provider runs many copies in parallel. If nothing happens all night, nothing runs and nothing is charged for compute.</p>
+<p>Common serverless platforms include AWS Lambda, Google Cloud Run functions, Azure Functions, Cloudflare Workers, and the functions built into hosting platforms such as Vercel and Netlify.</p>
+<h2 id="what-is-the-difference-between-serverless-and-a-traditional-server">What is the difference between serverless and a traditional server?</h2>
+<p>A traditional server runs all the time, whether busy or idle, and someone must size it, patch it and scale it. Serverless runs only on demand and the provider handles the rest, in exchange for some limits on how your code can run.</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Traditional server</th>
+<th>Serverless functions</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Running time</td>
+<td>Always on</td>
+<td>Only when triggered</td>
+</tr>
+<tr>
+<td>Scaling</td>
+<td>You plan and configure it</td>
+<td>Automatic</td>
+</tr>
+<tr>
+<td>Patching the operating system</td>
+<td>Your job (or your host's)</td>
+<td>Provider's job</td>
+</tr>
+<tr>
+<td>Billing</td>
+<td>Fixed monthly, whatever the traffic</td>
+<td>Per request and run time</td>
+</tr>
+<tr>
+<td>Long jobs</td>
+<td>No limit</td>
+<td>Time limits per run</td>
+</tr>
+<tr>
+<td>First request after idle</td>
+<td>Instant</td>
+<td>Can have a short cold-start delay</td>
+</tr>
+<tr>
+<td>Best for</td>
+<td>Steady heavy workloads, long processes</td>
+<td>Uneven traffic, APIs, scheduled tasks, webhooks</td>
+</tr>
+</tbody>
+</table>
+<h2 id="what-is-serverless-good-for-in-a-small-business-app">What is serverless good for in a small business app?</h2>
+<p>Serverless suits work that comes in bursts: form submissions, API endpoints, payment webhooks, scheduled reports, image resizing and automation tasks. These are exactly the jobs most small business apps do.</p>
+<p>Examples that fit well:</p>
+<ul>
+<li><strong>Contact and booking forms</strong> that save data and send notifications.</li>
+<li><strong>Payment webhooks</strong> that confirm an order when the payment provider says it succeeded.</li>
+<li><strong>Scheduled jobs</strong> such as a nightly summary email or weekly report.</li>
+<li><strong>API integration</strong> glue that moves data between a CRM, a booking tool and a spreadsheet.</li>
+<li><strong>Image and file processing</strong> after an upload.</li>
+<li><strong>AI features</strong> that call a language model and return the answer.</li>
+</ul>
+<p>The booking flow on the <a href="/work/cge/">Common Ground Engineering site</a>, where a visitor books a call and the team gets a Telegram message at once, is the kind of event-driven task that serverless-style functions and integrations handle well. Many workflow automation jobs follow the same pattern.</p>
+<h2 id="what-are-the-limits-of-serverless">What are the limits of serverless?</h2>
+<p>The main limits are cold starts, maximum run times, statelessness and harder cost prediction at high volume. None are deal breakers for typical apps, but they matter for some designs.</p>
+<ul>
+<li><strong>Cold starts:</strong> after idle time, the first request can take a little longer while the function starts. Usually minor, sometimes noticeable for APIs that must feel instant.</li>
+<li><strong>Time limits:</strong> each run has a maximum duration (AWS Lambda, for example, caps at 15 minutes). Long video processing or large imports need a queue or a different service.</li>
+<li><strong>No memory between runs:</strong> each run starts fresh, so data must live in a database or cache, not in the function.</li>
+<li><strong>Database connections:</strong> many short-lived functions can overwhelm a traditional database with connections. Connection pooling or databases built for this pattern solve it.</li>
+<li><strong>Cost at scale:</strong> cheap when traffic is low or spiky, but a constant high load can cost more than a fixed server.</li>
+<li><strong>Debugging:</strong> problems are spread across many small runs, so good logging matters.</li>
+</ul>
+<h2 id="how-much-does-serverless-cost">How much does serverless cost?</h2>
+<p>You pay per request and per unit of run time and memory, and most providers include a free allowance each month. Low-traffic apps often stay within or close to free tiers; costs rise with traffic, memory size and long-running functions.</p>
+<p>Cost drivers to ask about:</p>
+<ol>
+<li>Number of requests per month.</li>
+<li>How long each function runs and how much memory it is given.</li>
+<li>Data transfer out, especially files and images.</li>
+<li>Supporting services such as databases, queues and logging.</li>
+<li>Paid APIs your functions call, such as AI models.</li>
+</ol>
+<p>If you are comparing hosting options more broadly, my guide to <a href="/blog/aws-vs-google-cloud-vs-azure/">AWS vs Google Cloud vs Azure</a> covers how the big clouds bill.</p>
+<h2 id="should-your-website-or-web-app-use-serverless">Should your website or web app use serverless?</h2>
+<p>Use serverless if your traffic is uneven, your team does not want to manage servers, and your tasks are short. Choose an always-on server or container if you have constant heavy load, long-running processes or real-time connections that stay open for hours.</p>
+<p>A quick decision guide:</p>
+<ul>
+<li>Brochure site with a contact form: static hosting plus a serverless function is ideal.</li>
+<li>Store, portal or dashboard: serverless or a managed platform usually works well.</li>
+<li>SaaS product: often a mix, serverless for APIs and webhooks, containers for heavy background work.</li>
+<li>Video processing, large data imports, game servers: usually containers or dedicated servers.</li>
+</ul>
+<p>As traffic grows, the same principles in my guide on how to <a href="/blog/scale-a-web-app/">scale a web app</a> apply whichever model you choose.</p>
+<p>I'm Evans Ademilua (Evans Large), a full stack developer and CEO of Large Technologies. When I plan web app development, I choose serverless where it reduces running effort and cost, and avoid it where its limits would fight the design.</p>
+<h2 id="key-takeaways">Key takeaways</h2>
+<ul>
+<li>Serverless means the provider runs, patches and scales servers; you supply code.</li>
+<li>You usually pay only when code runs, which suits uneven small business traffic.</li>
+<li>It fits forms, webhooks, APIs, scheduled jobs and automation.</li>
+<li>Watch cold starts, time limits, database connections and cost at constant high load.</li>
+<li>Security of your code, secrets and data is still your responsibility.</li>
+</ul>
+<p>If you are planning an app and want to know whether serverless fits it, <a href="/#book">book a free call</a>.</p><section class="bl-faq" aria-labelledby="faq-h"><h2 id="faq-h">Questions people ask</h2><details><summary>What does serverless mean?</summary><p>Serverless means your code runs on servers managed entirely by a cloud provider. You do not set up, patch or scale them; you upload code, it runs when triggered, and you usually pay only for the time it runs.</p></details><details><summary>Is serverless cheaper than a normal server?</summary><p>For apps with uneven or low traffic, usually yes, because you pay nothing while idle. For constant, heavy workloads, an always-on server can be cheaper. The answer depends on your traffic pattern.</p></details><details><summary>What are the downsides of serverless?</summary><p>Cold starts can add a short delay to the first request after idle time, functions have time and memory limits, long-running jobs need other tools, and costs can be harder to predict when traffic spikes.</p></details><details><summary>Is serverless secure?</summary><p>The provider handles server patching, which removes a whole category of work. You are still responsible for your code, permissions, secrets and data, exactly as with any other app.</p></details></section>
+          <section class="bl-author">
+            <img src="/images/evans-headshot-320.jpg" alt="Evans Ademilua" width="88" height="88" loading="lazy">
+            <div><b>Written by Evans Ademilua</b><p>Full stack software developer, cybersecurity enthusiast and CEO of Large Technologies. Top Rated on Upwork. I build websites, web apps, AI automation and apps for businesses worldwide.</p>
+            <p><a href="/work/">See my work</a> &nbsp;|&nbsp; <a href="https://www.upwork.com/freelancers/~018567da5396e7b2fe" target="_blank" rel="noopener">Upwork reviews</a> &nbsp;|&nbsp; <a href="https://www.linkedin.com/in/evansademilua" target="_blank" rel="noopener">LinkedIn</a></p></div>
+          </section>
+          <section class="bl-cta"><h2>Want this built for your business?</h2><p>Tell me what you need. I will reply fast with a clear plan and a price that fits your budget.</p><a class="btn primary" href="/#book">Book a free call</a></section>
+        </div>
+      </div>
+    </article>
+    <section class="bl-related" aria-label="More articles"><h2>Keep reading</h2><div class="bl-grid"><a class="bl-card" href="/blog/custom-software-vs-off-the-shelf/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>Custom Software vs Off-the-Shelf for Small Business</b><span class="bl-desc">Custom software vs off-the-shelf tools for small business: CRM, ERP, inventory, school, church and property management, and when a custom build pays off.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/custom-dashboard-small-business/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>Custom Dashboard for Business: What to Track and Build</b><span class="bl-desc">A practical guide to building a custom dashboard for your business: admin dashboards, data dashboards and internal tools, what to track, and what it costs.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/booking-system-for-business/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>Booking System for Business: Build, Buy or Blend?</b><span class="bl-desc">How to choose an online booking system for a business: salons, clinics, hotels, gyms and consultants. Scheduling, payments, reminders, and when to build custom.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/property-management-software/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>Property Management Software for Landlords and Agencies</b><span class="bl-desc">How property management software helps landlords and agencies with rent, tenants, repairs and owner reports, and when a custom system is worth building.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/custom-crm-development/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>Custom CRM Development for Small Business: Build or Buy?</b><span class="bl-desc">Custom CRM development for small business owners: when HubSpot or Zoho is enough, when a custom CRM pays off, what to build first and what drives cost.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/bubble-developer-guide/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>Bubble Developer Guide: Build, Fix or Move Your App</b><span class="bl-desc">A Bubble developer&#x27;s guide for founders: when Bubble.io fits, how to fix a slow or broken Bubble app, what to watch on cost, and when to move to custom code.</span><span class="bl-meta">6 min read</span></a></div></section>
+  </main>
+  <footer class="bl-foot">
+    <span>Evans Ademilua, Large Technologies</span>
+    <span><a href="/">Home</a> &nbsp;|&nbsp; <a href="/blog/">Blog</a> &nbsp;|&nbsp; <a href="/work/">Previous works</a> &nbsp;|&nbsp; <a href="/tools/">Tools</a></span>
+  </footer>
+</div>
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>

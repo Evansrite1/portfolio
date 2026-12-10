@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FlutterFlow Guide: Building a Business App Without Code | Evans Ademilua</title>
+<meta name="description" content="A FlutterFlow guide for business owners: what it builds well, Firebase and Supabase backends, code export, real limits, costs and when to hire help.">
+<meta name="theme-color" content="#f7f4ef">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Evans Ademilua blog" href="/blog/feed.xml">
+<link rel="stylesheet" href="/css/site.css">
+<link rel="stylesheet" href="/css/blog.css">
+<script src="/js/theme.js"></script>
+<script src="/js/cursor.js" defer></script>
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://evansademilua.vercel.app/blog/flutterflow-guide/">
+<meta name="author" content="Evans Ademilua">
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2026-12-10">
+<meta property="article:author" content="Evans Ademilua">
+<meta property="og:site_name" content="Evans Ademilua">
+<meta property="og:title" content="FlutterFlow Guide: Building a Business App Without Code | Evans Ademilua">
+<meta property="og:description" content="A FlutterFlow guide for business owners: what it builds well, Firebase and Supabase backends, code export, real limits, costs and when to hire help.">
+<meta property="og:url" content="https://evansademilua.vercel.app/blog/flutterflow-guide/">
+<meta property="og:image" content="https://evansademilua.vercel.app/images/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Evans Ademilua, full stack developer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="FlutterFlow Guide: Building a Business App Without Code | Evans Ademilua">
+<meta name="twitter:description" content="A FlutterFlow guide for business owners: what it builds well, Firebase and Supabase backends, code export, real limits, costs and when to hire help.">
+<meta name="twitter:image" content="https://evansademilua.vercel.app/images/og-image.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://evansademilua.vercel.app/#website","url":"https://evansademilua.vercel.app/","name":"Evans Ademilua","description":"Evans Ademilua, also known as Evans Large and Olufemi Evans Ademilua, is a full stack software developer, cybersecurity enthusiast and the CEO of Large Technologies, based in Lagos, Nigeria and working with clients worldwide. Top Rated on Upwork with 5-star client reviews, he builds websites, web apps, AI chatbots and agents, workflow automation, booking systems, client portals, dashboards, online stores, mobile and desktop apps and browser games for small businesses and startups, and runs his own apps including Presenter, a video editor and an audio studio.","inLanguage":"en","publisher":{"@id":"https://evansademilua.vercel.app/#person"}},{"@type":"Person","@id":"https://evansademilua.vercel.app/#person","name":"Evans Ademilua","alternateName":["Olufemi Ademilua","Olufemi Evans Ademilua","Evans Large"],"url":"https://evansademilua.vercel.app/","image":"https://evansademilua.vercel.app/images/evans-headshot.jpg","jobTitle":"Full Stack Software Developer, CEO of Large Technologies","description":"Evans Ademilua, also known as Evans Large and Olufemi Evans Ademilua, is a full stack software developer, cybersecurity enthusiast and the CEO of Large Technologies, based in Lagos, Nigeria and working with clients worldwide. Top Rated on Upwork with 5-star client reviews, he builds websites, web apps, AI chatbots and agents, workflow automation, booking systems, client portals, dashboards, online stores, mobile and desktop apps and browser games for small businesses and startups, and runs his own apps including Presenter, a video editor and an audio studio.","address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"worksFor":{"@id":"https://evansademilua.vercel.app/#org"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Obafemi Awolowo University"},"knowsAbout":["Full-stack web development","Web development","Web design","Video, PDF, image and QR code tools","Python","FastAPI","React","Next.js","TypeScript","PostgreSQL","Supabase","Workflow automation","n8n","Zapier","Make.com","LLM and AI integration","AI agents","AI chatbots","Bubble.io","Client portals","Booking systems","Dashboards","E-commerce","Payment integration","Mobile app development","Desktop app development","Electron","Browser games","Chrome extensions","API integration","Cybersecurity","Website design","SaaS and MVP development"],"sameAs":["https://www.linkedin.com/in/evansademilua","https://www.upwork.com/freelancers/~018567da5396e7b2fe","https://github.com/Evansrite1"]},{"@type":"Organization","@id":"https://evansademilua.vercel.app/#org","name":"Large Technologies","url":"https://evansademilua.vercel.app/","logo":"https://evansademilua.vercel.app/favicon-192.png","founder":{"@id":"https://evansademilua.vercel.app/#person"},"description":"Software studio led by Evans Ademilua that builds websites, web apps, AI automation, booking systems, client portals and dashboards for businesses worldwide.","sameAs":["https://www.linkedin.com/in/evansademilua","https://www.upwork.com/freelancers/~018567da5396e7b2fe","https://github.com/Evansrite1"]},{"@type":"ProfessionalService","@id":"https://evansademilua.vercel.app/#service","name":"Large Technologies: software development by Evans Ademilua","url":"https://evansademilua.vercel.app/","image":"https://evansademilua.vercel.app/images/og-image.jpg","provider":{"@id":"https://evansademilua.vercel.app/#person"},"parentOrganization":{"@id":"https://evansademilua.vercel.app/#org"},"address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"areaServed":"Worldwide","knowsLanguage":"en","serviceType":["Website design and development","Web app and SaaS development","AI chatbots and AI agents","Workflow and business automation (n8n, Zapier, Make)","Booking and appointment systems","Client portals and membership platforms","Custom dashboards and internal tools","E-commerce and payment integration","Mobile and desktop app development","Browser game development","Chrome extensions and API integrations","Website redesign and speed optimization"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"What Evans builds","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website design and development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Web app and SaaS development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI chatbots and AI agents"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Workflow and business automation (n8n, Zapier, Make)"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Booking and appointment systems"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Client portals and membership platforms"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Custom dashboards and internal tools"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"E-commerce and payment integration"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Mobile and desktop app development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Browser game development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Chrome extensions and API integrations"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website redesign and speed optimization"}}]}},{"@type":"BlogPosting","@id":"https://evansademilua.vercel.app/blog/flutterflow-guide/#article","headline":"FlutterFlow Guide: Building a Business App Without Code","description":"A FlutterFlow guide for business owners: what it builds well, Firebase and Supabase backends, code export, real limits, costs and when to hire help.","url":"https://evansademilua.vercel.app/blog/flutterflow-guide/","mainEntityOfPage":"https://evansademilua.vercel.app/blog/flutterflow-guide/","datePublished":"2026-12-10","dateModified":"2026-12-10","author":{"@id":"https://evansademilua.vercel.app/#person"},"publisher":{"@id":"https://evansademilua.vercel.app/#org"},"image":"https://evansademilua.vercel.app/images/og-image.jpg","articleSection":"Apps and systems","keywords":"flutterflow, flutterflow guide, what is flutterflow, flutterflow vs bubble, flutterflow vs custom flutter, flutterflow firebase, flutterflow supabase, flutterflow code export, mobile app for small business, build an app for my business, no code mobile app builder, app development cost, mvp development, mvp development for startups, hire a developer to make an app","wordCount":1109,"inLanguage":"en","isPartOf":{"@id":"https://evansademilua.vercel.app/blog/#blog"},"about":"Apps and systems","timeRequired":"PT5M","speakable":{"@type":"SpeakableSpecification","cssSelector":[".bl-lead",".bl-body > p:first-of-type","#key-takeaways + ul"]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://evansademilua.vercel.app/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://evansademilua.vercel.app/blog/"},{"@type":"ListItem","position":3,"name":"Apps and systems","item":"https://evansademilua.vercel.app/blog/topic/apps-and-systems/"},{"@type":"ListItem","position":4,"name":"FlutterFlow Guide: Building a Business App Without Code","item":"https://evansademilua.vercel.app/blog/flutterflow-guide/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is FlutterFlow used for?","acceptedAnswer":{"@type":"Answer","text":"FlutterFlow is a visual builder for mobile and web apps. It produces Flutter code, Google's framework for building apps for iPhone, Android and the web from one codebase, and connects to backends such as Firebase or Supabase."}},{"@type":"Question","name":"Is FlutterFlow better than Bubble?","acceptedAnswer":{"@type":"Answer","text":"FlutterFlow is stronger for native mobile apps and lets you export real Flutter code on paid plans. Bubble is stronger for web apps with complex workflows built entirely in one platform. The right choice depends on whether mobile or web comes first."}},{"@type":"Question","name":"Can I export code from FlutterFlow?","acceptedAnswer":{"@type":"Answer","text":"Yes, on paid plans you can download or push the Flutter code to a repository. Exported code still needs a developer who knows Flutter to maintain it, especially if you keep editing in FlutterFlow at the same time."}},{"@type":"Question","name":"Can I publish a FlutterFlow app to the App Store and Google Play?","acceptedAnswer":{"@type":"Answer","text":"Yes. FlutterFlow builds apps that can be submitted to both stores. You still need your own Apple and Google developer accounts and must meet each store's review rules."}}]}]}</script>
+</head>
+<body>
+<div class="wrap">
+  <header class="site">
+    <a class="mark" href="/"><span class="name">Evans Ademilua</span></a>
+    <nav class="site" aria-label="Main">
+      <a href="/work/">Previous works</a>
+      <a href="/tools/">Tools</a>
+      <a href="/#book" class="nav-cta">Book a free call</a>
+    </nav>
+  </header>
+  <main id="main" class="bl-main">
+    <nav class="bl-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>/</span> <a href="/blog/">Blog</a> <span>/</span> <a href="/blog/topic/apps-and-systems/">Apps and systems</a></nav>
+    <article class="bl-article" style="--c:#9b6bff">
+      <header class="bl-head">
+        <span class="bl-cat">Apps and systems</span>
+        <h1>FlutterFlow Guide: Building a Business App Without Code</h1>
+        <p class="bl-lead">A FlutterFlow guide for business owners: what it builds well, Firebase and Supabase backends, code export, real limits, costs and when to hire help.</p>
+        <p class="bl-by"><img src="/images/evans-headshot-320.jpg" alt="" width="40" height="40"><span><b>Evans Ademilua</b><br>10 December 2026 &middot; 5 min read</span></p>
+      </header>
+      <div class="bl-layout">
+        <aside class="bl-toc" aria-label="In this article"><b>In this article</b><ol><li><a href="#what-is-flutterflow-and-how-does-it-work">What is FlutterFlow and how does it work?</a></li><li><a href="#what-can-you-build-with-flutterflow">What can you build with FlutterFlow?</a></li><li><a href="#which-backend-should-a-flutterflow-app-use">Which backend should a FlutterFlow app use?</a></li><li><a href="#how-does-flutterflow-compare-with-other-options">How does FlutterFlow compare with other options?</a></li><li><a href="#what-are-flutterflows-real-limitations">What are FlutterFlow&#x27;s real limitations?</a></li><li><a href="#how-much-does-a-flutterflow-app-cost">How much does a FlutterFlow app cost?</a></li><li><a href="#how-do-i-plan-a-flutterflow-project">How do I plan a FlutterFlow project?</a></li><li><a href="#should-i-build-it-myself-or-hire-someone">Should I build it myself or hire someone?</a></li><li><a href="#what-should-i-test-before-launching-a-flutterflow-app">What should I test before launching a FlutterFlow app?</a></li><li><a href="#key-takeaways">Key takeaways</a></li></ol></aside>
+        <div class="bl-body"><p>FlutterFlow is a visual app builder that creates real Flutter code, which means one project can become an iPhone app, an Android app and a web app. It is a good fit for business apps and startup MVPs where mobile matters, and it is more open than most no-code tools because you can export the code. This guide covers what it does well, where people get stuck, and how to plan a project.</p>
+<h2 id="what-is-flutterflow-and-how-does-it-work">What is FlutterFlow and how does it work?</h2>
+<p>FlutterFlow lets you build app screens by dragging components, connect them to a database, and add logic through visual actions. Behind the scenes it writes Flutter code, the open-source framework from Google used by many production apps.</p>
+<p>You design screens, define your data, set actions such as "when this button is tapped, create a booking and go to the confirmation page", then test in a browser or on your phone.</p>
+<h2 id="what-can-you-build-with-flutterflow">What can you build with FlutterFlow?</h2>
+<p>Most standard business apps with lists, forms, profiles, bookings, chat and payments.</p>
+<p>Typical examples:</p>
+<ul>
+<li>A booking app for a salon, clinic or studio</li>
+<li>A field service app where staff log jobs, photos and signatures</li>
+<li>A loyalty or membership app for a gym or restaurant</li>
+<li>A community or event app with profiles and messaging</li>
+<li>A startup MVP to test with real users</li>
+</ul>
+<p>If you are still deciding whether you need an app at all, my guide to a <a href="/blog/mobile-app-for-small-business/">mobile app for small business</a> covers that question first.</p>
+<h2 id="which-backend-should-a-flutterflow-app-use">Which backend should a FlutterFlow app use?</h2>
+<p>Usually Firebase or Supabase, both of which FlutterFlow integrates with directly. Your choice affects how data is structured, how security rules are written and how costs grow.</p>
+<ul>
+<li><strong>Firebase</strong> is Google's platform with a document database (Firestore), login, file storage and functions. FlutterFlow's integration with it is very deep.</li>
+<li><strong>Supabase</strong> is built on PostgreSQL, a relational database, with login, storage and row-level security. It suits data with lots of relationships, such as bookings linked to staff, services and locations.</li>
+</ul>
+<p>My <a href="/blog/supabase-vs-firebase/">Supabase vs Firebase</a> guide compares them in plain words.</p>
+<h2 id="how-does-flutterflow-compare-with-other-options">How does FlutterFlow compare with other options?</h2>
+<table>
+<thead>
+<tr>
+<th>Option</th>
+<th>Best for</th>
+<th>Code ownership</th>
+<th>Learning curve</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>FlutterFlow</td>
+<td>Mobile-first apps and MVPs</td>
+<td>Export on paid plans</td>
+<td>Medium</td>
+</tr>
+<tr>
+<td>Bubble</td>
+<td>Web apps with complex workflows</td>
+<td>No code export</td>
+<td>Medium</td>
+</tr>
+<tr>
+<td>Glide or Softr</td>
+<td>Simple internal tools from spreadsheets</td>
+<td>No</td>
+<td>Low</td>
+</tr>
+<tr>
+<td>Custom Flutter or React Native</td>
+<td>Apps needing full control</td>
+<td>Full</td>
+<td>High, needs developers</td>
+</tr>
+</tbody>
+</table>
+<h2 id="what-are-flutterflows-real-limitations">What are FlutterFlow's real limitations?</h2>
+<p>It is powerful, but you still need to think like an app developer.</p>
+<p>Common sticking points:</p>
+<ul>
+<li><strong>Security rules.</strong> Firebase or Supabase rules must be written correctly, or users may see each other's data. This is the most dangerous mistake I see.</li>
+<li><strong>Complex logic.</strong> Heavy calculations or multi-step processes often need custom code or backend functions.</li>
+<li><strong>Custom code mixing.</strong> You can add custom widgets and functions, but mixing lots of custom code with visual editing gets messy.</li>
+<li><strong>Editing after export.</strong> If you export code and edit it outside FlutterFlow, keeping both in step is hard. Pick one source of truth.</li>
+<li><strong>App store work.</strong> Store accounts, screenshots, privacy details and review rules still need attention.</li>
+</ul>
+<h2 id="how-much-does-a-flutterflow-app-cost">How much does a FlutterFlow app cost?</h2>
+<p>You pay for a FlutterFlow plan, your backend (Firebase or Supabase usage), app store developer accounts, and the time to build. FlutterFlow plans differ by features like code export and team collaboration, so check current pricing.</p>
+<p>What drives the build cost:</p>
+<ul>
+<li>Number of screens and user types (customer, staff, admin)</li>
+<li>Integrations such as payments, maps, calendars or messaging</li>
+<li>Security and data rules</li>
+<li>Offline needs</li>
+<li>Testing on many devices</li>
+</ul>
+<p>For wider context on app budgets, see my <a href="/blog/app-development-cost/">app development cost</a> guide.</p>
+<h2 id="how-do-i-plan-a-flutterflow-project">How do I plan a FlutterFlow project?</h2>
+<p>These steps keep a no-code app from turning into a tangle.</p>
+<ol>
+<li><strong>Write the user journeys.</strong> For each type of user, list what they do from opening the app to finishing their task.</li>
+<li><strong>Design the data model.</strong> List each kind of record (user, booking, service, payment) and how they link.</li>
+<li><strong>Choose the backend</strong> based on that data model.</li>
+<li><strong>Write security rules early,</strong> before adding real users or data.</li>
+<li><strong>Build the core flow first,</strong> such as sign up, book, pay, confirm, and test it with real people.</li>
+<li><strong>Add secondary features</strong> only after the core flow works.</li>
+<li><strong>Set up app store accounts</strong> in the business's name, not a freelancer's.</li>
+<li><strong>Export code to a repository</strong> you own, as a backup and for future flexibility.</li>
+<li><strong>Plan updates,</strong> because phone operating systems and store rules change every year.</li>
+</ol>
+<h2 id="should-i-build-it-myself-or-hire-someone">Should I build it myself or hire someone?</h2>
+<p>Build it yourself if it is an internal tool or a prototype and you have time to learn. Hire help when the app handles payments, personal data or many users, because security rules and data design are where self-built apps usually fail.</p>
+<p>I'm Evans Ademilua (Evans Large), a full stack developer and CEO of Large Technologies. A middle path that works well: hire someone to set up the data model, security rules and core flow, then make screen and content changes yourself.</p>
+<h2 id="what-should-i-test-before-launching-a-flutterflow-app">What should I test before launching a FlutterFlow app?</h2>
+<p>Test the app the way real users will break it, not the way you built it. Builders tend to tap the happy path; users do everything else.</p>
+<p>Before submitting to the app stores, check:</p>
+<ul>
+<li>Sign up, log in, log out and password reset on both iPhone and Android</li>
+<li>What happens with no internet connection or a slow one</li>
+<li>Older and smaller phones, not just the newest model</li>
+<li>Every form with empty, very long and unusual inputs</li>
+<li>Two user accounts trying to see each other's data</li>
+<li>Payments in test mode, including a failed payment</li>
+<li>Push notifications, if you use them, on both platforms</li>
+<li>App store requirements such as account deletion inside the app and a privacy policy link</li>
+</ul>
+<p>Write the results in a simple checklist and repeat it before every major update. Store reviewers will find some problems, but your customers will find the rest, and they are less forgiving.</p>
+<h2 id="key-takeaways">Key takeaways</h2>
+<ul>
+<li>FlutterFlow builds real Flutter apps for iPhone, Android and web from one project.</li>
+<li>It suits mobile-first business apps and startup MVPs.</li>
+<li>Firebase and Supabase are the usual backends; choose by data shape.</li>
+<li>Security rules are the most important and most often missed part.</li>
+<li>Code export on paid plans gives you an exit, but needs a Flutter developer to maintain.</li>
+</ul>
+<p>If you are planning an app and wondering whether FlutterFlow fits, <a href="/#book">book a free call</a> and we can talk it through.</p><section class="bl-faq" aria-labelledby="faq-h"><h2 id="faq-h">Questions people ask</h2><details><summary>What is FlutterFlow used for?</summary><p>FlutterFlow is a visual builder for mobile and web apps. It produces Flutter code, Google&#x27;s framework for building apps for iPhone, Android and the web from one codebase, and connects to backends such as Firebase or Supabase.</p></details><details><summary>Is FlutterFlow better than Bubble?</summary><p>FlutterFlow is stronger for native mobile apps and lets you export real Flutter code on paid plans. Bubble is stronger for web apps with complex workflows built entirely in one platform. The right choice depends on whether mobile or web comes first.</p></details><details><summary>Can I export code from FlutterFlow?</summary><p>Yes, on paid plans you can download or push the Flutter code to a repository. Exported code still needs a developer who knows Flutter to maintain it, especially if you keep editing in FlutterFlow at the same time.</p></details><details><summary>Can I publish a FlutterFlow app to the App Store and Google Play?</summary><p>Yes. FlutterFlow builds apps that can be submitted to both stores. You still need your own Apple and Google developer accounts and must meet each store&#x27;s review rules.</p></details></section>
+          <section class="bl-author">
+            <img src="/images/evans-headshot-320.jpg" alt="Evans Ademilua" width="88" height="88" loading="lazy">
+            <div><b>Written by Evans Ademilua</b><p>Full stack software developer, cybersecurity enthusiast and CEO of Large Technologies. Top Rated on Upwork. I build websites, web apps, AI automation and apps for businesses worldwide.</p>
+            <p><a href="/work/">See my work</a> &nbsp;|&nbsp; <a href="https://www.upwork.com/freelancers/~018567da5396e7b2fe" target="_blank" rel="noopener">Upwork reviews</a> &nbsp;|&nbsp; <a href="https://www.linkedin.com/in/evansademilua" target="_blank" rel="noopener">LinkedIn</a></p></div>
+          </section>
+          <section class="bl-cta"><h2>Want this built for your business?</h2><p>Tell me what you need. I will reply fast with a clear plan and a price that fits your budget.</p><a class="btn primary" href="/#book">Book a free call</a></section>
+        </div>
+      </div>
+    </article>
+    <section class="bl-related" aria-label="More articles"><h2>Keep reading</h2><div class="bl-grid"><a class="bl-card" href="/blog/bubble-developer-guide/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>Bubble Developer Guide: Build, Fix or Move Your App</b><span class="bl-desc">A Bubble developer&#x27;s guide for founders: when Bubble.io fits, how to fix a slow or broken Bubble app, what to watch on cost, and when to move to custom code.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/migrate-from-bubble/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>How to Migrate From Bubble to Custom Code Safely</b><span class="bl-desc">How to migrate a Bubble.io app to custom code: exporting data, rebuilding workflows, moving users and logins, and switching over without downtime.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/saas-development-guide/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>SaaS Development Guide: Build, Bill and Launch in 2026</b><span class="bl-desc">A plain SaaS development guide for founders: architecture, multi-tenant data, subscription billing, launch steps, and what drives SaaS development cost.</span><span class="bl-meta">7 min read</span></a><a class="bl-card" href="/blog/mvp-development/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>MVP Development: Turn Your App Idea Into a Real Product</b><span class="bl-desc">A practical guide to MVP development for startups: what to build first, SaaS MVP costs, the MVP development process, and how to work with a developer.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/no-code-limitations/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>No-Code Limitations: 9 Signs You Have Outgrown It</b><span class="bl-desc">The real limitations of no-code tools for business apps and websites, the signs you have outgrown them, and how to plan the next step without losing work.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/bubble-vs-custom-code/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>Bubble vs Custom Code: Which Should You Build On?</b><span class="bl-desc">Bubble vs custom code for your app: speed to launch, cost over time, performance, lock-in, hiring and the clear signs it is time to move from Bubble to code.</span><span class="bl-meta">5 min read</span></a></div></section>
+  </main>
+  <footer class="bl-foot">
+    <span>Evans Ademilua, Large Technologies</span>
+    <span><a href="/">Home</a> &nbsp;|&nbsp; <a href="/blog/">Blog</a> &nbsp;|&nbsp; <a href="/work/">Previous works</a> &nbsp;|&nbsp; <a href="/tools/">Tools</a></span>
+  </footer>
+</div>
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>

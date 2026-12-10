@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Turn an Excel Spreadsheet Into a Web App: A Guide | Evans Ademilua</title>
+<meta name="description" content="How to turn an Excel spreadsheet into a web app: signs you have outgrown Excel, the conversion steps, no-code vs custom options and what drives the cost.">
+<meta name="theme-color" content="#f7f4ef">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Evans Ademilua blog" href="/blog/feed.xml">
+<link rel="stylesheet" href="/css/site.css">
+<link rel="stylesheet" href="/css/blog.css">
+<script src="/js/theme.js"></script>
+<script src="/js/cursor.js" defer></script>
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://evansademilua.vercel.app/blog/excel-to-web-app/">
+<meta name="author" content="Evans Ademilua">
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2026-12-10">
+<meta property="article:author" content="Evans Ademilua">
+<meta property="og:site_name" content="Evans Ademilua">
+<meta property="og:title" content="Turn an Excel Spreadsheet Into a Web App: A Guide | Evans Ademilua">
+<meta property="og:description" content="How to turn an Excel spreadsheet into a web app: signs you have outgrown Excel, the conversion steps, no-code vs custom options and what drives the cost.">
+<meta property="og:url" content="https://evansademilua.vercel.app/blog/excel-to-web-app/">
+<meta property="og:image" content="https://evansademilua.vercel.app/images/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Evans Ademilua, full stack developer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Turn an Excel Spreadsheet Into a Web App: A Guide | Evans Ademilua">
+<meta name="twitter:description" content="How to turn an Excel spreadsheet into a web app: signs you have outgrown Excel, the conversion steps, no-code vs custom options and what drives the cost.">
+<meta name="twitter:image" content="https://evansademilua.vercel.app/images/og-image.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://evansademilua.vercel.app/#website","url":"https://evansademilua.vercel.app/","name":"Evans Ademilua","description":"Evans Ademilua, also known as Evans Large and Olufemi Evans Ademilua, is a full stack software developer, cybersecurity enthusiast and the CEO of Large Technologies, based in Lagos, Nigeria and working with clients worldwide. Top Rated on Upwork with 5-star client reviews, he builds websites, web apps, AI chatbots and agents, workflow automation, booking systems, client portals, dashboards, online stores, mobile and desktop apps and browser games for small businesses and startups, and runs his own apps including Presenter, a video editor and an audio studio.","inLanguage":"en","publisher":{"@id":"https://evansademilua.vercel.app/#person"}},{"@type":"Person","@id":"https://evansademilua.vercel.app/#person","name":"Evans Ademilua","alternateName":["Olufemi Ademilua","Olufemi Evans Ademilua","Evans Large"],"url":"https://evansademilua.vercel.app/","image":"https://evansademilua.vercel.app/images/evans-headshot.jpg","jobTitle":"Full Stack Software Developer, CEO of Large Technologies","description":"Evans Ademilua, also known as Evans Large and Olufemi Evans Ademilua, is a full stack software developer, cybersecurity enthusiast and the CEO of Large Technologies, based in Lagos, Nigeria and working with clients worldwide. Top Rated on Upwork with 5-star client reviews, he builds websites, web apps, AI chatbots and agents, workflow automation, booking systems, client portals, dashboards, online stores, mobile and desktop apps and browser games for small businesses and startups, and runs his own apps including Presenter, a video editor and an audio studio.","address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"worksFor":{"@id":"https://evansademilua.vercel.app/#org"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Obafemi Awolowo University"},"knowsAbout":["Full-stack web development","Web development","Web design","Video, PDF, image and QR code tools","Python","FastAPI","React","Next.js","TypeScript","PostgreSQL","Supabase","Workflow automation","n8n","Zapier","Make.com","LLM and AI integration","AI agents","AI chatbots","Bubble.io","Client portals","Booking systems","Dashboards","E-commerce","Payment integration","Mobile app development","Desktop app development","Electron","Browser games","Chrome extensions","API integration","Cybersecurity","Website design","SaaS and MVP development"],"sameAs":["https://www.linkedin.com/in/evansademilua","https://www.upwork.com/freelancers/~018567da5396e7b2fe","https://github.com/Evansrite1"]},{"@type":"Organization","@id":"https://evansademilua.vercel.app/#org","name":"Large Technologies","url":"https://evansademilua.vercel.app/","logo":"https://evansademilua.vercel.app/favicon-192.png","founder":{"@id":"https://evansademilua.vercel.app/#person"},"description":"Software studio led by Evans Ademilua that builds websites, web apps, AI automation, booking systems, client portals and dashboards for businesses worldwide.","sameAs":["https://www.linkedin.com/in/evansademilua","https://www.upwork.com/freelancers/~018567da5396e7b2fe","https://github.com/Evansrite1"]},{"@type":"ProfessionalService","@id":"https://evansademilua.vercel.app/#service","name":"Large Technologies: software development by Evans Ademilua","url":"https://evansademilua.vercel.app/","image":"https://evansademilua.vercel.app/images/og-image.jpg","provider":{"@id":"https://evansademilua.vercel.app/#person"},"parentOrganization":{"@id":"https://evansademilua.vercel.app/#org"},"address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"areaServed":"Worldwide","knowsLanguage":"en","serviceType":["Website design and development","Web app and SaaS development","AI chatbots and AI agents","Workflow and business automation (n8n, Zapier, Make)","Booking and appointment systems","Client portals and membership platforms","Custom dashboards and internal tools","E-commerce and payment integration","Mobile and desktop app development","Browser game development","Chrome extensions and API integrations","Website redesign and speed optimization"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"What Evans builds","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website design and development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Web app and SaaS development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI chatbots and AI agents"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Workflow and business automation (n8n, Zapier, Make)"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Booking and appointment systems"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Client portals and membership platforms"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Custom dashboards and internal tools"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"E-commerce and payment integration"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Mobile and desktop app development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Browser game development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Chrome extensions and API integrations"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website redesign and speed optimization"}}]}},{"@type":"BlogPosting","@id":"https://evansademilua.vercel.app/blog/excel-to-web-app/#article","headline":"Turn an Excel Spreadsheet Into a Web App: A Guide","description":"How to turn an Excel spreadsheet into a web app: signs you have outgrown Excel, the conversion steps, no-code vs custom options and what drives the cost.","url":"https://evansademilua.vercel.app/blog/excel-to-web-app/","mainEntityOfPage":"https://evansademilua.vercel.app/blog/excel-to-web-app/","datePublished":"2026-12-10","dateModified":"2026-12-10","author":{"@id":"https://evansademilua.vercel.app/#person"},"publisher":{"@id":"https://evansademilua.vercel.app/#org"},"image":"https://evansademilua.vercel.app/images/og-image.jpg","articleSection":"Apps and systems","keywords":"excel to web app, convert excel to web app, spreadsheet to app, business dashboard excel, how to get developer for excel, build a web app, build a web application, cost to build a web app, custom web application, custom web application development cost, web app development, workflow automation","wordCount":1150,"inLanguage":"en","isPartOf":{"@id":"https://evansademilua.vercel.app/blog/#blog"},"about":"Apps and systems","timeRequired":"PT5M","speakable":{"@type":"SpeakableSpecification","cssSelector":[".bl-lead",".bl-body > p:first-of-type","#key-takeaways + ul"]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://evansademilua.vercel.app/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://evansademilua.vercel.app/blog/"},{"@type":"ListItem","position":3,"name":"Apps and systems","item":"https://evansademilua.vercel.app/blog/topic/apps-and-systems/"},{"@type":"ListItem","position":4,"name":"Turn an Excel Spreadsheet Into a Web App: A Guide","item":"https://evansademilua.vercel.app/blog/excel-to-web-app/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Can I turn an Excel spreadsheet into a web app?","acceptedAnswer":{"@type":"Answer","text":"Yes. The spreadsheet's columns become database fields, its formulas become app logic, and its tabs become screens and forms. People then use the app in a browser with their own logins instead of sharing a file."}},{"@type":"Question","name":"When should a spreadsheet become an app?","acceptedAnswer":{"@type":"Answer","text":"When several people edit it at once, mistakes from overwritten cells keep happening, you need different people to see different data, you email copies around, or the file has become slow and fragile."}},{"@type":"Question","name":"Should I use a no-code tool or a custom web app?","acceptedAnswer":{"@type":"Answer","text":"No-code tools such as Airtable, Glide or Bubble are fast for simple, internal tools. A custom web app makes more sense when you need complex rules, strict permissions, integrations, customer-facing screens or long-term control of the code."}},{"@type":"Question","name":"How much does it cost to turn a spreadsheet into an app?","acceptedAnswer":{"@type":"Answer","text":"It depends on the number of screens, user roles, calculations, integrations and reports. A single-purpose internal tool is a much smaller project than a full system with customer access, payments and automation."}}]}]}</script>
+</head>
+<body>
+<div class="wrap">
+  <header class="site">
+    <a class="mark" href="/"><span class="name">Evans Ademilua</span></a>
+    <nav class="site" aria-label="Main">
+      <a href="/work/">Previous works</a>
+      <a href="/tools/">Tools</a>
+      <a href="/#book" class="nav-cta">Book a free call</a>
+    </nav>
+  </header>
+  <main id="main" class="bl-main">
+    <nav class="bl-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>/</span> <a href="/blog/">Blog</a> <span>/</span> <a href="/blog/topic/apps-and-systems/">Apps and systems</a></nav>
+    <article class="bl-article" style="--c:#9b6bff">
+      <header class="bl-head">
+        <span class="bl-cat">Apps and systems</span>
+        <h1>Turn an Excel Spreadsheet Into a Web App: A Guide</h1>
+        <p class="bl-lead">How to turn an Excel spreadsheet into a web app: signs you have outgrown Excel, the conversion steps, no-code vs custom options and what drives the cost.</p>
+        <p class="bl-by"><img src="/images/evans-headshot-320.jpg" alt="" width="40" height="40"><span><b>Evans Ademilua</b><br>10 December 2026 &middot; 5 min read</span></p>
+      </header>
+      <div class="bl-layout">
+        <aside class="bl-toc" aria-label="In this article"><b>In this article</b><ol><li><a href="#how-do-you-know-you-have-outgrown-excel">How do you know you have outgrown Excel?</a></li><li><a href="#what-does-a-spreadsheet-turn-into-in-a-web-app">What does a spreadsheet turn into in a web app?</a></li><li><a href="#what-are-the-steps-to-convert-a-spreadsheet-into-an-app">What are the steps to convert a spreadsheet into an app?</a></li><li><a href="#no-code-tool-or-custom-web-app">No-code tool or custom web app?</a></li><li><a href="#what-should-the-first-version-include">What should the first version include?</a></li><li><a href="#a-real-example-from-weekly-spreadsheets-to-a-live-dashboard">A real example: from weekly spreadsheets to a live dashboard</a></li><li><a href="#what-drives-the-cost-of-turning-excel-into-an-app">What drives the cost of turning Excel into an app?</a></li><li><a href="#key-takeaways">Key takeaways</a></li></ol></aside>
+        <div class="bl-body"><p>You can turn an Excel spreadsheet into a web app by moving its data into a proper database, rebuilding its formulas as app logic, and replacing its tabs with forms, lists and dashboards that people use in a browser with their own logins. The result does the same job as the spreadsheet, without the version chaos, broken formulas and "who changed this cell?" arguments.</p>
+<p>Many of the most useful business apps start life as a clever spreadsheet. This guide explains when it is time to convert, and how to do it without losing what made the spreadsheet work.</p>
+<h2 id="how-do-you-know-you-have-outgrown-excel">How do you know you have outgrown Excel?</h2>
+<p>You have outgrown a spreadsheet when the file is shared by several people, errors keep coming from overwritten cells or broken formulas, different people need different views of the data, or copies are emailed back and forth. These are signs the spreadsheet has become a system.</p>
+<p>Common warning signs:</p>
+<ul>
+<li>"Final_v7_REAL.xlsx" exists, and nobody is sure which is current.</li>
+<li>One person is the only one who understands the formulas.</li>
+<li>Staff must not see some columns, so you keep separate copies.</li>
+<li>The file is slow or crashes.</li>
+<li>You re-type data from the spreadsheet into other tools.</li>
+<li>You want customers or field staff to enter data from their phones.</li>
+</ul>
+<p>Excel is excellent for analysis and one-person work. It struggles as a shared, multi-user operating system for a business.</p>
+<h2 id="what-does-a-spreadsheet-turn-into-in-a-web-app">What does a spreadsheet turn into in a web app?</h2>
+<p>Each part of a spreadsheet has a clear equivalent in an app: rows become records, columns become fields, tabs become screens, formulas become logic on the server, and filters become saved views or dashboards.</p>
+<table>
+<thead>
+<tr>
+<th>In the spreadsheet</th>
+<th>In the web app</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A tab of rows (customers, jobs, orders)</td>
+<td>A database table</td>
+</tr>
+<tr>
+<td>Columns</td>
+<td>Fields with types and validation</td>
+</tr>
+<tr>
+<td>Dropdown lists</td>
+<td>Fixed choices the app enforces</td>
+</tr>
+<tr>
+<td>Formulas</td>
+<td>Calculations on the server, tested once and trusted</td>
+</tr>
+<tr>
+<td>Colour coding</td>
+<td>Status labels and alerts</td>
+</tr>
+<tr>
+<td>Filters and pivot tables</td>
+<td>Saved views, reports and a dashboard</td>
+</tr>
+<tr>
+<td>Shared file access</td>
+<td>Individual logins with roles</td>
+</tr>
+<tr>
+<td>Copy and paste into email</td>
+<td>Automatic notifications and exports</td>
+</tr>
+</tbody>
+</table>
+<h2 id="what-are-the-steps-to-convert-a-spreadsheet-into-an-app">What are the steps to convert a spreadsheet into an app?</h2>
+<p>Study how the spreadsheet is really used, design the data properly, rebuild the logic, create the screens, import the existing data, then run old and new side by side briefly. The first step is the one most people rush.</p>
+<ol>
+<li><strong>Watch people use it.</strong> Which tabs do they open daily? Which columns do they ignore? Where do they make mistakes?</li>
+<li><strong>List the jobs it does.</strong> For example: log a new job, calculate a quote, track status, produce a weekly total.</li>
+<li><strong>Design the data.</strong> Split repeated information into separate tables (customers, jobs, payments) linked together, instead of one giant sheet.</li>
+<li><strong>Rebuild the formulas.</strong> Write each calculation once, on the server, and test it against real examples from the spreadsheet.</li>
+<li><strong>Design the screens.</strong> A form to add a record, a list to find records, a detail page, and a dashboard with the key numbers.</li>
+<li><strong>Set up roles.</strong> Decide who can add, edit, see or approve what.</li>
+<li><strong>Import the data.</strong> Clean it first, then move it in and check counts.</li>
+<li><strong>Run in parallel briefly,</strong> then retire the spreadsheet or make it read-only.</li>
+</ol>
+<p>Step three is where a spreadsheet turns into a reliable system, and I cover it in detail in my guide on how to <a href="/blog/replace-spreadsheets-with-a-database/">replace spreadsheets with a database</a>.</p>
+<h2 id="no-code-tool-or-custom-web-app">No-code tool or custom web app?</h2>
+<p>Choose no-code for simple internal tools you want quickly and can maintain yourself. Choose a custom web application when you need complex rules, strict permissions, integrations with other systems, customer-facing screens or full control over the code and data.</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>No-code (Airtable, Glide, Bubble and similar)</th>
+<th>Custom web app</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Speed to first version</td>
+<td>Fast</td>
+<td>Slower</td>
+</tr>
+<tr>
+<td>Complex business rules</td>
+<td>Limited, can get messy</td>
+<td>Fully flexible</td>
+</tr>
+<tr>
+<td>Permissions</td>
+<td>Basic to moderate</td>
+<td>As fine-grained as needed</td>
+</tr>
+<tr>
+<td>Integrations</td>
+<td>Common ones are easy</td>
+<td>Any system with an API</td>
+</tr>
+<tr>
+<td>Running costs</td>
+<td>Per-user subscriptions add up</td>
+<td>Hosting, usually lower per user</td>
+</tr>
+<tr>
+<td>Ownership</td>
+<td>Tied to the platform</td>
+<td>You own the code and data</td>
+</tr>
+<tr>
+<td>Good for</td>
+<td>Small teams, internal tracking</td>
+<td>Core operations, customer access, growth</td>
+</tr>
+</tbody>
+</table>
+<p>There is no shame in starting with no-code. Some businesses move to custom later, once they know exactly what they need. I have fixed Bubble apps for clients, and a well-built no-code tool can serve a business for a long time.</p>
+<h2 id="what-should-the-first-version-include">What should the first version include?</h2>
+<p>Only what replaces the spreadsheet's daily jobs, plus the one or two things the spreadsheet could never do, such as logins with roles or an automatic weekly summary. Resist rebuilding every rarely used tab on day one.</p>
+<p>A sensible first release:</p>
+<ul>
+<li>Forms that validate data so mistakes cannot be entered.</li>
+<li>A searchable list and a detail page for each main record.</li>
+<li>The key calculations, tested against the old spreadsheet's results.</li>
+<li>Roles so each person sees what they should.</li>
+<li>A dashboard with the three to seven numbers people check most.</li>
+<li>An export button, because people will still want Excel for analysis.</li>
+</ul>
+<p>That last point matters. A web app does not mean banning Excel. It means Excel becomes a place for analysis, fed by clean data, rather than the system of record.</p>
+<h2 id="a-real-example-from-weekly-spreadsheets-to-a-live-dashboard">A real example: from weekly spreadsheets to a live dashboard</h2>
+<p>The <a href="/work/sky-team-ife/">Sky Team Ife operations dashboard</a> replaced the kind of weekly scramble that spreadsheets create in a multi-location organization. Attendance, weekly reports and rankings now go into one system once, built on Supabase and Vercel, and the right people see the results without anyone merging files.</p>
+<h2 id="what-drives-the-cost-of-turning-excel-into-an-app">What drives the cost of turning Excel into an app?</h2>
+<p>Cost depends on the number of screens and user roles, how complex the calculations are, how many integrations are needed, how much data must be cleaned and imported, and whether customers will use it too. Custom web application development cost scales with these, not with the size of the spreadsheet file.</p>
+<p>I'm Evans Ademilua (Evans Large), a full stack developer and CEO of Large Technologies. I work to each client's budget, and the cheapest path is almost always a focused first version that replaces the daily jobs, followed by improvements once people are using it.</p>
+<h2 id="key-takeaways">Key takeaways</h2>
+<ul>
+<li>A spreadsheet that several people rely on has become a system, and deserves to be built like one.</li>
+<li>Rows become records, formulas become tested server logic, tabs become screens.</li>
+<li>Watch how the spreadsheet is really used before designing anything.</li>
+<li>Start with no-code for simple internal tools; go custom for complex rules, permissions and integrations.</li>
+<li>Keep an export so Excel remains useful for analysis.</li>
+</ul>
+<p>If you have a spreadsheet that runs part of your business and you are ready for it to become an app, <a href="/#book">book a free call</a>.</p><section class="bl-faq" aria-labelledby="faq-h"><h2 id="faq-h">Questions people ask</h2><details><summary>Can I turn an Excel spreadsheet into a web app?</summary><p>Yes. The spreadsheet&#x27;s columns become database fields, its formulas become app logic, and its tabs become screens and forms. People then use the app in a browser with their own logins instead of sharing a file.</p></details><details><summary>When should a spreadsheet become an app?</summary><p>When several people edit it at once, mistakes from overwritten cells keep happening, you need different people to see different data, you email copies around, or the file has become slow and fragile.</p></details><details><summary>Should I use a no-code tool or a custom web app?</summary><p>No-code tools such as Airtable, Glide or Bubble are fast for simple, internal tools. A custom web app makes more sense when you need complex rules, strict permissions, integrations, customer-facing screens or long-term control of the code.</p></details><details><summary>How much does it cost to turn a spreadsheet into an app?</summary><p>It depends on the number of screens, user roles, calculations, integrations and reports. A single-purpose internal tool is a much smaller project than a full system with customer access, payments and automation.</p></details></section>
+          <section class="bl-author">
+            <img src="/images/evans-headshot-320.jpg" alt="Evans Ademilua" width="88" height="88" loading="lazy">
+            <div><b>Written by Evans Ademilua</b><p>Full stack software developer, cybersecurity enthusiast and CEO of Large Technologies. Top Rated on Upwork. I build websites, web apps, AI automation and apps for businesses worldwide.</p>
+            <p><a href="/work/">See my work</a> &nbsp;|&nbsp; <a href="https://www.upwork.com/freelancers/~018567da5396e7b2fe" target="_blank" rel="noopener">Upwork reviews</a> &nbsp;|&nbsp; <a href="https://www.linkedin.com/in/evansademilua" target="_blank" rel="noopener">LinkedIn</a></p></div>
+          </section>
+          <section class="bl-cta"><h2>Want this built for your business?</h2><p>Tell me what you need. I will reply fast with a clear plan and a price that fits your budget.</p><a class="btn primary" href="/#book">Book a free call</a></section>
+        </div>
+      </div>
+    </article>
+    <section class="bl-related" aria-label="More articles"><h2>Keep reading</h2><div class="bl-grid"><a class="bl-card" href="/blog/custom-dashboard-small-business/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>Custom Dashboard for Business: What to Track and Build</b><span class="bl-desc">A practical guide to building a custom dashboard for your business: admin dashboards, data dashboards and internal tools, what to track, and what it costs.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/internal-tools-for-business/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>Internal Tools for Business: Replace the Spreadsheet</b><span class="bl-desc">Internal tools are custom apps your team uses to run daily work. Learn which internal tools pay off first, how to build them and when a spreadsheet is enough.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/custom-software-vs-off-the-shelf/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>Custom Software vs Off-the-Shelf for Small Business</b><span class="bl-desc">Custom software vs off-the-shelf tools for small business: CRM, ERP, inventory, school, church and property management, and when a custom build pays off.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/custom-crm-development/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>Custom CRM Development for Small Business: Build or Buy?</b><span class="bl-desc">Custom CRM development for small business owners: when HubSpot or Zoho is enough, when a custom CRM pays off, what to build first and what drives cost.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/custom-project-management-tool/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>Custom Project Management Tool: When Trello Is Not Enough</b><span class="bl-desc">A custom project management tool fits your workflow, stages and clients. Learn when off the shelf tools stop working, which features matter and how to plan.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/booking-system-for-business/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>Booking System for Business: Build, Buy or Blend?</b><span class="bl-desc">How to choose an online booking system for a business: salons, clinics, hotels, gyms and consultants. Scheduling, payments, reminders, and when to build custom.</span><span class="bl-meta">6 min read</span></a></div></section>
+  </main>
+  <footer class="bl-foot">
+    <span>Evans Ademilua, Large Technologies</span>
+    <span><a href="/">Home</a> &nbsp;|&nbsp; <a href="/blog/">Blog</a> &nbsp;|&nbsp; <a href="/work/">Previous works</a> &nbsp;|&nbsp; <a href="/tools/">Tools</a></span>
+  </footer>
+</div>
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Two-Factor Authentication for Business: How to Roll It Out | Evans Ademilua</title>
+<meta name="description" content="Two-factor authentication for business explained: the types of 2FA, which accounts to protect first, how to roll it out to staff and how to handle lost phones.">
+<meta name="theme-color" content="#f7f4ef">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Evans Ademilua blog" href="/blog/feed.xml">
+<link rel="stylesheet" href="/css/site.css">
+<link rel="stylesheet" href="/css/blog.css">
+<script src="/js/theme.js"></script>
+<script src="/js/cursor.js" defer></script>
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://evansademilua.vercel.app/blog/two-factor-authentication-for-business/">
+<meta name="author" content="Evans Ademilua">
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2026-12-10">
+<meta property="article:author" content="Evans Ademilua">
+<meta property="og:site_name" content="Evans Ademilua">
+<meta property="og:title" content="Two-Factor Authentication for Business: How to Roll It Out | Evans Ademilua">
+<meta property="og:description" content="Two-factor authentication for business explained: the types of 2FA, which accounts to protect first, how to roll it out to staff and how to handle lost phones.">
+<meta property="og:url" content="https://evansademilua.vercel.app/blog/two-factor-authentication-for-business/">
+<meta property="og:image" content="https://evansademilua.vercel.app/images/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Evans Ademilua, full stack developer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Two-Factor Authentication for Business: How to Roll It Out | Evans Ademilua">
+<meta name="twitter:description" content="Two-factor authentication for business explained: the types of 2FA, which accounts to protect first, how to roll it out to staff and how to handle lost phones.">
+<meta name="twitter:image" content="https://evansademilua.vercel.app/images/og-image.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://evansademilua.vercel.app/#website","url":"https://evansademilua.vercel.app/","name":"Evans Ademilua","description":"Evans Ademilua, also known as Evans Large and Olufemi Evans Ademilua, is a full stack software developer, cybersecurity enthusiast and the CEO of Large Technologies, based in Lagos, Nigeria and working with clients worldwide. Top Rated on Upwork with 5-star client reviews, he builds websites, web apps, AI chatbots and agents, workflow automation, booking systems, client portals, dashboards, online stores, mobile and desktop apps and browser games for small businesses and startups, and runs his own apps including Presenter, a video editor and an audio studio.","inLanguage":"en","publisher":{"@id":"https://evansademilua.vercel.app/#person"}},{"@type":"Person","@id":"https://evansademilua.vercel.app/#person","name":"Evans Ademilua","alternateName":["Olufemi Ademilua","Olufemi Evans Ademilua","Evans Large"],"url":"https://evansademilua.vercel.app/","image":"https://evansademilua.vercel.app/images/evans-headshot.jpg","jobTitle":"Full Stack Software Developer, CEO of Large Technologies","description":"Evans Ademilua, also known as Evans Large and Olufemi Evans Ademilua, is a full stack software developer, cybersecurity enthusiast and the CEO of Large Technologies, based in Lagos, Nigeria and working with clients worldwide. Top Rated on Upwork with 5-star client reviews, he builds websites, web apps, AI chatbots and agents, workflow automation, booking systems, client portals, dashboards, online stores, mobile and desktop apps and browser games for small businesses and startups, and runs his own apps including Presenter, a video editor and an audio studio.","address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"worksFor":{"@id":"https://evansademilua.vercel.app/#org"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Obafemi Awolowo University"},"knowsAbout":["Full-stack web development","Web development","Web design","Video, PDF, image and QR code tools","Python","FastAPI","React","Next.js","TypeScript","PostgreSQL","Supabase","Workflow automation","n8n","Zapier","Make.com","LLM and AI integration","AI agents","AI chatbots","Bubble.io","Client portals","Booking systems","Dashboards","E-commerce","Payment integration","Mobile app development","Desktop app development","Electron","Browser games","Chrome extensions","API integration","Cybersecurity","Website design","SaaS and MVP development"],"sameAs":["https://www.linkedin.com/in/evansademilua","https://www.upwork.com/freelancers/~018567da5396e7b2fe","https://github.com/Evansrite1"]},{"@type":"Organization","@id":"https://evansademilua.vercel.app/#org","name":"Large Technologies","url":"https://evansademilua.vercel.app/","logo":"https://evansademilua.vercel.app/favicon-192.png","founder":{"@id":"https://evansademilua.vercel.app/#person"},"description":"Software studio led by Evans Ademilua that builds websites, web apps, AI automation, booking systems, client portals and dashboards for businesses worldwide.","sameAs":["https://www.linkedin.com/in/evansademilua","https://www.upwork.com/freelancers/~018567da5396e7b2fe","https://github.com/Evansrite1"]},{"@type":"ProfessionalService","@id":"https://evansademilua.vercel.app/#service","name":"Large Technologies: software development by Evans Ademilua","url":"https://evansademilua.vercel.app/","image":"https://evansademilua.vercel.app/images/og-image.jpg","provider":{"@id":"https://evansademilua.vercel.app/#person"},"parentOrganization":{"@id":"https://evansademilua.vercel.app/#org"},"address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"areaServed":"Worldwide","knowsLanguage":"en","serviceType":["Website design and development","Web app and SaaS development","AI chatbots and AI agents","Workflow and business automation (n8n, Zapier, Make)","Booking and appointment systems","Client portals and membership platforms","Custom dashboards and internal tools","E-commerce and payment integration","Mobile and desktop app development","Browser game development","Chrome extensions and API integrations","Website redesign and speed optimization"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"What Evans builds","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website design and development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Web app and SaaS development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI chatbots and AI agents"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Workflow and business automation (n8n, Zapier, Make)"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Booking and appointment systems"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Client portals and membership platforms"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Custom dashboards and internal tools"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"E-commerce and payment integration"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Mobile and desktop app development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Browser game development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Chrome extensions and API integrations"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website redesign and speed optimization"}}]}},{"@type":"BlogPosting","@id":"https://evansademilua.vercel.app/blog/two-factor-authentication-for-business/#article","headline":"Two-Factor Authentication for Business: How to Roll It Out","description":"Two-factor authentication for business explained: the types of 2FA, which accounts to protect first, how to roll it out to staff and how to handle lost phones.","url":"https://evansademilua.vercel.app/blog/two-factor-authentication-for-business/","mainEntityOfPage":"https://evansademilua.vercel.app/blog/two-factor-authentication-for-business/","datePublished":"2026-12-10","dateModified":"2026-12-10","author":{"@id":"https://evansademilua.vercel.app/#person"},"publisher":{"@id":"https://evansademilua.vercel.app/#org"},"image":"https://evansademilua.vercel.app/images/og-image.jpg","articleSection":"Guides","keywords":"two-factor authentication for business, 2fa for small business, multi-factor authentication, authenticator app, security key, passkeys, website for small business, admin panel development, web app development, custom web application","wordCount":1201,"inLanguage":"en","isPartOf":{"@id":"https://evansademilua.vercel.app/blog/#blog"},"about":"Guides","timeRequired":"PT5M","speakable":{"@type":"SpeakableSpecification","cssSelector":[".bl-lead",".bl-body > p:first-of-type","#key-takeaways + ul"]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://evansademilua.vercel.app/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://evansademilua.vercel.app/blog/"},{"@type":"ListItem","position":3,"name":"Guides","item":"https://evansademilua.vercel.app/blog/topic/guides/"},{"@type":"ListItem","position":4,"name":"Two-Factor Authentication for Business: How to Roll It Out","item":"https://evansademilua.vercel.app/blog/two-factor-authentication-for-business/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is two-factor authentication?","acceptedAnswer":{"@type":"Answer","text":"Two-factor authentication (2FA) means logging in with two different things: something you know, like a password, and something you have, like a phone app or security key. A stolen password alone is then not enough to get in."}},{"@type":"Question","name":"Is SMS two-factor authentication good enough?","acceptedAnswer":{"@type":"Answer","text":"It is much better than nothing, but text messages can be intercepted or redirected through SIM swap fraud. For email, banking, domain and admin accounts, prefer an authenticator app, a security key or passkeys where the service offers them."}},{"@type":"Question","name":"What happens if an employee loses their phone with the authenticator app?","acceptedAnswer":{"@type":"Answer","text":"They sign in with a backup code saved when 2FA was set up, or an admin resets their second factor after confirming their identity. Plan this recovery process before rollout so a lost phone does not become a lost account."}},{"@type":"Question","name":"Should customers on my website use 2FA too?","acceptedAnswer":{"@type":"Answer","text":"Offer it, and require it for admin and staff accounts. For customers, make it optional but easy, and consider passkeys, which are both more secure and simpler to use than passwords."}}]}]}</script>
+</head>
+<body>
+<div class="wrap">
+  <header class="site">
+    <a class="mark" href="/"><span class="name">Evans Ademilua</span></a>
+    <nav class="site" aria-label="Main">
+      <a href="/work/">Previous works</a>
+      <a href="/tools/">Tools</a>
+      <a href="/#book" class="nav-cta">Book a free call</a>
+    </nav>
+  </header>
+  <main id="main" class="bl-main">
+    <nav class="bl-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>/</span> <a href="/blog/">Blog</a> <span>/</span> <a href="/blog/topic/guides/">Guides</a></nav>
+    <article class="bl-article" style="--c:#22c4d6">
+      <header class="bl-head">
+        <span class="bl-cat">Guides</span>
+        <h1>Two-Factor Authentication for Business: How to Roll It Out</h1>
+        <p class="bl-lead">Two-factor authentication for business explained: the types of 2FA, which accounts to protect first, how to roll it out to staff and how to handle lost phones.</p>
+        <p class="bl-by"><img src="/images/evans-headshot-320.jpg" alt="" width="40" height="40"><span><b>Evans Ademilua</b><br>10 December 2026 &middot; 5 min read</span></p>
+      </header>
+      <div class="bl-layout">
+        <aside class="bl-toc" aria-label="In this article"><b>In this article</b><ol><li><a href="#how-does-two-factor-authentication-actually-work">How does two-factor authentication actually work?</a></li><li><a href="#which-type-of-2fa-should-a-business-use">Which type of 2FA should a business use?</a></li><li><a href="#which-business-accounts-should-get-2fa-first">Which business accounts should get 2FA first?</a></li><li><a href="#how-do-you-roll-out-2fa-to-staff-without-chaos">How do you roll out 2FA to staff without chaos?</a></li><li><a href="#what-should-you-do-when-someone-loses-their-phone">What should you do when someone loses their phone?</a></li><li><a href="#how-should-2fa-work-on-your-own-website-or-app">How should 2FA work on your own website or app?</a></li><li><a href="#mistakes-to-avoid-with-two-factor-authentication">Mistakes to avoid with two-factor authentication</a></li><li><a href="#key-takeaways">Key takeaways</a></li></ol></aside>
+        <div class="bl-body"><p>Two-factor authentication for business means every important account asks for a second proof of identity, usually a code from a phone app or a tap on a security key, after the password. It is the single most effective step a small business can take against account takeover, because a stolen or guessed password stops being enough.</p>
+<p>The hard part is not understanding it. It is rolling it out to a whole team without locking anyone out. This guide covers both.</p>
+<h2 id="how-does-two-factor-authentication-actually-work">How does two-factor authentication actually work?</h2>
+<p>After you type your password, the service asks for something only you physically have: a six-digit code that changes every 30 seconds in an app, a push notification to approve, or a hardware key you plug in or tap. Someone with only your password is stopped at that second step.</p>
+<p>The three classic factors are something you know (a password or PIN), something you have (a phone or key) and something you are (a fingerprint or face). "Multi-factor authentication" (MFA) is the general term. Two-factor is the most common version.</p>
+<h2 id="which-type-of-2fa-should-a-business-use">Which type of 2FA should a business use?</h2>
+<p>Use security keys or passkeys for the most important accounts, authenticator apps for everyday staff accounts, and SMS only where nothing else is offered. The stronger options also resist fake login pages, which codes alone do not fully stop.</p>
+<table>
+<thead>
+<tr>
+<th>Method</th>
+<th>How it works</th>
+<th>Strengths</th>
+<th>Weaknesses</th>
+<th>Good for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SMS code</td>
+<td>Code sent by text</td>
+<td>Works on any phone, familiar</td>
+<td>SIM swap and interception risk</td>
+<td>Accounts with no other option</td>
+</tr>
+<tr>
+<td>Authenticator app</td>
+<td>App shows a changing code</td>
+<td>Free, works offline</td>
+<td>Codes can be typed into a fake site</td>
+<td>Most staff accounts</td>
+</tr>
+<tr>
+<td>Push approval</td>
+<td>Tap "approve" on your phone</td>
+<td>Fast and easy</td>
+<td>People approve prompts by reflex</td>
+<td>Busy teams, with number matching on</td>
+</tr>
+<tr>
+<td>Security key</td>
+<td>Physical key, USB or NFC</td>
+<td>Very strong, resists phishing</td>
+<td>Costs money, can be lost</td>
+<td>Owners, admins, finance</td>
+</tr>
+<tr>
+<td>Passkey</td>
+<td>Fingerprint, face or device PIN replaces the password</td>
+<td>Strong, resists phishing, no password to steal</td>
+<td>Newer, not every service supports it</td>
+<td>Any service that offers it</td>
+</tr>
+</tbody>
+</table>
+<p>A note on push approvals: attackers sometimes send a flood of approval requests hoping a tired person taps yes. Services that show a number you must match on screen reduce this a lot, so turn that option on where it exists.</p>
+<h2 id="which-business-accounts-should-get-2fa-first">Which business accounts should get 2FA first?</h2>
+<p>Start with business email, because it can reset nearly everything else. Then cover the domain registrar, hosting, payment provider and bank, website or app admin, password manager, and social media accounts.</p>
+<p>A sensible order for rollout:</p>
+<ol>
+<li>Email for everyone, starting with owners and anyone in finance.</li>
+<li>The password manager (a breached vault is the worst case, so protect it hard; my <a href="/blog/password-security-for-business/">password security guide</a> covers choosing one).</li>
+<li>Domain, hosting, cloud and database accounts.</li>
+<li>Payment provider, bank and accounting software.</li>
+<li>Website and app admin areas.</li>
+<li>Social media, CRM and other tools.</li>
+</ol>
+<h2 id="how-do-you-roll-out-2fa-to-staff-without-chaos">How do you roll out 2FA to staff without chaos?</h2>
+<p>Announce it, set a date, help people enrol in person or on a call, collect backup codes safely, then switch it from optional to required. Most problems come from rushing the last step before everyone is enrolled.</p>
+<p>Here is a rollout plan that works for small teams:</p>
+<ol>
+<li><strong>Explain why in one paragraph.</strong> People accept friction when they understand the reason: a stolen password should not be enough to empty an account or read client emails.</li>
+<li><strong>Pick the methods.</strong> Decide which accounts use authenticator apps and which need keys. Buy two keys per person for key-protected accounts, one to use and one as a spare.</li>
+<li><strong>Book a 20-minute enrolment session.</strong> Walk everyone through installing the app and scanning the code. Doing it together avoids half-finished setups.</li>
+<li><strong>Save recovery options.</strong> Each person saves backup codes in the password manager, not on paper in a drawer, and not in a screenshot.</li>
+<li><strong>Turn on enforcement.</strong> Once the admin panel shows everyone enrolled, make 2FA required.</li>
+<li><strong>Write down the lost-device process.</strong> Who resets a second factor, and how do they confirm the request is genuine?</li>
+</ol>
+<h2 id="what-should-you-do-when-someone-loses-their-phone">What should you do when someone loses their phone?</h2>
+<p>They sign in with a saved backup code, or an admin resets their second factor after verifying who they are by a separate channel, such as a video call. Then they enrol their new device and the old one is removed.</p>
+<p>The verification step is important. A common trick is a caller claiming to be a staff member who "lost their phone" and needs 2FA removed. Your rule should be that resets are confirmed face to face or on a video call with someone who knows the person, never on the strength of an email or a message alone.</p>
+<h2 id="how-should-2fa-work-on-your-own-website-or-app">How should 2FA work on your own website or app?</h2>
+<p>If your business runs a portal, dashboard or custom web application with staff or customer logins, require 2FA for admins and staff and offer it to customers. Admin accounts can see and change everything, so they deserve the strongest protection.</p>
+<p>When I plan web app development with user roles, the questions I ask early are:</p>
+<ul>
+<li>Which roles must use 2FA, and which can choose?</li>
+<li>Will we support authenticator apps, passkeys, or both?</li>
+<li>How does a user recover access, and who approves resets?</li>
+<li>Do sensitive actions (changing bank details, exporting data, adding an admin) ask for the second factor again?</li>
+</ul>
+<p>That last point is worth copying even if you never build software: ask for re-confirmation on the actions that would hurt most if someone else did them. On a <a href="/work/caretrac/">client portal like CareTRAC</a>, where builders and homeowners approve work and share photos, the people with the widest access are exactly the ones whose logins need the strongest protection.</p>
+<p>I'm Evans Ademilua, also known as Evans Large, a full stack developer and the CEO of Large Technologies. I treat admin login protection as part of the build, not an extra.</p>
+<h2 id="mistakes-to-avoid-with-two-factor-authentication">Mistakes to avoid with two-factor authentication</h2>
+<ul>
+<li><strong>Enabling 2FA on the owner's account only.</strong> Attackers go for the least protected staff member instead.</li>
+<li><strong>Storing backup codes next to the password.</strong> If both leak together, 2FA adds nothing.</li>
+<li><strong>One phone for the whole team's codes.</strong> It becomes a single point of failure and makes it impossible to know who logged in.</li>
+<li><strong>No spare key.</strong> A single lost hardware key should not freeze an account.</li>
+<li><strong>Approving prompts you did not trigger.</strong> Teach staff to deny and report any login request they did not start.</li>
+</ul>
+<h2 id="key-takeaways">Key takeaways</h2>
+<ul>
+<li>Two-factor authentication stops most attacks that rely on stolen or reused passwords.</li>
+<li>Prefer security keys or passkeys for owners and admins, authenticator apps for most staff, SMS as a last resort.</li>
+<li>Protect email and the password manager first, then domain, hosting, money and admin accounts.</li>
+<li>Plan backup codes and a verified reset process before you make 2FA mandatory.</li>
+<li>Require 2FA for staff and admins on your own website or app, and offer it to customers.</li>
+</ul>
+<p>If you want help switching on 2FA across your tools, or adding it properly to your own site or app, <a href="/#book">book a free call</a>.</p><section class="bl-faq" aria-labelledby="faq-h"><h2 id="faq-h">Questions people ask</h2><details><summary>What is two-factor authentication?</summary><p>Two-factor authentication (2FA) means logging in with two different things: something you know, like a password, and something you have, like a phone app or security key. A stolen password alone is then not enough to get in.</p></details><details><summary>Is SMS two-factor authentication good enough?</summary><p>It is much better than nothing, but text messages can be intercepted or redirected through SIM swap fraud. For email, banking, domain and admin accounts, prefer an authenticator app, a security key or passkeys where the service offers them.</p></details><details><summary>What happens if an employee loses their phone with the authenticator app?</summary><p>They sign in with a backup code saved when 2FA was set up, or an admin resets their second factor after confirming their identity. Plan this recovery process before rollout so a lost phone does not become a lost account.</p></details><details><summary>Should customers on my website use 2FA too?</summary><p>Offer it, and require it for admin and staff accounts. For customers, make it optional but easy, and consider passkeys, which are both more secure and simpler to use than passwords.</p></details></section>
+          <section class="bl-author">
+            <img src="/images/evans-headshot-320.jpg" alt="Evans Ademilua" width="88" height="88" loading="lazy">
+            <div><b>Written by Evans Ademilua</b><p>Full stack software developer, cybersecurity enthusiast and CEO of Large Technologies. Top Rated on Upwork. I build websites, web apps, AI automation and apps for businesses worldwide.</p>
+            <p><a href="/work/">See my work</a> &nbsp;|&nbsp; <a href="https://www.upwork.com/freelancers/~018567da5396e7b2fe" target="_blank" rel="noopener">Upwork reviews</a> &nbsp;|&nbsp; <a href="https://www.linkedin.com/in/evansademilua" target="_blank" rel="noopener">LinkedIn</a></p></div>
+          </section>
+          <section class="bl-cta"><h2>Want this built for your business?</h2><p>Tell me what you need. I will reply fast with a clear plan and a price that fits your budget.</p><a class="btn primary" href="/#book">Book a free call</a></section>
+        </div>
+      </div>
+    </article>
+    <section class="bl-related" aria-label="More articles"><h2>Keep reading</h2><div class="bl-grid"><a class="bl-card" href="/blog/password-security-for-business/" data-cat="Guides" style="--c:#22c4d6"><span class="bl-cat">Guides</span><b>Password Security for Business: A Simple Staff Policy</b><span class="bl-desc">Password security for business made simple: how long passwords should be, why a password manager matters, how to handle shared logins, and a policy to copy.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/cybersecurity-small-business-website/" data-cat="Guides" style="--c:#22c4d6"><span class="bl-cat">Guides</span><b>Cybersecurity for a Small Business Website and App</b><span class="bl-desc">A plain guide to small business website security: safer logins, backups, updates, data protection and the common attacks to watch for, with a simple checklist.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/website-security-checklist/" data-cat="Websites" style="--c:#ffb347"><span class="bl-cat">Websites</span><b>Website Security Checklist for Small Business Owners</b><span class="bl-desc">A practical website security checklist sorted by when to do each task: at launch, every month, every quarter and every year, plus who should own each one.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/marketplace-platform-development/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>Marketplace Platform Development: A Founder&#x27;s Guide</b><span class="bl-desc">Marketplace platform development connects buyers and sellers in one place. Learn the core features, payment splits, trust tools and how to get first users.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/stripe-integration-guide/" data-cat="Guides" style="--c:#22c4d6"><span class="bl-cat">Guides</span><b>Stripe Integration Guide: Checkout and Subscriptions</b><span class="bl-desc">A plain English Stripe integration guide: Payment Links, Checkout or embedded forms, subscriptions, webhooks, testing, and the mistakes that cost businesses money.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/property-management-software/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>Property Management Software for Landlords and Agencies</b><span class="bl-desc">How property management software helps landlords and agencies with rent, tenants, repairs and owner reports, and when a custom system is worth building.</span><span class="bl-meta">6 min read</span></a></div></section>
+  </main>
+  <footer class="bl-foot">
+    <span>Evans Ademilua, Large Technologies</span>
+    <span><a href="/">Home</a> &nbsp;|&nbsp; <a href="/blog/">Blog</a> &nbsp;|&nbsp; <a href="/work/">Previous works</a> &nbsp;|&nbsp; <a href="/tools/">Tools</a></span>
+  </footer>
+</div>
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>

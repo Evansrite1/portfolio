@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Admin Panel Development: The Back Office Your App Needs | Evans Ademilua</title>
+<meta name="description" content="Admin panel development builds the back office where your team manages users, content, orders and settings. See must have features and the build options.">
+<meta name="theme-color" content="#f7f4ef">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Evans Ademilua blog" href="/blog/feed.xml">
+<link rel="stylesheet" href="/css/site.css">
+<link rel="stylesheet" href="/css/blog.css">
+<script src="/js/theme.js"></script>
+<script src="/js/cursor.js" defer></script>
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://evansademilua.vercel.app/blog/admin-panel-development/">
+<meta name="author" content="Evans Ademilua">
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2026-12-10">
+<meta property="article:author" content="Evans Ademilua">
+<meta property="og:site_name" content="Evans Ademilua">
+<meta property="og:title" content="Admin Panel Development: The Back Office Your App Needs | Evans Ademilua">
+<meta property="og:description" content="Admin panel development builds the back office where your team manages users, content, orders and settings. See must have features and the build options.">
+<meta property="og:url" content="https://evansademilua.vercel.app/blog/admin-panel-development/">
+<meta property="og:image" content="https://evansademilua.vercel.app/images/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Evans Ademilua, full stack developer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Admin Panel Development: The Back Office Your App Needs | Evans Ademilua">
+<meta name="twitter:description" content="Admin panel development builds the back office where your team manages users, content, orders and settings. See must have features and the build options.">
+<meta name="twitter:image" content="https://evansademilua.vercel.app/images/og-image.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://evansademilua.vercel.app/#website","url":"https://evansademilua.vercel.app/","name":"Evans Ademilua","description":"Evans Ademilua, also known as Evans Large and Olufemi Evans Ademilua, is a full stack software developer, cybersecurity enthusiast and the CEO of Large Technologies, based in Lagos, Nigeria and working with clients worldwide. Top Rated on Upwork with 5-star client reviews, he builds websites, web apps, AI chatbots and agents, workflow automation, booking systems, client portals, dashboards, online stores, mobile and desktop apps and browser games for small businesses and startups, and runs his own apps including Presenter, a video editor and an audio studio.","inLanguage":"en","publisher":{"@id":"https://evansademilua.vercel.app/#person"}},{"@type":"Person","@id":"https://evansademilua.vercel.app/#person","name":"Evans Ademilua","alternateName":["Olufemi Ademilua","Olufemi Evans Ademilua","Evans Large"],"url":"https://evansademilua.vercel.app/","image":"https://evansademilua.vercel.app/images/evans-headshot.jpg","jobTitle":"Full Stack Software Developer, CEO of Large Technologies","description":"Evans Ademilua, also known as Evans Large and Olufemi Evans Ademilua, is a full stack software developer, cybersecurity enthusiast and the CEO of Large Technologies, based in Lagos, Nigeria and working with clients worldwide. Top Rated on Upwork with 5-star client reviews, he builds websites, web apps, AI chatbots and agents, workflow automation, booking systems, client portals, dashboards, online stores, mobile and desktop apps and browser games for small businesses and startups, and runs his own apps including Presenter, a video editor and an audio studio.","address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"worksFor":{"@id":"https://evansademilua.vercel.app/#org"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Obafemi Awolowo University"},"knowsAbout":["Full-stack web development","Web development","Web design","Video, PDF, image and QR code tools","Python","FastAPI","React","Next.js","TypeScript","PostgreSQL","Supabase","Workflow automation","n8n","Zapier","Make.com","LLM and AI integration","AI agents","AI chatbots","Bubble.io","Client portals","Booking systems","Dashboards","E-commerce","Payment integration","Mobile app development","Desktop app development","Electron","Browser games","Chrome extensions","API integration","Cybersecurity","Website design","SaaS and MVP development"],"sameAs":["https://www.linkedin.com/in/evansademilua","https://www.upwork.com/freelancers/~018567da5396e7b2fe","https://github.com/Evansrite1"]},{"@type":"Organization","@id":"https://evansademilua.vercel.app/#org","name":"Large Technologies","url":"https://evansademilua.vercel.app/","logo":"https://evansademilua.vercel.app/favicon-192.png","founder":{"@id":"https://evansademilua.vercel.app/#person"},"description":"Software studio led by Evans Ademilua that builds websites, web apps, AI automation, booking systems, client portals and dashboards for businesses worldwide.","sameAs":["https://www.linkedin.com/in/evansademilua","https://www.upwork.com/freelancers/~018567da5396e7b2fe","https://github.com/Evansrite1"]},{"@type":"ProfessionalService","@id":"https://evansademilua.vercel.app/#service","name":"Large Technologies: software development by Evans Ademilua","url":"https://evansademilua.vercel.app/","image":"https://evansademilua.vercel.app/images/og-image.jpg","provider":{"@id":"https://evansademilua.vercel.app/#person"},"parentOrganization":{"@id":"https://evansademilua.vercel.app/#org"},"address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"areaServed":"Worldwide","knowsLanguage":"en","serviceType":["Website design and development","Web app and SaaS development","AI chatbots and AI agents","Workflow and business automation (n8n, Zapier, Make)","Booking and appointment systems","Client portals and membership platforms","Custom dashboards and internal tools","E-commerce and payment integration","Mobile and desktop app development","Browser game development","Chrome extensions and API integrations","Website redesign and speed optimization"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"What Evans builds","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website design and development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Web app and SaaS development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI chatbots and AI agents"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Workflow and business automation (n8n, Zapier, Make)"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Booking and appointment systems"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Client portals and membership platforms"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Custom dashboards and internal tools"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"E-commerce and payment integration"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Mobile and desktop app development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Browser game development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Chrome extensions and API integrations"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website redesign and speed optimization"}}]}},{"@type":"BlogPosting","@id":"https://evansademilua.vercel.app/blog/admin-panel-development/#article","headline":"Admin Panel Development: The Back Office Your App Needs","description":"Admin panel development builds the back office where your team manages users, content, orders and settings. See must have features and the build options.","url":"https://evansademilua.vercel.app/blog/admin-panel-development/","mainEntityOfPage":"https://evansademilua.vercel.app/blog/admin-panel-development/","datePublished":"2026-12-10","dateModified":"2026-12-10","author":{"@id":"https://evansademilua.vercel.app/#person"},"publisher":{"@id":"https://evansademilua.vercel.app/#org"},"image":"https://evansademilua.vercel.app/images/og-image.jpg","articleSection":"Apps and systems","keywords":"admin panel development, admin dashboard development, custom dashboard, custom dashboard for business, business dashboard software, business dashboard design, custom web application, custom web application development cost, web app development, internal tools, saas development, customer portal development, custom crm development, custom dashboard cost","wordCount":1060,"inLanguage":"en","isPartOf":{"@id":"https://evansademilua.vercel.app/blog/#blog"},"about":"Apps and systems","timeRequired":"PT5M","speakable":{"@type":"SpeakableSpecification","cssSelector":[".bl-lead",".bl-body > p:first-of-type","#key-takeaways + ul"]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://evansademilua.vercel.app/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://evansademilua.vercel.app/blog/"},{"@type":"ListItem","position":3,"name":"Apps and systems","item":"https://evansademilua.vercel.app/blog/topic/apps-and-systems/"},{"@type":"ListItem","position":4,"name":"Admin Panel Development: The Back Office Your App Needs","item":"https://evansademilua.vercel.app/blog/admin-panel-development/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is an admin panel?","acceptedAnswer":{"@type":"Answer","text":"An admin panel is the private back office of a website or app where your team manages users, content, orders, payments, settings and reports, without touching code or the database directly."}},{"@type":"Question","name":"What is the difference between an admin panel and a dashboard?","acceptedAnswer":{"@type":"Answer","text":"A dashboard mainly shows information, such as charts and key numbers. An admin panel lets you take actions: edit records, approve items, refund orders, manage users and change settings. Many admin panels include a dashboard as their home screen."}},{"@type":"Question","name":"Should I build a custom admin panel or use a ready made one?","acceptedAnswer":{"@type":"Answer","text":"Ready made admin generators and frameworks are fast for basic record editing. A custom admin panel is worth it when your team does complex daily workflows, needs strict permissions, or when the admin side is used for hours each day."}},{"@type":"Question","name":"Why is admin panel development often underestimated?","acceptedAnswer":{"@type":"Answer","text":"Because clients picture the customer facing app, while the team's daily work happens in the admin. Approvals, refunds, moderation, reports, user management and audit logs can add up to as much work as the public side."}}]}]}</script>
+</head>
+<body>
+<div class="wrap">
+  <header class="site">
+    <a class="mark" href="/"><span class="name">Evans Ademilua</span></a>
+    <nav class="site" aria-label="Main">
+      <a href="/work/">Previous works</a>
+      <a href="/tools/">Tools</a>
+      <a href="/#book" class="nav-cta">Book a free call</a>
+    </nav>
+  </header>
+  <main id="main" class="bl-main">
+    <nav class="bl-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>/</span> <a href="/blog/">Blog</a> <span>/</span> <a href="/blog/topic/apps-and-systems/">Apps and systems</a></nav>
+    <article class="bl-article" style="--c:#9b6bff">
+      <header class="bl-head">
+        <span class="bl-cat">Apps and systems</span>
+        <h1>Admin Panel Development: The Back Office Your App Needs</h1>
+        <p class="bl-lead">Admin panel development builds the back office where your team manages users, content, orders and settings. See must have features and the build options.</p>
+        <p class="bl-by"><img src="/images/evans-headshot-320.jpg" alt="" width="40" height="40"><span><b>Evans Ademilua</b><br>10 December 2026 &middot; 5 min read</span></p>
+      </header>
+      <div class="bl-layout">
+        <aside class="bl-toc" aria-label="In this article"><b>In this article</b><ol><li><a href="#what-does-an-admin-panel-do">What does an admin panel do?</a></li><li><a href="#which-features-should-an-admin-panel-include">Which features should an admin panel include?</a></li><li><a href="#how-is-an-admin-panel-different-from-a-dashboard">How is an admin panel different from a dashboard?</a></li><li><a href="#why-do-permissions-matter-so-much-in-an-admin-panel">Why do permissions matter so much in an admin panel?</a></li><li><a href="#should-i-use-an-admin-framework-or-build-a-custom-admin-panel">Should I use an admin framework or build a custom admin panel?</a></li><li><a href="#how-much-of-a-project-is-the-admin-panel">How much of a project is the admin panel?</a></li><li><a href="#how-do-i-design-an-admin-panel-staff-actually-like">How do I design an admin panel staff actually like?</a></li><li><a href="#mistakes-to-avoid">Mistakes to avoid</a></li><li><a href="#key-takeaways">Key takeaways</a></li></ol></aside>
+        <div class="bl-body"><p>Admin panel development is building the private back office where your team manages everything behind your website or app: users, content, orders, payments, bookings, settings and reports. Customers never see it, so it is easy to forget when planning a project, yet your staff may spend hours in it every day. A good admin panel saves time and prevents mistakes; a poor one pushes your team back to spreadsheets and database edits. This guide covers what to include and how to plan it well.</p>
+<h2 id="what-does-an-admin-panel-do">What does an admin panel do?</h2>
+<p>An admin panel lets non technical staff run the product safely. Every action that would otherwise need a developer, from refunding an order to banning a spam account, should be possible from the admin side with the right permissions.</p>
+<p>Typical admin jobs:</p>
+<ul>
+<li>Find a customer and see their full history</li>
+<li>Approve, edit or reject submissions (listings, posts, applications)</li>
+<li>Refund, cancel or adjust orders and bookings</li>
+<li>Manage staff accounts and roles</li>
+<li>Update content, prices, products and settings</li>
+<li>Handle support issues and disputes</li>
+<li>Export data and view reports</li>
+</ul>
+<h2 id="which-features-should-an-admin-panel-include">Which features should an admin panel include?</h2>
+<p>Include the features your team will use every day first, then the safety features that protect your data. The table shows a practical priority order.</p>
+<table>
+<thead>
+<tr>
+<th>Feature</th>
+<th>Why it matters</th>
+<th>Priority</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Search across key records</td>
+<td>Staff find customers and orders in seconds</td>
+<td>Must have</td>
+</tr>
+<tr>
+<td>Record views with full history</td>
+<td>One place to understand a customer or order</td>
+<td>Must have</td>
+</tr>
+<tr>
+<td>Role based permissions</td>
+<td>Each person sees and does only what their job needs</td>
+<td>Must have</td>
+</tr>
+<tr>
+<td>Audit log</td>
+<td>Records who changed what and when</td>
+<td>Must have</td>
+</tr>
+<tr>
+<td>Bulk actions</td>
+<td>Saves hours on repetitive work</td>
+<td>High</td>
+</tr>
+<tr>
+<td>Approval and moderation queues</td>
+<td>Keeps content and requests flowing</td>
+<td>High for marketplaces and portals</td>
+</tr>
+<tr>
+<td>Dashboard home screen</td>
+<td>Shows what needs attention today</td>
+<td>High</td>
+</tr>
+<tr>
+<td>Exports to CSV or Excel</td>
+<td>Accountants and managers still need spreadsheets</td>
+<td>High</td>
+</tr>
+<tr>
+<td>Settings editor</td>
+<td>Change prices, texts and rules without a developer</td>
+<td>Medium</td>
+</tr>
+<tr>
+<td>Impersonation with logging</td>
+<td>Support sees what a customer sees</td>
+<td>Medium, with care</td>
+</tr>
+</tbody>
+</table>
+<h2 id="how-is-an-admin-panel-different-from-a-dashboard">How is an admin panel different from a dashboard?</h2>
+<p>A dashboard shows information; an admin panel lets you act on it. The best admin panels open on a dashboard that highlights what needs action, with each item one click from the screen where you can fix it.</p>
+<p>For example, a home screen might show "7 bookings awaiting approval", "3 failed payments" and "12 new support messages", each linking to a filtered list. My guide to a <a href="/blog/custom-dashboard-small-business/">custom dashboard for business</a> covers what to measure and how to display it.</p>
+<h2 id="why-do-permissions-matter-so-much-in-an-admin-panel">Why do permissions matter so much in an admin panel?</h2>
+<p>Because the admin panel has the power to change or expose everything. A junior support agent should not be able to export the whole customer list or change prices.</p>
+<p>Permission design tips:</p>
+<ol>
+<li>List every role: owner, manager, support, finance, content editor, auditor.</li>
+<li>For each role, list what they can view, create, edit, delete and export.</li>
+<li>Hide sensitive fields (payment details, personal IDs) from roles that do not need them.</li>
+<li>Require two step verification for admin accounts.</li>
+<li>Log every sensitive action, including exports and impersonation.</li>
+<li>Review roles when staff change jobs or leave.</li>
+</ol>
+<p>On <a href="/work/sky-team-ife/">Sky Team Ife</a>, a live operations dashboard I built, row level security in the database makes sure each group sees only its own data. Permissions enforced at the database level are a strong safety net beneath the admin interface.</p>
+<h2 id="should-i-use-an-admin-framework-or-build-a-custom-admin-panel">Should I use an admin framework or build a custom admin panel?</h2>
+<p>Admin frameworks and generators (such as Django Admin, Laravel Nova, Filament, React Admin, or tools like Retool) give you record editing quickly. A custom admin panel is worth it when workflows are complex, when staff use it for many hours a day, or when the admin is part of what you sell, such as in SaaS.</p>
+<table>
+<thead>
+<tr>
+<th>Option</th>
+<th>Good for</th>
+<th>Limits</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Built in framework admin</td>
+<td>Internal record editing, early stage products</td>
+<td>Generic screens, harder to shape around workflows</td>
+</tr>
+<tr>
+<td>Low code admin tools</td>
+<td>Quick internal panels on existing data</td>
+<td>Per user fees, limited custom logic</td>
+</tr>
+<tr>
+<td>Custom admin panel</td>
+<td>Daily workflows, strict permissions, SaaS tenant admins</td>
+<td>More build time</td>
+</tr>
+</tbody>
+</table>
+<p>Many projects start with a framework admin and replace the busiest screens with custom ones over time. My article on <a href="/blog/internal-tools-for-business/">internal tools for business</a> explores the low code route.</p>
+<h2 id="how-much-of-a-project-is-the-admin-panel">How much of a project is the admin panel?</h2>
+<p>Often a large share. Clients picture the customer side, but approvals, refunds, moderation, reports, user management and audit logs can match the effort of the public app. Including the admin in the first estimate avoids surprises later.</p>
+<p>Questions that size the admin work:</p>
+<ul>
+<li>How many staff roles, and how different are their jobs?</li>
+<li>Which actions need approvals or two people?</li>
+<li>Which reports do managers need weekly?</li>
+<li>Do customers' organisations need their own admin (as in SaaS)?</li>
+<li>What must be logged for compliance?</li>
+</ul>
+<h2 id="how-do-i-design-an-admin-panel-staff-actually-like">How do I design an admin panel staff actually like?</h2>
+<p>Watch staff work, then design for speed. Admin users are power users; they value keyboard shortcuts, saved filters and fewer clicks over decoration.</p>
+<ul>
+<li>Put the most common task on the home screen</li>
+<li>Make search fast and forgiving</li>
+<li>Keep tables dense but readable, with sortable columns</li>
+<li>Use clear status labels and colours consistently</li>
+<li>Confirm destructive actions, and offer undo where possible</li>
+<li>Make it work on a tablet for managers on the move</li>
+</ul>
+<h2 id="mistakes-to-avoid">Mistakes to avoid</h2>
+<ul>
+<li><strong>Leaving the admin out of the first estimate.</strong></li>
+<li><strong>Everyone as a super admin</strong> because roles were never designed.</li>
+<li><strong>No audit log,</strong> so mistakes cannot be traced.</li>
+<li><strong>Editing the database directly</strong> because the admin lacks a feature.</li>
+<li><strong>Pretty but slow screens</strong> for people who use them all day.</li>
+</ul>
+<h2 id="key-takeaways">Key takeaways</h2>
+<ul>
+<li>The admin panel is where your team runs the product every day.</li>
+<li>Search, history views, permissions and audit logs are essential.</li>
+<li>Dashboards show information; admin panels let staff act on it.</li>
+<li>Frameworks speed up basic admin; custom admin suits complex daily workflows.</li>
+<li>Plan admin work from the start, since it can match the public side in effort.</li>
+</ul>
+<p>I'm Evans Ademilua (Evans Large), a full stack developer and CEO of Large Technologies. If your team is stuck editing spreadsheets or asking a developer for every change, <a href="/#book">book a free call</a> and we can plan an admin panel that fits how they work, within your budget.</p><section class="bl-faq" aria-labelledby="faq-h"><h2 id="faq-h">Questions people ask</h2><details><summary>What is an admin panel?</summary><p>An admin panel is the private back office of a website or app where your team manages users, content, orders, payments, settings and reports, without touching code or the database directly.</p></details><details><summary>What is the difference between an admin panel and a dashboard?</summary><p>A dashboard mainly shows information, such as charts and key numbers. An admin panel lets you take actions: edit records, approve items, refund orders, manage users and change settings. Many admin panels include a dashboard as their home screen.</p></details><details><summary>Should I build a custom admin panel or use a ready made one?</summary><p>Ready made admin generators and frameworks are fast for basic record editing. A custom admin panel is worth it when your team does complex daily workflows, needs strict permissions, or when the admin side is used for hours each day.</p></details><details><summary>Why is admin panel development often underestimated?</summary><p>Because clients picture the customer facing app, while the team&#x27;s daily work happens in the admin. Approvals, refunds, moderation, reports, user management and audit logs can add up to as much work as the public side.</p></details></section>
+          <section class="bl-author">
+            <img src="/images/evans-headshot-320.jpg" alt="Evans Ademilua" width="88" height="88" loading="lazy">
+            <div><b>Written by Evans Ademilua</b><p>Full stack software developer, cybersecurity enthusiast and CEO of Large Technologies. Top Rated on Upwork. I build websites, web apps, AI automation and apps for businesses worldwide.</p>
+            <p><a href="/work/">See my work</a> &nbsp;|&nbsp; <a href="https://www.upwork.com/freelancers/~018567da5396e7b2fe" target="_blank" rel="noopener">Upwork reviews</a> &nbsp;|&nbsp; <a href="https://www.linkedin.com/in/evansademilua" target="_blank" rel="noopener">LinkedIn</a></p></div>
+          </section>
+          <section class="bl-cta"><h2>Want this built for your business?</h2><p>Tell me what you need. I will reply fast with a clear plan and a price that fits your budget.</p><a class="btn primary" href="/#book">Book a free call</a></section>
+        </div>
+      </div>
+    </article>
+    <section class="bl-related" aria-label="More articles"><h2>Keep reading</h2><div class="bl-grid"><a class="bl-card" href="/blog/custom-software-vs-off-the-shelf/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>Custom Software vs Off-the-Shelf for Small Business</b><span class="bl-desc">Custom software vs off-the-shelf tools for small business: CRM, ERP, inventory, school, church and property management, and when a custom build pays off.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/internal-tools-for-business/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>Internal Tools for Business: Replace the Spreadsheet</b><span class="bl-desc">Internal tools are custom apps your team uses to run daily work. Learn which internal tools pay off first, how to build them and when a spreadsheet is enough.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/custom-project-management-tool/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>Custom Project Management Tool: When Trello Is Not Enough</b><span class="bl-desc">A custom project management tool fits your workflow, stages and clients. Learn when off the shelf tools stop working, which features matter and how to plan.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/property-management-software/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>Property Management Software for Landlords and Agencies</b><span class="bl-desc">How property management software helps landlords and agencies with rent, tenants, repairs and owner reports, and when a custom system is worth building.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/low-code-vs-custom-development/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>Low-Code vs Custom Development: How to Decide</b><span class="bl-desc">Low-code vs custom development for business software: what low-code really means, platforms like Power Apps and Retool, costs, risks and when custom pays off.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/employee-portal/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>Employee Portal: Features, Examples and How to Build One</b><span class="bl-desc">An employee portal is a private hub where staff find documents, requests, schedules and news. See which features matter, who needs one and how to build it.</span><span class="bl-meta">5 min read</span></a></div></section>
+  </main>
+  <footer class="bl-foot">
+    <span>Evans Ademilua, Large Technologies</span>
+    <span><a href="/">Home</a> &nbsp;|&nbsp; <a href="/blog/">Blog</a> &nbsp;|&nbsp; <a href="/work/">Previous works</a> &nbsp;|&nbsp; <a href="/tools/">Tools</a></span>
+  </footer>
+</div>
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>

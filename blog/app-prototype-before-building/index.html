@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Why You Should Prototype Your App Before Building It | Evans Ademilua</title>
+<meta name="description" content="Why and how to prototype an app before building it: prototype types, tools, testing with real target users, and how it makes developer quotes more accurate.">
+<meta name="theme-color" content="#f7f4ef">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Evans Ademilua blog" href="/blog/feed.xml">
+<link rel="stylesheet" href="/css/site.css">
+<link rel="stylesheet" href="/css/blog.css">
+<script src="/js/theme.js"></script>
+<script src="/js/cursor.js" defer></script>
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://evansademilua.vercel.app/blog/app-prototype-before-building/">
+<meta name="author" content="Evans Ademilua">
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2026-12-10">
+<meta property="article:author" content="Evans Ademilua">
+<meta property="og:site_name" content="Evans Ademilua">
+<meta property="og:title" content="Why You Should Prototype Your App Before Building It | Evans Ademilua">
+<meta property="og:description" content="Why and how to prototype an app before building it: prototype types, tools, testing with real target users, and how it makes developer quotes more accurate.">
+<meta property="og:url" content="https://evansademilua.vercel.app/blog/app-prototype-before-building/">
+<meta property="og:image" content="https://evansademilua.vercel.app/images/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Evans Ademilua, full stack developer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Why You Should Prototype Your App Before Building It | Evans Ademilua">
+<meta name="twitter:description" content="Why and how to prototype an app before building it: prototype types, tools, testing with real target users, and how it makes developer quotes more accurate.">
+<meta name="twitter:image" content="https://evansademilua.vercel.app/images/og-image.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://evansademilua.vercel.app/#website","url":"https://evansademilua.vercel.app/","name":"Evans Ademilua","description":"Evans Ademilua, also known as Evans Large and Olufemi Evans Ademilua, is a full stack software developer, cybersecurity enthusiast and the CEO of Large Technologies, based in Lagos, Nigeria and working with clients worldwide. Top Rated on Upwork with 5-star client reviews, he builds websites, web apps, AI chatbots and agents, workflow automation, booking systems, client portals, dashboards, online stores, mobile and desktop apps and browser games for small businesses and startups, and runs his own apps including Presenter, a video editor and an audio studio.","inLanguage":"en","publisher":{"@id":"https://evansademilua.vercel.app/#person"}},{"@type":"Person","@id":"https://evansademilua.vercel.app/#person","name":"Evans Ademilua","alternateName":["Olufemi Ademilua","Olufemi Evans Ademilua","Evans Large"],"url":"https://evansademilua.vercel.app/","image":"https://evansademilua.vercel.app/images/evans-headshot.jpg","jobTitle":"Full Stack Software Developer, CEO of Large Technologies","description":"Evans Ademilua, also known as Evans Large and Olufemi Evans Ademilua, is a full stack software developer, cybersecurity enthusiast and the CEO of Large Technologies, based in Lagos, Nigeria and working with clients worldwide. Top Rated on Upwork with 5-star client reviews, he builds websites, web apps, AI chatbots and agents, workflow automation, booking systems, client portals, dashboards, online stores, mobile and desktop apps and browser games for small businesses and startups, and runs his own apps including Presenter, a video editor and an audio studio.","address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"worksFor":{"@id":"https://evansademilua.vercel.app/#org"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Obafemi Awolowo University"},"knowsAbout":["Full-stack web development","Web development","Web design","Video, PDF, image and QR code tools","Python","FastAPI","React","Next.js","TypeScript","PostgreSQL","Supabase","Workflow automation","n8n","Zapier","Make.com","LLM and AI integration","AI agents","AI chatbots","Bubble.io","Client portals","Booking systems","Dashboards","E-commerce","Payment integration","Mobile app development","Desktop app development","Electron","Browser games","Chrome extensions","API integration","Cybersecurity","Website design","SaaS and MVP development"],"sameAs":["https://www.linkedin.com/in/evansademilua","https://www.upwork.com/freelancers/~018567da5396e7b2fe","https://github.com/Evansrite1"]},{"@type":"Organization","@id":"https://evansademilua.vercel.app/#org","name":"Large Technologies","url":"https://evansademilua.vercel.app/","logo":"https://evansademilua.vercel.app/favicon-192.png","founder":{"@id":"https://evansademilua.vercel.app/#person"},"description":"Software studio led by Evans Ademilua that builds websites, web apps, AI automation, booking systems, client portals and dashboards for businesses worldwide.","sameAs":["https://www.linkedin.com/in/evansademilua","https://www.upwork.com/freelancers/~018567da5396e7b2fe","https://github.com/Evansrite1"]},{"@type":"ProfessionalService","@id":"https://evansademilua.vercel.app/#service","name":"Large Technologies: software development by Evans Ademilua","url":"https://evansademilua.vercel.app/","image":"https://evansademilua.vercel.app/images/og-image.jpg","provider":{"@id":"https://evansademilua.vercel.app/#person"},"parentOrganization":{"@id":"https://evansademilua.vercel.app/#org"},"address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"areaServed":"Worldwide","knowsLanguage":"en","serviceType":["Website design and development","Web app and SaaS development","AI chatbots and AI agents","Workflow and business automation (n8n, Zapier, Make)","Booking and appointment systems","Client portals and membership platforms","Custom dashboards and internal tools","E-commerce and payment integration","Mobile and desktop app development","Browser game development","Chrome extensions and API integrations","Website redesign and speed optimization"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"What Evans builds","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website design and development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Web app and SaaS development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI chatbots and AI agents"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Workflow and business automation (n8n, Zapier, Make)"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Booking and appointment systems"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Client portals and membership platforms"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Custom dashboards and internal tools"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"E-commerce and payment integration"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Mobile and desktop app development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Browser game development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Chrome extensions and API integrations"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website redesign and speed optimization"}}]}},{"@type":"BlogPosting","@id":"https://evansademilua.vercel.app/blog/app-prototype-before-building/#article","headline":"Why You Should Prototype Your App Before Building It","description":"Why and how to prototype an app before building it: prototype types, tools, testing with real target users, and how it makes developer quotes more accurate.","url":"https://evansademilua.vercel.app/blog/app-prototype-before-building/","mainEntityOfPage":"https://evansademilua.vercel.app/blog/app-prototype-before-building/","datePublished":"2026-12-10","dateModified":"2026-12-10","author":{"@id":"https://evansademilua.vercel.app/#person"},"publisher":{"@id":"https://evansademilua.vercel.app/#org"},"image":"https://evansademilua.vercel.app/images/og-image.jpg","articleSection":"Apps and systems","keywords":"app prototype, prototype before building, mvp development, mobile app development for startups, build an app, build an app with ai, build an app with claude, can i develop an app on my own, how to find a developer for an app, how to find app developer for startup, app development cost breakdown, build an app cost","wordCount":1069,"inLanguage":"en","isPartOf":{"@id":"https://evansademilua.vercel.app/blog/#blog"},"about":"Apps and systems","timeRequired":"PT5M","speakable":{"@type":"SpeakableSpecification","cssSelector":[".bl-lead",".bl-body > p:first-of-type","#key-takeaways + ul"]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://evansademilua.vercel.app/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://evansademilua.vercel.app/blog/"},{"@type":"ListItem","position":3,"name":"Apps and systems","item":"https://evansademilua.vercel.app/blog/topic/apps-and-systems/"},{"@type":"ListItem","position":4,"name":"Why You Should Prototype Your App Before Building It","item":"https://evansademilua.vercel.app/blog/app-prototype-before-building/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is an app prototype?","acceptedAnswer":{"@type":"Answer","text":"An app prototype is a clickable mock up of your app's main screens that looks and feels like the real thing but has no working backend. It lets people tap through the key journeys so you can test the idea before paying for full development."}},{"@type":"Question","name":"How long does it take to make an app prototype?","acceptedAnswer":{"@type":"Answer","text":"A simple clickable prototype of the main journey can take days, and a more detailed one a couple of weeks. It is much faster than building the real app, which is the point."}},{"@type":"Question","name":"Is a prototype the same as an MVP?","acceptedAnswer":{"@type":"Answer","text":"No. A prototype is a mock up used to test ideas and designs, usually with no real data. An MVP (minimum viable product) is a real, working first version that customers can actually use."}},{"@type":"Question","name":"Can I make an app prototype myself?","acceptedAnswer":{"@type":"Answer","text":"Yes. Design tools like Figma let you link screens into a clickable prototype, and AI tools can generate rough screens or even simple working versions quickly. A designer or developer can help make it realistic enough to test properly."}}]}]}</script>
+</head>
+<body>
+<div class="wrap">
+  <header class="site">
+    <a class="mark" href="/"><span class="name">Evans Ademilua</span></a>
+    <nav class="site" aria-label="Main">
+      <a href="/work/">Previous works</a>
+      <a href="/tools/">Tools</a>
+      <a href="/#book" class="nav-cta">Book a free call</a>
+    </nav>
+  </header>
+  <main id="main" class="bl-main">
+    <nav class="bl-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>/</span> <a href="/blog/">Blog</a> <span>/</span> <a href="/blog/topic/apps-and-systems/">Apps and systems</a></nav>
+    <article class="bl-article" style="--c:#9b6bff">
+      <header class="bl-head">
+        <span class="bl-cat">Apps and systems</span>
+        <h1>Why You Should Prototype Your App Before Building It</h1>
+        <p class="bl-lead">Why and how to prototype an app before building it: prototype types, tools, testing with real target users, and how it makes developer quotes more accurate.</p>
+        <p class="bl-by"><img src="/images/evans-headshot-320.jpg" alt="" width="40" height="40"><span><b>Evans Ademilua</b><br>10 December 2026 &middot; 5 min read</span></p>
+      </header>
+      <div class="bl-layout">
+        <aside class="bl-toc" aria-label="In this article"><b>In this article</b><ol><li><a href="#what-is-an-app-prototype">What is an app prototype?</a></li><li><a href="#why-prototype-before-building">Why prototype before building?</a></li><li><a href="#what-types-of-prototypes-are-there">What types of prototypes are there?</a></li><li><a href="#how-do-you-build-a-useful-prototype-step-by-step">How do you build a useful prototype, step by step?</a></li><li><a href="#how-do-you-test-a-prototype-with-real-users">How do you test a prototype with real users?</a></li><li><a href="#what-should-you-measure">What should you measure?</a></li><li><a href="#how-does-a-prototype-affect-development-cost">How does a prototype affect development cost?</a></li><li><a href="#from-prototype-to-mvp">From prototype to MVP</a></li><li><a href="#mistakes-to-avoid">Mistakes to avoid</a></li><li><a href="#key-takeaways">Key takeaways</a></li></ol></aside>
+        <div class="bl-body"><p>You should prototype your app before building it because a clickable mock up costs a small fraction of the full build and shows you, within days, whether people understand the idea, want it and can use it. It also turns a vague brief into something developers can quote accurately. This guide explains the types of prototypes, how to make one, how to test it with real people, and how to use what you learn.</p>
+<p>I'm Evans Ademilua (Evans Large), a full stack developer and CEO of Large Technologies. The most expensive app projects I hear about are the ones where the first time anyone tried the idea was after it was fully built.</p>
+<h2 id="what-is-an-app-prototype">What is an app prototype?</h2>
+<p>An app prototype is a realistic, clickable model of your app's key screens, made without building the real system. You can tap buttons and move between screens on a phone, but nothing is saved and no payments happen. It is like a showroom model of a house before construction starts.</p>
+<h2 id="why-prototype-before-building">Why prototype before building?</h2>
+<p>Prototyping lets you find out what is wrong while it is still cheap to change. Changing a screen in a design tool takes minutes; changing it after the backend, database and store submission are done can take days.</p>
+<p>A prototype helps you:</p>
+<ul>
+<li><strong>Test demand:</strong> do people care enough to want it?</li>
+<li><strong>Test usability:</strong> can people complete the main task without help?</li>
+<li><strong>Align everyone:</strong> partners, investors and staff see the same thing.</li>
+<li><strong>Get better quotes:</strong> developers estimate real screens, not guesses.</li>
+<li><strong>Cut scope:</strong> you often discover features nobody needs.</li>
+</ul>
+<h2 id="what-types-of-prototypes-are-there">What types of prototypes are there?</h2>
+<p>Prototypes range from paper sketches to near working apps. Pick the lightest one that answers your current question.</p>
+<table>
+<thead>
+<tr>
+<th>Type</th>
+<th>What it is</th>
+<th>Time</th>
+<th>Best for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Paper sketches</td>
+<td>Hand drawn screens</td>
+<td>Hours</td>
+<td>First ideas, flow order</td>
+</tr>
+<tr>
+<td>Wireframes</td>
+<td>Simple grey boxes on screen</td>
+<td>Days</td>
+<td>Layout and structure</td>
+</tr>
+<tr>
+<td>Clickable prototype</td>
+<td>Linked designed screens in a tool like Figma</td>
+<td>Days to two weeks</td>
+<td>Usability tests, investor demos, quotes</td>
+</tr>
+<tr>
+<td>Coded prototype</td>
+<td>A rough working front end with fake data</td>
+<td>One to a few weeks</td>
+<td>Testing interactions, animations, feasibility</td>
+</tr>
+<tr>
+<td>AI generated prototype</td>
+<td>Screens or a simple app made with AI builders</td>
+<td>Hours to days</td>
+<td>Fast exploration, very early testing</td>
+</tr>
+</tbody>
+</table>
+<p>AI builders have made the last row much faster. They are great for exploring ideas, but treat what they produce as a prototype, not as a finished product to put real customer data into.</p>
+<h2 id="how-do-you-build-a-useful-prototype-step-by-step">How do you build a useful prototype, step by step?</h2>
+<ol>
+<li><strong>Write the one main job</strong> the app does: "Customers book and pay for a car wash in under a minute."</li>
+<li><strong>Map the main journey</strong> as a list of steps from opening the app to finishing the job.</li>
+<li><strong>Sketch each screen</strong> on paper. Do not design settings, profiles or edge cases yet.</li>
+<li><strong>Make it clickable</strong> in a design tool, linking the screens in order.</li>
+<li><strong>Use realistic content:</strong> real service names, real prices format, real photos. Fake "lorem ipsum" hides problems.</li>
+<li><strong>Load it on a phone,</strong> because that is where people will use it.</li>
+<li><strong>Test with five to eight people</strong> from your target audience.</li>
+<li><strong>Change and test again.</strong> Two or three rounds usually reveal the big issues.</li>
+</ol>
+<h2 id="how-do-you-test-a-prototype-with-real-users">How do you test a prototype with real users?</h2>
+<p>Give people a task and watch them try it without helping. That is the whole method, and it works.</p>
+<ul>
+<li>Say: "Imagine you want to book a wash for Saturday morning. Please go ahead." Then stay quiet.</li>
+<li>Ask them to think aloud as they go.</li>
+<li>Note where they hesitate, tap the wrong thing or ask questions.</li>
+<li>After the task, ask: "What was confusing? Would you use this? What would make you use it instead of what you do now?"</li>
+</ul>
+<p>Five people usually reveal most of the major usability problems. Do not ask friends who will be polite; ask people who match your real customers.</p>
+<h2 id="what-should-you-measure">What should you measure?</h2>
+<p>Measure whether people can complete the main task and whether they want to. Useful signals:</p>
+<ul>
+<li><strong>Task success:</strong> did they finish without help?</li>
+<li><strong>Time and hesitation:</strong> where did they slow down?</li>
+<li><strong>Wrong taps:</strong> which buttons misled them?</li>
+<li><strong>Stated interest:</strong> would they use it, and what would they pay or switch from?</li>
+<li><strong>Commitment:</strong> will they join a waitlist, pre order or give an email? Words are cheap; actions count more.</li>
+</ul>
+<h2 id="how-does-a-prototype-affect-development-cost">How does a prototype affect development cost?</h2>
+<p>A prototype usually lowers total cost because it removes guesswork and cuts features before they are built. When developers can see every screen and the main journeys, their quotes become more accurate and easier to compare. You also avoid paying to build, then rebuild, screens that confuse users.</p>
+<p>After testing, turn the prototype into a scope: list of screens, user types, integrations (payments, maps, notifications) and the admin side. My <a href="/blog/app-development-cost/">app development cost guide</a> explains how those items drive price.</p>
+<h2 id="from-prototype-to-mvp">From prototype to MVP</h2>
+<p>Once the prototype tests well, the next step is an MVP: the smallest real, working version that customers can use. The prototype becomes its blueprint. Keep the MVP as close to the tested main journey as possible and resist adding features that were not tested. My guide to <a href="/blog/mvp-development/">MVP development</a> covers that phase.</p>
+<p>At this point you also choose how to build it: a web app, a <a href="/blog/flutter-app-development/">Flutter app</a>, React Native or something else. The prototype does not lock you into a technology, which is another advantage.</p>
+<h2 id="mistakes-to-avoid">Mistakes to avoid</h2>
+<ul>
+<li>Prototyping every screen, including settings and edge cases, before testing the main journey.</li>
+<li>Testing only with friends and family.</li>
+<li>Helping people during tests.</li>
+<li>Treating an AI generated prototype as production ready.</li>
+<li>Ignoring what tests reveal because you love the original idea.</li>
+<li>Skipping the prototype because "we already know what users want".</li>
+</ul>
+<h2 id="key-takeaways">Key takeaways</h2>
+<ul>
+<li>A prototype is a clickable mock up that tests your idea for a fraction of the build cost.</li>
+<li>Choose the lightest prototype that answers your current question.</li>
+<li>Test with five to eight real target users, give a task and watch without helping.</li>
+<li>Use what you learn to cut scope and get accurate quotes.</li>
+<li>The tested prototype becomes the blueprint for your MVP.</li>
+</ul>
+<p>If you have an app idea and want to test it before committing a big budget, <a href="/#book">book a free call</a>. We can work out the main journey and the quickest way to put it in front of real customers.</p><section class="bl-faq" aria-labelledby="faq-h"><h2 id="faq-h">Questions people ask</h2><details><summary>What is an app prototype?</summary><p>An app prototype is a clickable mock up of your app&#x27;s main screens that looks and feels like the real thing but has no working backend. It lets people tap through the key journeys so you can test the idea before paying for full development.</p></details><details><summary>How long does it take to make an app prototype?</summary><p>A simple clickable prototype of the main journey can take days, and a more detailed one a couple of weeks. It is much faster than building the real app, which is the point.</p></details><details><summary>Is a prototype the same as an MVP?</summary><p>No. A prototype is a mock up used to test ideas and designs, usually with no real data. An MVP (minimum viable product) is a real, working first version that customers can actually use.</p></details><details><summary>Can I make an app prototype myself?</summary><p>Yes. Design tools like Figma let you link screens into a clickable prototype, and AI tools can generate rough screens or even simple working versions quickly. A designer or developer can help make it realistic enough to test properly.</p></details></section>
+          <section class="bl-author">
+            <img src="/images/evans-headshot-320.jpg" alt="Evans Ademilua" width="88" height="88" loading="lazy">
+            <div><b>Written by Evans Ademilua</b><p>Full stack software developer, cybersecurity enthusiast and CEO of Large Technologies. Top Rated on Upwork. I build websites, web apps, AI automation and apps for businesses worldwide.</p>
+            <p><a href="/work/">See my work</a> &nbsp;|&nbsp; <a href="https://www.upwork.com/freelancers/~018567da5396e7b2fe" target="_blank" rel="noopener">Upwork reviews</a> &nbsp;|&nbsp; <a href="https://www.linkedin.com/in/evansademilua" target="_blank" rel="noopener">LinkedIn</a></p></div>
+          </section>
+          <section class="bl-cta"><h2>Want this built for your business?</h2><p>Tell me what you need. I will reply fast with a clear plan and a price that fits your budget.</p><a class="btn primary" href="/#book">Book a free call</a></section>
+        </div>
+      </div>
+    </article>
+    <section class="bl-related" aria-label="More articles"><h2>Keep reading</h2><div class="bl-grid"><a class="bl-card" href="/blog/mvp-development/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>MVP Development: Turn Your App Idea Into a Real Product</b><span class="bl-desc">A practical guide to MVP development for startups: what to build first, SaaS MVP costs, the MVP development process, and how to work with a developer.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/app-development-cost/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>App Development Cost: What You Really Pay For in 2026</b><span class="bl-desc">How much does it cost to develop a mobile app in 2026? A plain guide to app development cost, what drives the price, and how to scope your app before you hire.</span><span class="bl-meta">7 min read</span></a><a class="bl-card" href="/blog/build-a-web-app-from-an-idea/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>How to Build a Web App From an Idea, Step by Step</b><span class="bl-desc">How to build a web app from an idea when you are not a developer: write the core job, sketch screens, pick a build route, test with real users and launch small.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/flutterflow-guide/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>FlutterFlow Guide: Building a Business App Without Code</b><span class="bl-desc">A FlutterFlow guide for business owners: what it builds well, Firebase and Supabase backends, code export, real limits, costs and when to hire help.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/app-idea-validation/" data-cat="Guides" style="--c:#22c4d6"><span class="bl-cat">Guides</span><b>App Idea Validation: Test Demand Before You Build</b><span class="bl-desc">App idea validation means proving real people want your app before you pay to build it. Here are low cost tests, signals to trust and mistakes to avoid.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/mobile-app-for-small-business/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>Does Your Small Business Need a Mobile App?</b><span class="bl-desc">Does a small business need a mobile app? An honest guide to which apps pay off, from bookings and loyalty to ordering, and how to start small on a budget.</span><span class="bl-meta">6 min read</span></a></div></section>
+  </main>
+  <footer class="bl-foot">
+    <span>Evans Ademilua, Large Technologies</span>
+    <span><a href="/">Home</a> &nbsp;|&nbsp; <a href="/blog/">Blog</a> &nbsp;|&nbsp; <a href="/work/">Previous works</a> &nbsp;|&nbsp; <a href="/tools/">Tools</a></span>
+  </footer>
+</div>
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>

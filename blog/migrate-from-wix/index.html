@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to Migrate From Wix Without Losing Rankings | Evans Ademilua</title>
+<meta name="description" content="How to migrate from Wix to WordPress, Webflow or a custom site: what you can export, moving domain and email, and 301 redirects that protect your SEO.">
+<meta name="theme-color" content="#f7f4ef">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Evans Ademilua blog" href="/blog/feed.xml">
+<link rel="stylesheet" href="/css/site.css">
+<link rel="stylesheet" href="/css/blog.css">
+<script src="/js/theme.js"></script>
+<script src="/js/cursor.js" defer></script>
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://evansademilua.vercel.app/blog/migrate-from-wix/">
+<meta name="author" content="Evans Ademilua">
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2026-12-10">
+<meta property="article:author" content="Evans Ademilua">
+<meta property="og:site_name" content="Evans Ademilua">
+<meta property="og:title" content="How to Migrate From Wix Without Losing Rankings | Evans Ademilua">
+<meta property="og:description" content="How to migrate from Wix to WordPress, Webflow or a custom site: what you can export, moving domain and email, and 301 redirects that protect your SEO.">
+<meta property="og:url" content="https://evansademilua.vercel.app/blog/migrate-from-wix/">
+<meta property="og:image" content="https://evansademilua.vercel.app/images/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Evans Ademilua, full stack developer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How to Migrate From Wix Without Losing Rankings | Evans Ademilua">
+<meta name="twitter:description" content="How to migrate from Wix to WordPress, Webflow or a custom site: what you can export, moving domain and email, and 301 redirects that protect your SEO.">
+<meta name="twitter:image" content="https://evansademilua.vercel.app/images/og-image.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://evansademilua.vercel.app/#website","url":"https://evansademilua.vercel.app/","name":"Evans Ademilua","description":"Evans Ademilua, also known as Evans Large and Olufemi Evans Ademilua, is a full stack software developer, cybersecurity enthusiast and the CEO of Large Technologies, based in Lagos, Nigeria and working with clients worldwide. Top Rated on Upwork with 5-star client reviews, he builds websites, web apps, AI chatbots and agents, workflow automation, booking systems, client portals, dashboards, online stores, mobile and desktop apps and browser games for small businesses and startups, and runs his own apps including Presenter, a video editor and an audio studio.","inLanguage":"en","publisher":{"@id":"https://evansademilua.vercel.app/#person"}},{"@type":"Person","@id":"https://evansademilua.vercel.app/#person","name":"Evans Ademilua","alternateName":["Olufemi Ademilua","Olufemi Evans Ademilua","Evans Large"],"url":"https://evansademilua.vercel.app/","image":"https://evansademilua.vercel.app/images/evans-headshot.jpg","jobTitle":"Full Stack Software Developer, CEO of Large Technologies","description":"Evans Ademilua, also known as Evans Large and Olufemi Evans Ademilua, is a full stack software developer, cybersecurity enthusiast and the CEO of Large Technologies, based in Lagos, Nigeria and working with clients worldwide. Top Rated on Upwork with 5-star client reviews, he builds websites, web apps, AI chatbots and agents, workflow automation, booking systems, client portals, dashboards, online stores, mobile and desktop apps and browser games for small businesses and startups, and runs his own apps including Presenter, a video editor and an audio studio.","address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"worksFor":{"@id":"https://evansademilua.vercel.app/#org"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Obafemi Awolowo University"},"knowsAbout":["Full-stack web development","Web development","Web design","Video, PDF, image and QR code tools","Python","FastAPI","React","Next.js","TypeScript","PostgreSQL","Supabase","Workflow automation","n8n","Zapier","Make.com","LLM and AI integration","AI agents","AI chatbots","Bubble.io","Client portals","Booking systems","Dashboards","E-commerce","Payment integration","Mobile app development","Desktop app development","Electron","Browser games","Chrome extensions","API integration","Cybersecurity","Website design","SaaS and MVP development"],"sameAs":["https://www.linkedin.com/in/evansademilua","https://www.upwork.com/freelancers/~018567da5396e7b2fe","https://github.com/Evansrite1"]},{"@type":"Organization","@id":"https://evansademilua.vercel.app/#org","name":"Large Technologies","url":"https://evansademilua.vercel.app/","logo":"https://evansademilua.vercel.app/favicon-192.png","founder":{"@id":"https://evansademilua.vercel.app/#person"},"description":"Software studio led by Evans Ademilua that builds websites, web apps, AI automation, booking systems, client portals and dashboards for businesses worldwide.","sameAs":["https://www.linkedin.com/in/evansademilua","https://www.upwork.com/freelancers/~018567da5396e7b2fe","https://github.com/Evansrite1"]},{"@type":"ProfessionalService","@id":"https://evansademilua.vercel.app/#service","name":"Large Technologies: software development by Evans Ademilua","url":"https://evansademilua.vercel.app/","image":"https://evansademilua.vercel.app/images/og-image.jpg","provider":{"@id":"https://evansademilua.vercel.app/#person"},"parentOrganization":{"@id":"https://evansademilua.vercel.app/#org"},"address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"areaServed":"Worldwide","knowsLanguage":"en","serviceType":["Website design and development","Web app and SaaS development","AI chatbots and AI agents","Workflow and business automation (n8n, Zapier, Make)","Booking and appointment systems","Client portals and membership platforms","Custom dashboards and internal tools","E-commerce and payment integration","Mobile and desktop app development","Browser game development","Chrome extensions and API integrations","Website redesign and speed optimization"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"What Evans builds","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website design and development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Web app and SaaS development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI chatbots and AI agents"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Workflow and business automation (n8n, Zapier, Make)"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Booking and appointment systems"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Client portals and membership platforms"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Custom dashboards and internal tools"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"E-commerce and payment integration"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Mobile and desktop app development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Browser game development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Chrome extensions and API integrations"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website redesign and speed optimization"}}]}},{"@type":"BlogPosting","@id":"https://evansademilua.vercel.app/blog/migrate-from-wix/#article","headline":"How to Migrate From Wix Without Losing Rankings","description":"How to migrate from Wix to WordPress, Webflow or a custom site: what you can export, moving domain and email, and 301 redirects that protect your SEO.","url":"https://evansademilua.vercel.app/blog/migrate-from-wix/","mainEntityOfPage":"https://evansademilua.vercel.app/blog/migrate-from-wix/","datePublished":"2026-12-10","dateModified":"2026-12-10","author":{"@id":"https://evansademilua.vercel.app/#person"},"publisher":{"@id":"https://evansademilua.vercel.app/#org"},"image":"https://evansademilua.vercel.app/images/og-image.jpg","articleSection":"Guides","keywords":"migrate from wix, move website from wix, wix to wordpress migration, wix to webflow, transfer domain from wix, export wix website, wix redirects, wix website redesign cost, website redesign, website redesign for seo, website redesign cost, custom website, custom website domain, website redesign checklist","wordCount":1105,"inLanguage":"en","isPartOf":{"@id":"https://evansademilua.vercel.app/blog/#blog"},"about":"Guides","timeRequired":"PT5M","speakable":{"@type":"SpeakableSpecification","cssSelector":[".bl-lead",".bl-body > p:first-of-type","#key-takeaways + ul"]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://evansademilua.vercel.app/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://evansademilua.vercel.app/blog/"},{"@type":"ListItem","position":3,"name":"Guides","item":"https://evansademilua.vercel.app/blog/topic/guides/"},{"@type":"ListItem","position":4,"name":"How to Migrate From Wix Without Losing Rankings","item":"https://evansademilua.vercel.app/blog/migrate-from-wix/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Can I export my Wix website?","acceptedAnswer":{"@type":"Answer","text":"Not as a complete, working site. Wix does not offer a full export of design and pages. You can copy text and images, export some data such as blog posts and contacts in limited ways, and rebuild the design on the new platform."}},{"@type":"Question","name":"Will I lose my Google rankings if I leave Wix?","acceptedAnswer":{"@type":"Answer","text":"Not if you plan it well. Keep the same content where it performs, map every old URL to a new one with 301 redirects, and submit the new sitemap in Google Search Console. Small temporary movements are normal."}},{"@type":"Question","name":"Can I keep my domain when I leave Wix?","acceptedAnswer":{"@type":"Answer","text":"Yes. If you bought the domain through Wix, you can transfer it to another registrar after any lock period ends, or simply point it to your new host. If it is registered elsewhere, you only change the DNS records."}},{"@type":"Question","name":"What happens to my email when I move from Wix?","acceptedAnswer":{"@type":"Answer","text":"If your business email runs through Google Workspace or Microsoft 365, it keeps working as long as the MX and related DNS records are copied correctly when you move the domain or DNS."}}]}]}</script>
+</head>
+<body>
+<div class="wrap">
+  <header class="site">
+    <a class="mark" href="/"><span class="name">Evans Ademilua</span></a>
+    <nav class="site" aria-label="Main">
+      <a href="/work/">Previous works</a>
+      <a href="/tools/">Tools</a>
+      <a href="/#book" class="nav-cta">Book a free call</a>
+    </nav>
+  </header>
+  <main id="main" class="bl-main">
+    <nav class="bl-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>/</span> <a href="/blog/">Blog</a> <span>/</span> <a href="/blog/topic/guides/">Guides</a></nav>
+    <article class="bl-article" style="--c:#22c4d6">
+      <header class="bl-head">
+        <span class="bl-cat">Guides</span>
+        <h1>How to Migrate From Wix Without Losing Rankings</h1>
+        <p class="bl-lead">How to migrate from Wix to WordPress, Webflow or a custom site: what you can export, moving domain and email, and 301 redirects that protect your SEO.</p>
+        <p class="bl-by"><img src="/images/evans-headshot-320.jpg" alt="" width="40" height="40"><span><b>Evans Ademilua</b><br>10 December 2026 &middot; 5 min read</span></p>
+      </header>
+      <div class="bl-layout">
+        <aside class="bl-toc" aria-label="In this article"><b>In this article</b><ol><li><a href="#why-do-businesses-move-off-wix">Why do businesses move off Wix?</a></li><li><a href="#what-can-you-export-from-wix">What can you export from Wix?</a></li><li><a href="#how-do-i-plan-a-wix-migration-step-by-step">How do I plan a Wix migration step by step?</a></li><li><a href="#how-do-redirects-work-when-leaving-wix">How do redirects work when leaving Wix?</a></li><li><a href="#how-do-i-move-my-domain-and-email-safely">How do I move my domain and email safely?</a></li><li><a href="#how-long-does-a-wix-migration-take">How long does a Wix migration take?</a></li><li><a href="#how-much-does-it-cost-to-migrate-from-wix">How much does it cost to migrate from Wix?</a></li><li><a href="#launch-day-checklist">Launch day checklist</a></li><li><a href="#what-should-i-check-in-the-weeks-after-the-move">What should I check in the weeks after the move?</a></li><li><a href="#key-takeaways">Key takeaways</a></li></ol></aside>
+        <div class="bl-body"><p>To migrate from Wix, you rebuild the design on the new platform, move your content across, transfer or repoint your domain, and set up 301 redirects from every old Wix URL to its new address. Wix does not let you export a working copy of your site, so planning is what protects your rankings, emails and leads. This is the process I follow.</p>
+<h2 id="why-do-businesses-move-off-wix">Why do businesses move off Wix?</h2>
+<p>Usually because they have outgrown it: they need features, speed or control that Wix makes difficult.</p>
+<p>Common reasons I hear:</p>
+<ul>
+<li>Needing custom features such as client logins, custom booking rules or integrations</li>
+<li>Wanting better page speed on mobile</li>
+<li>Rising costs from plans plus several paid apps</li>
+<li>Wanting to own the code and host anywhere</li>
+<li>A redesign that a template cannot achieve</li>
+</ul>
+<p>Before you move, be sure the new platform solves the actual problem. My comparison of <a href="/blog/wix-vs-squarespace-vs-custom/">Wix vs Squarespace vs custom</a> helps with that decision.</p>
+<h2 id="what-can-you-export-from-wix">What can you export from Wix?</h2>
+<p>Content, mostly by hand; design, not at all. Here is what to expect.</p>
+<table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Can it move?</th>
+<th>How</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Domain name</td>
+<td>Yes</td>
+<td>Transfer to another registrar or change DNS</td>
+</tr>
+<tr>
+<td>Page text</td>
+<td>Yes</td>
+<td>Copy manually or with help from a developer</td>
+</tr>
+<tr>
+<td>Images</td>
+<td>Yes</td>
+<td>Download from the media manager</td>
+</tr>
+<tr>
+<td>Blog posts</td>
+<td>Partly</td>
+<td>Some routes exist, such as the blog RSS feed or a migration tool; check what works for your site</td>
+</tr>
+<tr>
+<td>Contacts and form submissions</td>
+<td>Usually</td>
+<td>Export lists from the dashboard as CSV</td>
+</tr>
+<tr>
+<td>Store products</td>
+<td>Partly</td>
+<td>Product CSV export exists for Wix Stores</td>
+</tr>
+<tr>
+<td>Design and layout</td>
+<td>No</td>
+<td>Rebuild on the new platform</td>
+</tr>
+<tr>
+<td>Wix apps and widgets</td>
+<td>No</td>
+<td>Replace with new equivalents</td>
+</tr>
+<tr>
+<td>Reviews and bookings data</td>
+<td>Varies</td>
+<td>Check each app's export options</td>
+</tr>
+</tbody>
+</table>
+<h2 id="how-do-i-plan-a-wix-migration-step-by-step">How do I plan a Wix migration step by step?</h2>
+<p>Follow these steps in order. Skipping the inventory and redirect steps is the main cause of lost traffic.</p>
+<ol>
+<li><strong>Inventory every URL.</strong> Export your sitemap (usually at yourdomain.com/sitemap.xml) and list every page, blog post and product.</li>
+<li><strong>Check Google Search Console</strong> for which pages get clicks and which keywords bring visitors. Protect those first.</li>
+<li><strong>Download all media</strong> and export contacts, products and any data your apps allow.</li>
+<li><strong>Choose the new platform</strong> and build the new site on a temporary address.</li>
+<li><strong>Move the content,</strong> improving weak pages as you go but keeping strong pages close to the original.</li>
+<li><strong>Build a redirect map:</strong> a spreadsheet with each old URL and the new URL it should go to.</li>
+<li><strong>Recreate forms, bookings and integrations,</strong> and test that messages actually arrive.</li>
+<li><strong>Copy SEO details:</strong> page titles, meta descriptions and image alt text.</li>
+<li><strong>Record all current DNS records,</strong> especially email (MX, SPF, DKIM, DMARC) and any verification records.</li>
+<li><strong>Switch the domain</strong> to the new host, keeping email records intact.</li>
+<li><strong>Activate redirects</strong> and test a sample of old URLs.</li>
+<li><strong>Submit the new sitemap</strong> in Google Search Console and watch for errors over the next weeks.</li>
+<li><strong>Cancel Wix only after</strong> everything works and any domain transfer completes.</li>
+</ol>
+<h2 id="how-do-redirects-work-when-leaving-wix">How do redirects work when leaving Wix?</h2>
+<p>Redirects send visitors and Google from an old address to the new one. Wix URLs often look like /post/my-article or /product-page/item, and your new platform will probably use different patterns, so every important URL needs mapping.</p>
+<p>Use permanent (301) redirects, set up on the new host or platform. Map each old page to the closest matching new page, not everything to the home page. Sending everything to the home page throws away the ranking value of individual pages.</p>
+<h2 id="how-do-i-move-my-domain-and-email-safely">How do I move my domain and email safely?</h2>
+<p>Decide first whether to transfer the domain registration or only change where it points.</p>
+<ul>
+<li><strong>Pointing only:</strong> change the DNS records so the website goes to the new host. Fast and simple.</li>
+<li><strong>Transferring:</strong> move the registration away from Wix to a registrar like Cloudflare or another provider. Takes some days, and domains are often locked for a period after purchase or a previous transfer.</li>
+</ul>
+<p>Either way, copy your email records exactly before changing anything. Email breaking quietly is the most painful migration mistake, because you do not notice until clients say you never replied. My guide to <a href="/blog/business-email-on-your-domain/">business email on your domain</a> explains these records.</p>
+<h2 id="how-long-does-a-wix-migration-take">How long does a Wix migration take?</h2>
+<p>For a small business site with under 20 pages, the work itself often takes one to a few weeks, depending on design and features. Larger sites with blogs, stores or bookings take longer. The domain transfer can add several days.</p>
+<h2 id="how-much-does-it-cost-to-migrate-from-wix">How much does it cost to migrate from Wix?</h2>
+<p>It depends on the number of pages, the new platform, design work, and features like stores or bookings that must be rebuilt. A Wix website redesign cost is really a rebuild cost, so treat it as a chance to fix structure, speed and messaging rather than copying old problems.</p>
+<p>I'm Evans Ademilua (Evans Large), a full stack developer and CEO of Large Technologies. When I handle migrations, the redirect map and the email records get the most attention, because those are the two things that hurt most when missed.</p>
+<h2 id="launch-day-checklist">Launch day checklist</h2>
+<ul>
+<li>Every old URL in the map redirects correctly</li>
+<li>Forms send to the right inbox</li>
+<li>Email still sends and receives</li>
+<li>Analytics is installed and recording</li>
+<li>HTTPS works on every page</li>
+<li>Mobile layout checked on real phones</li>
+<li>Sitemap submitted to Search Console</li>
+</ul>
+<h2 id="what-should-i-check-in-the-weeks-after-the-move">What should I check in the weeks after the move?</h2>
+<p>Watch Search Console, analytics and your inbox closely for about a month. Most problems from a migration show up in that window.</p>
+<p>In Search Console, look at the Pages report for rising "not found" errors, which point to URLs missing from your redirect map, and add redirects for any that had traffic. Compare clicks and impressions with the same period before the move; small dips are normal, steady falls need investigating. In analytics, check that form submissions and bookings are being recorded. And ask a couple of regular customers to try contacting you through the new site, because real messages arriving is the only test that truly matters.</p>
+<h2 id="key-takeaways">Key takeaways</h2>
+<ul>
+<li>Wix has no full site export; plan to rebuild the design and move content.</li>
+<li>Inventory every URL and protect your top-traffic pages first.</li>
+<li>Map old URLs to new ones with 301 redirects, never everything to the home page.</li>
+<li>Copy email DNS records before touching the domain.</li>
+<li>Cancel Wix only after the new site and domain are fully working.</li>
+</ul>
+<p>If you are planning to leave Wix and want it done without losing leads or rankings, <a href="/#book">book a free call</a>.</p><section class="bl-faq" aria-labelledby="faq-h"><h2 id="faq-h">Questions people ask</h2><details><summary>Can I export my Wix website?</summary><p>Not as a complete, working site. Wix does not offer a full export of design and pages. You can copy text and images, export some data such as blog posts and contacts in limited ways, and rebuild the design on the new platform.</p></details><details><summary>Will I lose my Google rankings if I leave Wix?</summary><p>Not if you plan it well. Keep the same content where it performs, map every old URL to a new one with 301 redirects, and submit the new sitemap in Google Search Console. Small temporary movements are normal.</p></details><details><summary>Can I keep my domain when I leave Wix?</summary><p>Yes. If you bought the domain through Wix, you can transfer it to another registrar after any lock period ends, or simply point it to your new host. If it is registered elsewhere, you only change the DNS records.</p></details><details><summary>What happens to my email when I move from Wix?</summary><p>If your business email runs through Google Workspace or Microsoft 365, it keeps working as long as the MX and related DNS records are copied correctly when you move the domain or DNS.</p></details></section>
+          <section class="bl-author">
+            <img src="/images/evans-headshot-320.jpg" alt="Evans Ademilua" width="88" height="88" loading="lazy">
+            <div><b>Written by Evans Ademilua</b><p>Full stack software developer, cybersecurity enthusiast and CEO of Large Technologies. Top Rated on Upwork. I build websites, web apps, AI automation and apps for businesses worldwide.</p>
+            <p><a href="/work/">See my work</a> &nbsp;|&nbsp; <a href="https://www.upwork.com/freelancers/~018567da5396e7b2fe" target="_blank" rel="noopener">Upwork reviews</a> &nbsp;|&nbsp; <a href="https://www.linkedin.com/in/evansademilua" target="_blank" rel="noopener">LinkedIn</a></p></div>
+          </section>
+          <section class="bl-cta"><h2>Want this built for your business?</h2><p>Tell me what you need. I will reply fast with a clear plan and a price that fits your budget.</p><a class="btn primary" href="/#book">Book a free call</a></section>
+        </div>
+      </div>
+    </article>
+    <section class="bl-related" aria-label="More articles"><h2>Keep reading</h2><div class="bl-grid"><a class="bl-card" href="/blog/website-migration-without-losing-seo/" data-cat="Guides" style="--c:#22c4d6"><span class="bl-cat">Guides</span><b>Website Migration Without Losing SEO: A Safe Plan</b><span class="bl-desc">How to handle a website migration without losing SEO: redesigns, platform moves and domain changes, with URL mapping, 301 redirects, testing and monitoring.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/website-redesign-checklist/" data-cat="Websites" style="--c:#ffb347"><span class="bl-cat">Websites</span><b>Website Redesign Checklist: Signs, Speed, SEO, Cost</b><span class="bl-desc">A website redesign checklist: signs your site needs one, how to fix a slow or broken site, speed and SEO basics, safe migration and what drives redesign cost.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/technical-seo-checklist/" data-cat="Guides" style="--c:#22c4d6"><span class="bl-cat">Guides</span><b>Technical SEO Checklist for Small Business Websites</b><span class="bl-desc">A technical SEO checklist for small business websites: crawling, indexing, sitemaps, redirects, canonicals, speed and structured data, explained step by step.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/data-migration-guide/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>Data Migration Guide: Move Systems Without Losing Data</b><span class="bl-desc">A practical data migration guide: how to plan, map, clean, test and cut over to a new system, with a checklist, a rollback plan and the mistakes to avoid.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/website-maintenance-cost/" data-cat="Websites" style="--c:#ffb347"><span class="bl-cat">Websites</span><b>Website Maintenance Cost: What You Pay For and Why</b><span class="bl-desc">Website maintenance cost explained: hosting, domain, updates, backups and security, what each site type needs, and whether to do it yourself or pay a developer.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/wordpress-security/" data-cat="Guides" style="--c:#22c4d6"><span class="bl-cat">Guides</span><b>WordPress Security: A Practical Checklist for Owners</b><span class="bl-desc">WordPress security for business owners: why WordPress sites get hacked, the settings and habits that prevent it, and a simple monthly security checklist.</span><span class="bl-meta">5 min read</span></a></div></section>
+  </main>
+  <footer class="bl-foot">
+    <span>Evans Ademilua, Large Technologies</span>
+    <span><a href="/">Home</a> &nbsp;|&nbsp; <a href="/blog/">Blog</a> &nbsp;|&nbsp; <a href="/work/">Previous works</a> &nbsp;|&nbsp; <a href="/tools/">Tools</a></span>
+  </footer>
+</div>
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>

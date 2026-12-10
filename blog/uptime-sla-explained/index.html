@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Uptime and SLA Explained: What 99.9% Really Means | Evans Ademilua</title>
+<meta name="description" content="Uptime and SLAs explained: what 99%, 99.9% and 99.99% mean in real downtime, what an SLA should include, how credits work and how to monitor your own site.">
+<meta name="theme-color" content="#f7f4ef">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Evans Ademilua blog" href="/blog/feed.xml">
+<link rel="stylesheet" href="/css/site.css">
+<link rel="stylesheet" href="/css/blog.css">
+<script src="/js/theme.js"></script>
+<script src="/js/cursor.js" defer></script>
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://evansademilua.vercel.app/blog/uptime-sla-explained/">
+<meta name="author" content="Evans Ademilua">
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2026-12-10">
+<meta property="article:author" content="Evans Ademilua">
+<meta property="og:site_name" content="Evans Ademilua">
+<meta property="og:title" content="Uptime and SLA Explained: What 99.9% Really Means | Evans Ademilua">
+<meta property="og:description" content="Uptime and SLAs explained: what 99%, 99.9% and 99.99% mean in real downtime, what an SLA should include, how credits work and how to monitor your own site.">
+<meta property="og:url" content="https://evansademilua.vercel.app/blog/uptime-sla-explained/">
+<meta property="og:image" content="https://evansademilua.vercel.app/images/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Evans Ademilua, full stack developer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Uptime and SLA Explained: What 99.9% Really Means | Evans Ademilua">
+<meta name="twitter:description" content="Uptime and SLAs explained: what 99%, 99.9% and 99.99% mean in real downtime, what an SLA should include, how credits work and how to monitor your own site.">
+<meta name="twitter:image" content="https://evansademilua.vercel.app/images/og-image.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://evansademilua.vercel.app/#website","url":"https://evansademilua.vercel.app/","name":"Evans Ademilua","description":"Evans Ademilua, also known as Evans Large and Olufemi Evans Ademilua, is a full stack software developer, cybersecurity enthusiast and the CEO of Large Technologies, based in Lagos, Nigeria and working with clients worldwide. Top Rated on Upwork with 5-star client reviews, he builds websites, web apps, AI chatbots and agents, workflow automation, booking systems, client portals, dashboards, online stores, mobile and desktop apps and browser games for small businesses and startups, and runs his own apps including Presenter, a video editor and an audio studio.","inLanguage":"en","publisher":{"@id":"https://evansademilua.vercel.app/#person"}},{"@type":"Person","@id":"https://evansademilua.vercel.app/#person","name":"Evans Ademilua","alternateName":["Olufemi Ademilua","Olufemi Evans Ademilua","Evans Large"],"url":"https://evansademilua.vercel.app/","image":"https://evansademilua.vercel.app/images/evans-headshot.jpg","jobTitle":"Full Stack Software Developer, CEO of Large Technologies","description":"Evans Ademilua, also known as Evans Large and Olufemi Evans Ademilua, is a full stack software developer, cybersecurity enthusiast and the CEO of Large Technologies, based in Lagos, Nigeria and working with clients worldwide. Top Rated on Upwork with 5-star client reviews, he builds websites, web apps, AI chatbots and agents, workflow automation, booking systems, client portals, dashboards, online stores, mobile and desktop apps and browser games for small businesses and startups, and runs his own apps including Presenter, a video editor and an audio studio.","address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"worksFor":{"@id":"https://evansademilua.vercel.app/#org"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Obafemi Awolowo University"},"knowsAbout":["Full-stack web development","Web development","Web design","Video, PDF, image and QR code tools","Python","FastAPI","React","Next.js","TypeScript","PostgreSQL","Supabase","Workflow automation","n8n","Zapier","Make.com","LLM and AI integration","AI agents","AI chatbots","Bubble.io","Client portals","Booking systems","Dashboards","E-commerce","Payment integration","Mobile app development","Desktop app development","Electron","Browser games","Chrome extensions","API integration","Cybersecurity","Website design","SaaS and MVP development"],"sameAs":["https://www.linkedin.com/in/evansademilua","https://www.upwork.com/freelancers/~018567da5396e7b2fe","https://github.com/Evansrite1"]},{"@type":"Organization","@id":"https://evansademilua.vercel.app/#org","name":"Large Technologies","url":"https://evansademilua.vercel.app/","logo":"https://evansademilua.vercel.app/favicon-192.png","founder":{"@id":"https://evansademilua.vercel.app/#person"},"description":"Software studio led by Evans Ademilua that builds websites, web apps, AI automation, booking systems, client portals and dashboards for businesses worldwide.","sameAs":["https://www.linkedin.com/in/evansademilua","https://www.upwork.com/freelancers/~018567da5396e7b2fe","https://github.com/Evansrite1"]},{"@type":"ProfessionalService","@id":"https://evansademilua.vercel.app/#service","name":"Large Technologies: software development by Evans Ademilua","url":"https://evansademilua.vercel.app/","image":"https://evansademilua.vercel.app/images/og-image.jpg","provider":{"@id":"https://evansademilua.vercel.app/#person"},"parentOrganization":{"@id":"https://evansademilua.vercel.app/#org"},"address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"areaServed":"Worldwide","knowsLanguage":"en","serviceType":["Website design and development","Web app and SaaS development","AI chatbots and AI agents","Workflow and business automation (n8n, Zapier, Make)","Booking and appointment systems","Client portals and membership platforms","Custom dashboards and internal tools","E-commerce and payment integration","Mobile and desktop app development","Browser game development","Chrome extensions and API integrations","Website redesign and speed optimization"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"What Evans builds","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website design and development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Web app and SaaS development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI chatbots and AI agents"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Workflow and business automation (n8n, Zapier, Make)"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Booking and appointment systems"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Client portals and membership platforms"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Custom dashboards and internal tools"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"E-commerce and payment integration"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Mobile and desktop app development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Browser game development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Chrome extensions and API integrations"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website redesign and speed optimization"}}]}},{"@type":"BlogPosting","@id":"https://evansademilua.vercel.app/blog/uptime-sla-explained/#article","headline":"Uptime and SLA Explained: What 99.9% Really Means","description":"Uptime and SLAs explained: what 99%, 99.9% and 99.99% mean in real downtime, what an SLA should include, how credits work and how to monitor your own site.","url":"https://evansademilua.vercel.app/blog/uptime-sla-explained/","mainEntityOfPage":"https://evansademilua.vercel.app/blog/uptime-sla-explained/","datePublished":"2026-12-10","dateModified":"2026-12-10","author":{"@id":"https://evansademilua.vercel.app/#person"},"publisher":{"@id":"https://evansademilua.vercel.app/#org"},"image":"https://evansademilua.vercel.app/images/og-image.jpg","articleSection":"Apps and systems","keywords":"uptime sla explained, what is an sla, service level agreement, 99.9 uptime, uptime monitoring, website downtime, hosting sla, website maintenance cost for small business, saas development, web app development, custom web application, hire full stack developer","wordCount":1110,"inLanguage":"en","isPartOf":{"@id":"https://evansademilua.vercel.app/blog/#blog"},"about":"Apps and systems","timeRequired":"PT5M","speakable":{"@type":"SpeakableSpecification","cssSelector":[".bl-lead",".bl-body > p:first-of-type","#key-takeaways + ul"]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://evansademilua.vercel.app/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://evansademilua.vercel.app/blog/"},{"@type":"ListItem","position":3,"name":"Apps and systems","item":"https://evansademilua.vercel.app/blog/topic/apps-and-systems/"},{"@type":"ListItem","position":4,"name":"Uptime and SLA Explained: What 99.9% Really Means","item":"https://evansademilua.vercel.app/blog/uptime-sla-explained/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What does 99.9% uptime mean?","acceptedAnswer":{"@type":"Answer","text":"It means the service may be unavailable for up to about 0.1 percent of the time: roughly 43 minutes a month or almost 9 hours a year. The fine print decides what counts as downtime and how it is measured."}},{"@type":"Question","name":"What is an SLA?","acceptedAnswer":{"@type":"Answer","text":"A service level agreement (SLA) is a written commitment from a supplier about the level of service, such as uptime, support response times and what happens if they miss the target, usually service credits."}},{"@type":"Question","name":"Does an SLA guarantee my site will not go down?","acceptedAnswer":{"@type":"Answer","text":"No. An SLA sets a target and a remedy, usually a partial refund as credits. It does not prevent outages or cover your lost sales, so you still need monitoring, backups and a recovery plan."}},{"@type":"Question","name":"What uptime does a small business website need?","acceptedAnswer":{"@type":"Answer","text":"Most small business sites are well served by hosting that targets 99.9 percent. Stores, booking systems and client portals that lose money or trust when down may justify higher targets and stronger monitoring."}}]}]}</script>
+</head>
+<body>
+<div class="wrap">
+  <header class="site">
+    <a class="mark" href="/"><span class="name">Evans Ademilua</span></a>
+    <nav class="site" aria-label="Main">
+      <a href="/work/">Previous works</a>
+      <a href="/tools/">Tools</a>
+      <a href="/#book" class="nav-cta">Book a free call</a>
+    </nav>
+  </header>
+  <main id="main" class="bl-main">
+    <nav class="bl-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>/</span> <a href="/blog/">Blog</a> <span>/</span> <a href="/blog/topic/apps-and-systems/">Apps and systems</a></nav>
+    <article class="bl-article" style="--c:#9b6bff">
+      <header class="bl-head">
+        <span class="bl-cat">Apps and systems</span>
+        <h1>Uptime and SLA Explained: What 99.9% Really Means</h1>
+        <p class="bl-lead">Uptime and SLAs explained: what 99%, 99.9% and 99.99% mean in real downtime, what an SLA should include, how credits work and how to monitor your own site.</p>
+        <p class="bl-by"><img src="/images/evans-headshot-320.jpg" alt="" width="40" height="40"><span><b>Evans Ademilua</b><br>10 December 2026 &middot; 5 min read</span></p>
+      </header>
+      <div class="bl-layout">
+        <aside class="bl-toc" aria-label="In this article"><b>In this article</b><ol><li><a href="#what-does-each-uptime-percentage-mean-in-real-downtime">What does each uptime percentage mean in real downtime?</a></li><li><a href="#what-is-an-sla-and-what-should-it-include">What is an SLA, and what should it include?</a></li><li><a href="#why-is-an-sla-not-the-same-as-reliability">Why is an SLA not the same as reliability?</a></li><li><a href="#what-uptime-does-a-small-business-website-or-app-need">What uptime does a small business website or app need?</a></li><li><a href="#how-does-your-uptime-depend-on-other-services">How does your uptime depend on other services?</a></li><li><a href="#how-do-you-monitor-uptime-yourself">How do you monitor uptime yourself?</a></li><li><a href="#what-should-you-agree-with-your-developer">What should you agree with your developer?</a></li><li><a href="#key-takeaways">Key takeaways</a></li></ol></aside>
+        <div class="bl-body"><p>Uptime is the percentage of time a website or service is available, and an SLA (service level agreement) is a supplier's written promise about that availability and what they will give you if they miss it. A 99.9% uptime SLA allows about 43 minutes of downtime a month, while 99.99% allows about 4 minutes. The difference between those small-looking numbers is large in both engineering effort and cost.</p>
+<p>This guide explains what the numbers mean, what to look for in an SLA, and what you should do on your side regardless of what any supplier promises.</p>
+<h2 id="what-does-each-uptime-percentage-mean-in-real-downtime">What does each uptime percentage mean in real downtime?</h2>
+<p>Each extra "nine" cuts allowed downtime by a factor of ten. Here is what common uptime targets allow, using an average month and a year:</p>
+<table>
+<thead>
+<tr>
+<th>Uptime</th>
+<th>Allowed downtime per month</th>
+<th>Allowed downtime per year</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>99%</td>
+<td>About 7 hours 18 minutes</td>
+<td>About 3 days 15 hours</td>
+</tr>
+<tr>
+<td>99.5%</td>
+<td>About 3 hours 39 minutes</td>
+<td>About 1 day 20 hours</td>
+</tr>
+<tr>
+<td>99.9%</td>
+<td>About 43 minutes</td>
+<td>About 8 hours 46 minutes</td>
+</tr>
+<tr>
+<td>99.95%</td>
+<td>About 22 minutes</td>
+<td>About 4 hours 23 minutes</td>
+</tr>
+<tr>
+<td>99.99%</td>
+<td>About 4 minutes 23 seconds</td>
+<td>About 53 minutes</td>
+</tr>
+</tbody>
+</table>
+<p>For context, 99.99% means a single half-hour outage would blow the whole year's budget. Achieving that needs redundant systems, automatic failover and people on call, which is why it costs far more than 99.9%.</p>
+<h2 id="what-is-an-sla-and-what-should-it-include">What is an SLA, and what should it include?</h2>
+<p>An SLA is the part of a contract that defines measurable service levels and remedies. A useful SLA states the uptime target, how it is measured, what is excluded, support response times, how to claim compensation and what that compensation is.</p>
+<p>Check that an SLA covers:</p>
+<ol>
+<li><strong>The target:</strong> for example 99.9% monthly availability.</li>
+<li><strong>The measurement:</strong> from where, how often, and what counts as "down" (fully unreachable, or also very slow or partly broken?).</li>
+<li><strong>Exclusions:</strong> scheduled maintenance, problems caused by you, outages in third-party services, attacks.</li>
+<li><strong>Support response times:</strong> how quickly they respond to an urgent problem, and through which channel.</li>
+<li><strong>Remedies:</strong> usually service credits as a percentage of the monthly fee.</li>
+<li><strong>How to claim:</strong> many SLAs require you to request credits within a set period, with evidence.</li>
+<li><strong>Reporting:</strong> whether you get monthly availability reports.</li>
+</ol>
+<h2 id="why-is-an-sla-not-the-same-as-reliability">Why is an SLA not the same as reliability?</h2>
+<p>Because the remedy is usually a small credit on your bill, not compensation for your lost sales or reputation. A supplier can miss an SLA and refund a fraction of a monthly fee while your business loses a day of orders.</p>
+<p>An SLA is a useful signal of how seriously a supplier takes availability, and it gives you leverage. But your reliability comes from design choices: good hosting, backups, monitoring, a tested recovery process and someone responsible for responding.</p>
+<h2 id="what-uptime-does-a-small-business-website-or-app-need">What uptime does a small business website or app need?</h2>
+<p>Most small business websites are well served by 99.9% hosting. Online stores, booking systems and client portals, where downtime directly loses money or trust, deserve closer monitoring and faster response, and sometimes higher targets.</p>
+<p>Ask yourself:</p>
+<ul>
+<li>What does an hour of downtime cost us in sales, bookings or support calls?</li>
+<li>When are our busiest hours, and could maintenance avoid them?</li>
+<li>Do customers rely on the system to do their own work, as with a client portal or SaaS product?</li>
+<li>Which parts must stay up (checkout, login) and which can wait (blog, about page)?</li>
+</ul>
+<p>If your business is building a SaaS product, you may also need to offer an SLA to your own customers. Never promise a higher uptime than the services underneath you provide, because your SLA is limited by the weakest link.</p>
+<h2 id="how-does-your-uptime-depend-on-other-services">How does your uptime depend on other services?</h2>
+<p>Your site's availability depends on every service it needs to work: hosting, database, domain DNS, payment provider, email service and any API it calls. If any one fails, your site can appear down even when your hosting is fine.</p>
+<table>
+<thead>
+<tr>
+<th>Dependency</th>
+<th>If it fails</th>
+<th>Ways to reduce impact</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Hosting</td>
+<td>Site unreachable</td>
+<td>Reputable host, quick redeploy elsewhere</td>
+</tr>
+<tr>
+<td>Database</td>
+<td>Logins and dynamic pages fail</td>
+<td>Managed database with backups and failover</td>
+</tr>
+<tr>
+<td>DNS</td>
+<td>Domain does not resolve</td>
+<td>Reliable DNS provider, correct settings</td>
+</tr>
+<tr>
+<td>Payment provider</td>
+<td>Checkout fails</td>
+<td>Clear error message, retry, alternative method</td>
+</tr>
+<tr>
+<td>Email service</td>
+<td>Confirmations not sent</td>
+<td>Queue and retry, alerts on failure</td>
+</tr>
+<tr>
+<td>Third-party APIs</td>
+<td>Features break</td>
+<td>Timeouts, graceful fallbacks, cached data</td>
+</tr>
+</tbody>
+</table>
+<h2 id="how-do-you-monitor-uptime-yourself">How do you monitor uptime yourself?</h2>
+<p>Use an external uptime monitor that checks your site every minute or few minutes from several locations and alerts you by phone, email or chat when it fails. Many services offer free or low-cost plans that are enough for a small business.</p>
+<p>A simple setup:</p>
+<ol>
+<li>Monitor the home page and one page that uses the database, such as login or search.</li>
+<li>For stores, monitor the checkout page or a health check that tests the payment connection.</li>
+<li>Send alerts to at least two people, through a channel they actually notice.</li>
+<li>Keep a log of incidents: when, how long, why, and what was fixed.</li>
+<li>Review the log monthly. Repeated short outages often reveal a deeper problem.</li>
+</ol>
+<p>Instant alerts work for sales too. On the <a href="/work/cge/">Common Ground Engineering site</a>, the team gets a Telegram message the moment someone books a call; the same idea, applied to downtime, means you hear about a problem before customers start calling.</p>
+<h2 id="what-should-you-agree-with-your-developer">What should you agree with your developer?</h2>
+<p>If a developer or agency maintains your site, agree in writing who monitors it, how fast they respond to outages, what hours they cover and how incidents are reported. This is part of what ongoing website maintenance cost for small business sites should cover.</p>
+<p>Back that agreement with a <a href="/blog/disaster-recovery-plan/">disaster recovery plan</a> that says how long recovery should take for each system, and test it.</p>
+<p>I'm Evans Ademilua (Evans Large), a full stack developer and CEO of Large Technologies. When I hand over a site or app, I want the client to know exactly how they will hear about an outage and who will fix it.</p>
+<h2 id="key-takeaways">Key takeaways</h2>
+<ul>
+<li>99.9% uptime allows about 43 minutes of downtime a month; 99.99% allows about 4.</li>
+<li>Read the SLA's measurement method, exclusions and claim process, not just the headline number.</li>
+<li>SLA credits rarely cover your real losses, so design for reliability yourself.</li>
+<li>Your uptime depends on every service your site relies on.</li>
+<li>Set up external monitoring with alerts to at least two people.</li>
+</ul>
+<p>If you want help setting up monitoring or agreeing a sensible service level for your site or app, <a href="/#book">book a free call</a>.</p><section class="bl-faq" aria-labelledby="faq-h"><h2 id="faq-h">Questions people ask</h2><details><summary>What does 99.9% uptime mean?</summary><p>It means the service may be unavailable for up to about 0.1 percent of the time: roughly 43 minutes a month or almost 9 hours a year. The fine print decides what counts as downtime and how it is measured.</p></details><details><summary>What is an SLA?</summary><p>A service level agreement (SLA) is a written commitment from a supplier about the level of service, such as uptime, support response times and what happens if they miss the target, usually service credits.</p></details><details><summary>Does an SLA guarantee my site will not go down?</summary><p>No. An SLA sets a target and a remedy, usually a partial refund as credits. It does not prevent outages or cover your lost sales, so you still need monitoring, backups and a recovery plan.</p></details><details><summary>What uptime does a small business website need?</summary><p>Most small business sites are well served by hosting that targets 99.9 percent. Stores, booking systems and client portals that lose money or trust when down may justify higher targets and stronger monitoring.</p></details></section>
+          <section class="bl-author">
+            <img src="/images/evans-headshot-320.jpg" alt="Evans Ademilua" width="88" height="88" loading="lazy">
+            <div><b>Written by Evans Ademilua</b><p>Full stack software developer, cybersecurity enthusiast and CEO of Large Technologies. Top Rated on Upwork. I build websites, web apps, AI automation and apps for businesses worldwide.</p>
+            <p><a href="/work/">See my work</a> &nbsp;|&nbsp; <a href="https://www.upwork.com/freelancers/~018567da5396e7b2fe" target="_blank" rel="noopener">Upwork reviews</a> &nbsp;|&nbsp; <a href="https://www.linkedin.com/in/evansademilua" target="_blank" rel="noopener">LinkedIn</a></p></div>
+          </section>
+          <section class="bl-cta"><h2>Want this built for your business?</h2><p>Tell me what you need. I will reply fast with a clear plan and a price that fits your budget.</p><a class="btn primary" href="/#book">Book a free call</a></section>
+        </div>
+      </div>
+    </article>
+    <section class="bl-related" aria-label="More articles"><h2>Keep reading</h2><div class="bl-grid"><a class="bl-card" href="/blog/saas-development-guide/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>SaaS Development Guide: Build, Bill and Launch in 2026</b><span class="bl-desc">A plain SaaS development guide for founders: architecture, multi-tenant data, subscription billing, launch steps, and what drives SaaS development cost.</span><span class="bl-meta">7 min read</span></a><a class="bl-card" href="/blog/multi-tenant-saas/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>Multi Tenant SaaS: What It Means and How to Build It</b><span class="bl-desc">Multi tenant SaaS serves many customer organisations from one app while keeping data separate. Learn the models, data isolation, billing and common pitfalls.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/custom-software-vs-off-the-shelf/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>Custom Software vs Off-the-Shelf for Small Business</b><span class="bl-desc">Custom software vs off-the-shelf tools for small business: CRM, ERP, inventory, school, church and property management, and when a custom build pays off.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/bubble-developer-guide/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>Bubble Developer Guide: Build, Fix or Move Your App</b><span class="bl-desc">A Bubble developer&#x27;s guide for founders: when Bubble.io fits, how to fix a slow or broken Bubble app, what to watch on cost, and when to move to custom code.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/subscription-billing-guide/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>Subscription Billing Guide: Plans, Trials and Dunning</b><span class="bl-desc">Subscription billing explained for business owners: pricing plans, trials, proration, failed payment recovery, invoices, tax and choosing a billing tool.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/no-code-limitations/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>No-Code Limitations: 9 Signs You Have Outgrown It</b><span class="bl-desc">The real limitations of no-code tools for business apps and websites, the signs you have outgrown them, and how to plan the next step without losing work.</span><span class="bl-meta">5 min read</span></a></div></section>
+  </main>
+  <footer class="bl-foot">
+    <span>Evans Ademilua, Large Technologies</span>
+    <span><a href="/">Home</a> &nbsp;|&nbsp; <a href="/blog/">Blog</a> &nbsp;|&nbsp; <a href="/work/">Previous works</a> &nbsp;|&nbsp; <a href="/tools/">Tools</a></span>
+  </footer>
+</div>
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>

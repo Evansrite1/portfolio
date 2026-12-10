@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to Connect Your CRM to Your Website | Evans Ademilua</title>
+<meta name="description" content="How to connect a CRM to your website: native forms, workflow tools or custom API work, what data to capture, tracking lead sources and avoiding duplicates.">
+<meta name="theme-color" content="#f7f4ef">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Evans Ademilua blog" href="/blog/feed.xml">
+<link rel="stylesheet" href="/css/site.css">
+<link rel="stylesheet" href="/css/blog.css">
+<script src="/js/theme.js"></script>
+<script src="/js/cursor.js" defer></script>
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://evansademilua.vercel.app/blog/connect-crm-to-website/">
+<meta name="author" content="Evans Ademilua">
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2026-12-10">
+<meta property="article:author" content="Evans Ademilua">
+<meta property="og:site_name" content="Evans Ademilua">
+<meta property="og:title" content="How to Connect Your CRM to Your Website | Evans Ademilua">
+<meta property="og:description" content="How to connect a CRM to your website: native forms, workflow tools or custom API work, what data to capture, tracking lead sources and avoiding duplicates.">
+<meta property="og:url" content="https://evansademilua.vercel.app/blog/connect-crm-to-website/">
+<meta property="og:image" content="https://evansademilua.vercel.app/images/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Evans Ademilua, full stack developer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How to Connect Your CRM to Your Website | Evans Ademilua">
+<meta name="twitter:description" content="How to connect a CRM to your website: native forms, workflow tools or custom API work, what data to capture, tracking lead sources and avoiding duplicates.">
+<meta name="twitter:image" content="https://evansademilua.vercel.app/images/og-image.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://evansademilua.vercel.app/#website","url":"https://evansademilua.vercel.app/","name":"Evans Ademilua","description":"Evans Ademilua, also known as Evans Large and Olufemi Evans Ademilua, is a full stack software developer, cybersecurity enthusiast and the CEO of Large Technologies, based in Lagos, Nigeria and working with clients worldwide. Top Rated on Upwork with 5-star client reviews, he builds websites, web apps, AI chatbots and agents, workflow automation, booking systems, client portals, dashboards, online stores, mobile and desktop apps and browser games for small businesses and startups, and runs his own apps including Presenter, a video editor and an audio studio.","inLanguage":"en","publisher":{"@id":"https://evansademilua.vercel.app/#person"}},{"@type":"Person","@id":"https://evansademilua.vercel.app/#person","name":"Evans Ademilua","alternateName":["Olufemi Ademilua","Olufemi Evans Ademilua","Evans Large"],"url":"https://evansademilua.vercel.app/","image":"https://evansademilua.vercel.app/images/evans-headshot.jpg","jobTitle":"Full Stack Software Developer, CEO of Large Technologies","description":"Evans Ademilua, also known as Evans Large and Olufemi Evans Ademilua, is a full stack software developer, cybersecurity enthusiast and the CEO of Large Technologies, based in Lagos, Nigeria and working with clients worldwide. Top Rated on Upwork with 5-star client reviews, he builds websites, web apps, AI chatbots and agents, workflow automation, booking systems, client portals, dashboards, online stores, mobile and desktop apps and browser games for small businesses and startups, and runs his own apps including Presenter, a video editor and an audio studio.","address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"worksFor":{"@id":"https://evansademilua.vercel.app/#org"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Obafemi Awolowo University"},"knowsAbout":["Full-stack web development","Web development","Web design","Video, PDF, image and QR code tools","Python","FastAPI","React","Next.js","TypeScript","PostgreSQL","Supabase","Workflow automation","n8n","Zapier","Make.com","LLM and AI integration","AI agents","AI chatbots","Bubble.io","Client portals","Booking systems","Dashboards","E-commerce","Payment integration","Mobile app development","Desktop app development","Electron","Browser games","Chrome extensions","API integration","Cybersecurity","Website design","SaaS and MVP development"],"sameAs":["https://www.linkedin.com/in/evansademilua","https://www.upwork.com/freelancers/~018567da5396e7b2fe","https://github.com/Evansrite1"]},{"@type":"Organization","@id":"https://evansademilua.vercel.app/#org","name":"Large Technologies","url":"https://evansademilua.vercel.app/","logo":"https://evansademilua.vercel.app/favicon-192.png","founder":{"@id":"https://evansademilua.vercel.app/#person"},"description":"Software studio led by Evans Ademilua that builds websites, web apps, AI automation, booking systems, client portals and dashboards for businesses worldwide.","sameAs":["https://www.linkedin.com/in/evansademilua","https://www.upwork.com/freelancers/~018567da5396e7b2fe","https://github.com/Evansrite1"]},{"@type":"ProfessionalService","@id":"https://evansademilua.vercel.app/#service","name":"Large Technologies: software development by Evans Ademilua","url":"https://evansademilua.vercel.app/","image":"https://evansademilua.vercel.app/images/og-image.jpg","provider":{"@id":"https://evansademilua.vercel.app/#person"},"parentOrganization":{"@id":"https://evansademilua.vercel.app/#org"},"address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"areaServed":"Worldwide","knowsLanguage":"en","serviceType":["Website design and development","Web app and SaaS development","AI chatbots and AI agents","Workflow and business automation (n8n, Zapier, Make)","Booking and appointment systems","Client portals and membership platforms","Custom dashboards and internal tools","E-commerce and payment integration","Mobile and desktop app development","Browser game development","Chrome extensions and API integrations","Website redesign and speed optimization"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"What Evans builds","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website design and development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Web app and SaaS development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI chatbots and AI agents"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Workflow and business automation (n8n, Zapier, Make)"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Booking and appointment systems"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Client portals and membership platforms"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Custom dashboards and internal tools"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"E-commerce and payment integration"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Mobile and desktop app development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Browser game development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Chrome extensions and API integrations"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website redesign and speed optimization"}}]}},{"@type":"BlogPosting","@id":"https://evansademilua.vercel.app/blog/connect-crm-to-website/#article","headline":"How to Connect Your CRM to Your Website","description":"How to connect a CRM to your website: native forms, workflow tools or custom API work, what data to capture, tracking lead sources and avoiding duplicates.","url":"https://evansademilua.vercel.app/blog/connect-crm-to-website/","mainEntityOfPage":"https://evansademilua.vercel.app/blog/connect-crm-to-website/","datePublished":"2026-12-10","dateModified":"2026-12-10","author":{"@id":"https://evansademilua.vercel.app/#person"},"publisher":{"@id":"https://evansademilua.vercel.app/#org"},"image":"https://evansademilua.vercel.app/images/og-image.jpg","articleSection":"Websites","keywords":"crm development, custom crm, custom crm development, crm developer near me, api integration for website, api integration, workflow automation, workflow automation tools, process automation for small business, website for small business, ai automation for small businesses, custom web application, api integration cost, crm development cost","wordCount":1037,"inLanguage":"en","isPartOf":{"@id":"https://evansademilua.vercel.app/blog/#blog"},"about":"Websites","timeRequired":"PT5M","speakable":{"@type":"SpeakableSpecification","cssSelector":[".bl-lead",".bl-body > p:first-of-type","#key-takeaways + ul"]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://evansademilua.vercel.app/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://evansademilua.vercel.app/blog/"},{"@type":"ListItem","position":3,"name":"Websites","item":"https://evansademilua.vercel.app/blog/topic/websites/"},{"@type":"ListItem","position":4,"name":"How to Connect Your CRM to Your Website","item":"https://evansademilua.vercel.app/blog/connect-crm-to-website/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do I connect my website form to my CRM?","acceptedAnswer":{"@type":"Answer","text":"Most CRMs offer embeddable forms or plugins that send entries straight in. If your site uses its own forms, a workflow tool or a direct API integration can create contacts in the CRM from each submission."}},{"@type":"Question","name":"Which CRM is easiest to connect to a website?","acceptedAnswer":{"@type":"Answer","text":"CRMs with embeddable forms, website plugins and well-documented APIs, such as HubSpot, Pipedrive, Zoho and Salesforce, are generally straightforward. The easiest one is the one your team will actually use every day."}},{"@type":"Question","name":"How do I track where website leads come from?","acceptedAnswer":{"@type":"Answer","text":"Capture UTM parameters and the landing page in hidden form fields, and pass them into CRM fields with each submission. Then you can report on leads and sales by source."}},{"@type":"Question","name":"Will connecting my CRM slow down my website?","acceptedAnswer":{"@type":"Answer","text":"Embedded forms and tracking scripts add some weight to pages. Sending form data from your own server to the CRM after submission has little effect on speed, which is one reason custom integrations are popular on fast sites."}}]}]}</script>
+</head>
+<body>
+<div class="wrap">
+  <header class="site">
+    <a class="mark" href="/"><span class="name">Evans Ademilua</span></a>
+    <nav class="site" aria-label="Main">
+      <a href="/work/">Previous works</a>
+      <a href="/tools/">Tools</a>
+      <a href="/#book" class="nav-cta">Book a free call</a>
+    </nav>
+  </header>
+  <main id="main" class="bl-main">
+    <nav class="bl-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>/</span> <a href="/blog/">Blog</a> <span>/</span> <a href="/blog/topic/websites/">Websites</a></nav>
+    <article class="bl-article" style="--c:#ffb347">
+      <header class="bl-head">
+        <span class="bl-cat">Websites</span>
+        <h1>How to Connect Your CRM to Your Website</h1>
+        <p class="bl-lead">How to connect a CRM to your website: native forms, workflow tools or custom API work, what data to capture, tracking lead sources and avoiding duplicates.</p>
+        <p class="bl-by"><img src="/images/evans-headshot-320.jpg" alt="" width="40" height="40"><span><b>Evans Ademilua</b><br>10 December 2026 &middot; 5 min read</span></p>
+      </header>
+      <div class="bl-layout">
+        <aside class="bl-toc" aria-label="In this article"><b>In this article</b><ol><li><a href="#why-connect-your-crm-to-your-website">Why connect your CRM to your website?</a></li><li><a href="#what-are-the-ways-to-connect-a-crm-to-a-website">What are the ways to connect a CRM to a website?</a></li><li><a href="#how-do-i-connect-my-crm-to-my-website-step-by-step">How do I connect my CRM to my website step by step?</a></li><li><a href="#what-data-should-the-website-send-to-the-crm">What data should the website send to the CRM?</a></li><li><a href="#what-about-bookings-chat-and-payments">What about bookings, chat and payments?</a></li><li><a href="#should-i-use-an-off-the-shelf-crm-or-a-custom-one">Should I use an off-the-shelf CRM or a custom one?</a></li><li><a href="#what-crm-integration-mistakes-should-i-avoid">What CRM integration mistakes should I avoid?</a></li><li><a href="#key-takeaways">Key takeaways</a></li></ol></aside>
+        <div class="bl-body"><p>To connect your CRM to your website, use one of four routes: the CRM's own embedded forms or plugin, a workflow tool such as Zapier, Make or n8n, the CRM's API called directly from your site, or a custom-built CRM that is part of the site. Whichever you pick, the aim is that every enquiry, booking and sign-up lands in the CRM with its source, without anyone copying it from an inbox.</p>
+<h2 id="why-connect-your-crm-to-your-website">Why connect your CRM to your website?</h2>
+<p>Connecting them means no lead is lost in an inbox, every contact arrives with its source, and follow-up can start automatically. Without it, someone copies form emails into the CRM, and some never make it.</p>
+<p>The less obvious win is knowing what works. When each lead carries the page and campaign it came from, you can see which pages and ads bring customers, not just clicks.</p>
+<h2 id="what-are-the-ways-to-connect-a-crm-to-a-website">What are the ways to connect a CRM to a website?</h2>
+<p>There are four main routes, and the right one depends on your website platform, your CRM and how much control you need.</p>
+<table>
+<thead>
+<tr>
+<th>Route</th>
+<th>How it works</th>
+<th>Good for</th>
+<th>Trade-offs</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>CRM's embedded form or plugin</td>
+<td>Paste the CRM's form code or install its plugin</td>
+<td>Quick setup, standard needs</td>
+<td>Styling limits, extra scripts on the page</td>
+</tr>
+<tr>
+<td>Workflow tool</td>
+<td>Your form sends entries to Zapier, Make or n8n, which creates the CRM contact</td>
+<td>Sites with their own forms, extra steps like alerts</td>
+<td>Running costs, another tool to watch</td>
+</tr>
+<tr>
+<td>Direct API integration</td>
+<td>Your site's server sends data straight to the CRM's API</td>
+<td>Custom sites, speed, full control</td>
+<td>Needs a developer</td>
+</tr>
+<tr>
+<td>Custom CRM built into the site</td>
+<td>The site and CRM share one database</td>
+<td>Unusual processes, portals</td>
+<td>Bigger build, you own maintenance</td>
+</tr>
+</tbody>
+</table>
+<h2 id="how-do-i-connect-my-crm-to-my-website-step-by-step">How do I connect my CRM to my website step by step?</h2>
+<p>Plan the data before touching any settings. Most broken integrations come from fields that do not match, not from technical failures.</p>
+<ol>
+<li><strong>List every entry point.</strong> Contact forms, quote forms, booking pages, newsletter sign-ups, live chat, downloads.</li>
+<li><strong>Decide what each creates.</strong> A contact only, or a contact plus a deal, a task or a ticket.</li>
+<li><strong>Map the fields.</strong> For each form field, name the matching CRM field. Create custom fields for anything missing, such as "service interested in".</li>
+<li><strong>Add hidden source fields.</strong> Capture UTM parameters (the campaign tags in links), the landing page and the referring site.</li>
+<li><strong>Choose the route</strong> from the table above.</li>
+<li><strong>Handle duplicates.</strong> Decide the matching rule, usually email address, so a returning visitor updates their existing record instead of creating a new one.</li>
+<li><strong>Add consent fields.</strong> Record whether the person agreed to marketing, separately from their enquiry.</li>
+<li><strong>Trigger the next step.</strong> Assign an owner, create a follow-up task and send an alert.</li>
+<li><strong>Test every form</strong> with realistic entries, then check the CRM record field by field.</li>
+<li><strong>Monitor failures.</strong> Make sure a failed sync alerts someone and keeps a copy of the submission, so no lead is lost.</li>
+</ol>
+<h2 id="what-data-should-the-website-send-to-the-crm">What data should the website send to the CRM?</h2>
+<p>Send what your sales process uses and nothing more. Long forms lose enquiries; hidden fields can capture useful context without asking the visitor for anything.</p>
+<p>Visible fields (keep them few):</p>
+<ul>
+<li>Name, email, phone if you will call.</li>
+<li>What they need, ideally as a choice rather than free text.</li>
+<li>Timeline or budget range, only if it changes how you respond.</li>
+</ul>
+<p>Hidden fields (captured automatically):</p>
+<ul>
+<li>UTM source, medium and campaign.</li>
+<li>Landing page and the page where the form was submitted.</li>
+<li>Date and time, plus time zone if you work internationally.</li>
+<li>Form name, so you know which form they used.</li>
+</ul>
+<h2 id="what-about-bookings-chat-and-payments">What about bookings, chat and payments?</h2>
+<p>Bookings, chat and payments should also flow into the CRM, because they are often the strongest buying signals. A booked call is worth more than a newsletter sign-up.</p>
+<ul>
+<li><strong>Booking tools</strong> such as Cal.com and Calendly can send each booking to the CRM by webhook or integration, creating or updating the contact and a deal. More in <a href="/blog/cal-com-and-calendly-integration/">Cal.com and Calendly Integration: Connect Your Bookings</a>.</li>
+<li><strong>Live chat and AI chatbots</strong> can create contacts when visitors leave their details, with a transcript attached.</li>
+<li><strong>Payments</strong> should update the contact's status and create or close a deal, so sales and finance agree.</li>
+</ul>
+<h2 id="should-i-use-an-off-the-shelf-crm-or-a-custom-one">Should I use an off-the-shelf CRM or a custom one?</h2>
+<p>Use an off-the-shelf CRM if your sales process is fairly standard; consider a custom one when your process does not fit any CRM, or when your website, portal and CRM need to share data closely.</p>
+<p>CareTRAC (<a href="/work/caretrac/">see it</a>), a client portal I built for Care General Construction, shows the second case. Builders and homeowners share progress, photos, approvals and messages in one system, where before updates lived in text threads and phone calls. When the customer relationship continues long after the sale, a custom system can hold all of it in one place. For the full decision, see <a href="/blog/custom-crm-development/">Custom CRM Development for Small Business: Build or Buy?</a>.</p>
+<h2 id="what-crm-integration-mistakes-should-i-avoid">What CRM integration mistakes should I avoid?</h2>
+<p>The common mistakes are duplicate contacts, lost source data and failures nobody notices.</p>
+<ul>
+<li>No matching rule, so every enquiry creates a new contact.</li>
+<li>Source and campaign data dropped on the way, so reporting is guesswork.</li>
+<li>Form submissions that fail to reach the CRM with no backup copy.</li>
+<li>Mixing marketing consent with the enquiry itself.</li>
+<li>Too many required fields, so fewer people finish the form.</li>
+<li>CRM API keys placed in the website's front-end code, where anyone can read them.</li>
+</ul>
+<h2 id="key-takeaways">Key takeaways</h2>
+<ul>
+<li>Every entry point on your site should create or update a CRM record automatically.</li>
+<li>Choose between embedded forms, workflow tools, direct API or a custom CRM based on control and budget.</li>
+<li>Capture UTM and landing page data in hidden fields to see which channels work.</li>
+<li>Match on email to avoid duplicates, and keep a backup of every submission.</li>
+<li>Bring bookings, chats and payments into the CRM, not just form entries.</li>
+</ul>
+<p>I'm Evans Ademilua (Evans Large), a full stack developer and CEO of Large Technologies. I build websites with their CRM connections designed in from the start. If your leads still arrive as emails someone has to copy, book a free call at <a href="/#book">my booking page</a>.</p><section class="bl-faq" aria-labelledby="faq-h"><h2 id="faq-h">Questions people ask</h2><details><summary>How do I connect my website form to my CRM?</summary><p>Most CRMs offer embeddable forms or plugins that send entries straight in. If your site uses its own forms, a workflow tool or a direct API integration can create contacts in the CRM from each submission.</p></details><details><summary>Which CRM is easiest to connect to a website?</summary><p>CRMs with embeddable forms, website plugins and well-documented APIs, such as HubSpot, Pipedrive, Zoho and Salesforce, are generally straightforward. The easiest one is the one your team will actually use every day.</p></details><details><summary>How do I track where website leads come from?</summary><p>Capture UTM parameters and the landing page in hidden form fields, and pass them into CRM fields with each submission. Then you can report on leads and sales by source.</p></details><details><summary>Will connecting my CRM slow down my website?</summary><p>Embedded forms and tracking scripts add some weight to pages. Sending form data from your own server to the CRM after submission has little effect on speed, which is one reason custom integrations are popular on fast sites.</p></details></section>
+          <section class="bl-author">
+            <img src="/images/evans-headshot-320.jpg" alt="Evans Ademilua" width="88" height="88" loading="lazy">
+            <div><b>Written by Evans Ademilua</b><p>Full stack software developer, cybersecurity enthusiast and CEO of Large Technologies. Top Rated on Upwork. I build websites, web apps, AI automation and apps for businesses worldwide.</p>
+            <p><a href="/work/">See my work</a> &nbsp;|&nbsp; <a href="https://www.upwork.com/freelancers/~018567da5396e7b2fe" target="_blank" rel="noopener">Upwork reviews</a> &nbsp;|&nbsp; <a href="https://www.linkedin.com/in/evansademilua" target="_blank" rel="noopener">LinkedIn</a></p></div>
+          </section>
+          <section class="bl-cta"><h2>Want this built for your business?</h2><p>Tell me what you need. I will reply fast with a clear plan and a price that fits your budget.</p><a class="btn primary" href="/#book">Book a free call</a></section>
+        </div>
+      </div>
+    </article>
+    <section class="bl-related" aria-label="More articles"><h2>Keep reading</h2><div class="bl-grid"><a class="bl-card" href="/blog/n8n-vs-zapier-vs-make/" data-cat="AI and automation" style="--c:#ff5b52"><span class="bl-cat">AI and automation</span><b>n8n vs Zapier vs Make: Which Automation Tool to Choose</b><span class="bl-desc">A practical comparison of n8n vs Zapier vs Make for business automation, CRM and lead generation workflows, and when to hire an n8n developer or Zapier expert.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/hubspot-integration/" data-cat="AI and automation" style="--c:#ff5b52"><span class="bl-cat">AI and automation</span><b>HubSpot Integration Guide for Small Businesses</b><span class="bl-desc">A HubSpot integration guide: connecting forms, websites, booking and payments through native apps, workflow tools or the API, while keeping CRM data clean.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/lead-generation-automation/" data-cat="AI and automation" style="--c:#ff5b52"><span class="bl-cat">AI and automation</span><b>Lead Generation Automation: Never Lose an Enquiry</b><span class="bl-desc">A practical guide to lead generation automation: capture every enquiry, reply fast, follow up on time and keep your CRM updated without copy and paste.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/custom-software-vs-off-the-shelf/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>Custom Software vs Off-the-Shelf for Small Business</b><span class="bl-desc">Custom software vs off-the-shelf tools for small business: CRM, ERP, inventory, school, church and property management, and when a custom build pays off.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/custom-crm-development/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>Custom CRM Development for Small Business: Build or Buy?</b><span class="bl-desc">Custom CRM development for small business owners: when HubSpot or Zoho is enough, when a custom CRM pays off, what to build first and what drives cost.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/custom-dashboard-small-business/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>Custom Dashboard for Business: What to Track and Build</b><span class="bl-desc">A practical guide to building a custom dashboard for your business: admin dashboards, data dashboards and internal tools, what to track, and what it costs.</span><span class="bl-meta">6 min read</span></a></div></section>
+  </main>
+  <footer class="bl-foot">
+    <span>Evans Ademilua, Large Technologies</span>
+    <span><a href="/">Home</a> &nbsp;|&nbsp; <a href="/blog/">Blog</a> &nbsp;|&nbsp; <a href="/work/">Previous works</a> &nbsp;|&nbsp; <a href="/tools/">Tools</a></span>
+  </footer>
+</div>
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>

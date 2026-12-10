@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Row-Level Security Explained for Business Owners | Evans Ademilua</title>
+<meta name="description" content="Row-level security explained in plain words: what it is, how it keeps users to their own records, how Supabase uses it, and when your app really needs it.">
+<meta name="theme-color" content="#f7f4ef">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Evans Ademilua blog" href="/blog/feed.xml">
+<link rel="stylesheet" href="/css/site.css">
+<link rel="stylesheet" href="/css/blog.css">
+<script src="/js/theme.js"></script>
+<script src="/js/cursor.js" defer></script>
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://evansademilua.vercel.app/blog/row-level-security-explained/">
+<meta name="author" content="Evans Ademilua">
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2026-12-10">
+<meta property="article:author" content="Evans Ademilua">
+<meta property="og:site_name" content="Evans Ademilua">
+<meta property="og:title" content="Row-Level Security Explained for Business Owners | Evans Ademilua">
+<meta property="og:description" content="Row-level security explained in plain words: what it is, how it keeps users to their own records, how Supabase uses it, and when your app really needs it.">
+<meta property="og:url" content="https://evansademilua.vercel.app/blog/row-level-security-explained/">
+<meta property="og:image" content="https://evansademilua.vercel.app/images/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Evans Ademilua, full stack developer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Row-Level Security Explained for Business Owners | Evans Ademilua">
+<meta name="twitter:description" content="Row-level security explained in plain words: what it is, how it keeps users to their own records, how Supabase uses it, and when your app really needs it.">
+<meta name="twitter:image" content="https://evansademilua.vercel.app/images/og-image.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://evansademilua.vercel.app/#website","url":"https://evansademilua.vercel.app/","name":"Evans Ademilua","description":"Evans Ademilua, also known as Evans Large and Olufemi Evans Ademilua, is a full stack software developer, cybersecurity enthusiast and the CEO of Large Technologies, based in Lagos, Nigeria and working with clients worldwide. Top Rated on Upwork with 5-star client reviews, he builds websites, web apps, AI chatbots and agents, workflow automation, booking systems, client portals, dashboards, online stores, mobile and desktop apps and browser games for small businesses and startups, and runs his own apps including Presenter, a video editor and an audio studio.","inLanguage":"en","publisher":{"@id":"https://evansademilua.vercel.app/#person"}},{"@type":"Person","@id":"https://evansademilua.vercel.app/#person","name":"Evans Ademilua","alternateName":["Olufemi Ademilua","Olufemi Evans Ademilua","Evans Large"],"url":"https://evansademilua.vercel.app/","image":"https://evansademilua.vercel.app/images/evans-headshot.jpg","jobTitle":"Full Stack Software Developer, CEO of Large Technologies","description":"Evans Ademilua, also known as Evans Large and Olufemi Evans Ademilua, is a full stack software developer, cybersecurity enthusiast and the CEO of Large Technologies, based in Lagos, Nigeria and working with clients worldwide. Top Rated on Upwork with 5-star client reviews, he builds websites, web apps, AI chatbots and agents, workflow automation, booking systems, client portals, dashboards, online stores, mobile and desktop apps and browser games for small businesses and startups, and runs his own apps including Presenter, a video editor and an audio studio.","address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"worksFor":{"@id":"https://evansademilua.vercel.app/#org"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Obafemi Awolowo University"},"knowsAbout":["Full-stack web development","Web development","Web design","Video, PDF, image and QR code tools","Python","FastAPI","React","Next.js","TypeScript","PostgreSQL","Supabase","Workflow automation","n8n","Zapier","Make.com","LLM and AI integration","AI agents","AI chatbots","Bubble.io","Client portals","Booking systems","Dashboards","E-commerce","Payment integration","Mobile app development","Desktop app development","Electron","Browser games","Chrome extensions","API integration","Cybersecurity","Website design","SaaS and MVP development"],"sameAs":["https://www.linkedin.com/in/evansademilua","https://www.upwork.com/freelancers/~018567da5396e7b2fe","https://github.com/Evansrite1"]},{"@type":"Organization","@id":"https://evansademilua.vercel.app/#org","name":"Large Technologies","url":"https://evansademilua.vercel.app/","logo":"https://evansademilua.vercel.app/favicon-192.png","founder":{"@id":"https://evansademilua.vercel.app/#person"},"description":"Software studio led by Evans Ademilua that builds websites, web apps, AI automation, booking systems, client portals and dashboards for businesses worldwide.","sameAs":["https://www.linkedin.com/in/evansademilua","https://www.upwork.com/freelancers/~018567da5396e7b2fe","https://github.com/Evansrite1"]},{"@type":"ProfessionalService","@id":"https://evansademilua.vercel.app/#service","name":"Large Technologies: software development by Evans Ademilua","url":"https://evansademilua.vercel.app/","image":"https://evansademilua.vercel.app/images/og-image.jpg","provider":{"@id":"https://evansademilua.vercel.app/#person"},"parentOrganization":{"@id":"https://evansademilua.vercel.app/#org"},"address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"areaServed":"Worldwide","knowsLanguage":"en","serviceType":["Website design and development","Web app and SaaS development","AI chatbots and AI agents","Workflow and business automation (n8n, Zapier, Make)","Booking and appointment systems","Client portals and membership platforms","Custom dashboards and internal tools","E-commerce and payment integration","Mobile and desktop app development","Browser game development","Chrome extensions and API integrations","Website redesign and speed optimization"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"What Evans builds","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website design and development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Web app and SaaS development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI chatbots and AI agents"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Workflow and business automation (n8n, Zapier, Make)"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Booking and appointment systems"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Client portals and membership platforms"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Custom dashboards and internal tools"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"E-commerce and payment integration"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Mobile and desktop app development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Browser game development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Chrome extensions and API integrations"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website redesign and speed optimization"}}]}},{"@type":"BlogPosting","@id":"https://evansademilua.vercel.app/blog/row-level-security-explained/#article","headline":"Row-Level Security Explained for Business Owners","description":"Row-level security explained in plain words: what it is, how it keeps users to their own records, how Supabase uses it, and when your app really needs it.","url":"https://evansademilua.vercel.app/blog/row-level-security-explained/","mainEntityOfPage":"https://evansademilua.vercel.app/blog/row-level-security-explained/","datePublished":"2026-12-10","dateModified":"2026-12-10","author":{"@id":"https://evansademilua.vercel.app/#person"},"publisher":{"@id":"https://evansademilua.vercel.app/#org"},"image":"https://evansademilua.vercel.app/images/og-image.jpg","articleSection":"Apps and systems","keywords":"row-level security, row level security explained, supabase row level security, postgres row level security, multi tenant app, user permissions, custom dashboard for business, admin dashboard development, client portal, customer portal development, custom web application, saas development","wordCount":1144,"inLanguage":"en","isPartOf":{"@id":"https://evansademilua.vercel.app/blog/#blog"},"about":"Apps and systems","timeRequired":"PT5M","speakable":{"@type":"SpeakableSpecification","cssSelector":[".bl-lead",".bl-body > p:first-of-type","#key-takeaways + ul"]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://evansademilua.vercel.app/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://evansademilua.vercel.app/blog/"},{"@type":"ListItem","position":3,"name":"Apps and systems","item":"https://evansademilua.vercel.app/blog/topic/apps-and-systems/"},{"@type":"ListItem","position":4,"name":"Row-Level Security Explained for Business Owners","item":"https://evansademilua.vercel.app/blog/row-level-security-explained/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is row-level security?","acceptedAnswer":{"@type":"Answer","text":"Row-level security (RLS) is a database feature that decides, for every row of data, which users may read or change it. The database itself filters the data, so a user only ever receives the records they are allowed to see."}},{"@type":"Question","name":"Why use row-level security instead of checking permissions in the app?","acceptedAnswer":{"@type":"Answer","text":"App-level checks work, but one missed check in one screen can expose data. RLS adds a second layer in the database, so even a bug in the app or a direct database request cannot return another user's rows."}},{"@type":"Question","name":"Does Supabase use row-level security?","acceptedAnswer":{"@type":"Answer","text":"Yes. Supabase is built on PostgreSQL and relies on its row-level security. Tables exposed to the browser should have RLS turned on with policies, otherwise anyone with the public key may be able to read them."}},{"@type":"Question","name":"Does row-level security slow down an app?","acceptedAnswer":{"@type":"Answer","text":"Usually not noticeably when policies are simple and the columns they check are indexed. Complex policies on very large tables need care, which a developer can test before launch."}}]}]}</script>
+</head>
+<body>
+<div class="wrap">
+  <header class="site">
+    <a class="mark" href="/"><span class="name">Evans Ademilua</span></a>
+    <nav class="site" aria-label="Main">
+      <a href="/work/">Previous works</a>
+      <a href="/tools/">Tools</a>
+      <a href="/#book" class="nav-cta">Book a free call</a>
+    </nav>
+  </header>
+  <main id="main" class="bl-main">
+    <nav class="bl-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>/</span> <a href="/blog/">Blog</a> <span>/</span> <a href="/blog/topic/apps-and-systems/">Apps and systems</a></nav>
+    <article class="bl-article" style="--c:#9b6bff">
+      <header class="bl-head">
+        <span class="bl-cat">Apps and systems</span>
+        <h1>Row-Level Security Explained for Business Owners</h1>
+        <p class="bl-lead">Row-level security explained in plain words: what it is, how it keeps users to their own records, how Supabase uses it, and when your app really needs it.</p>
+        <p class="bl-by"><img src="/images/evans-headshot-320.jpg" alt="" width="40" height="40"><span><b>Evans Ademilua</b><br>10 December 2026 &middot; 5 min read</span></p>
+      </header>
+      <div class="bl-layout">
+        <aside class="bl-toc" aria-label="In this article"><b>In this article</b><ol><li><a href="#what-is-row-level-security-in-plain-words">What is row-level security, in plain words?</a></li><li><a href="#why-does-row-level-security-matter-for-business-apps">Why does row-level security matter for business apps?</a></li><li><a href="#how-does-row-level-security-work">How does row-level security work?</a></li><li><a href="#a-real-example-sky-team-ife">A real example: Sky Team Ife</a></li><li><a href="#row-level-security-vs-app-level-permissions">Row-level security vs app-level permissions</a></li><li><a href="#when-does-an-app-need-row-level-security">When does an app need row-level security?</a></li><li><a href="#how-do-you-plan-row-level-security-for-a-new-app">How do you plan row-level security for a new app?</a></li><li><a href="#common-row-level-security-mistakes">Common row-level security mistakes</a></li><li><a href="#key-takeaways">Key takeaways</a></li></ol></aside>
+        <div class="bl-body"><p>Row-level security (RLS) is a database feature that controls which rows of data each user can read or change, so the database itself refuses to hand over records that belong to someone else. If your app has customers, locations, teams or clients who must never see each other's data, row-level security is one of the strongest ways to guarantee that.</p>
+<p>I use it in real projects, including the live Sky Team Ife operations dashboard, so this explanation comes from building with it, not just reading about it.</p>
+<h2 id="what-is-row-level-security-in-plain-words">What is row-level security, in plain words?</h2>
+<p>Think of a database table as a spreadsheet where each row is one record: one booking, one report, one invoice. Row-level security attaches a rule to the table saying which rows a given person may see, and the database applies that rule to every request automatically.</p>
+<p>Without RLS, the database hands over whatever the app asks for, and the app is trusted to filter it correctly. With RLS, even if the app asks for "all invoices", a customer only ever receives their own.</p>
+<h2 id="why-does-row-level-security-matter-for-business-apps">Why does row-level security matter for business apps?</h2>
+<p>Because broken access control, where users can reach data that is not theirs, is one of the most common serious flaws in web applications. RLS puts a guard at the lowest level, so a single coding slip in one screen does not become a data leak.</p>
+<p>Here is the kind of bug it prevents. A customer opens their invoice at an address ending in /invoice/1042. They change the number to 1043 and see another customer's invoice. With row-level security in place, the database returns nothing for 1043, because that row is not theirs.</p>
+<h2 id="how-does-row-level-security-work">How does row-level security work?</h2>
+<p>You switch RLS on for a table, then write policies: short rules like "a user can read a row if the row's owner matches the logged-in user". The database checks each row against the policies on every read, insert, update and delete.</p>
+<p>A simplified example in PostgreSQL looks like this:</p>
+<pre><code class="language-sql">alter table reports enable row level security;
+
+create policy &quot;Members read their own location's reports&quot;
+on reports for select
+using (location_id in (
+  select location_id from memberships where user_id = auth.uid()
+));
+</code></pre>
+<p>In plain words: turn on RLS for the reports table, then allow a person to read a report only if it belongs to a location they are a member of. Anything else is invisible to them. Separate policies control who can add, edit or delete.</p>
+<h2 id="a-real-example-sky-team-ife">A real example: Sky Team Ife</h2>
+<p><a href="/work/sky-team-ife/">Sky Team Ife</a> is a live operations dashboard I built for a multi-location organization, covering attendance, weekly reports and rankings. It runs on Supabase and Vercel, and row-level security in the database decides what each signed-in person can reach.</p>
+<p>The value of doing it in the database is consistency. Every screen, export and future feature goes through the same rules, so nobody has to remember to add a permission check each time a new page is built. That matters even more for a custom dashboard for business use that will keep growing after launch.</p>
+<h2 id="row-level-security-vs-app-level-permissions">Row-level security vs app-level permissions</h2>
+<p>Both are useful, and the safest systems use both. App-level checks shape what the interface shows; RLS guarantees what the database will release. Relying on the interface alone is the weak option.</p>
+<table>
+<thead>
+<tr>
+<th>Approach</th>
+<th>Where the rule lives</th>
+<th>Strength</th>
+<th>Weakness</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Hiding buttons in the interface</td>
+<td>Browser</td>
+<td>Clean user experience</td>
+<td>No real protection on its own</td>
+</tr>
+<tr>
+<td>Server-side checks in the app</td>
+<td>Backend code</td>
+<td>Flexible, good for complex logic</td>
+<td>Every endpoint must remember to check</td>
+</tr>
+<tr>
+<td>Row-level security</td>
+<td>Database</td>
+<td>Applies to every query, every time</td>
+<td>Needs careful design and testing</td>
+</tr>
+<tr>
+<td>Separate database per client</td>
+<td>Infrastructure</td>
+<td>Very strong isolation</td>
+<td>Expensive and harder to maintain</td>
+</tr>
+</tbody>
+</table>
+<h2 id="when-does-an-app-need-row-level-security">When does an app need row-level security?</h2>
+<p>When different users, teams or customers share the same tables but must only see their own part. Client portals, multi-location dashboards, SaaS products and any app where the browser talks directly to the database are strong candidates.</p>
+<p>Typical cases:</p>
+<ul>
+<li><strong>Client portal or customer portal development:</strong> each client sees only their projects, files and invoices.</li>
+<li><strong>Multi-location businesses:</strong> a branch manager sees their branch; head office sees all.</li>
+<li><strong>SaaS development:</strong> each company account (a "tenant") is kept separate inside shared tables.</li>
+<li><strong>Admin dashboard development:</strong> staff roles see different slices, while admins see everything.</li>
+<li><strong>Supabase or Firebase-style apps:</strong> where the browser queries the database directly, RLS is not optional, it is the main line of defence.</li>
+</ul>
+<h2 id="how-do-you-plan-row-level-security-for-a-new-app">How do you plan row-level security for a new app?</h2>
+<p>Start by writing down, in normal sentences, who should see and change what. Turn those sentences into roles and relationships in the data, then into policies, then test them by trying to break them.</p>
+<p>A planning process I follow:</p>
+<ol>
+<li><strong>List the roles:</strong> for example owner, manager, staff, client.</li>
+<li><strong>Write the rules in plain English:</strong> "A manager can read and edit reports for their own location."</li>
+<li><strong>Make sure the data supports the rules:</strong> every report row needs a location, every user needs a membership.</li>
+<li><strong>Write policies for each action:</strong> reading, adding, editing and deleting are separate decisions.</li>
+<li><strong>Default to deny:</strong> if no policy allows it, nobody gets it.</li>
+<li><strong>Test as each role:</strong> log in as a staff member and try to read another location's data. It should fail.</li>
+<li><strong>Index the columns policies use,</strong> so checks stay fast as data grows.</li>
+<li><strong>Keep powerful server keys on the server:</strong> service keys that bypass RLS must never reach the browser.</li>
+</ol>
+<h2 id="common-row-level-security-mistakes">Common row-level security mistakes</h2>
+<ul>
+<li><strong>Forgetting to enable RLS on a new table.</strong> One unprotected table undoes the rest.</li>
+<li><strong>A policy that is too broad,</strong> such as allowing any signed-in user to read everything.</li>
+<li><strong>Trusting data the user sends,</strong> for example a role field the browser can edit.</li>
+<li><strong>Exposing a service key</strong> in front-end code.</li>
+<li><strong>No tests.</strong> Policies that were never tested as a normal user are assumptions.</li>
+</ul>
+<p>My guide to <a href="/blog/api-security-basics/">API security basics</a> covers the related checks for the endpoints that sit in front of the database.</p>
+<h2 id="key-takeaways">Key takeaways</h2>
+<ul>
+<li>Row-level security makes the database itself enforce who can see which records.</li>
+<li>It prevents the common "change the number in the address" data leak.</li>
+<li>It suits portals, multi-location dashboards, SaaS products and Supabase-style apps.</li>
+<li>Write the rules in plain English first, default to deny, and test as every role.</li>
+<li>Keep keys that bypass RLS on the server, never in the browser.</li>
+</ul>
+<p>I'm Evans Ademilua (Evans Large), a full stack developer and CEO of Large Technologies. If you are planning an app where different people must see different data, <a href="/#book">book a free call</a> and we can map the rules before a line of code is written.</p><section class="bl-faq" aria-labelledby="faq-h"><h2 id="faq-h">Questions people ask</h2><details><summary>What is row-level security?</summary><p>Row-level security (RLS) is a database feature that decides, for every row of data, which users may read or change it. The database itself filters the data, so a user only ever receives the records they are allowed to see.</p></details><details><summary>Why use row-level security instead of checking permissions in the app?</summary><p>App-level checks work, but one missed check in one screen can expose data. RLS adds a second layer in the database, so even a bug in the app or a direct database request cannot return another user&#x27;s rows.</p></details><details><summary>Does Supabase use row-level security?</summary><p>Yes. Supabase is built on PostgreSQL and relies on its row-level security. Tables exposed to the browser should have RLS turned on with policies, otherwise anyone with the public key may be able to read them.</p></details><details><summary>Does row-level security slow down an app?</summary><p>Usually not noticeably when policies are simple and the columns they check are indexed. Complex policies on very large tables need care, which a developer can test before launch.</p></details></section>
+          <section class="bl-author">
+            <img src="/images/evans-headshot-320.jpg" alt="Evans Ademilua" width="88" height="88" loading="lazy">
+            <div><b>Written by Evans Ademilua</b><p>Full stack software developer, cybersecurity enthusiast and CEO of Large Technologies. Top Rated on Upwork. I build websites, web apps, AI automation and apps for businesses worldwide.</p>
+            <p><a href="/work/">See my work</a> &nbsp;|&nbsp; <a href="https://www.upwork.com/freelancers/~018567da5396e7b2fe" target="_blank" rel="noopener">Upwork reviews</a> &nbsp;|&nbsp; <a href="https://www.linkedin.com/in/evansademilua" target="_blank" rel="noopener">LinkedIn</a></p></div>
+          </section>
+          <section class="bl-cta"><h2>Want this built for your business?</h2><p>Tell me what you need. I will reply fast with a clear plan and a price that fits your budget.</p><a class="btn primary" href="/#book">Book a free call</a></section>
+        </div>
+      </div>
+    </article>
+    <section class="bl-related" aria-label="More articles"><h2>Keep reading</h2><div class="bl-grid"><a class="bl-card" href="/blog/custom-software-vs-off-the-shelf/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>Custom Software vs Off-the-Shelf for Small Business</b><span class="bl-desc">Custom software vs off-the-shelf tools for small business: CRM, ERP, inventory, school, church and property management, and when a custom build pays off.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/supabase-vs-firebase/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>Supabase vs Firebase: Which Backend Fits Your App?</b><span class="bl-desc">Supabase vs Firebase compared in plain words: databases, logins, security rules, pricing models, lock-in and which backend suits your business app or MVP.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/postgres-vs-mysql/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>Postgres vs MySQL: Which Database for Your Business App?</b><span class="bl-desc">PostgreSQL vs MySQL compared in plain words: features, speed, hosting, security and cost, plus a simple guide to which database suits your business app.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/school-management-system/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>School Management System: Admissions, Fees and Results</b><span class="bl-desc">What a school management system should do: admissions, fees, attendance, results and a parents&#x27; portal, plus when a custom build is really worth the money.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/property-management-software/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>Property Management Software for Landlords and Agencies</b><span class="bl-desc">How property management software helps landlords and agencies with rent, tenants, repairs and owner reports, and when a custom system is worth building.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/client-portal-guide/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>Client Portal Guide: What It Is and When You Need One</b><span class="bl-desc">What a client portal or customer portal is, when a small business needs one, which features matter, and how membership sites and learning platforms fit in.</span><span class="bl-meta">6 min read</span></a></div></section>
+  </main>
+  <footer class="bl-foot">
+    <span>Evans Ademilua, Large Technologies</span>
+    <span><a href="/">Home</a> &nbsp;|&nbsp; <a href="/blog/">Blog</a> &nbsp;|&nbsp; <a href="/work/">Previous works</a> &nbsp;|&nbsp; <a href="/tools/">Tools</a></span>
+  </footer>
+</div>
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Core Web Vitals Explained for Business Owners | Evans Ademilua</title>
+<meta name="description" content="Core Web Vitals explained in plain words: what LCP, INP and CLS measure, the target numbers, how to check your site for free, and fixes for each score.">
+<meta name="theme-color" content="#f7f4ef">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Evans Ademilua blog" href="/blog/feed.xml">
+<link rel="stylesheet" href="/css/site.css">
+<link rel="stylesheet" href="/css/blog.css">
+<script src="/js/theme.js"></script>
+<script src="/js/cursor.js" defer></script>
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://evansademilua.vercel.app/blog/core-web-vitals-explained/">
+<meta name="author" content="Evans Ademilua">
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2026-12-10">
+<meta property="article:author" content="Evans Ademilua">
+<meta property="og:site_name" content="Evans Ademilua">
+<meta property="og:title" content="Core Web Vitals Explained for Business Owners | Evans Ademilua">
+<meta property="og:description" content="Core Web Vitals explained in plain words: what LCP, INP and CLS measure, the target numbers, how to check your site for free, and fixes for each score.">
+<meta property="og:url" content="https://evansademilua.vercel.app/blog/core-web-vitals-explained/">
+<meta property="og:image" content="https://evansademilua.vercel.app/images/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Evans Ademilua, full stack developer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Core Web Vitals Explained for Business Owners | Evans Ademilua">
+<meta name="twitter:description" content="Core Web Vitals explained in plain words: what LCP, INP and CLS measure, the target numbers, how to check your site for free, and fixes for each score.">
+<meta name="twitter:image" content="https://evansademilua.vercel.app/images/og-image.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://evansademilua.vercel.app/#website","url":"https://evansademilua.vercel.app/","name":"Evans Ademilua","description":"Evans Ademilua, also known as Evans Large and Olufemi Evans Ademilua, is a full stack software developer, cybersecurity enthusiast and the CEO of Large Technologies, based in Lagos, Nigeria and working with clients worldwide. Top Rated on Upwork with 5-star client reviews, he builds websites, web apps, AI chatbots and agents, workflow automation, booking systems, client portals, dashboards, online stores, mobile and desktop apps and browser games for small businesses and startups, and runs his own apps including Presenter, a video editor and an audio studio.","inLanguage":"en","publisher":{"@id":"https://evansademilua.vercel.app/#person"}},{"@type":"Person","@id":"https://evansademilua.vercel.app/#person","name":"Evans Ademilua","alternateName":["Olufemi Ademilua","Olufemi Evans Ademilua","Evans Large"],"url":"https://evansademilua.vercel.app/","image":"https://evansademilua.vercel.app/images/evans-headshot.jpg","jobTitle":"Full Stack Software Developer, CEO of Large Technologies","description":"Evans Ademilua, also known as Evans Large and Olufemi Evans Ademilua, is a full stack software developer, cybersecurity enthusiast and the CEO of Large Technologies, based in Lagos, Nigeria and working with clients worldwide. Top Rated on Upwork with 5-star client reviews, he builds websites, web apps, AI chatbots and agents, workflow automation, booking systems, client portals, dashboards, online stores, mobile and desktop apps and browser games for small businesses and startups, and runs his own apps including Presenter, a video editor and an audio studio.","address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"worksFor":{"@id":"https://evansademilua.vercel.app/#org"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Obafemi Awolowo University"},"knowsAbout":["Full-stack web development","Web development","Web design","Video, PDF, image and QR code tools","Python","FastAPI","React","Next.js","TypeScript","PostgreSQL","Supabase","Workflow automation","n8n","Zapier","Make.com","LLM and AI integration","AI agents","AI chatbots","Bubble.io","Client portals","Booking systems","Dashboards","E-commerce","Payment integration","Mobile app development","Desktop app development","Electron","Browser games","Chrome extensions","API integration","Cybersecurity","Website design","SaaS and MVP development"],"sameAs":["https://www.linkedin.com/in/evansademilua","https://www.upwork.com/freelancers/~018567da5396e7b2fe","https://github.com/Evansrite1"]},{"@type":"Organization","@id":"https://evansademilua.vercel.app/#org","name":"Large Technologies","url":"https://evansademilua.vercel.app/","logo":"https://evansademilua.vercel.app/favicon-192.png","founder":{"@id":"https://evansademilua.vercel.app/#person"},"description":"Software studio led by Evans Ademilua that builds websites, web apps, AI automation, booking systems, client portals and dashboards for businesses worldwide.","sameAs":["https://www.linkedin.com/in/evansademilua","https://www.upwork.com/freelancers/~018567da5396e7b2fe","https://github.com/Evansrite1"]},{"@type":"ProfessionalService","@id":"https://evansademilua.vercel.app/#service","name":"Large Technologies: software development by Evans Ademilua","url":"https://evansademilua.vercel.app/","image":"https://evansademilua.vercel.app/images/og-image.jpg","provider":{"@id":"https://evansademilua.vercel.app/#person"},"parentOrganization":{"@id":"https://evansademilua.vercel.app/#org"},"address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"areaServed":"Worldwide","knowsLanguage":"en","serviceType":["Website design and development","Web app and SaaS development","AI chatbots and AI agents","Workflow and business automation (n8n, Zapier, Make)","Booking and appointment systems","Client portals and membership platforms","Custom dashboards and internal tools","E-commerce and payment integration","Mobile and desktop app development","Browser game development","Chrome extensions and API integrations","Website redesign and speed optimization"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"What Evans builds","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website design and development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Web app and SaaS development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI chatbots and AI agents"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Workflow and business automation (n8n, Zapier, Make)"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Booking and appointment systems"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Client portals and membership platforms"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Custom dashboards and internal tools"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"E-commerce and payment integration"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Mobile and desktop app development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Browser game development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Chrome extensions and API integrations"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website redesign and speed optimization"}}]}},{"@type":"BlogPosting","@id":"https://evansademilua.vercel.app/blog/core-web-vitals-explained/#article","headline":"Core Web Vitals Explained for Business Owners","description":"Core Web Vitals explained in plain words: what LCP, INP and CLS measure, the target numbers, how to check your site for free, and fixes for each score.","url":"https://evansademilua.vercel.app/blog/core-web-vitals-explained/","mainEntityOfPage":"https://evansademilua.vercel.app/blog/core-web-vitals-explained/","datePublished":"2026-12-10","dateModified":"2026-12-10","author":{"@id":"https://evansademilua.vercel.app/#person"},"publisher":{"@id":"https://evansademilua.vercel.app/#org"},"image":"https://evansademilua.vercel.app/images/og-image.jpg","articleSection":"Guides","keywords":"core web vitals explained, what are core web vitals, core web vitals for small business, largest contentful paint, interaction to next paint, cumulative layout shift, how to improve core web vitals, core web vitals seo, website redesign for seo, website design tips for small business, website for small business owners, small business website design, website speed","wordCount":1113,"inLanguage":"en","isPartOf":{"@id":"https://evansademilua.vercel.app/blog/#blog"},"about":"Guides","timeRequired":"PT5M","speakable":{"@type":"SpeakableSpecification","cssSelector":[".bl-lead",".bl-body > p:first-of-type","#key-takeaways + ul"]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://evansademilua.vercel.app/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://evansademilua.vercel.app/blog/"},{"@type":"ListItem","position":3,"name":"Guides","item":"https://evansademilua.vercel.app/blog/topic/guides/"},{"@type":"ListItem","position":4,"name":"Core Web Vitals Explained for Business Owners","item":"https://evansademilua.vercel.app/blog/core-web-vitals-explained/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What are Core Web Vitals?","acceptedAnswer":{"@type":"Answer","text":"They are three measurements Google uses to judge page experience: Largest Contentful Paint for loading speed, Interaction to Next Paint for responsiveness, and Cumulative Layout Shift for visual stability."}},{"@type":"Question","name":"What are good Core Web Vitals scores?","acceptedAnswer":{"@type":"Answer","text":"Google's published thresholds for a good score are Largest Contentful Paint within 2.5 seconds, Interaction to Next Paint of 200 milliseconds or less, and Cumulative Layout Shift of 0.1 or less, measured for at least 75 percent of visits."}},{"@type":"Question","name":"Do Core Web Vitals affect Google rankings?","acceptedAnswer":{"@type":"Answer","text":"They are part of Google's page experience signals, so they can play a role, but relevant, helpful content matters much more. Think of good vitals as removing a disadvantage and improving conversions, not as a shortcut to page one."}},{"@type":"Question","name":"Why is my PageSpeed score different from my Core Web Vitals?","acceptedAnswer":{"@type":"Answer","text":"The PageSpeed score comes from a lab test on a simulated device, while Core Web Vitals field data comes from real Chrome users over the past 28 days. Field data is what Google uses for page experience, so focus on it when available."}}]}]}</script>
+</head>
+<body>
+<div class="wrap">
+  <header class="site">
+    <a class="mark" href="/"><span class="name">Evans Ademilua</span></a>
+    <nav class="site" aria-label="Main">
+      <a href="/work/">Previous works</a>
+      <a href="/tools/">Tools</a>
+      <a href="/#book" class="nav-cta">Book a free call</a>
+    </nav>
+  </header>
+  <main id="main" class="bl-main">
+    <nav class="bl-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>/</span> <a href="/blog/">Blog</a> <span>/</span> <a href="/blog/topic/guides/">Guides</a></nav>
+    <article class="bl-article" style="--c:#22c4d6">
+      <header class="bl-head">
+        <span class="bl-cat">Guides</span>
+        <h1>Core Web Vitals Explained for Business Owners</h1>
+        <p class="bl-lead">Core Web Vitals explained in plain words: what LCP, INP and CLS measure, the target numbers, how to check your site for free, and fixes for each score.</p>
+        <p class="bl-by"><img src="/images/evans-headshot-320.jpg" alt="" width="40" height="40"><span><b>Evans Ademilua</b><br>10 December 2026 &middot; 5 min read</span></p>
+      </header>
+      <div class="bl-layout">
+        <aside class="bl-toc" aria-label="In this article"><b>In this article</b><ol><li><a href="#what-are-the-three-core-web-vitals">What are the three Core Web Vitals?</a></li><li><a href="#how-do-i-check-my-core-web-vitals-for-free">How do I check my Core Web Vitals for free?</a></li><li><a href="#how-do-i-improve-largest-contentful-paint">How do I improve Largest Contentful Paint?</a></li><li><a href="#how-do-i-improve-interaction-to-next-paint">How do I improve Interaction to Next Paint?</a></li><li><a href="#how-do-i-improve-cumulative-layout-shift">How do I improve Cumulative Layout Shift?</a></li><li><a href="#which-platforms-make-core-web-vitals-harder">Which platforms make Core Web Vitals harder?</a></li><li><a href="#do-core-web-vitals-really-affect-rankings">Do Core Web Vitals really affect rankings?</a></li><li><a href="#a-simple-improvement-plan">A simple improvement plan</a></li><li><a href="#what-does-a-typical-small-business-fix-look-like">What does a typical small business fix look like?</a></li><li><a href="#key-takeaways">Key takeaways</a></li></ol></aside>
+        <div class="bl-body"><p>Core Web Vitals are three measurements Google uses to judge how a page feels to real visitors: how fast the main content loads, how quickly the page responds when someone taps, and whether things jump around while loading. They matter because slow, jumpy pages lose customers, and because Google uses them as part of its page experience signals. Here is what each one means and how to improve it.</p>
+<h2 id="what-are-the-three-core-web-vitals">What are the three Core Web Vitals?</h2>
+<p>Largest Contentful Paint (LCP) measures loading, Interaction to Next Paint (INP) measures responsiveness, and Cumulative Layout Shift (CLS) measures visual stability. INP replaced an older metric, First Input Delay, in March 2024.</p>
+<table>
+<thead>
+<tr>
+<th>Metric</th>
+<th>What it measures</th>
+<th>Good</th>
+<th>Needs improvement</th>
+<th>Poor</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>LCP</td>
+<td>Time until the biggest visible element (often a hero image or headline) appears</td>
+<td>2.5 s or less</td>
+<td>Up to 4 s</td>
+<td>Over 4 s</td>
+</tr>
+<tr>
+<td>INP</td>
+<td>Delay between a tap or click and the page visibly responding</td>
+<td>200 ms or less</td>
+<td>Up to 500 ms</td>
+<td>Over 500 ms</td>
+</tr>
+<tr>
+<td>CLS</td>
+<td>How much content shifts unexpectedly while the page loads</td>
+<td>0.1 or less</td>
+<td>Up to 0.25</td>
+<td>Over 0.25</td>
+</tr>
+</tbody>
+</table>
+<p>Google judges a page on the 75th percentile of visits, which means at least three out of four visits need a good experience for the page to pass.</p>
+<h2 id="how-do-i-check-my-core-web-vitals-for-free">How do I check my Core Web Vitals for free?</h2>
+<p>Use Google PageSpeed Insights for individual pages and Google Search Console for your whole site.</p>
+<ol>
+<li>Open PageSpeed Insights and enter your most important page.</li>
+<li>Look at the top section, "Discover what your real users are experiencing". This is field data from real Chrome users. If your site has too little traffic, this section may be missing.</li>
+<li>Look at the lab results below for a diagnosis of what is slow.</li>
+<li>In Search Console, open the Core Web Vitals report to see which groups of pages pass or fail on mobile and desktop.</li>
+<li>Check mobile first. Most small business visitors arrive on phones.</li>
+</ol>
+<p>For the wider basics of speed and search, my <a href="/blog/website-speed-seo-basics/">website speed and SEO basics</a> guide is a good companion to this one.</p>
+<h2 id="how-do-i-improve-largest-contentful-paint">How do I improve Largest Contentful Paint?</h2>
+<p>Make the main content arrive and appear sooner. On most business sites, the LCP element is the hero image or the main heading.</p>
+<p>Common fixes:</p>
+<ul>
+<li><strong>Faster server response,</strong> through better hosting or caching</li>
+<li><strong>Smaller hero images</strong> in modern formats such as WebP or AVIF, sized for the screen</li>
+<li><strong>Do not lazy-load the hero image;</strong> let it load immediately, and consider preloading it</li>
+<li><strong>Fewer render-blocking files,</strong> such as large CSS files and scripts in the page head</li>
+<li><strong>Avoid fading in the main headline</strong> with slow animations</li>
+<li><strong>Use a CDN</strong> so files come from near the visitor</li>
+</ul>
+<h2 id="how-do-i-improve-interaction-to-next-paint">How do I improve Interaction to Next Paint?</h2>
+<p>Reduce the amount of JavaScript running when people tap and type. Poor INP usually means the browser is busy running scripts and cannot respond.</p>
+<p>Common fixes:</p>
+<ul>
+<li><strong>Remove unused third-party scripts:</strong> chat widgets, trackers, pop-ups and social feeds you no longer need</li>
+<li><strong>Delay non-essential scripts</strong> until after the page is usable</li>
+<li><strong>Break up long tasks</strong> in custom code so the browser can respond in between</li>
+<li><strong>Lighter page builders and themes,</strong> which often ship large amounts of JavaScript</li>
+<li><strong>Simplify heavy menus, sliders and filters</strong></li>
+</ul>
+<h2 id="how-do-i-improve-cumulative-layout-shift">How do I improve Cumulative Layout Shift?</h2>
+<p>Reserve space for everything before it loads, so nothing pushes content around.</p>
+<p>Common fixes:</p>
+<ul>
+<li><strong>Set width and height on images and videos</strong></li>
+<li><strong>Reserve space for ads, embeds and banners</strong></li>
+<li><strong>Avoid inserting cookie bars or promo banners above content</strong> after the page appears</li>
+<li><strong>Load web fonts sensibly</strong> so text does not jump when the font swaps</li>
+<li><strong>Do not add content above what the visitor is reading</strong> unless they asked for it</li>
+</ul>
+<h2 id="which-platforms-make-core-web-vitals-harder">Which platforms make Core Web Vitals harder?</h2>
+<p>Any platform can pass or fail. Heavy themes, page builders and many plugins or apps make it harder. On WordPress, see how to <a href="/blog/fix-slow-wordpress-site/">fix a slow WordPress site</a>. On Shopify, storefront apps are often the culprit.</p>
+<p>I'm Evans Ademilua (Evans Large), a full stack developer and CEO of Large Technologies. When I build custom sites, I treat these three numbers as part of the brief, because it is much easier to build a fast page than to rescue a slow one later.</p>
+<h2 id="do-core-web-vitals-really-affect-rankings">Do Core Web Vitals really affect rankings?</h2>
+<p>They are one of many signals, and content relevance outweighs them. A brilliant page with average vitals will usually beat a fast page with thin content. But between two similar pages, a better experience can help, and faster pages tend to convert more visitors into enquiries and sales. That second effect is often worth more than the ranking one.</p>
+<h2 id="a-simple-improvement-plan">A simple improvement plan</h2>
+<ol>
+<li>Pick your five most important pages.</li>
+<li>Record field data for each from PageSpeed Insights or Search Console.</li>
+<li>Fix the worst metric first, using the lists above.</li>
+<li>Re-test with the lab tool after each change.</li>
+<li>Wait for field data to update, which takes up to 28 days.</li>
+<li>Add a monthly check to your routine.</li>
+</ol>
+<h2 id="what-does-a-typical-small-business-fix-look-like">What does a typical small business fix look like?</h2>
+<p>Often a handful of changes on the home page and main service page. On many small business sites, the problems are predictable.</p>
+<p>A common case: the hero image is a large photo straight from a camera, a chat widget and two tracking scripts load before anything else, and a cookie banner slides in from the top and pushes the page down. LCP is slow because of the image, INP suffers because of the scripts, and CLS fails because of the banner.</p>
+<p>The fixes are just as predictable: resize and convert the hero image and let it load first, delay the chat widget until after the page is usable, remove the unused tracking script, and show the cookie banner as an overlay at the bottom instead of pushing content. None of that changes the design visitors see, yet together those changes can move a page from failing to passing once the field data catches up.</p>
+<h2 id="key-takeaways">Key takeaways</h2>
+<ul>
+<li>Core Web Vitals are LCP (loading), INP (responsiveness) and CLS (stability).</li>
+<li>Good means LCP within 2.5 s, INP 200 ms or less, CLS 0.1 or less, for 75 percent of visits.</li>
+<li>Field data from real users matters more than the lab score.</li>
+<li>Most fixes involve lighter images, fewer scripts and reserved space for content.</li>
+<li>Vitals help rankings a little and conversions a lot.</li>
+</ul>
+<p>If your site is failing Core Web Vitals and you are not sure why, <a href="/#book">book a free call</a> and we can look at your report together.</p><section class="bl-faq" aria-labelledby="faq-h"><h2 id="faq-h">Questions people ask</h2><details><summary>What are Core Web Vitals?</summary><p>They are three measurements Google uses to judge page experience: Largest Contentful Paint for loading speed, Interaction to Next Paint for responsiveness, and Cumulative Layout Shift for visual stability.</p></details><details><summary>What are good Core Web Vitals scores?</summary><p>Google&#x27;s published thresholds for a good score are Largest Contentful Paint within 2.5 seconds, Interaction to Next Paint of 200 milliseconds or less, and Cumulative Layout Shift of 0.1 or less, measured for at least 75 percent of visits.</p></details><details><summary>Do Core Web Vitals affect Google rankings?</summary><p>They are part of Google&#x27;s page experience signals, so they can play a role, but relevant, helpful content matters much more. Think of good vitals as removing a disadvantage and improving conversions, not as a shortcut to page one.</p></details><details><summary>Why is my PageSpeed score different from my Core Web Vitals?</summary><p>The PageSpeed score comes from a lab test on a simulated device, while Core Web Vitals field data comes from real Chrome users over the past 28 days. Field data is what Google uses for page experience, so focus on it when available.</p></details></section>
+          <section class="bl-author">
+            <img src="/images/evans-headshot-320.jpg" alt="Evans Ademilua" width="88" height="88" loading="lazy">
+            <div><b>Written by Evans Ademilua</b><p>Full stack software developer, cybersecurity enthusiast and CEO of Large Technologies. Top Rated on Upwork. I build websites, web apps, AI automation and apps for businesses worldwide.</p>
+            <p><a href="/work/">See my work</a> &nbsp;|&nbsp; <a href="https://www.upwork.com/freelancers/~018567da5396e7b2fe" target="_blank" rel="noopener">Upwork reviews</a> &nbsp;|&nbsp; <a href="https://www.linkedin.com/in/evansademilua" target="_blank" rel="noopener">LinkedIn</a></p></div>
+          </section>
+          <section class="bl-cta"><h2>Want this built for your business?</h2><p>Tell me what you need. I will reply fast with a clear plan and a price that fits your budget.</p><a class="btn primary" href="/#book">Book a free call</a></section>
+        </div>
+      </div>
+    </article>
+    <section class="bl-related" aria-label="More articles"><h2>Keep reading</h2><div class="bl-grid"><a class="bl-card" href="/blog/website-analytics-setup/" data-cat="Guides" style="--c:#22c4d6"><span class="bl-cat">Guides</span><b>Website Analytics Setup: What to Track and How</b><span class="bl-desc">A simple website analytics setup for small businesses: GA4, Search Console, tracking enquiries as key events, consent, and the numbers worth checking.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/technical-seo-checklist/" data-cat="Guides" style="--c:#22c4d6"><span class="bl-cat">Guides</span><b>Technical SEO Checklist for Small Business Websites</b><span class="bl-desc">A technical SEO checklist for small business websites: crawling, indexing, sitemaps, redirects, canonicals, speed and structured data, explained step by step.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/schema-markup-small-business/" data-cat="Guides" style="--c:#22c4d6"><span class="bl-cat">Guides</span><b>Schema Markup for Small Business: A Plain Guide</b><span class="bl-desc">Schema markup for small business websites explained: what structured data is, which types matter most, how to add and test it, and what it honestly cannot do.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/local-seo-small-business/" data-cat="Guides" style="--c:#22c4d6"><span class="bl-cat">Guides</span><b>Local SEO for Small Business: A Practical Guide</b><span class="bl-desc">Local SEO for small business owners: how local rankings work, service pages, Google Business Profile, reviews, citations and a simple monthly routine.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/is-a-business-blog-worth-it/" data-cat="Guides" style="--c:#22c4d6"><span class="bl-cat">Guides</span><b>Is a Business Blog Worth It? An Honest Answer</b><span class="bl-desc">Is a business blog worth it for a small business? When blogging brings in customers, when it wastes time, what to write about and how long results usually take.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/website-speed-seo-basics/" data-cat="Websites" style="--c:#ffb347"><span class="bl-cat">Websites</span><b>Website Speed and SEO Basics for a Business Site</b><span class="bl-desc">Website speed and SEO basics every business site needs: Core Web Vitals in plain words, page titles, local SEO, Google Business Profile and quick fixes.</span><span class="bl-meta">6 min read</span></a></div></section>
+  </main>
+  <footer class="bl-foot">
+    <span>Evans Ademilua, Large Technologies</span>
+    <span><a href="/">Home</a> &nbsp;|&nbsp; <a href="/blog/">Blog</a> &nbsp;|&nbsp; <a href="/work/">Previous works</a> &nbsp;|&nbsp; <a href="/tools/">Tools</a></span>
+  </footer>
+</div>
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>

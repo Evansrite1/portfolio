@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Telegram Bot for Business: Alerts, Orders and Support | Evans Ademilua</title>
+<meta name="description" content="How a Telegram bot for business works: instant team alerts, customer bots for orders and support, AI answers, creating one with BotFather and safety tips.">
+<meta name="theme-color" content="#f7f4ef">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Evans Ademilua blog" href="/blog/feed.xml">
+<link rel="stylesheet" href="/css/site.css">
+<link rel="stylesheet" href="/css/blog.css">
+<script src="/js/theme.js"></script>
+<script src="/js/cursor.js" defer></script>
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://evansademilua.vercel.app/blog/telegram-bot-for-business/">
+<meta name="author" content="Evans Ademilua">
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2026-12-10">
+<meta property="article:author" content="Evans Ademilua">
+<meta property="og:site_name" content="Evans Ademilua">
+<meta property="og:title" content="Telegram Bot for Business: Alerts, Orders and Support | Evans Ademilua">
+<meta property="og:description" content="How a Telegram bot for business works: instant team alerts, customer bots for orders and support, AI answers, creating one with BotFather and safety tips.">
+<meta property="og:url" content="https://evansademilua.vercel.app/blog/telegram-bot-for-business/">
+<meta property="og:image" content="https://evansademilua.vercel.app/images/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Evans Ademilua, full stack developer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Telegram Bot for Business: Alerts, Orders and Support | Evans Ademilua">
+<meta name="twitter:description" content="How a Telegram bot for business works: instant team alerts, customer bots for orders and support, AI answers, creating one with BotFather and safety tips.">
+<meta name="twitter:image" content="https://evansademilua.vercel.app/images/og-image.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://evansademilua.vercel.app/#website","url":"https://evansademilua.vercel.app/","name":"Evans Ademilua","description":"Evans Ademilua, also known as Evans Large and Olufemi Evans Ademilua, is a full stack software developer, cybersecurity enthusiast and the CEO of Large Technologies, based in Lagos, Nigeria and working with clients worldwide. Top Rated on Upwork with 5-star client reviews, he builds websites, web apps, AI chatbots and agents, workflow automation, booking systems, client portals, dashboards, online stores, mobile and desktop apps and browser games for small businesses and startups, and runs his own apps including Presenter, a video editor and an audio studio.","inLanguage":"en","publisher":{"@id":"https://evansademilua.vercel.app/#person"}},{"@type":"Person","@id":"https://evansademilua.vercel.app/#person","name":"Evans Ademilua","alternateName":["Olufemi Ademilua","Olufemi Evans Ademilua","Evans Large"],"url":"https://evansademilua.vercel.app/","image":"https://evansademilua.vercel.app/images/evans-headshot.jpg","jobTitle":"Full Stack Software Developer, CEO of Large Technologies","description":"Evans Ademilua, also known as Evans Large and Olufemi Evans Ademilua, is a full stack software developer, cybersecurity enthusiast and the CEO of Large Technologies, based in Lagos, Nigeria and working with clients worldwide. Top Rated on Upwork with 5-star client reviews, he builds websites, web apps, AI chatbots and agents, workflow automation, booking systems, client portals, dashboards, online stores, mobile and desktop apps and browser games for small businesses and startups, and runs his own apps including Presenter, a video editor and an audio studio.","address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"worksFor":{"@id":"https://evansademilua.vercel.app/#org"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Obafemi Awolowo University"},"knowsAbout":["Full-stack web development","Web development","Web design","Video, PDF, image and QR code tools","Python","FastAPI","React","Next.js","TypeScript","PostgreSQL","Supabase","Workflow automation","n8n","Zapier","Make.com","LLM and AI integration","AI agents","AI chatbots","Bubble.io","Client portals","Booking systems","Dashboards","E-commerce","Payment integration","Mobile app development","Desktop app development","Electron","Browser games","Chrome extensions","API integration","Cybersecurity","Website design","SaaS and MVP development"],"sameAs":["https://www.linkedin.com/in/evansademilua","https://www.upwork.com/freelancers/~018567da5396e7b2fe","https://github.com/Evansrite1"]},{"@type":"Organization","@id":"https://evansademilua.vercel.app/#org","name":"Large Technologies","url":"https://evansademilua.vercel.app/","logo":"https://evansademilua.vercel.app/favicon-192.png","founder":{"@id":"https://evansademilua.vercel.app/#person"},"description":"Software studio led by Evans Ademilua that builds websites, web apps, AI automation, booking systems, client portals and dashboards for businesses worldwide.","sameAs":["https://www.linkedin.com/in/evansademilua","https://www.upwork.com/freelancers/~018567da5396e7b2fe","https://github.com/Evansrite1"]},{"@type":"ProfessionalService","@id":"https://evansademilua.vercel.app/#service","name":"Large Technologies: software development by Evans Ademilua","url":"https://evansademilua.vercel.app/","image":"https://evansademilua.vercel.app/images/og-image.jpg","provider":{"@id":"https://evansademilua.vercel.app/#person"},"parentOrganization":{"@id":"https://evansademilua.vercel.app/#org"},"address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"areaServed":"Worldwide","knowsLanguage":"en","serviceType":["Website design and development","Web app and SaaS development","AI chatbots and AI agents","Workflow and business automation (n8n, Zapier, Make)","Booking and appointment systems","Client portals and membership platforms","Custom dashboards and internal tools","E-commerce and payment integration","Mobile and desktop app development","Browser game development","Chrome extensions and API integrations","Website redesign and speed optimization"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"What Evans builds","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website design and development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Web app and SaaS development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI chatbots and AI agents"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Workflow and business automation (n8n, Zapier, Make)"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Booking and appointment systems"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Client portals and membership platforms"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Custom dashboards and internal tools"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"E-commerce and payment integration"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Mobile and desktop app development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Browser game development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Chrome extensions and API integrations"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website redesign and speed optimization"}}]}},{"@type":"BlogPosting","@id":"https://evansademilua.vercel.app/blog/telegram-bot-for-business/#article","headline":"Telegram Bot for Business: Alerts, Orders and Support","description":"How a Telegram bot for business works: instant team alerts, customer bots for orders and support, AI answers, creating one with BotFather and safety tips.","url":"https://evansademilua.vercel.app/blog/telegram-bot-for-business/","mainEntityOfPage":"https://evansademilua.vercel.app/blog/telegram-bot-for-business/","datePublished":"2026-12-10","dateModified":"2026-12-10","author":{"@id":"https://evansademilua.vercel.app/#person"},"publisher":{"@id":"https://evansademilua.vercel.app/#org"},"image":"https://evansademilua.vercel.app/images/og-image.jpg","articleSection":"AI and automation","keywords":"build ai chatbot for business, build a chatbot for website, ai chatbot in business, ai automation for small businesses, workflow automation, workflow automation tools, api integration, api developer, build ai agent for work, ai automation tools for small businesses, process automation for small business, ai chatbot for website customer service, ai automation agency for local businesses","wordCount":1032,"inLanguage":"en","isPartOf":{"@id":"https://evansademilua.vercel.app/blog/#blog"},"about":"AI and automation","timeRequired":"PT5M","speakable":{"@type":"SpeakableSpecification","cssSelector":[".bl-lead",".bl-body > p:first-of-type","#key-takeaways + ul"]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://evansademilua.vercel.app/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://evansademilua.vercel.app/blog/"},{"@type":"ListItem","position":3,"name":"AI and automation","item":"https://evansademilua.vercel.app/blog/topic/ai-and-automation/"},{"@type":"ListItem","position":4,"name":"Telegram Bot for Business: Alerts, Orders and Support","item":"https://evansademilua.vercel.app/blog/telegram-bot-for-business/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What can a Telegram bot do for a business?","acceptedAnswer":{"@type":"Answer","text":"A Telegram bot can send your team instant alerts, take orders, answer customer questions, share updates in a channel, run simple bookings and pass conversations to a person. It works on phone and desktop with no extra app for your team to install beyond Telegram."}},{"@type":"Question","name":"Is it free to make a Telegram bot?","acceptedAnswer":{"@type":"Answer","text":"Creating a bot through BotFather is free, and the Telegram Bot API does not charge per message. You pay for hosting, any workflow tool you use and any AI service the bot calls."}},{"@type":"Question","name":"Can a Telegram bot message customers first?","acceptedAnswer":{"@type":"Answer","text":"No. A bot can only message a user after that user has started a conversation with it. This protects users from spam and means you need a clear reason for customers to tap Start."}},{"@type":"Question","name":"Do I need coding to build a Telegram bot?","acceptedAnswer":{"@type":"Answer","text":"Simple alert bots can be set up with workflow tools like n8n, Make or Zapier without code. Customer-facing bots with menus, payments or AI usually need a developer."}}]}]}</script>
+</head>
+<body>
+<div class="wrap">
+  <header class="site">
+    <a class="mark" href="/"><span class="name">Evans Ademilua</span></a>
+    <nav class="site" aria-label="Main">
+      <a href="/work/">Previous works</a>
+      <a href="/tools/">Tools</a>
+      <a href="/#book" class="nav-cta">Book a free call</a>
+    </nav>
+  </header>
+  <main id="main" class="bl-main">
+    <nav class="bl-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>/</span> <a href="/blog/">Blog</a> <span>/</span> <a href="/blog/topic/ai-and-automation/">AI and automation</a></nav>
+    <article class="bl-article" style="--c:#ff5b52">
+      <header class="bl-head">
+        <span class="bl-cat">AI and automation</span>
+        <h1>Telegram Bot for Business: Alerts, Orders and Support</h1>
+        <p class="bl-lead">How a Telegram bot for business works: instant team alerts, customer bots for orders and support, AI answers, creating one with BotFather and safety tips.</p>
+        <p class="bl-by"><img src="/images/evans-headshot-320.jpg" alt="" width="40" height="40"><span><b>Evans Ademilua</b><br>10 December 2026 &middot; 5 min read</span></p>
+      </header>
+      <div class="bl-layout">
+        <aside class="bl-toc" aria-label="In this article"><b>In this article</b><ol><li><a href="#what-can-a-telegram-bot-do-for-a-business">What can a Telegram bot do for a business?</a></li><li><a href="#telegram-bot-or-whatsapp-bot-which-fits-better">Telegram bot or WhatsApp bot: which fits better?</a></li><li><a href="#how-do-i-create-a-telegram-bot-step-by-step">How do I create a Telegram bot step by step?</a></li><li><a href="#how-do-ai-telegram-bots-work">How do AI Telegram bots work?</a></li><li><a href="#what-are-the-limits-of-telegram-bots">What are the limits of Telegram bots?</a></li><li><a href="#how-do-i-keep-a-telegram-bot-secure">How do I keep a Telegram bot secure?</a></li><li><a href="#key-takeaways">Key takeaways</a></li></ol></aside>
+        <div class="bl-body"><p>A Telegram bot for business is an automated account on Telegram that can send your team instant alerts, take orders, answer customer questions and post updates, all controlled by software rather than a person. Creating one is free through Telegram's BotFather, and it is one of the fastest ways to get important notifications onto your phone the moment something happens.</p>
+<h2 id="what-can-a-telegram-bot-do-for-a-business">What can a Telegram bot do for a business?</h2>
+<p>A Telegram bot does two broad jobs: internal alerts for your team, and customer-facing conversations. Many businesses start with the first because it is simple and immediately useful.</p>
+<p><strong>Internal uses:</strong></p>
+<ul>
+<li>New lead, booking or order alerts sent to your phone in seconds.</li>
+<li>Daily summaries of sales, bookings or tasks.</li>
+<li>Server, website or payment failure alerts.</li>
+<li>Approvals with inline buttons: approve a refund or a discount with one tap.</li>
+</ul>
+<p><strong>Customer-facing uses:</strong></p>
+<ul>
+<li>Order taking with menus and buttons.</li>
+<li>Answers to common questions, with hand-off to a person.</li>
+<li>Booking appointments or classes.</li>
+<li>Order status lookups.</li>
+<li>Broadcasting updates through a Telegram channel.</li>
+</ul>
+<p>The Common Ground Engineering site (<a href="/work/cge/">see it</a>) is a live example of the first kind: when a visitor books a call on the page through Cal.com, the team gets a Telegram message at once. Nothing waits in an inbox to be noticed later.</p>
+<h2 id="telegram-bot-or-whatsapp-bot-which-fits-better">Telegram bot or WhatsApp bot: which fits better?</h2>
+<p>Telegram is easier and cheaper to build on; WhatsApp reaches more customers in many markets. The right choice depends on where your customers already are.</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Telegram bot</th>
+<th>WhatsApp bot</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Setup</td>
+<td>Free, instant via BotFather</td>
+<td>Business verification and approved provider setup</td>
+</tr>
+<tr>
+<td>Message cost</td>
+<td>No per-message charge from Telegram</td>
+<td>Per-conversation or per-message charges vary by country</td>
+</tr>
+<tr>
+<td>Who can start a chat</td>
+<td>The user must start it</td>
+<td>Business can start with approved templates and consent</td>
+</tr>
+<tr>
+<td>Buttons and menus</td>
+<td>Rich, flexible</td>
+<td>Available, with more restrictions</td>
+</tr>
+<tr>
+<td>Customer reach</td>
+<td>Strong in some regions and communities</td>
+<td>Very strong in many markets</td>
+</tr>
+<tr>
+<td>Best for</td>
+<td>Team alerts, communities, tech-friendly customers</td>
+<td>Customer service where everyone uses WhatsApp</td>
+</tr>
+</tbody>
+</table>
+<p>For internal team alerts, Telegram is often the simplest option available. For customer service, check which app your customers actually use. I cover the WhatsApp route in <a href="/blog/whatsapp-chatbot-business/">WhatsApp Chatbot for Business: Orders, Bookings, Support</a>.</p>
+<h2 id="how-do-i-create-a-telegram-bot-step-by-step">How do I create a Telegram bot step by step?</h2>
+<p>Creating the bot itself takes minutes; the work is in connecting it to your systems and deciding what it should do.</p>
+<ol>
+<li><strong>Open Telegram and message @BotFather.</strong> This is Telegram's official bot for creating bots.</li>
+<li><strong>Send /newbot</strong> and choose a display name and a username ending in "bot".</li>
+<li><strong>Copy the bot token</strong> BotFather gives you. Treat it like a password: anyone with it controls your bot.</li>
+<li><strong>Start a chat with your bot</strong>, or add it to a team group, so it is allowed to message you.</li>
+<li><strong>Get the chat ID.</strong> Your workflow tool or developer uses this to know where to send messages.</li>
+<li><strong>Connect it to a trigger.</strong> In n8n, Make or Zapier, add the Telegram node or module, paste the token, and send a message when a form, booking or order comes in.</li>
+<li><strong>Write a clear message format.</strong> Who, what, when, and a link to the full record.</li>
+<li><strong>Test with a real event</strong> and check the message on your phone.</li>
+</ol>
+<p>For customer bots, add: commands (like /start and /help), menus with inline buttons, a way to reach a person, and a webhook to receive messages in real time.</p>
+<h2 id="how-do-ai-telegram-bots-work">How do AI Telegram bots work?</h2>
+<p>An AI Telegram bot passes each customer message to a language model, along with your business information, and sends the reply back. It can answer questions in natural language rather than only through fixed menus.</p>
+<p>To make one reliable:</p>
+<ul>
+<li>Give it a clear, limited job, such as answering questions about your products and opening hours.</li>
+<li>Feed it accurate, current information from your own documents.</li>
+<li>Set rules: no invented prices, no promises about delivery dates it cannot check, polite hand-off when unsure.</li>
+<li>Add a "talk to a person" option that alerts your team in a separate chat.</li>
+<li>Log conversations so you can review what it says and improve it.</li>
+</ul>
+<p>The same principles apply to website chatbots; see <a href="/blog/ai-chatbot-for-website/">AI Chatbot for Your Website: What It Takes to Build One</a> for that side.</p>
+<h2 id="what-are-the-limits-of-telegram-bots">What are the limits of Telegram bots?</h2>
+<p>The main limits are that bots cannot message people first, customers must use Telegram, and rate limits apply when sending many messages quickly.</p>
+<p>Things to know:</p>
+<ul>
+<li><strong>No cold messaging.</strong> A user must tap Start or message the bot first. This is good for trust but means you need a reason for customers to start the chat, such as order updates.</li>
+<li><strong>Rate limits.</strong> Telegram limits how fast a bot can send messages. Bulk broadcasts need pacing; check Telegram's current limits.</li>
+<li><strong>Customer adoption.</strong> In markets where few customers use Telegram, a customer bot will not get much use.</li>
+<li><strong>Privacy settings in groups.</strong> By default, bots in groups only see certain messages, such as commands. Adjust this deliberately, not by accident.</li>
+</ul>
+<h2 id="how-do-i-keep-a-telegram-bot-secure">How do I keep a Telegram bot secure?</h2>
+<p>Protect the token, limit who can use sensitive commands and keep personal data out of group chats.</p>
+<ul>
+<li>Store the bot token in your workflow tool's credentials or environment variables, never in a shared document.</li>
+<li>If the token leaks, revoke it in BotFather straight away and issue a new one.</li>
+<li>Check the user ID before running admin commands; anyone can find and message a public bot.</li>
+<li>Send customer personal details only to private chats or restricted groups.</li>
+<li>Remove former staff from alert groups promptly.</li>
+</ul>
+<h2 id="key-takeaways">Key takeaways</h2>
+<ul>
+<li>A Telegram bot is free to create and ideal for instant team alerts.</li>
+<li>Customer bots work well where customers already use Telegram; otherwise consider WhatsApp.</li>
+<li>Bots cannot message users first, so give customers a reason to tap Start.</li>
+<li>Treat the bot token like a password, and revoke it if it leaks.</li>
+<li>AI bots need accurate information, clear limits and an easy route to a person.</li>
+</ul>
+<p>I'm Evans Ademilua (Evans Large), a full stack developer and CEO of Large Technologies, and I connect Telegram alerts to websites, booking tools and stores. If you want to know about every lead the moment it arrives, book a free call at <a href="/#book">my booking page</a>.</p><section class="bl-faq" aria-labelledby="faq-h"><h2 id="faq-h">Questions people ask</h2><details><summary>What can a Telegram bot do for a business?</summary><p>A Telegram bot can send your team instant alerts, take orders, answer customer questions, share updates in a channel, run simple bookings and pass conversations to a person. It works on phone and desktop with no extra app for your team to install beyond Telegram.</p></details><details><summary>Is it free to make a Telegram bot?</summary><p>Creating a bot through BotFather is free, and the Telegram Bot API does not charge per message. You pay for hosting, any workflow tool you use and any AI service the bot calls.</p></details><details><summary>Can a Telegram bot message customers first?</summary><p>No. A bot can only message a user after that user has started a conversation with it. This protects users from spam and means you need a clear reason for customers to tap Start.</p></details><details><summary>Do I need coding to build a Telegram bot?</summary><p>Simple alert bots can be set up with workflow tools like n8n, Make or Zapier without code. Customer-facing bots with menus, payments or AI usually need a developer.</p></details></section>
+          <section class="bl-author">
+            <img src="/images/evans-headshot-320.jpg" alt="Evans Ademilua" width="88" height="88" loading="lazy">
+            <div><b>Written by Evans Ademilua</b><p>Full stack software developer, cybersecurity enthusiast and CEO of Large Technologies. Top Rated on Upwork. I build websites, web apps, AI automation and apps for businesses worldwide.</p>
+            <p><a href="/work/">See my work</a> &nbsp;|&nbsp; <a href="https://www.upwork.com/freelancers/~018567da5396e7b2fe" target="_blank" rel="noopener">Upwork reviews</a> &nbsp;|&nbsp; <a href="https://www.linkedin.com/in/evansademilua" target="_blank" rel="noopener">LinkedIn</a></p></div>
+          </section>
+          <section class="bl-cta"><h2>Want this built for your business?</h2><p>Tell me what you need. I will reply fast with a clear plan and a price that fits your budget.</p><a class="btn primary" href="/#book">Book a free call</a></section>
+        </div>
+      </div>
+    </article>
+    <section class="bl-related" aria-label="More articles"><h2>Keep reading</h2><div class="bl-grid"><a class="bl-card" href="/blog/lead-generation-automation/" data-cat="AI and automation" style="--c:#ff5b52"><span class="bl-cat">AI and automation</span><b>Lead Generation Automation: Never Lose an Enquiry</b><span class="bl-desc">A practical guide to lead generation automation: capture every enquiry, reply fast, follow up on time and keep your CRM updated without copy and paste.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/whatsapp-chatbot-business/" data-cat="AI and automation" style="--c:#ff5b52"><span class="bl-cat">AI and automation</span><b>WhatsApp Chatbot for Business: Orders, Bookings, Support</b><span class="bl-desc">How a WhatsApp chatbot for business handles orders, bookings and support, how the WhatsApp Business API works, what it costs, and the rules to follow.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/rag-chatbot-company-documents/" data-cat="AI and automation" style="--c:#ff5b52"><span class="bl-cat">AI and automation</span><b>RAG Chatbot: An AI That Answers From Your Documents</b><span class="bl-desc">How a RAG chatbot answers questions from your company documents, how to keep it accurate and private, what it costs, and how to build one step by step.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/n8n-vs-zapier-vs-make/" data-cat="AI and automation" style="--c:#ff5b52"><span class="bl-cat">AI and automation</span><b>n8n vs Zapier vs Make: Which Automation Tool to Choose</b><span class="bl-desc">A practical comparison of n8n vs Zapier vs Make for business automation, CRM and lead generation workflows, and when to hire an n8n developer or Zapier expert.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/discord-bot-for-business/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>Discord Bot for Business: Communities, Support and Roles</b><span class="bl-desc">How a Discord bot for business helps run a customer community: onboarding, paid member roles, support tickets, AI help, build options and safety tips.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/ai-receptionist-voice-agent/" data-cat="AI and automation" style="--c:#ff5b52"><span class="bl-cat">AI and automation</span><b>AI Receptionist and Voice Agents: What They Can Do</b><span class="bl-desc">What an AI receptionist or voice agent can do for your business: answering calls, booking appointments, costs, limits and risks, explained in plain words.</span><span class="bl-meta">6 min read</span></a></div></section>
+  </main>
+  <footer class="bl-foot">
+    <span>Evans Ademilua, Large Technologies</span>
+    <span><a href="/">Home</a> &nbsp;|&nbsp; <a href="/blog/">Blog</a> &nbsp;|&nbsp; <a href="/work/">Previous works</a> &nbsp;|&nbsp; <a href="/tools/">Tools</a></span>
+  </footer>
+</div>
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>

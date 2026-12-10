@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to Scale a Web App as Your Business Grows | Evans Ademilua</title>
+<meta name="description" content="How to scale a web app without overspending: signs you need to scale, the fixes to try first, caching, database tuning, background jobs and when to add servers.">
+<meta name="theme-color" content="#f7f4ef">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Evans Ademilua blog" href="/blog/feed.xml">
+<link rel="stylesheet" href="/css/site.css">
+<link rel="stylesheet" href="/css/blog.css">
+<script src="/js/theme.js"></script>
+<script src="/js/cursor.js" defer></script>
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://evansademilua.vercel.app/blog/scale-a-web-app/">
+<meta name="author" content="Evans Ademilua">
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2026-12-10">
+<meta property="article:author" content="Evans Ademilua">
+<meta property="og:site_name" content="Evans Ademilua">
+<meta property="og:title" content="How to Scale a Web App as Your Business Grows | Evans Ademilua">
+<meta property="og:description" content="How to scale a web app without overspending: signs you need to scale, the fixes to try first, caching, database tuning, background jobs and when to add servers.">
+<meta property="og:url" content="https://evansademilua.vercel.app/blog/scale-a-web-app/">
+<meta property="og:image" content="https://evansademilua.vercel.app/images/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Evans Ademilua, full stack developer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How to Scale a Web App as Your Business Grows | Evans Ademilua">
+<meta name="twitter:description" content="How to scale a web app without overspending: signs you need to scale, the fixes to try first, caching, database tuning, background jobs and when to add servers.">
+<meta name="twitter:image" content="https://evansademilua.vercel.app/images/og-image.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://evansademilua.vercel.app/#website","url":"https://evansademilua.vercel.app/","name":"Evans Ademilua","description":"Evans Ademilua, also known as Evans Large and Olufemi Evans Ademilua, is a full stack software developer, cybersecurity enthusiast and the CEO of Large Technologies, based in Lagos, Nigeria and working with clients worldwide. Top Rated on Upwork with 5-star client reviews, he builds websites, web apps, AI chatbots and agents, workflow automation, booking systems, client portals, dashboards, online stores, mobile and desktop apps and browser games for small businesses and startups, and runs his own apps including Presenter, a video editor and an audio studio.","inLanguage":"en","publisher":{"@id":"https://evansademilua.vercel.app/#person"}},{"@type":"Person","@id":"https://evansademilua.vercel.app/#person","name":"Evans Ademilua","alternateName":["Olufemi Ademilua","Olufemi Evans Ademilua","Evans Large"],"url":"https://evansademilua.vercel.app/","image":"https://evansademilua.vercel.app/images/evans-headshot.jpg","jobTitle":"Full Stack Software Developer, CEO of Large Technologies","description":"Evans Ademilua, also known as Evans Large and Olufemi Evans Ademilua, is a full stack software developer, cybersecurity enthusiast and the CEO of Large Technologies, based in Lagos, Nigeria and working with clients worldwide. Top Rated on Upwork with 5-star client reviews, he builds websites, web apps, AI chatbots and agents, workflow automation, booking systems, client portals, dashboards, online stores, mobile and desktop apps and browser games for small businesses and startups, and runs his own apps including Presenter, a video editor and an audio studio.","address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"worksFor":{"@id":"https://evansademilua.vercel.app/#org"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Obafemi Awolowo University"},"knowsAbout":["Full-stack web development","Web development","Web design","Video, PDF, image and QR code tools","Python","FastAPI","React","Next.js","TypeScript","PostgreSQL","Supabase","Workflow automation","n8n","Zapier","Make.com","LLM and AI integration","AI agents","AI chatbots","Bubble.io","Client portals","Booking systems","Dashboards","E-commerce","Payment integration","Mobile app development","Desktop app development","Electron","Browser games","Chrome extensions","API integration","Cybersecurity","Website design","SaaS and MVP development"],"sameAs":["https://www.linkedin.com/in/evansademilua","https://www.upwork.com/freelancers/~018567da5396e7b2fe","https://github.com/Evansrite1"]},{"@type":"Organization","@id":"https://evansademilua.vercel.app/#org","name":"Large Technologies","url":"https://evansademilua.vercel.app/","logo":"https://evansademilua.vercel.app/favicon-192.png","founder":{"@id":"https://evansademilua.vercel.app/#person"},"description":"Software studio led by Evans Ademilua that builds websites, web apps, AI automation, booking systems, client portals and dashboards for businesses worldwide.","sameAs":["https://www.linkedin.com/in/evansademilua","https://www.upwork.com/freelancers/~018567da5396e7b2fe","https://github.com/Evansrite1"]},{"@type":"ProfessionalService","@id":"https://evansademilua.vercel.app/#service","name":"Large Technologies: software development by Evans Ademilua","url":"https://evansademilua.vercel.app/","image":"https://evansademilua.vercel.app/images/og-image.jpg","provider":{"@id":"https://evansademilua.vercel.app/#person"},"parentOrganization":{"@id":"https://evansademilua.vercel.app/#org"},"address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"areaServed":"Worldwide","knowsLanguage":"en","serviceType":["Website design and development","Web app and SaaS development","AI chatbots and AI agents","Workflow and business automation (n8n, Zapier, Make)","Booking and appointment systems","Client portals and membership platforms","Custom dashboards and internal tools","E-commerce and payment integration","Mobile and desktop app development","Browser game development","Chrome extensions and API integrations","Website redesign and speed optimization"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"What Evans builds","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website design and development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Web app and SaaS development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI chatbots and AI agents"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Workflow and business automation (n8n, Zapier, Make)"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Booking and appointment systems"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Client portals and membership platforms"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Custom dashboards and internal tools"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"E-commerce and payment integration"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Mobile and desktop app development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Browser game development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Chrome extensions and API integrations"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website redesign and speed optimization"}}]}},{"@type":"BlogPosting","@id":"https://evansademilua.vercel.app/blog/scale-a-web-app/#article","headline":"How to Scale a Web App as Your Business Grows","description":"How to scale a web app without overspending: signs you need to scale, the fixes to try first, caching, database tuning, background jobs and when to add servers.","url":"https://evansademilua.vercel.app/blog/scale-a-web-app/","mainEntityOfPage":"https://evansademilua.vercel.app/blog/scale-a-web-app/","datePublished":"2026-12-10","dateModified":"2026-12-10","author":{"@id":"https://evansademilua.vercel.app/#person"},"publisher":{"@id":"https://evansademilua.vercel.app/#org"},"image":"https://evansademilua.vercel.app/images/og-image.jpg","articleSection":"Apps and systems","keywords":"scale a web app, how to scale a web application, web app performance, web app scalability, database performance, caching, cdn, web app development, build a web app, saas development, custom web application, custom web application development cost","wordCount":1168,"inLanguage":"en","isPartOf":{"@id":"https://evansademilua.vercel.app/blog/#blog"},"about":"Apps and systems","timeRequired":"PT5M","speakable":{"@type":"SpeakableSpecification","cssSelector":[".bl-lead",".bl-body > p:first-of-type","#key-takeaways + ul"]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://evansademilua.vercel.app/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://evansademilua.vercel.app/blog/"},{"@type":"ListItem","position":3,"name":"Apps and systems","item":"https://evansademilua.vercel.app/blog/topic/apps-and-systems/"},{"@type":"ListItem","position":4,"name":"How to Scale a Web App as Your Business Grows","item":"https://evansademilua.vercel.app/blog/scale-a-web-app/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do I know if my web app needs to scale?","acceptedAnswer":{"@type":"Answer","text":"Signs include pages getting slower as users grow, timeouts or errors at busy times, the database running near full capacity, and hosting bills rising faster than usage. Measure first, so you fix the real bottleneck."}},{"@type":"Question","name":"What is the cheapest way to scale a web app?","acceptedAnswer":{"@type":"Answer","text":"Usually fixing slow database queries and adding indexes, then caching repeated work and serving images and files through a CDN. These often give large gains before any extra servers are needed."}},{"@type":"Question","name":"What is the difference between vertical and horizontal scaling?","acceptedAnswer":{"@type":"Answer","text":"Vertical scaling means giving one server more power. Horizontal scaling means adding more servers and sharing the load. Vertical is simpler; horizontal handles larger growth and failures better but needs the app to be designed for it."}},{"@type":"Question","name":"Should I build my app to handle millions of users from day one?","acceptedAnswer":{"@type":"Answer","text":"Rarely. Build cleanly on proven tools, measure as you grow and scale the parts that need it. Over-engineering for traffic you may never get wastes money and slows you down."}}]}]}</script>
+</head>
+<body>
+<div class="wrap">
+  <header class="site">
+    <a class="mark" href="/"><span class="name">Evans Ademilua</span></a>
+    <nav class="site" aria-label="Main">
+      <a href="/work/">Previous works</a>
+      <a href="/tools/">Tools</a>
+      <a href="/#book" class="nav-cta">Book a free call</a>
+    </nav>
+  </header>
+  <main id="main" class="bl-main">
+    <nav class="bl-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>/</span> <a href="/blog/">Blog</a> <span>/</span> <a href="/blog/topic/apps-and-systems/">Apps and systems</a></nav>
+    <article class="bl-article" style="--c:#9b6bff">
+      <header class="bl-head">
+        <span class="bl-cat">Apps and systems</span>
+        <h1>How to Scale a Web App as Your Business Grows</h1>
+        <p class="bl-lead">How to scale a web app without overspending: signs you need to scale, the fixes to try first, caching, database tuning, background jobs and when to add servers.</p>
+        <p class="bl-by"><img src="/images/evans-headshot-320.jpg" alt="" width="40" height="40"><span><b>Evans Ademilua</b><br>10 December 2026 &middot; 5 min read</span></p>
+      </header>
+      <div class="bl-layout">
+        <aside class="bl-toc" aria-label="In this article"><b>In this article</b><ol><li><a href="#how-do-you-know-your-web-app-needs-to-scale">How do you know your web app needs to scale?</a></li><li><a href="#what-should-you-fix-first-when-scaling-a-web-app">What should you fix first when scaling a web app?</a></li><li><a href="#why-is-the-database-usually-the-first-bottleneck">Why is the database usually the first bottleneck?</a></li><li><a href="#how-does-caching-help-a-web-app-scale">How does caching help a web app scale?</a></li><li><a href="#what-are-background-jobs-and-why-do-they-matter">What are background jobs, and why do they matter?</a></li><li><a href="#vertical-vs-horizontal-scaling-which-do-you-need">Vertical vs horizontal scaling: which do you need?</a></li><li><a href="#how-do-you-avoid-over-engineering">How do you avoid over-engineering?</a></li><li><a href="#key-takeaways">Key takeaways</a></li></ol></aside>
+        <div class="bl-body"><p>To scale a web app, measure where it actually slows down, then fix bottlenecks in order of cost: optimise slow database queries and add indexes first, cache repeated work, move heavy tasks into background jobs, serve files through a CDN, and only then add bigger or more servers. Most small business apps hit a database problem long before they need more machines.</p>
+<p>Scaling is a good problem to have, but it is easy to spend money in the wrong place. This guide gives you the order that usually works and the questions to ask your developer.</p>
+<h2 id="how-do-you-know-your-web-app-needs-to-scale">How do you know your web app needs to scale?</h2>
+<p>Your app needs attention when pages slow down as users increase, errors or timeouts appear at busy times, the database or server runs near full capacity, or hosting costs grow faster than your user numbers. Measure before changing anything.</p>
+<p>Things to measure:</p>
+<ul>
+<li><strong>Response times</strong> for key pages and API endpoints, especially the slowest few percent of requests, not just the average.</li>
+<li><strong>Error rates</strong> at peak times.</li>
+<li><strong>Database load:</strong> CPU, memory, connections and the slowest queries.</li>
+<li><strong>Server load:</strong> CPU and memory during busy periods.</li>
+<li><strong>Background tasks:</strong> how long queued jobs wait.</li>
+</ul>
+<p>Most hosting platforms and databases include monitoring that shows these. If yours does not, adding it is step zero.</p>
+<h2 id="what-should-you-fix-first-when-scaling-a-web-app">What should you fix first when scaling a web app?</h2>
+<p>Fix the cheapest, highest-impact problems first: slow queries and missing indexes, then repeated work that can be cached, then heavy tasks that block requests. This order often removes the need for expensive infrastructure changes.</p>
+<table>
+<thead>
+<tr>
+<th>Step</th>
+<th>What it means</th>
+<th>Typical effort</th>
+<th>Typical impact</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1. Fix slow queries and add indexes</td>
+<td>Make the database find data efficiently</td>
+<td>Low</td>
+<td>Often very high</td>
+</tr>
+<tr>
+<td>2. Remove repeated queries</td>
+<td>Avoid loading the same data many times per page</td>
+<td>Low to medium</td>
+<td>High</td>
+</tr>
+<tr>
+<td>3. Cache results</td>
+<td>Store answers to common questions for reuse</td>
+<td>Medium</td>
+<td>High for read-heavy apps</td>
+</tr>
+<tr>
+<td>4. Serve files via a CDN</td>
+<td>Images, scripts and downloads from servers near users</td>
+<td>Low</td>
+<td>High for global users</td>
+</tr>
+<tr>
+<td>5. Background jobs</td>
+<td>Send emails, generate reports and process files outside the request</td>
+<td>Medium</td>
+<td>Faster pages, fewer timeouts</td>
+</tr>
+<tr>
+<td>6. Scale up</td>
+<td>Give the server or database more power</td>
+<td>Low</td>
+<td>Quick but has a ceiling</td>
+</tr>
+<tr>
+<td>7. Scale out</td>
+<td>Add more servers behind a load balancer; add read replicas</td>
+<td>Medium to high</td>
+<td>Handles large growth and failures</td>
+</tr>
+</tbody>
+</table>
+<h2 id="why-is-the-database-usually-the-first-bottleneck">Why is the database usually the first bottleneck?</h2>
+<p>Because nearly every page asks the database for something, and small inefficiencies multiply as data grows. A query that took milliseconds with a thousand records can take seconds with a million if it lacks an index.</p>
+<p>Common database fixes:</p>
+<ol>
+<li><strong>Add indexes</strong> on columns used for searching, filtering, joining and sorting.</li>
+<li><strong>Fetch only what is needed:</strong> specific columns and a limited number of rows, with pagination.</li>
+<li><strong>Avoid the "N+1" pattern,</strong> where a page runs one query per item in a list instead of one query for the whole list.</li>
+<li><strong>Use connection pooling,</strong> especially with serverless functions that open many short connections.</li>
+<li><strong>Archive old data</strong> that is rarely read.</li>
+<li><strong>Add read replicas</strong> for heavy reporting so it does not slow down everyday use.</li>
+</ol>
+<p>If your app uses row-level security, index the columns the policies check, so permission checks stay fast as data grows. My guide to <a href="/blog/row-level-security-explained/">row-level security explained</a> covers how those policies work.</p>
+<h2 id="how-does-caching-help-a-web-app-scale">How does caching help a web app scale?</h2>
+<p>Caching stores the result of expensive work so the next request can reuse it instead of repeating it. Done well, it cuts database load and speeds up pages dramatically, especially for data that many people read and few people change.</p>
+<p>Where caching helps:</p>
+<ul>
+<li>Public pages that look the same for every visitor.</li>
+<li>Dashboards and reports that can be a few minutes old.</li>
+<li>Results from slow third-party APIs, such as exchange rates or product feeds.</li>
+<li>Configuration and reference data that rarely changes.</li>
+</ul>
+<p>Where to be careful: anything personal or permission-sensitive. A cache must never show one user's data to another, so private data needs per-user caching or none at all.</p>
+<h2 id="what-are-background-jobs-and-why-do-they-matter">What are background jobs, and why do they matter?</h2>
+<p>Background jobs move slow work, such as sending emails, generating PDFs, resizing images or syncing with other systems, out of the web request and into a queue processed separately. Users get a fast response while the work finishes behind the scenes.</p>
+<p>For example, instead of making a user wait while a weekly report is built and emailed, the app confirms "your report is being prepared" and a worker builds it. That one change often removes timeouts at busy times. Serverless functions and queues suit this well; my guide to <a href="/blog/serverless-explained/">serverless explained</a> describes how.</p>
+<h2 id="vertical-vs-horizontal-scaling-which-do-you-need">Vertical vs horizontal scaling: which do you need?</h2>
+<p>Vertical scaling (a bigger server) is the quickest fix and suits most small apps for a long time. Horizontal scaling (more servers sharing the load) handles larger growth and server failures, but the app must be designed so any server can handle any request.</p>
+<p>To be ready for horizontal scaling when you need it:</p>
+<ul>
+<li>Store sessions and uploads outside the individual server (in a database, cache or object storage).</li>
+<li>Keep servers interchangeable, with configuration in environment settings.</li>
+<li>Put a load balancer in front, which most managed platforms provide.</li>
+<li>Make background jobs safe to run on any worker.</li>
+</ul>
+<p>Managed platforms such as Vercel and Supabase handle much of this automatically. The <a href="/work/sky-team-ife/">Sky Team Ife operations dashboard</a> runs on that pairing, which lets a multi-location organization grow its usage without anyone managing servers.</p>
+<h2 id="how-do-you-avoid-over-engineering">How do you avoid over-engineering?</h2>
+<p>Build on proven tools, keep the design clean, measure as you grow, and scale the part that is actually under pressure. Designing for millions of users before you have hundreds adds cost and complexity that slows down the features customers need.</p>
+<p>A sensible approach for a growing small business app:</p>
+<ol>
+<li>Start with a managed database and hosting platform.</li>
+<li>Add monitoring and alerts from launch.</li>
+<li>Review the slowest queries and pages every month as usage grows.</li>
+<li>Load-test before big launches or marketing pushes.</li>
+<li>Make larger changes only when measurements show a clear need.</li>
+</ol>
+<p>I'm Evans Ademilua (Evans Large), a full stack developer and CEO of Large Technologies. In my experience, the apps that scale smoothly are the ones built on clean data design, not the ones with the most complicated infrastructure.</p>
+<h2 id="key-takeaways">Key takeaways</h2>
+<ul>
+<li>Measure first: response times, error rates, database and server load.</li>
+<li>Fix slow queries and add indexes before buying more servers.</li>
+<li>Cache shared data, move slow work to background jobs and serve files via a CDN.</li>
+<li>Scale up first; prepare the app to scale out when growth demands it.</li>
+<li>Avoid building for imaginary traffic; scale the part that is under real pressure.</li>
+</ul>
+<p>If your app is slowing down as you grow, or you want to plan a new one that can grow cleanly, <a href="/#book">book a free call</a>.</p><section class="bl-faq" aria-labelledby="faq-h"><h2 id="faq-h">Questions people ask</h2><details><summary>How do I know if my web app needs to scale?</summary><p>Signs include pages getting slower as users grow, timeouts or errors at busy times, the database running near full capacity, and hosting bills rising faster than usage. Measure first, so you fix the real bottleneck.</p></details><details><summary>What is the cheapest way to scale a web app?</summary><p>Usually fixing slow database queries and adding indexes, then caching repeated work and serving images and files through a CDN. These often give large gains before any extra servers are needed.</p></details><details><summary>What is the difference between vertical and horizontal scaling?</summary><p>Vertical scaling means giving one server more power. Horizontal scaling means adding more servers and sharing the load. Vertical is simpler; horizontal handles larger growth and failures better but needs the app to be designed for it.</p></details><details><summary>Should I build my app to handle millions of users from day one?</summary><p>Rarely. Build cleanly on proven tools, measure as you grow and scale the parts that need it. Over-engineering for traffic you may never get wastes money and slows you down.</p></details></section>
+          <section class="bl-author">
+            <img src="/images/evans-headshot-320.jpg" alt="Evans Ademilua" width="88" height="88" loading="lazy">
+            <div><b>Written by Evans Ademilua</b><p>Full stack software developer, cybersecurity enthusiast and CEO of Large Technologies. Top Rated on Upwork. I build websites, web apps, AI automation and apps for businesses worldwide.</p>
+            <p><a href="/work/">See my work</a> &nbsp;|&nbsp; <a href="https://www.upwork.com/freelancers/~018567da5396e7b2fe" target="_blank" rel="noopener">Upwork reviews</a> &nbsp;|&nbsp; <a href="https://www.linkedin.com/in/evansademilua" target="_blank" rel="noopener">LinkedIn</a></p></div>
+          </section>
+          <section class="bl-cta"><h2>Want this built for your business?</h2><p>Tell me what you need. I will reply fast with a clear plan and a price that fits your budget.</p><a class="btn primary" href="/#book">Book a free call</a></section>
+        </div>
+      </div>
+    </article>
+    <section class="bl-related" aria-label="More articles"><h2>Keep reading</h2><div class="bl-grid"><a class="bl-card" href="/blog/saas-development-guide/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>SaaS Development Guide: Build, Bill and Launch in 2026</b><span class="bl-desc">A plain SaaS development guide for founders: architecture, multi-tenant data, subscription billing, launch steps, and what drives SaaS development cost.</span><span class="bl-meta">7 min read</span></a><a class="bl-card" href="/blog/custom-software-vs-off-the-shelf/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>Custom Software vs Off-the-Shelf for Small Business</b><span class="bl-desc">Custom software vs off-the-shelf tools for small business: CRM, ERP, inventory, school, church and property management, and when a custom build pays off.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/bubble-developer-guide/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>Bubble Developer Guide: Build, Fix or Move Your App</b><span class="bl-desc">A Bubble developer&#x27;s guide for founders: when Bubble.io fits, how to fix a slow or broken Bubble app, what to watch on cost, and when to move to custom code.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/supabase-vs-firebase/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>Supabase vs Firebase: Which Backend Fits Your App?</b><span class="bl-desc">Supabase vs Firebase compared in plain words: databases, logins, security rules, pricing models, lock-in and which backend suits your business app or MVP.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/postgres-vs-mysql/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>Postgres vs MySQL: Which Database for Your Business App?</b><span class="bl-desc">PostgreSQL vs MySQL compared in plain words: features, speed, hosting, security and cost, plus a simple guide to which database suits your business app.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/no-code-limitations/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>No-Code Limitations: 9 Signs You Have Outgrown It</b><span class="bl-desc">The real limitations of no-code tools for business apps and websites, the signs you have outgrown them, and how to plan the next step without losing work.</span><span class="bl-meta">5 min read</span></a></div></section>
+  </main>
+  <footer class="bl-foot">
+    <span>Evans Ademilua, Large Technologies</span>
+    <span><a href="/">Home</a> &nbsp;|&nbsp; <a href="/blog/">Blog</a> &nbsp;|&nbsp; <a href="/work/">Previous works</a> &nbsp;|&nbsp; <a href="/tools/">Tools</a></span>
+  </footer>
+</div>
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>

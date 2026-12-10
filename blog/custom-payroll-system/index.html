@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Custom Payroll System: When It Makes Sense to Build | Evans Ademilua</title>
+<meta name="description" content="A custom payroll system calculates pay, deductions and payslips around your own rules. Learn when building beats payroll software and how to plan it safely.">
+<meta name="theme-color" content="#f7f4ef">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Evans Ademilua blog" href="/blog/feed.xml">
+<link rel="stylesheet" href="/css/site.css">
+<link rel="stylesheet" href="/css/blog.css">
+<script src="/js/theme.js"></script>
+<script src="/js/cursor.js" defer></script>
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://evansademilua.vercel.app/blog/custom-payroll-system/">
+<meta name="author" content="Evans Ademilua">
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2026-12-10">
+<meta property="article:author" content="Evans Ademilua">
+<meta property="og:site_name" content="Evans Ademilua">
+<meta property="og:title" content="Custom Payroll System: When It Makes Sense to Build | Evans Ademilua">
+<meta property="og:description" content="A custom payroll system calculates pay, deductions and payslips around your own rules. Learn when building beats payroll software and how to plan it safely.">
+<meta property="og:url" content="https://evansademilua.vercel.app/blog/custom-payroll-system/">
+<meta property="og:image" content="https://evansademilua.vercel.app/images/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Evans Ademilua, full stack developer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Custom Payroll System: When It Makes Sense to Build | Evans Ademilua">
+<meta name="twitter:description" content="A custom payroll system calculates pay, deductions and payslips around your own rules. Learn when building beats payroll software and how to plan it safely.">
+<meta name="twitter:image" content="https://evansademilua.vercel.app/images/og-image.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://evansademilua.vercel.app/#website","url":"https://evansademilua.vercel.app/","name":"Evans Ademilua","description":"Evans Ademilua, also known as Evans Large and Olufemi Evans Ademilua, is a full stack software developer, cybersecurity enthusiast and the CEO of Large Technologies, based in Lagos, Nigeria and working with clients worldwide. Top Rated on Upwork with 5-star client reviews, he builds websites, web apps, AI chatbots and agents, workflow automation, booking systems, client portals, dashboards, online stores, mobile and desktop apps and browser games for small businesses and startups, and runs his own apps including Presenter, a video editor and an audio studio.","inLanguage":"en","publisher":{"@id":"https://evansademilua.vercel.app/#person"}},{"@type":"Person","@id":"https://evansademilua.vercel.app/#person","name":"Evans Ademilua","alternateName":["Olufemi Ademilua","Olufemi Evans Ademilua","Evans Large"],"url":"https://evansademilua.vercel.app/","image":"https://evansademilua.vercel.app/images/evans-headshot.jpg","jobTitle":"Full Stack Software Developer, CEO of Large Technologies","description":"Evans Ademilua, also known as Evans Large and Olufemi Evans Ademilua, is a full stack software developer, cybersecurity enthusiast and the CEO of Large Technologies, based in Lagos, Nigeria and working with clients worldwide. Top Rated on Upwork with 5-star client reviews, he builds websites, web apps, AI chatbots and agents, workflow automation, booking systems, client portals, dashboards, online stores, mobile and desktop apps and browser games for small businesses and startups, and runs his own apps including Presenter, a video editor and an audio studio.","address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"worksFor":{"@id":"https://evansademilua.vercel.app/#org"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Obafemi Awolowo University"},"knowsAbout":["Full-stack web development","Web development","Web design","Video, PDF, image and QR code tools","Python","FastAPI","React","Next.js","TypeScript","PostgreSQL","Supabase","Workflow automation","n8n","Zapier","Make.com","LLM and AI integration","AI agents","AI chatbots","Bubble.io","Client portals","Booking systems","Dashboards","E-commerce","Payment integration","Mobile app development","Desktop app development","Electron","Browser games","Chrome extensions","API integration","Cybersecurity","Website design","SaaS and MVP development"],"sameAs":["https://www.linkedin.com/in/evansademilua","https://www.upwork.com/freelancers/~018567da5396e7b2fe","https://github.com/Evansrite1"]},{"@type":"Organization","@id":"https://evansademilua.vercel.app/#org","name":"Large Technologies","url":"https://evansademilua.vercel.app/","logo":"https://evansademilua.vercel.app/favicon-192.png","founder":{"@id":"https://evansademilua.vercel.app/#person"},"description":"Software studio led by Evans Ademilua that builds websites, web apps, AI automation, booking systems, client portals and dashboards for businesses worldwide.","sameAs":["https://www.linkedin.com/in/evansademilua","https://www.upwork.com/freelancers/~018567da5396e7b2fe","https://github.com/Evansrite1"]},{"@type":"ProfessionalService","@id":"https://evansademilua.vercel.app/#service","name":"Large Technologies: software development by Evans Ademilua","url":"https://evansademilua.vercel.app/","image":"https://evansademilua.vercel.app/images/og-image.jpg","provider":{"@id":"https://evansademilua.vercel.app/#person"},"parentOrganization":{"@id":"https://evansademilua.vercel.app/#org"},"address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"areaServed":"Worldwide","knowsLanguage":"en","serviceType":["Website design and development","Web app and SaaS development","AI chatbots and AI agents","Workflow and business automation (n8n, Zapier, Make)","Booking and appointment systems","Client portals and membership platforms","Custom dashboards and internal tools","E-commerce and payment integration","Mobile and desktop app development","Browser game development","Chrome extensions and API integrations","Website redesign and speed optimization"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"What Evans builds","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website design and development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Web app and SaaS development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI chatbots and AI agents"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Workflow and business automation (n8n, Zapier, Make)"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Booking and appointment systems"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Client portals and membership platforms"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Custom dashboards and internal tools"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"E-commerce and payment integration"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Mobile and desktop app development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Browser game development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Chrome extensions and API integrations"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website redesign and speed optimization"}}]}},{"@type":"BlogPosting","@id":"https://evansademilua.vercel.app/blog/custom-payroll-system/#article","headline":"Custom Payroll System: When It Makes Sense to Build","description":"A custom payroll system calculates pay, deductions and payslips around your own rules. Learn when building beats payroll software and how to plan it safely.","url":"https://evansademilua.vercel.app/blog/custom-payroll-system/","mainEntityOfPage":"https://evansademilua.vercel.app/blog/custom-payroll-system/","datePublished":"2026-12-10","dateModified":"2026-12-10","author":{"@id":"https://evansademilua.vercel.app/#person"},"publisher":{"@id":"https://evansademilua.vercel.app/#org"},"image":"https://evansademilua.vercel.app/images/og-image.jpg","articleSection":"Apps and systems","keywords":"custom payroll system, payroll software for small business, payroll management system, custom payroll software development, hr management system, custom web application, custom web application development cost, process automation for small business, workflow automation, automate payslips, admin dashboard development, api integration cost, api integration for payment","wordCount":1056,"inLanguage":"en","isPartOf":{"@id":"https://evansademilua.vercel.app/blog/#blog"},"about":"Apps and systems","timeRequired":"PT5M","speakable":{"@type":"SpeakableSpecification","cssSelector":[".bl-lead",".bl-body > p:first-of-type","#key-takeaways + ul"]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://evansademilua.vercel.app/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://evansademilua.vercel.app/blog/"},{"@type":"ListItem","position":3,"name":"Apps and systems","item":"https://evansademilua.vercel.app/blog/topic/apps-and-systems/"},{"@type":"ListItem","position":4,"name":"Custom Payroll System: When It Makes Sense to Build","item":"https://evansademilua.vercel.app/blog/custom-payroll-system/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Should a small business build its own payroll system?","acceptedAnswer":{"@type":"Answer","text":"Usually not at first. Established payroll software handles tax rules and filings for many countries. A custom payroll system makes sense when your pay rules are unusual, you pay many contractors or shift workers with complex rates, or you need payroll tightly linked to your own operations data."}},{"@type":"Question","name":"What does a payroll system calculate?","acceptedAnswer":{"@type":"Answer","text":"It calculates gross pay from salaries, hours, overtime, commissions and bonuses, then applies deductions such as tax, pension or social contributions and loans, and produces net pay, payslips and reports."}},{"@type":"Question","name":"Can a custom payroll system pay staff automatically?","acceptedAnswer":{"@type":"Answer","text":"It can prepare payment files or connect to a bank or payment provider API so that approved salaries are sent in a batch. Most businesses keep a human approval step before money moves."}},{"@type":"Question","name":"How do I keep a payroll system accurate?","acceptedAnswer":{"@type":"Answer","text":"Test it against real past payrolls, have an accountant review the rules, keep an audit log of every change, and run the new and old methods side by side for at least one or two pay periods."}}]}]}</script>
+</head>
+<body>
+<div class="wrap">
+  <header class="site">
+    <a class="mark" href="/"><span class="name">Evans Ademilua</span></a>
+    <nav class="site" aria-label="Main">
+      <a href="/work/">Previous works</a>
+      <a href="/tools/">Tools</a>
+      <a href="/#book" class="nav-cta">Book a free call</a>
+    </nav>
+  </header>
+  <main id="main" class="bl-main">
+    <nav class="bl-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>/</span> <a href="/blog/">Blog</a> <span>/</span> <a href="/blog/topic/apps-and-systems/">Apps and systems</a></nav>
+    <article class="bl-article" style="--c:#9b6bff">
+      <header class="bl-head">
+        <span class="bl-cat">Apps and systems</span>
+        <h1>Custom Payroll System: When It Makes Sense to Build</h1>
+        <p class="bl-lead">A custom payroll system calculates pay, deductions and payslips around your own rules. Learn when building beats payroll software and how to plan it safely.</p>
+        <p class="bl-by"><img src="/images/evans-headshot-320.jpg" alt="" width="40" height="40"><span><b>Evans Ademilua</b><br>10 December 2026 &middot; 5 min read</span></p>
+      </header>
+      <div class="bl-layout">
+        <aside class="bl-toc" aria-label="In this article"><b>In this article</b><ol><li><a href="#what-does-a-payroll-system-actually-do">What does a payroll system actually do?</a></li><li><a href="#when-does-a-custom-payroll-system-make-sense">When does a custom payroll system make sense?</a></li><li><a href="#payroll-software-vs-a-custom-build">Payroll software vs a custom build</a></li><li><a href="#what-are-the-risks-of-building-payroll-yourself">What are the risks of building payroll yourself?</a></li><li><a href="#which-features-should-a-custom-payroll-system-include">Which features should a custom payroll system include?</a></li><li><a href="#how-does-payroll-connect-to-the-rest-of-the-business">How does payroll connect to the rest of the business?</a></li><li><a href="#how-do-i-plan-a-custom-payroll-project">How do I plan a custom payroll project?</a></li><li><a href="#mistakes-to-avoid">Mistakes to avoid</a></li><li><a href="#key-takeaways">Key takeaways</a></li></ol></aside>
+        <div class="bl-body"><p>A custom payroll system is software built around your own pay rules to calculate gross pay, deductions, net pay and payslips, instead of bending your business to fit a standard payroll product. For most small businesses, ready made payroll software is the safer first choice. Building makes sense in specific situations, and this guide explains what they are, what a payroll system must do, and how to build one without putting anyone's salary at risk.</p>
+<h2 id="what-does-a-payroll-system-actually-do">What does a payroll system actually do?</h2>
+<p>A payroll system turns work data into correct payments and records. It takes who worked, how much, at what rate, then applies deductions and produces payslips, payment instructions and reports.</p>
+<p>The usual flow each pay period:</p>
+<ol>
+<li>Collect inputs: salaries, hours, overtime, commissions, bonuses, leave</li>
+<li>Calculate gross pay for each person</li>
+<li>Apply deductions: income tax, social or pension contributions, loans, advances</li>
+<li>Calculate net pay</li>
+<li>Produce payslips</li>
+<li>Create a payment batch or bank file</li>
+<li>Produce reports for accounts and for tax filings</li>
+<li>Lock the period so nobody edits it afterwards</li>
+</ol>
+<h2 id="when-does-a-custom-payroll-system-make-sense">When does a custom payroll system make sense?</h2>
+<p>Build custom when your pay rules are too unusual for standard software, when you need payroll joined to your own operations data, or when you run payroll as part of a product for other businesses.</p>
+<p>Situations where I would seriously consider a custom build:</p>
+<ul>
+<li><strong>Complex variable pay:</strong> piece rates, per job pay, tiered commissions, tips pooling</li>
+<li><strong>Many contractors or gig workers</strong> paid per task from your own app</li>
+<li><strong>Several countries or currencies</strong> where no single product covers everyone well</li>
+<li><strong>Payroll tied to operations,</strong> for example pay calculated from jobs completed in a field service app</li>
+<li><strong>You are building an HR or workforce SaaS</strong> and payroll is a feature you sell</li>
+</ul>
+<p>If none of these apply, use a reputable payroll product and spend your budget elsewhere.</p>
+<h2 id="payroll-software-vs-a-custom-build">Payroll software vs a custom build</h2>
+<table>
+<thead>
+<tr>
+<th>Factor</th>
+<th>Payroll software</th>
+<th>Custom payroll system</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Speed to start</td>
+<td>Days</td>
+<td>Weeks to months</td>
+</tr>
+<tr>
+<td>Tax rule updates</td>
+<td>Handled by the vendor (in supported countries)</td>
+<td>Your responsibility</td>
+</tr>
+<tr>
+<td>Fit to unusual pay rules</td>
+<td>Limited</td>
+<td>Exact</td>
+</tr>
+<tr>
+<td>Link to your own data</td>
+<td>Through exports or integrations</td>
+<td>Built in</td>
+</tr>
+<tr>
+<td>Cost pattern</td>
+<td>Monthly, often per employee</td>
+<td>Build cost plus maintenance</td>
+</tr>
+<tr>
+<td>Risk if rules change</td>
+<td>Lower</td>
+<td>Higher unless maintained</td>
+</tr>
+</tbody>
+</table>
+<p>A common middle path is a custom "pay calculation" layer that works out variable pay from your operations data and then hands clean numbers to standard payroll software for tax and filing.</p>
+<h2 id="what-are-the-risks-of-building-payroll-yourself">What are the risks of building payroll yourself?</h2>
+<p>The main risks are wrong tax calculations, missed rule changes and errors that people notice in their bank accounts. Payroll mistakes damage trust quickly and can lead to penalties.</p>
+<p>How to reduce those risks:</p>
+<ul>
+<li>Have a qualified accountant or payroll specialist define and sign off the rules</li>
+<li>Keep tax tables and rates as data that can be updated, not hard coded</li>
+<li>Test against several real past pay periods and match every figure</li>
+<li>Run old and new methods side by side before switching</li>
+<li>Keep a full audit log of inputs, calculations and approvals</li>
+<li>Never let money move without a human approval step</li>
+</ul>
+<h2 id="which-features-should-a-custom-payroll-system-include">Which features should a custom payroll system include?</h2>
+<p>Include the features that make payroll correct, traceable and easy to approve. Fancy charts can wait.</p>
+<p><strong>Essential</strong></p>
+<ul>
+<li>Employee pay profiles (rate, type, bank details stored securely, tax codes)</li>
+<li>Input screens or imports for hours, jobs and adjustments</li>
+<li>A calculation engine with clear, testable rules</li>
+<li>Payslip generation as PDF</li>
+<li>Approval workflow with locking of closed periods</li>
+<li>Reports for accounting</li>
+<li>Role based access so only the right people see pay data</li>
+</ul>
+<p><strong>Useful next</strong></p>
+<ul>
+<li>Self service payslips in an employee portal</li>
+<li>Automatic payment batches through a bank or provider API</li>
+<li>Year end summaries</li>
+<li>Alerts for unusual changes, such as a pay jump above a set percentage</li>
+</ul>
+<p>Payslip design is a small but visible detail. I built an invoice and receipt maker with 51 designs that you can try in my <a href="/tools/">tools</a>; the same care for clear, readable documents applies to payslips.</p>
+<h2 id="how-does-payroll-connect-to-the-rest-of-the-business">How does payroll connect to the rest of the business?</h2>
+<p>Payroll is most useful when its inputs arrive automatically from the systems where work is recorded: attendance, shifts, jobs completed or sales made. Retyping hours from one system into another is where most payroll errors start.</p>
+<p>Typical connections:</p>
+<ul>
+<li>Attendance or time tracking (see my guide to an <a href="/blog/hr-management-system/">HR management system</a>)</li>
+<li>Job or task completion in a field app</li>
+<li>Sales or commission data from a CRM or POS</li>
+<li>Accounting software for journal entries</li>
+<li>Bank or payment providers for payouts</li>
+</ul>
+<p>If you are automating the documents around payroll, like payslip emails and reminders, my article on how to <a href="/blog/automate-invoices-and-emails/">automate invoices and emails</a> shows the approach.</p>
+<h2 id="how-do-i-plan-a-custom-payroll-project">How do I plan a custom payroll project?</h2>
+<p>Plan payroll more carefully than almost any other system, because every error lands in someone's pocket.</p>
+<ol>
+<li><strong>Document every pay rule</strong> with real examples and edge cases.</li>
+<li><strong>Get the rules reviewed</strong> by an accountant familiar with your country.</li>
+<li><strong>Collect three to six past pay periods</strong> as test data.</li>
+<li><strong>Design the approval flow:</strong> who prepares, who checks, who releases payment.</li>
+<li><strong>Build the calculation engine first</strong> and test it before building screens.</li>
+<li><strong>Run in parallel</strong> with your current method until the numbers match.</li>
+<li><strong>Plan maintenance</strong> for rule and rate changes each year.</li>
+</ol>
+<h2 id="mistakes-to-avoid">Mistakes to avoid</h2>
+<ul>
+<li><strong>Hard coding tax rates</strong> that change every year.</li>
+<li><strong>No locked periods,</strong> so last month's payroll can be edited by accident.</li>
+<li><strong>Weak access control</strong> that lets managers see everyone's salary.</li>
+<li><strong>Skipping parallel runs</strong> to save time.</li>
+<li><strong>Building payroll when you only needed a better export</strong> to your accountant.</li>
+</ul>
+<h2 id="key-takeaways">Key takeaways</h2>
+<ul>
+<li>Standard payroll software suits most small businesses at first.</li>
+<li>Build custom for complex variable pay, many contractors or payroll inside your product.</li>
+<li>A blended setup can calculate variable pay custom and file tax through standard software.</li>
+<li>Accountant reviewed rules, audit logs, approvals and parallel runs reduce risk.</li>
+<li>Automatic inputs from attendance, jobs or sales prevent most payroll errors.</li>
+</ul>
+<p>I'm Evans Ademilua (Evans Large), a full stack developer and CEO of Large Technologies. If your pay rules have outgrown your payroll tool, <a href="/#book">book a free call</a> and we can work out whether a custom calculation layer or a full system is the right fit for your budget.</p><section class="bl-faq" aria-labelledby="faq-h"><h2 id="faq-h">Questions people ask</h2><details><summary>Should a small business build its own payroll system?</summary><p>Usually not at first. Established payroll software handles tax rules and filings for many countries. A custom payroll system makes sense when your pay rules are unusual, you pay many contractors or shift workers with complex rates, or you need payroll tightly linked to your own operations data.</p></details><details><summary>What does a payroll system calculate?</summary><p>It calculates gross pay from salaries, hours, overtime, commissions and bonuses, then applies deductions such as tax, pension or social contributions and loans, and produces net pay, payslips and reports.</p></details><details><summary>Can a custom payroll system pay staff automatically?</summary><p>It can prepare payment files or connect to a bank or payment provider API so that approved salaries are sent in a batch. Most businesses keep a human approval step before money moves.</p></details><details><summary>How do I keep a payroll system accurate?</summary><p>Test it against real past payrolls, have an accountant review the rules, keep an audit log of every change, and run the new and old methods side by side for at least one or two pay periods.</p></details></section>
+          <section class="bl-author">
+            <img src="/images/evans-headshot-320.jpg" alt="Evans Ademilua" width="88" height="88" loading="lazy">
+            <div><b>Written by Evans Ademilua</b><p>Full stack software developer, cybersecurity enthusiast and CEO of Large Technologies. Top Rated on Upwork. I build websites, web apps, AI automation and apps for businesses worldwide.</p>
+            <p><a href="/work/">See my work</a> &nbsp;|&nbsp; <a href="https://www.upwork.com/freelancers/~018567da5396e7b2fe" target="_blank" rel="noopener">Upwork reviews</a> &nbsp;|&nbsp; <a href="https://www.linkedin.com/in/evansademilua" target="_blank" rel="noopener">LinkedIn</a></p></div>
+          </section>
+          <section class="bl-cta"><h2>Want this built for your business?</h2><p>Tell me what you need. I will reply fast with a clear plan and a price that fits your budget.</p><a class="btn primary" href="/#book">Book a free call</a></section>
+        </div>
+      </div>
+    </article>
+    <section class="bl-related" aria-label="More articles"><h2>Keep reading</h2><div class="bl-grid"><a class="bl-card" href="/blog/custom-dashboard-small-business/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>Custom Dashboard for Business: What to Track and Build</b><span class="bl-desc">A practical guide to building a custom dashboard for your business: admin dashboards, data dashboards and internal tools, what to track, and what it costs.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/property-management-software/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>Property Management Software for Landlords and Agencies</b><span class="bl-desc">How property management software helps landlords and agencies with rent, tenants, repairs and owner reports, and when a custom system is worth building.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/custom-software-vs-off-the-shelf/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>Custom Software vs Off-the-Shelf for Small Business</b><span class="bl-desc">Custom software vs off-the-shelf tools for small business: CRM, ERP, inventory, school, church and property management, and when a custom build pays off.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/church-management-software/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>Church Management Software: Members, Giving and Events</b><span class="bl-desc">A practical guide to church management software: member records, online giving, events, attendance and follow up, and when a church should build custom.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/booking-system-for-business/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>Booking System for Business: Build, Buy or Blend?</b><span class="bl-desc">How to choose an online booking system for a business: salons, clinics, hotels, gyms and consultants. Scheduling, payments, reminders, and when to build custom.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/hr-management-system/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>HR Management System: What a Small Business Needs</b><span class="bl-desc">An HR management system keeps staff records, leave, attendance, reviews and documents in one secure place. See core modules, build or buy options and steps.</span><span class="bl-meta">5 min read</span></a></div></section>
+  </main>
+  <footer class="bl-foot">
+    <span>Evans Ademilua, Large Technologies</span>
+    <span><a href="/">Home</a> &nbsp;|&nbsp; <a href="/blog/">Blog</a> &nbsp;|&nbsp; <a href="/work/">Previous works</a> &nbsp;|&nbsp; <a href="/tools/">Tools</a></span>
+  </footer>
+</div>
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>

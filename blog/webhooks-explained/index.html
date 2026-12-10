@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Webhooks Explained for Business Owners | Evans Ademilua</title>
+<meta name="description" content="Webhooks explained in plain English: what a webhook is, how it differs from an API, real business examples, safe setup and why webhooks sometimes fail.">
+<meta name="theme-color" content="#f7f4ef">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Evans Ademilua blog" href="/blog/feed.xml">
+<link rel="stylesheet" href="/css/site.css">
+<link rel="stylesheet" href="/css/blog.css">
+<script src="/js/theme.js"></script>
+<script src="/js/cursor.js" defer></script>
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://evansademilua.vercel.app/blog/webhooks-explained/">
+<meta name="author" content="Evans Ademilua">
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2026-12-10">
+<meta property="article:author" content="Evans Ademilua">
+<meta property="og:site_name" content="Evans Ademilua">
+<meta property="og:title" content="Webhooks Explained for Business Owners | Evans Ademilua">
+<meta property="og:description" content="Webhooks explained in plain English: what a webhook is, how it differs from an API, real business examples, safe setup and why webhooks sometimes fail.">
+<meta property="og:url" content="https://evansademilua.vercel.app/blog/webhooks-explained/">
+<meta property="og:image" content="https://evansademilua.vercel.app/images/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Evans Ademilua, full stack developer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Webhooks Explained for Business Owners | Evans Ademilua">
+<meta name="twitter:description" content="Webhooks explained in plain English: what a webhook is, how it differs from an API, real business examples, safe setup and why webhooks sometimes fail.">
+<meta name="twitter:image" content="https://evansademilua.vercel.app/images/og-image.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://evansademilua.vercel.app/#website","url":"https://evansademilua.vercel.app/","name":"Evans Ademilua","description":"Evans Ademilua, also known as Evans Large and Olufemi Evans Ademilua, is a full stack software developer, cybersecurity enthusiast and the CEO of Large Technologies, based in Lagos, Nigeria and working with clients worldwide. Top Rated on Upwork with 5-star client reviews, he builds websites, web apps, AI chatbots and agents, workflow automation, booking systems, client portals, dashboards, online stores, mobile and desktop apps and browser games for small businesses and startups, and runs his own apps including Presenter, a video editor and an audio studio.","inLanguage":"en","publisher":{"@id":"https://evansademilua.vercel.app/#person"}},{"@type":"Person","@id":"https://evansademilua.vercel.app/#person","name":"Evans Ademilua","alternateName":["Olufemi Ademilua","Olufemi Evans Ademilua","Evans Large"],"url":"https://evansademilua.vercel.app/","image":"https://evansademilua.vercel.app/images/evans-headshot.jpg","jobTitle":"Full Stack Software Developer, CEO of Large Technologies","description":"Evans Ademilua, also known as Evans Large and Olufemi Evans Ademilua, is a full stack software developer, cybersecurity enthusiast and the CEO of Large Technologies, based in Lagos, Nigeria and working with clients worldwide. Top Rated on Upwork with 5-star client reviews, he builds websites, web apps, AI chatbots and agents, workflow automation, booking systems, client portals, dashboards, online stores, mobile and desktop apps and browser games for small businesses and startups, and runs his own apps including Presenter, a video editor and an audio studio.","address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"worksFor":{"@id":"https://evansademilua.vercel.app/#org"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Obafemi Awolowo University"},"knowsAbout":["Full-stack web development","Web development","Web design","Video, PDF, image and QR code tools","Python","FastAPI","React","Next.js","TypeScript","PostgreSQL","Supabase","Workflow automation","n8n","Zapier","Make.com","LLM and AI integration","AI agents","AI chatbots","Bubble.io","Client portals","Booking systems","Dashboards","E-commerce","Payment integration","Mobile app development","Desktop app development","Electron","Browser games","Chrome extensions","API integration","Cybersecurity","Website design","SaaS and MVP development"],"sameAs":["https://www.linkedin.com/in/evansademilua","https://www.upwork.com/freelancers/~018567da5396e7b2fe","https://github.com/Evansrite1"]},{"@type":"Organization","@id":"https://evansademilua.vercel.app/#org","name":"Large Technologies","url":"https://evansademilua.vercel.app/","logo":"https://evansademilua.vercel.app/favicon-192.png","founder":{"@id":"https://evansademilua.vercel.app/#person"},"description":"Software studio led by Evans Ademilua that builds websites, web apps, AI automation, booking systems, client portals and dashboards for businesses worldwide.","sameAs":["https://www.linkedin.com/in/evansademilua","https://www.upwork.com/freelancers/~018567da5396e7b2fe","https://github.com/Evansrite1"]},{"@type":"ProfessionalService","@id":"https://evansademilua.vercel.app/#service","name":"Large Technologies: software development by Evans Ademilua","url":"https://evansademilua.vercel.app/","image":"https://evansademilua.vercel.app/images/og-image.jpg","provider":{"@id":"https://evansademilua.vercel.app/#person"},"parentOrganization":{"@id":"https://evansademilua.vercel.app/#org"},"address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"areaServed":"Worldwide","knowsLanguage":"en","serviceType":["Website design and development","Web app and SaaS development","AI chatbots and AI agents","Workflow and business automation (n8n, Zapier, Make)","Booking and appointment systems","Client portals and membership platforms","Custom dashboards and internal tools","E-commerce and payment integration","Mobile and desktop app development","Browser game development","Chrome extensions and API integrations","Website redesign and speed optimization"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"What Evans builds","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website design and development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Web app and SaaS development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI chatbots and AI agents"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Workflow and business automation (n8n, Zapier, Make)"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Booking and appointment systems"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Client portals and membership platforms"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Custom dashboards and internal tools"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"E-commerce and payment integration"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Mobile and desktop app development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Browser game development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Chrome extensions and API integrations"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website redesign and speed optimization"}}]}},{"@type":"BlogPosting","@id":"https://evansademilua.vercel.app/blog/webhooks-explained/#article","headline":"Webhooks Explained for Business Owners","description":"Webhooks explained in plain English: what a webhook is, how it differs from an API, real business examples, safe setup and why webhooks sometimes fail.","url":"https://evansademilua.vercel.app/blog/webhooks-explained/","mainEntityOfPage":"https://evansademilua.vercel.app/blog/webhooks-explained/","datePublished":"2026-12-10","dateModified":"2026-12-10","author":{"@id":"https://evansademilua.vercel.app/#person"},"publisher":{"@id":"https://evansademilua.vercel.app/#org"},"image":"https://evansademilua.vercel.app/images/og-image.jpg","articleSection":"Guides","keywords":"api integration, api integration patterns, api integration for website, api integration for payment, api integration for payment gateway, api integration testing, api integration platforms, api developer, workflow automation, workflow automation tools, process automation for small business, api integration for shopify, api integration engineer","wordCount":1082,"inLanguage":"en","isPartOf":{"@id":"https://evansademilua.vercel.app/blog/#blog"},"about":"Guides","timeRequired":"PT5M","speakable":{"@type":"SpeakableSpecification","cssSelector":[".bl-lead",".bl-body > p:first-of-type","#key-takeaways + ul"]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://evansademilua.vercel.app/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://evansademilua.vercel.app/blog/"},{"@type":"ListItem","position":3,"name":"Guides","item":"https://evansademilua.vercel.app/blog/topic/guides/"},{"@type":"ListItem","position":4,"name":"Webhooks Explained for Business Owners","item":"https://evansademilua.vercel.app/blog/webhooks-explained/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is a webhook in simple terms?","acceptedAnswer":{"@type":"Answer","text":"A webhook is an automatic message one app sends to another the moment something happens, such as a payment succeeding. Instead of your system repeatedly asking \"anything new?\", the other app tells it straight away."}},{"@type":"Question","name":"What is the difference between a webhook and an API?","acceptedAnswer":{"@type":"Answer","text":"An API is a set of doors you can knock on to ask for or change data. A webhook is the other app knocking on your door when an event happens. Most integrations use both."}},{"@type":"Question","name":"Are webhooks secure?","acceptedAnswer":{"@type":"Answer","text":"They can be. A secure setup uses HTTPS, checks the signature the sending app attaches to each webhook, and only trusts the data after verifying it. Without those checks, anyone who finds your webhook address could send fake events."}},{"@type":"Question","name":"Why did my webhook not fire?","acceptedAnswer":{"@type":"Answer","text":"Common reasons are a wrong or test URL, the event type not being selected, your endpoint returning an error, or the sending app pausing deliveries after repeated failures. Check the sending app's delivery log first."}}]}]}</script>
+</head>
+<body>
+<div class="wrap">
+  <header class="site">
+    <a class="mark" href="/"><span class="name">Evans Ademilua</span></a>
+    <nav class="site" aria-label="Main">
+      <a href="/work/">Previous works</a>
+      <a href="/tools/">Tools</a>
+      <a href="/#book" class="nav-cta">Book a free call</a>
+    </nav>
+  </header>
+  <main id="main" class="bl-main">
+    <nav class="bl-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>/</span> <a href="/blog/">Blog</a> <span>/</span> <a href="/blog/topic/guides/">Guides</a></nav>
+    <article class="bl-article" style="--c:#22c4d6">
+      <header class="bl-head">
+        <span class="bl-cat">Guides</span>
+        <h1>Webhooks Explained for Business Owners</h1>
+        <p class="bl-lead">Webhooks explained in plain English: what a webhook is, how it differs from an API, real business examples, safe setup and why webhooks sometimes fail.</p>
+        <p class="bl-by"><img src="/images/evans-headshot-320.jpg" alt="" width="40" height="40"><span><b>Evans Ademilua</b><br>10 December 2026 &middot; 5 min read</span></p>
+      </header>
+      <div class="bl-layout">
+        <aside class="bl-toc" aria-label="In this article"><b>In this article</b><ol><li><a href="#what-is-a-webhook-in-plain-words">What is a webhook, in plain words?</a></li><li><a href="#how-are-webhooks-different-from-apis">How are webhooks different from APIs?</a></li><li><a href="#where-do-businesses-use-webhooks">Where do businesses use webhooks?</a></li><li><a href="#how-do-i-set-up-a-webhook-step-by-step">How do I set up a webhook step by step?</a></li><li><a href="#how-do-i-keep-webhooks-secure">How do I keep webhooks secure?</a></li><li><a href="#why-do-webhooks-fail-and-how-do-i-handle-it">Why do webhooks fail, and how do I handle it?</a></li><li><a href="#key-takeaways">Key takeaways</a></li></ol></aside>
+        <div class="bl-body"><p>A webhook is an automatic message that one app sends to another the moment something happens, such as "this payment succeeded" or "a new booking was made", so the receiving system can react instantly. Webhooks are how most modern tools talk to each other in real time, and understanding them makes almost every automation conversation easier.</p>
+<h2 id="what-is-a-webhook-in-plain-words">What is a webhook, in plain words?</h2>
+<p>A webhook is a notification sent from one system to a web address you choose whenever a specific event happens. The message carries details of the event, usually in a format called JSON.</p>
+<p>An everyday comparison: polling is phoning the post office every hour to ask whether a parcel has arrived. A webhook is the post office texting you the moment it does. Less effort, faster news.</p>
+<p>A webhook has three parts:</p>
+<ul>
+<li><strong>The event:</strong> what you want to hear about, such as "invoice paid" or "form submitted".</li>
+<li><strong>The URL:</strong> the address on your side that receives the message, often called an endpoint.</li>
+<li><strong>The payload:</strong> the data sent with it, such as the customer, amount and time.</li>
+</ul>
+<h2 id="how-are-webhooks-different-from-apis">How are webhooks different from APIs?</h2>
+<p>An API lets your system ask another system for data or tell it to do something; a webhook is the other system telling yours that something happened. They are two halves of the same conversation.</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>API call</th>
+<th>Webhook</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Who starts it</td>
+<td>Your system</td>
+<td>The other app</td>
+</tr>
+<tr>
+<td>When</td>
+<td>Whenever you ask</td>
+<td>When an event happens</td>
+</tr>
+<tr>
+<td>Typical use</td>
+<td>Get a customer record, create an invoice</td>
+<td>Payment succeeded, booking cancelled</td>
+</tr>
+<tr>
+<td>Speed of news</td>
+<td>As often as you check</td>
+<td>Near instant</td>
+</tr>
+<tr>
+<td>Waste</td>
+<td>Many checks find nothing new</td>
+<td>Only sent when needed</td>
+</tr>
+</tbody>
+</table>
+<p>In practice, an integration often uses both. A payment webhook arrives saying "payment succeeded for order 1043", and your system then calls the API to fetch the full order details. For the API side in detail, see <a href="/blog/api-integration-explained/">API Integration Explained: What It Is and What It Costs</a>.</p>
+<h2 id="where-do-businesses-use-webhooks">Where do businesses use webhooks?</h2>
+<p>Businesses use webhooks wherever one tool needs to react to an event in another. A few common examples:</p>
+<ul>
+<li><strong>Payments:</strong> Stripe, PayPal or Paystack sends a webhook when a payment succeeds or fails, so your site can grant access or mark an invoice paid.</li>
+<li><strong>Bookings:</strong> Cal.com or Calendly sends a webhook when a meeting is booked, rescheduled or cancelled.</li>
+<li><strong>Forms:</strong> a form tool sends each submission to your CRM or workflow.</li>
+<li><strong>Stores:</strong> Shopify or WooCommerce sends order, refund and stock events.</li>
+<li><strong>E-signatures:</strong> a contract tool sends "document signed".</li>
+<li><strong>Team alerts:</strong> a webhook into Slack, Discord or a workflow tool posts a message.</li>
+</ul>
+<p>On the Common Ground Engineering site (<a href="/work/cge/">see it</a>), a call booked through Cal.com triggers an instant Telegram message to the team. Under the hood, that kind of instant alert is exactly what webhooks are for.</p>
+<h2 id="how-do-i-set-up-a-webhook-step-by-step">How do I set up a webhook step by step?</h2>
+<p>Setting up a webhook means creating an address that can receive it, telling the sending app about that address, and testing with real events.</p>
+<ol>
+<li><strong>Create the receiving endpoint.</strong> In a workflow tool (n8n, Make, Zapier), add a webhook trigger and copy its URL. In custom software, a developer creates an endpoint on your server.</li>
+<li><strong>Register the URL in the sending app.</strong> Look for "Webhooks" or "Developers" in its settings and paste the URL.</li>
+<li><strong>Select the events.</strong> Choose only the events you need, such as "booking created" and "booking cancelled".</li>
+<li><strong>Copy the signing secret</strong> if the app provides one. You will use it to verify that webhooks are genuine.</li>
+<li><strong>Send a test event.</strong> Most apps have a "send test" button, or you can trigger a real event yourself.</li>
+<li><strong>Check the payload.</strong> Look at the exact data received and map the fields you need.</li>
+<li><strong>Respond quickly.</strong> Your endpoint should reply with a success status within a few seconds, then do any slow work afterwards.</li>
+<li><strong>Switch from test to live.</strong> Many apps have separate test and live webhooks, and workflow tools often have separate test and production URLs. Make sure the live one is registered.</li>
+<li><strong>Watch the delivery log</strong> for the first days. Most sending apps show each delivery and whether it succeeded.</li>
+</ol>
+<h2 id="how-do-i-keep-webhooks-secure">How do I keep webhooks secure?</h2>
+<p>Keep webhooks secure by using HTTPS, verifying signatures and never trusting the payload alone for anything important. Your webhook URL is reachable from the internet, so assume someone may send fake data to it.</p>
+<ul>
+<li><strong>Verify signatures.</strong> Many apps sign each webhook with a secret. Your endpoint recalculates the signature and rejects anything that does not match.</li>
+<li><strong>Use HTTPS only.</strong> It encrypts the data in transit.</li>
+<li><strong>Double-check important events.</strong> Before granting access or shipping goods, confirm the payment through the provider's API rather than trusting the webhook body alone.</li>
+<li><strong>Keep the URL private.</strong> Do not paste it in public documents or screenshots.</li>
+<li><strong>Log everything.</strong> Store received webhooks so you can investigate problems.</li>
+</ul>
+<h2 id="why-do-webhooks-fail-and-how-do-i-handle-it">Why do webhooks fail, and how do I handle it?</h2>
+<p>Webhooks fail when the receiving endpoint is down, slow or returns an error, or when the sending app is set up wrongly. Good setups expect failures and handle them calmly.</p>
+<p>What to build in:</p>
+<ul>
+<li><strong>Retries.</strong> Most sending apps retry failed webhooks for a while. Your endpoint must cope with receiving the same event more than once.</li>
+<li><strong>Idempotency.</strong> A fancy word for "processing the same event twice has no extra effect". Store each event's ID and skip ones you have already handled, so a retried payment webhook does not create two orders.</li>
+<li><strong>Out-of-order events.</strong> "Booking cancelled" can arrive before "booking created" in rare cases. Check timestamps or fetch the latest state from the API.</li>
+<li><strong>A daily safety check.</strong> A scheduled job that compares your records with the other app catches anything missed during an outage.</li>
+<li><strong>Alerts.</strong> If the sending app disables your webhook after repeated failures, you want to know the same day.</li>
+</ul>
+<h2 id="key-takeaways">Key takeaways</h2>
+<ul>
+<li>A webhook is an instant message from one app to another when an event happens.</li>
+<li>APIs are for asking; webhooks are for being told. Most integrations use both.</li>
+<li>Register only the events you need, and make sure the live URL is in place.</li>
+<li>Verify signatures and confirm important events through the API before acting.</li>
+<li>Expect retries and duplicates: store event IDs and add a daily safety check.</li>
+</ul>
+<p>I'm Evans Ademilua (Evans Large), a full stack developer and CEO of Large Technologies, and webhooks sit behind most of the integrations I build. If a webhook keeps failing or you are planning a new integration, book a free call at <a href="/#book">my booking page</a>.</p><section class="bl-faq" aria-labelledby="faq-h"><h2 id="faq-h">Questions people ask</h2><details><summary>What is a webhook in simple terms?</summary><p>A webhook is an automatic message one app sends to another the moment something happens, such as a payment succeeding. Instead of your system repeatedly asking &quot;anything new?&quot;, the other app tells it straight away.</p></details><details><summary>What is the difference between a webhook and an API?</summary><p>An API is a set of doors you can knock on to ask for or change data. A webhook is the other app knocking on your door when an event happens. Most integrations use both.</p></details><details><summary>Are webhooks secure?</summary><p>They can be. A secure setup uses HTTPS, checks the signature the sending app attaches to each webhook, and only trusts the data after verifying it. Without those checks, anyone who finds your webhook address could send fake events.</p></details><details><summary>Why did my webhook not fire?</summary><p>Common reasons are a wrong or test URL, the event type not being selected, your endpoint returning an error, or the sending app pausing deliveries after repeated failures. Check the sending app&#x27;s delivery log first.</p></details></section>
+          <section class="bl-author">
+            <img src="/images/evans-headshot-320.jpg" alt="Evans Ademilua" width="88" height="88" loading="lazy">
+            <div><b>Written by Evans Ademilua</b><p>Full stack software developer, cybersecurity enthusiast and CEO of Large Technologies. Top Rated on Upwork. I build websites, web apps, AI automation and apps for businesses worldwide.</p>
+            <p><a href="/work/">See my work</a> &nbsp;|&nbsp; <a href="https://www.upwork.com/freelancers/~018567da5396e7b2fe" target="_blank" rel="noopener">Upwork reviews</a> &nbsp;|&nbsp; <a href="https://www.linkedin.com/in/evansademilua" target="_blank" rel="noopener">LinkedIn</a></p></div>
+          </section>
+          <section class="bl-cta"><h2>Want this built for your business?</h2><p>Tell me what you need. I will reply fast with a clear plan and a price that fits your budget.</p><a class="btn primary" href="/#book">Book a free call</a></section>
+        </div>
+      </div>
+    </article>
+    <section class="bl-related" aria-label="More articles"><h2>Keep reading</h2><div class="bl-grid"><a class="bl-card" href="/blog/api-integration-explained/" data-cat="Guides" style="--c:#22c4d6"><span class="bl-cat">Guides</span><b>API Integration Explained: What It Is and What It Costs</b><span class="bl-desc">API integration explained for business owners: what an API is, how integrations work, common examples, what drives the cost and what to ask a developer.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/chrome-extension-api-integration/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>Hire a Chrome Extension Developer or API Integration Expert</b><span class="bl-desc">A plain guide to hiring a Chrome extension developer or API developer, plus Google Sheets and Airtable automation, ethical web scraping, Bubble.io and Webflow help.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/automate-ecommerce-orders/" data-cat="AI and automation" style="--c:#ff5b52"><span class="bl-cat">AI and automation</span><b>How to Automate Ecommerce Orders and Fulfilment</b><span class="bl-desc">How to automate ecommerce orders: payment checks, fulfilment, stock sync, customer emails, fraud flags and reports, with a setup plan for small online stores.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/stripe-integration-guide/" data-cat="Guides" style="--c:#22c4d6"><span class="bl-cat">Guides</span><b>Stripe Integration Guide: Checkout and Subscriptions</b><span class="bl-desc">A plain English Stripe integration guide: Payment Links, Checkout or embedded forms, subscriptions, webhooks, testing, and the mistakes that cost businesses money.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/n8n-vs-zapier-vs-make/" data-cat="AI and automation" style="--c:#ff5b52"><span class="bl-cat">AI and automation</span><b>n8n vs Zapier vs Make: Which Automation Tool to Choose</b><span class="bl-desc">A practical comparison of n8n vs Zapier vs Make for business automation, CRM and lead generation workflows, and when to hire an n8n developer or Zapier expert.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/payment-integration-nigeria/" data-cat="Guides" style="--c:#22c4d6"><span class="bl-cat">Guides</span><b>Payment Integration in Nigeria: Paystack and Flutterwave</b><span class="bl-desc">Payment integration in Nigeria and Africa explained: Paystack vs Flutterwave, cards, bank transfer and USSD, international payments, webhooks and mistakes to avoid.</span><span class="bl-meta">5 min read</span></a></div></section>
+  </main>
+  <footer class="bl-foot">
+    <span>Evans Ademilua, Large Technologies</span>
+    <span><a href="/">Home</a> &nbsp;|&nbsp; <a href="/blog/">Blog</a> &nbsp;|&nbsp; <a href="/work/">Previous works</a> &nbsp;|&nbsp; <a href="/tools/">Tools</a></span>
+  </footer>
+</div>
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>

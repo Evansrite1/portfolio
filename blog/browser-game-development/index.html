@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Browser Game Development: How Web Games Are Made | Evans Ademilua</title>
+<meta name="description" content="How browser game development works: engines and frameworks, the build process from idea to launch, performance on phones, and hosting for business games.">
+<meta name="theme-color" content="#f7f4ef">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Evans Ademilua blog" href="/blog/feed.xml">
+<link rel="stylesheet" href="/css/site.css">
+<link rel="stylesheet" href="/css/blog.css">
+<script src="/js/theme.js"></script>
+<script src="/js/cursor.js" defer></script>
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://evansademilua.vercel.app/blog/browser-game-development/">
+<meta name="author" content="Evans Ademilua">
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2026-12-10">
+<meta property="article:author" content="Evans Ademilua">
+<meta property="og:site_name" content="Evans Ademilua">
+<meta property="og:title" content="Browser Game Development: How Web Games Are Made | Evans Ademilua">
+<meta property="og:description" content="How browser game development works: engines and frameworks, the build process from idea to launch, performance on phones, and hosting for business games.">
+<meta property="og:url" content="https://evansademilua.vercel.app/blog/browser-game-development/">
+<meta property="og:image" content="https://evansademilua.vercel.app/images/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Evans Ademilua, full stack developer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Browser Game Development: How Web Games Are Made | Evans Ademilua">
+<meta name="twitter:description" content="How browser game development works: engines and frameworks, the build process from idea to launch, performance on phones, and hosting for business games.">
+<meta name="twitter:image" content="https://evansademilua.vercel.app/images/og-image.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://evansademilua.vercel.app/#website","url":"https://evansademilua.vercel.app/","name":"Evans Ademilua","description":"Evans Ademilua, also known as Evans Large and Olufemi Evans Ademilua, is a full stack software developer, cybersecurity enthusiast and the CEO of Large Technologies, based in Lagos, Nigeria and working with clients worldwide. Top Rated on Upwork with 5-star client reviews, he builds websites, web apps, AI chatbots and agents, workflow automation, booking systems, client portals, dashboards, online stores, mobile and desktop apps and browser games for small businesses and startups, and runs his own apps including Presenter, a video editor and an audio studio.","inLanguage":"en","publisher":{"@id":"https://evansademilua.vercel.app/#person"}},{"@type":"Person","@id":"https://evansademilua.vercel.app/#person","name":"Evans Ademilua","alternateName":["Olufemi Ademilua","Olufemi Evans Ademilua","Evans Large"],"url":"https://evansademilua.vercel.app/","image":"https://evansademilua.vercel.app/images/evans-headshot.jpg","jobTitle":"Full Stack Software Developer, CEO of Large Technologies","description":"Evans Ademilua, also known as Evans Large and Olufemi Evans Ademilua, is a full stack software developer, cybersecurity enthusiast and the CEO of Large Technologies, based in Lagos, Nigeria and working with clients worldwide. Top Rated on Upwork with 5-star client reviews, he builds websites, web apps, AI chatbots and agents, workflow automation, booking systems, client portals, dashboards, online stores, mobile and desktop apps and browser games for small businesses and startups, and runs his own apps including Presenter, a video editor and an audio studio.","address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"worksFor":{"@id":"https://evansademilua.vercel.app/#org"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Obafemi Awolowo University"},"knowsAbout":["Full-stack web development","Web development","Web design","Video, PDF, image and QR code tools","Python","FastAPI","React","Next.js","TypeScript","PostgreSQL","Supabase","Workflow automation","n8n","Zapier","Make.com","LLM and AI integration","AI agents","AI chatbots","Bubble.io","Client portals","Booking systems","Dashboards","E-commerce","Payment integration","Mobile app development","Desktop app development","Electron","Browser games","Chrome extensions","API integration","Cybersecurity","Website design","SaaS and MVP development"],"sameAs":["https://www.linkedin.com/in/evansademilua","https://www.upwork.com/freelancers/~018567da5396e7b2fe","https://github.com/Evansrite1"]},{"@type":"Organization","@id":"https://evansademilua.vercel.app/#org","name":"Large Technologies","url":"https://evansademilua.vercel.app/","logo":"https://evansademilua.vercel.app/favicon-192.png","founder":{"@id":"https://evansademilua.vercel.app/#person"},"description":"Software studio led by Evans Ademilua that builds websites, web apps, AI automation, booking systems, client portals and dashboards for businesses worldwide.","sameAs":["https://www.linkedin.com/in/evansademilua","https://www.upwork.com/freelancers/~018567da5396e7b2fe","https://github.com/Evansrite1"]},{"@type":"ProfessionalService","@id":"https://evansademilua.vercel.app/#service","name":"Large Technologies: software development by Evans Ademilua","url":"https://evansademilua.vercel.app/","image":"https://evansademilua.vercel.app/images/og-image.jpg","provider":{"@id":"https://evansademilua.vercel.app/#person"},"parentOrganization":{"@id":"https://evansademilua.vercel.app/#org"},"address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"areaServed":"Worldwide","knowsLanguage":"en","serviceType":["Website design and development","Web app and SaaS development","AI chatbots and AI agents","Workflow and business automation (n8n, Zapier, Make)","Booking and appointment systems","Client portals and membership platforms","Custom dashboards and internal tools","E-commerce and payment integration","Mobile and desktop app development","Browser game development","Chrome extensions and API integrations","Website redesign and speed optimization"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"What Evans builds","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website design and development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Web app and SaaS development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI chatbots and AI agents"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Workflow and business automation (n8n, Zapier, Make)"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Booking and appointment systems"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Client portals and membership platforms"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Custom dashboards and internal tools"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"E-commerce and payment integration"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Mobile and desktop app development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Browser game development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Chrome extensions and API integrations"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website redesign and speed optimization"}}]}},{"@type":"BlogPosting","@id":"https://evansademilua.vercel.app/blog/browser-game-development/#article","headline":"Browser Game Development: How Web Games Are Made","description":"How browser game development works: engines and frameworks, the build process from idea to launch, performance on phones, and hosting for business games.","url":"https://evansademilua.vercel.app/blog/browser-game-development/","mainEntityOfPage":"https://evansademilua.vercel.app/blog/browser-game-development/","datePublished":"2026-12-10","dateModified":"2026-12-10","author":{"@id":"https://evansademilua.vercel.app/#person"},"publisher":{"@id":"https://evansademilua.vercel.app/#org"},"image":"https://evansademilua.vercel.app/images/og-image.jpg","articleSection":"Apps and systems","keywords":"browser game development, web game development, online game development, web game development framework, online game development engine, web game development engine, html5 game dev, html5 game developer, web game development company, 3d web game development with javascript and three js, web game development ai, online game development platform, game developer for hire","wordCount":1105,"inLanguage":"en","isPartOf":{"@id":"https://evansademilua.vercel.app/blog/#blog"},"about":"Apps and systems","timeRequired":"PT5M","speakable":{"@type":"SpeakableSpecification","cssSelector":[".bl-lead",".bl-body > p:first-of-type","#key-takeaways + ul"]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://evansademilua.vercel.app/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://evansademilua.vercel.app/blog/"},{"@type":"ListItem","position":3,"name":"Apps and systems","item":"https://evansademilua.vercel.app/blog/topic/apps-and-systems/"},{"@type":"ListItem","position":4,"name":"Browser Game Development: How Web Games Are Made","item":"https://evansademilua.vercel.app/blog/browser-game-development/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is browser game development?","acceptedAnswer":{"@type":"Answer","text":"Browser game development is making games that run in a web browser on a phone, tablet or computer, using HTML5, JavaScript and WebGL, with no download or install needed."}},{"@type":"Question","name":"What engine is best for browser games?","acceptedAnswer":{"@type":"Answer","text":"It depends on the game. Phaser suits 2D games, Three.js and Babylon.js suit 3D in the browser, PlayCanvas is a web first 3D engine, and Unity or Godot can export to the web for larger projects, with bigger downloads."}},{"@type":"Question","name":"Can browser games work on phones?","acceptedAnswer":{"@type":"Answer","text":"Yes. Well built browser games run on mobile browsers with touch controls. They need to be designed for small screens, short sessions and lower powered devices from the start."}},{"@type":"Question","name":"Can AI build a browser game?","acceptedAnswer":{"@type":"Answer","text":"AI tools can quickly produce simple game prototypes and help with code and art. Turning a prototype into a polished, fast, bug free game for real players still needs a developer's testing and tuning."}}]}]}</script>
+</head>
+<body>
+<div class="wrap">
+  <header class="site">
+    <a class="mark" href="/"><span class="name">Evans Ademilua</span></a>
+    <nav class="site" aria-label="Main">
+      <a href="/work/">Previous works</a>
+      <a href="/tools/">Tools</a>
+      <a href="/#book" class="nav-cta">Book a free call</a>
+    </nav>
+  </header>
+  <main id="main" class="bl-main">
+    <nav class="bl-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>/</span> <a href="/blog/">Blog</a> <span>/</span> <a href="/blog/topic/apps-and-systems/">Apps and systems</a></nav>
+    <article class="bl-article" style="--c:#9b6bff">
+      <header class="bl-head">
+        <span class="bl-cat">Apps and systems</span>
+        <h1>Browser Game Development: How Web Games Are Made</h1>
+        <p class="bl-lead">How browser game development works: engines and frameworks, the build process from idea to launch, performance on phones, and hosting for business games.</p>
+        <p class="bl-by"><img src="/images/evans-headshot-320.jpg" alt="" width="40" height="40"><span><b>Evans Ademilua</b><br>10 December 2026 &middot; 5 min read</span></p>
+      </header>
+      <div class="bl-layout">
+        <aside class="bl-toc" aria-label="In this article"><b>In this article</b><ol><li><a href="#how-do-browser-games-work">How do browser games work?</a></li><li><a href="#which-engine-or-framework-should-a-web-game-use">Which engine or framework should a web game use?</a></li><li><a href="#what-does-the-browser-game-development-process-look-like">What does the browser game development process look like?</a></li><li><a href="#how-do-you-make-a-web-game-run-well-on-phones">How do you make a web game run well on phones?</a></li><li><a href="#examples-you-can-try">Examples you can try</a></li><li><a href="#where-do-browser-games-get-hosted">Where do browser games get hosted?</a></li><li><a href="#what-about-multiplayer-and-leaderboards">What about multiplayer and leaderboards?</a></li><li><a href="#can-ai-help-build-a-browser-game">Can AI help build a browser game?</a></li><li><a href="#mistakes-to-avoid">Mistakes to avoid</a></li><li><a href="#key-takeaways">Key takeaways</a></li></ol></aside>
+        <div class="bl-body"><p>Browser game development is the craft of building games that run directly in a web browser on phones and computers, using HTML5, JavaScript and WebGL, so players tap a link and start playing with no download. For businesses, that zero friction start is the whole point: a campaign game, a training game or a quiz can reach people from a social post, a QR code or an email in seconds. This guide explains how web games are made, which tools are used, and what to plan before you commission one.</p>
+<p>If you are mainly looking for who to hire, read my <a href="/blog/hire-game-developer/">guide to hiring a game developer</a>. This one is about how the work itself happens.</p>
+<h2 id="how-do-browser-games-work">How do browser games work?</h2>
+<p>Browser games run on the same technologies as websites. The game logic is JavaScript (or TypeScript), the graphics are drawn on an HTML canvas using 2D drawing or WebGL for faster and 3D graphics, and sound uses the Web Audio API. Newer browsers also support WebGPU for more advanced graphics, though support is still spreading.</p>
+<p>When a player opens the link, the browser downloads the game's code and assets, then runs it. That is why file size and loading speed matter so much: every megabyte is waiting time before play starts.</p>
+<h2 id="which-engine-or-framework-should-a-web-game-use">Which engine or framework should a web game use?</h2>
+<p>The right engine depends on whether the game is 2D or 3D and how big it is. A short comparison:</p>
+<table>
+<thead>
+<tr>
+<th>Tool</th>
+<th>Type</th>
+<th>Good for</th>
+<th>Download weight</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Plain canvas and JavaScript</td>
+<td>2D, hand built</td>
+<td>Very small arcade games</td>
+<td>Smallest</td>
+</tr>
+<tr>
+<td>Phaser</td>
+<td>2D framework</td>
+<td>Platformers, puzzles, arcade, campaign games</td>
+<td>Small</td>
+</tr>
+<tr>
+<td>PixiJS</td>
+<td>2D renderer</td>
+<td>Fast 2D visuals, interactive scenes</td>
+<td>Small</td>
+</tr>
+<tr>
+<td>Three.js</td>
+<td>3D library</td>
+<td>3D scenes, product showcases, light 3D games</td>
+<td>Small to medium</td>
+</tr>
+<tr>
+<td>Babylon.js</td>
+<td>3D engine</td>
+<td>Fuller 3D games in the browser</td>
+<td>Medium</td>
+</tr>
+<tr>
+<td>PlayCanvas</td>
+<td>Web first 3D engine</td>
+<td>Team built 3D web games</td>
+<td>Medium</td>
+</tr>
+<tr>
+<td>Unity or Godot (web export)</td>
+<td>Full engines</td>
+<td>Larger games also shipped on other platforms</td>
+<td>Larger</td>
+</tr>
+</tbody>
+</table>
+<p>For most business games, a 2D framework like Phaser or a lightweight custom build is the right size. Full engines make sense when the same game must also ship on consoles or app stores.</p>
+<h2 id="what-does-the-browser-game-development-process-look-like">What does the browser game development process look like?</h2>
+<p>A good process moves from a playable rough version to polish, testing with real players early. In order:</p>
+<ol>
+<li><strong>Goal and audience.</strong> What should the game achieve (sign ups, brand recall, training) and who will play, on what devices?</li>
+<li><strong>Core loop.</strong> The one action players repeat: jump, match, answer, aim. If this is not fun as grey boxes, art will not fix it.</li>
+<li><strong>Paper or grey box prototype.</strong> A rough version in days, not weeks, to test the feel.</li>
+<li><strong>Art and sound direction.</strong> Style, characters, colours and audio that fit the brand.</li>
+<li><strong>Production.</strong> Levels, scoring, menus, leaderboards, saving progress.</li>
+<li><strong>Performance pass.</strong> Compress images and audio, reduce draw calls, test on budget phones.</li>
+<li><strong>Playtesting.</strong> Watch five to ten real people play without helping them.</li>
+<li><strong>Launch.</strong> Hosting, analytics, sharing images and a plan to bring players in.</li>
+</ol>
+<h2 id="how-do-you-make-a-web-game-run-well-on-phones">How do you make a web game run well on phones?</h2>
+<p>Make it small, simple to control and kind to weak hardware. Most players of a business game will be on a phone, often mid range or older.</p>
+<ul>
+<li><strong>Touch first controls:</strong> big tap areas, swipes, no tiny buttons.</li>
+<li><strong>Portrait friendly layouts</strong> for games played from social apps.</li>
+<li><strong>Fast loading:</strong> aim to show something within a couple of seconds and load the rest in the background.</li>
+<li><strong>Steady frame rate</strong> over fancy effects. Smooth simple graphics beat stuttering detailed ones.</li>
+<li><strong>Audio that waits for a tap,</strong> since mobile browsers block sound until the player interacts.</li>
+<li><strong>Pause on tab switch</strong> so the game does not keep running in the background.</li>
+</ul>
+<h2 id="examples-you-can-try">Examples you can try</h2>
+<p>I'm Evans Ademilua (Evans Large), a full stack developer and CEO of Large Technologies, and I build small browser games myself. On my <a href="/tools/games/">games page</a> there is an offline runner, Snake and Tic tac toe. They play in a browser on a phone or computer with no install and no account. They are deliberately small, which is the point: quick to load, quick to understand.</p>
+<p>I also built a <a href="/tools/quiz-live/">live quiz game</a> where a host runs up to 50 questions and players join with a game PIN on their phones, which shows how browser games can become shared, live experiences.</p>
+<h2 id="where-do-browser-games-get-hosted">Where do browser games get hosted?</h2>
+<p>Browser games are hosted like websites: on a static host or content delivery network, often alongside your main site. Games with leaderboards, accounts or multiplayer also need a backend for scores and real time connections.</p>
+<p>Some games are also published on web game portals, which bring players but take a share of advertising revenue and set technical rules. For a brand or business game, your own domain usually makes more sense, because you keep the data and the traffic.</p>
+<h2 id="what-about-multiplayer-and-leaderboards">What about multiplayer and leaderboards?</h2>
+<p>Leaderboards are simple to add; real time multiplayer is a big step up. A leaderboard needs a small API that stores scores and checks for obvious cheating. Real time multiplayer needs servers that keep players in sync, handle lag and stop cheating, using WebSockets or WebRTC. That adds design, development and running costs, so be sure it is needed.</p>
+<p>Anything that awards prizes needs extra care: server side score checks, rate limits, and clear competition terms.</p>
+<h2 id="can-ai-help-build-a-browser-game">Can AI help build a browser game?</h2>
+<p>AI tools can speed up prototypes, generate placeholder art, write boilerplate code and suggest level ideas. They are genuinely useful for testing an idea in an afternoon. They do not replace the tuning that makes a game feel good, the testing on real phones, or the work of making it fast and fair. Treat an AI built prototype as a sketch.</p>
+<h2 id="mistakes-to-avoid">Mistakes to avoid</h2>
+<ul>
+<li>A huge download before anything appears on screen.</li>
+<li>Controls designed for keyboards when players are on phones.</li>
+<li>Art first, fun later.</li>
+<li>Leaderboards with prizes and no cheat checks.</li>
+<li>No analytics, so you cannot tell where players quit.</li>
+</ul>
+<h2 id="key-takeaways">Key takeaways</h2>
+<ul>
+<li>Browser games run instantly from a link using HTML5, JavaScript and WebGL.</li>
+<li>Pick the engine by game type: 2D frameworks for most business games, 3D libraries when needed.</li>
+<li>Prototype the core loop before investing in art.</li>
+<li>Design for phones: touch controls, fast loading, steady frame rate.</li>
+<li>Real time multiplayer and prizes add significant work and risk.</li>
+</ul>
+<p>If you have a game idea for your brand, event or training, <a href="/#book">book a free call</a> and we will work out the smallest version worth building first.</p><section class="bl-faq" aria-labelledby="faq-h"><h2 id="faq-h">Questions people ask</h2><details><summary>What is browser game development?</summary><p>Browser game development is making games that run in a web browser on a phone, tablet or computer, using HTML5, JavaScript and WebGL, with no download or install needed.</p></details><details><summary>What engine is best for browser games?</summary><p>It depends on the game. Phaser suits 2D games, Three.js and Babylon.js suit 3D in the browser, PlayCanvas is a web first 3D engine, and Unity or Godot can export to the web for larger projects, with bigger downloads.</p></details><details><summary>Can browser games work on phones?</summary><p>Yes. Well built browser games run on mobile browsers with touch controls. They need to be designed for small screens, short sessions and lower powered devices from the start.</p></details><details><summary>Can AI build a browser game?</summary><p>AI tools can quickly produce simple game prototypes and help with code and art. Turning a prototype into a polished, fast, bug free game for real players still needs a developer&#x27;s testing and tuning.</p></details></section>
+          <section class="bl-author">
+            <img src="/images/evans-headshot-320.jpg" alt="Evans Ademilua" width="88" height="88" loading="lazy">
+            <div><b>Written by Evans Ademilua</b><p>Full stack software developer, cybersecurity enthusiast and CEO of Large Technologies. Top Rated on Upwork. I build websites, web apps, AI automation and apps for businesses worldwide.</p>
+            <p><a href="/work/">See my work</a> &nbsp;|&nbsp; <a href="https://www.upwork.com/freelancers/~018567da5396e7b2fe" target="_blank" rel="noopener">Upwork reviews</a> &nbsp;|&nbsp; <a href="https://www.linkedin.com/in/evansademilua" target="_blank" rel="noopener">LinkedIn</a></p></div>
+          </section>
+          <section class="bl-cta"><h2>Want this built for your business?</h2><p>Tell me what you need. I will reply fast with a clear plan and a price that fits your budget.</p><a class="btn primary" href="/#book">Book a free call</a></section>
+        </div>
+      </div>
+    </article>
+    <section class="bl-related" aria-label="More articles"><h2>Keep reading</h2><div class="bl-grid"><a class="bl-card" href="/blog/hire-game-developer/" data-cat="Hiring a developer" style="--c:#2fbf71"><span class="bl-cat">Hiring a developer</span><b>How to Hire a Game Developer for Browser and HTML5 Games</b><span class="bl-desc">Want to hire a game developer for a browser game, branded game, quiz or learning game? What to ask, what drives cost and how to avoid common mistakes.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/branded-game-for-marketing/" data-cat="Guides" style="--c:#22c4d6"><span class="bl-cat">Guides</span><b>Branded Games for Marketing: Do They Work?</b><span class="bl-desc">How a branded game can work as marketing: game ideas by goal, what makes people play and share, how to measure results, and the mistakes that waste budget.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/html5-game-cost/" data-cat="Guides" style="--c:#22c4d6"><span class="bl-cat">Guides</span><b>How Much Does an HTML5 Game Cost to Make?</b><span class="bl-desc">What drives HTML5 game cost: game type, art, levels, sound, leaderboards, multiplayer and testing, and how to scope a web game so you get comparable quotes.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/electron-vs-tauri/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>Electron vs Tauri: Which for Your Desktop App?</b><span class="bl-desc">Electron vs Tauri compared for business desktop apps: app size, memory, security, development speed, updates and which one to choose for Windows, Mac and Linux.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/quiz-and-assessment-app/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>Quiz and Assessment App: Live Quizzes to Online Exams</b><span class="bl-desc">A quiz and assessment app runs live quizzes, practice tests and graded exams online. See the types, key features, anti cheating options and build choices.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/multi-vendor-marketplace/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>How to Build a Multi Vendor Marketplace Website</b><span class="bl-desc">How to build a multi vendor marketplace: vendor onboarding, split payments, commissions, payouts, reviews, disputes, platforms vs custom and cost drivers.</span><span class="bl-meta">5 min read</span></a></div></section>
+  </main>
+  <footer class="bl-foot">
+    <span>Evans Ademilua, Large Technologies</span>
+    <span><a href="/">Home</a> &nbsp;|&nbsp; <a href="/blog/">Blog</a> &nbsp;|&nbsp; <a href="/work/">Previous works</a> &nbsp;|&nbsp; <a href="/tools/">Tools</a></span>
+  </footer>
+</div>
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>

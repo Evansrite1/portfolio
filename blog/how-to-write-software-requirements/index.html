@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to Write Software Requirements (Non-Technical Guide) | Evans Ademilua</title>
+<meta name="description" content="How to write software requirements as a business owner: a simple template, user stories, must-haves vs nice-to-haves, and examples a developer can quote from.">
+<meta name="theme-color" content="#f7f4ef">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Evans Ademilua blog" href="/blog/feed.xml">
+<link rel="stylesheet" href="/css/site.css">
+<link rel="stylesheet" href="/css/blog.css">
+<script src="/js/theme.js"></script>
+<script src="/js/cursor.js" defer></script>
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://evansademilua.vercel.app/blog/how-to-write-software-requirements/">
+<meta name="author" content="Evans Ademilua">
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2026-12-10">
+<meta property="article:author" content="Evans Ademilua">
+<meta property="og:site_name" content="Evans Ademilua">
+<meta property="og:title" content="How to Write Software Requirements (Non-Technical Guide) | Evans Ademilua">
+<meta property="og:description" content="How to write software requirements as a business owner: a simple template, user stories, must-haves vs nice-to-haves, and examples a developer can quote from.">
+<meta property="og:url" content="https://evansademilua.vercel.app/blog/how-to-write-software-requirements/">
+<meta property="og:image" content="https://evansademilua.vercel.app/images/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Evans Ademilua, full stack developer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How to Write Software Requirements (Non-Technical Guide) | Evans Ademilua">
+<meta name="twitter:description" content="How to write software requirements as a business owner: a simple template, user stories, must-haves vs nice-to-haves, and examples a developer can quote from.">
+<meta name="twitter:image" content="https://evansademilua.vercel.app/images/og-image.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://evansademilua.vercel.app/#website","url":"https://evansademilua.vercel.app/","name":"Evans Ademilua","description":"Evans Ademilua, also known as Evans Large and Olufemi Evans Ademilua, is a full stack software developer, cybersecurity enthusiast and the CEO of Large Technologies, based in Lagos, Nigeria and working with clients worldwide. Top Rated on Upwork with 5-star client reviews, he builds websites, web apps, AI chatbots and agents, workflow automation, booking systems, client portals, dashboards, online stores, mobile and desktop apps and browser games for small businesses and startups, and runs his own apps including Presenter, a video editor and an audio studio.","inLanguage":"en","publisher":{"@id":"https://evansademilua.vercel.app/#person"}},{"@type":"Person","@id":"https://evansademilua.vercel.app/#person","name":"Evans Ademilua","alternateName":["Olufemi Ademilua","Olufemi Evans Ademilua","Evans Large"],"url":"https://evansademilua.vercel.app/","image":"https://evansademilua.vercel.app/images/evans-headshot.jpg","jobTitle":"Full Stack Software Developer, CEO of Large Technologies","description":"Evans Ademilua, also known as Evans Large and Olufemi Evans Ademilua, is a full stack software developer, cybersecurity enthusiast and the CEO of Large Technologies, based in Lagos, Nigeria and working with clients worldwide. Top Rated on Upwork with 5-star client reviews, he builds websites, web apps, AI chatbots and agents, workflow automation, booking systems, client portals, dashboards, online stores, mobile and desktop apps and browser games for small businesses and startups, and runs his own apps including Presenter, a video editor and an audio studio.","address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"worksFor":{"@id":"https://evansademilua.vercel.app/#org"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Obafemi Awolowo University"},"knowsAbout":["Full-stack web development","Web development","Web design","Video, PDF, image and QR code tools","Python","FastAPI","React","Next.js","TypeScript","PostgreSQL","Supabase","Workflow automation","n8n","Zapier","Make.com","LLM and AI integration","AI agents","AI chatbots","Bubble.io","Client portals","Booking systems","Dashboards","E-commerce","Payment integration","Mobile app development","Desktop app development","Electron","Browser games","Chrome extensions","API integration","Cybersecurity","Website design","SaaS and MVP development"],"sameAs":["https://www.linkedin.com/in/evansademilua","https://www.upwork.com/freelancers/~018567da5396e7b2fe","https://github.com/Evansrite1"]},{"@type":"Organization","@id":"https://evansademilua.vercel.app/#org","name":"Large Technologies","url":"https://evansademilua.vercel.app/","logo":"https://evansademilua.vercel.app/favicon-192.png","founder":{"@id":"https://evansademilua.vercel.app/#person"},"description":"Software studio led by Evans Ademilua that builds websites, web apps, AI automation, booking systems, client portals and dashboards for businesses worldwide.","sameAs":["https://www.linkedin.com/in/evansademilua","https://www.upwork.com/freelancers/~018567da5396e7b2fe","https://github.com/Evansrite1"]},{"@type":"ProfessionalService","@id":"https://evansademilua.vercel.app/#service","name":"Large Technologies: software development by Evans Ademilua","url":"https://evansademilua.vercel.app/","image":"https://evansademilua.vercel.app/images/og-image.jpg","provider":{"@id":"https://evansademilua.vercel.app/#person"},"parentOrganization":{"@id":"https://evansademilua.vercel.app/#org"},"address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"areaServed":"Worldwide","knowsLanguage":"en","serviceType":["Website design and development","Web app and SaaS development","AI chatbots and AI agents","Workflow and business automation (n8n, Zapier, Make)","Booking and appointment systems","Client portals and membership platforms","Custom dashboards and internal tools","E-commerce and payment integration","Mobile and desktop app development","Browser game development","Chrome extensions and API integrations","Website redesign and speed optimization"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"What Evans builds","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website design and development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Web app and SaaS development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI chatbots and AI agents"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Workflow and business automation (n8n, Zapier, Make)"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Booking and appointment systems"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Client portals and membership platforms"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Custom dashboards and internal tools"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"E-commerce and payment integration"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Mobile and desktop app development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Browser game development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Chrome extensions and API integrations"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website redesign and speed optimization"}}]}},{"@type":"BlogPosting","@id":"https://evansademilua.vercel.app/blog/how-to-write-software-requirements/#article","headline":"How to Write Software Requirements (Non-Technical Guide)","description":"How to write software requirements as a business owner: a simple template, user stories, must-haves vs nice-to-haves, and examples a developer can quote from.","url":"https://evansademilua.vercel.app/blog/how-to-write-software-requirements/","mainEntityOfPage":"https://evansademilua.vercel.app/blog/how-to-write-software-requirements/","datePublished":"2026-12-10","dateModified":"2026-12-10","author":{"@id":"https://evansademilua.vercel.app/#person"},"publisher":{"@id":"https://evansademilua.vercel.app/#org"},"image":"https://evansademilua.vercel.app/images/og-image.jpg","articleSection":"Hiring a developer","keywords":"how to write software requirements, software requirements document, project brief for developer, how to write a brief for a developer, requirements for an app, user stories examples, must have vs nice to have features, how to hire a software developer for an idea, hire a developer for a project, hire a software developer, how to describe an app idea to a developer, website requirements document, functional requirements for small business software, scope document template","wordCount":1109,"inLanguage":"en","isPartOf":{"@id":"https://evansademilua.vercel.app/blog/#blog"},"about":"Hiring a developer","timeRequired":"PT5M","speakable":{"@type":"SpeakableSpecification","cssSelector":[".bl-lead",".bl-body > p:first-of-type","#key-takeaways + ul"]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://evansademilua.vercel.app/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://evansademilua.vercel.app/blog/"},{"@type":"ListItem","position":3,"name":"Hiring a developer","item":"https://evansademilua.vercel.app/blog/topic/hiring-a-developer/"},{"@type":"ListItem","position":4,"name":"How to Write Software Requirements (Non-Technical Guide)","item":"https://evansademilua.vercel.app/blog/how-to-write-software-requirements/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What should a software requirements document include?","acceptedAnswer":{"@type":"Answer","text":"It should describe the problem, the people who will use the software, what each of them needs to do, the must-have features for launch, the tools it connects to, and your budget and deadline. Two to five pages is usually enough for a small business project."}},{"@type":"Question","name":"Do I need technical knowledge to write requirements?","acceptedAnswer":{"@type":"Answer","text":"No. Good requirements describe what people need to do and why, in plain language. The developer's job is to turn that into technical decisions, and a good one will ask questions to fill the gaps."}},{"@type":"Question","name":"What is a user story?","acceptedAnswer":{"@type":"Answer","text":"A user story is a one-sentence requirement written from the user's point of view, such as \"As a customer, I want to book a slot online so I do not have to call.\" It keeps the focus on the outcome rather than the technology."}},{"@type":"Question","name":"How detailed should software requirements be?","acceptedAnswer":{"@type":"Answer","text":"Detailed enough that two developers would quote roughly the same thing. Describe every screen or action that must exist at launch, and list anything you know you do not need yet."}}]}]}</script>
+</head>
+<body>
+<div class="wrap">
+  <header class="site">
+    <a class="mark" href="/"><span class="name">Evans Ademilua</span></a>
+    <nav class="site" aria-label="Main">
+      <a href="/work/">Previous works</a>
+      <a href="/tools/">Tools</a>
+      <a href="/#book" class="nav-cta">Book a free call</a>
+    </nav>
+  </header>
+  <main id="main" class="bl-main">
+    <nav class="bl-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>/</span> <a href="/blog/">Blog</a> <span>/</span> <a href="/blog/topic/hiring-a-developer/">Hiring a developer</a></nav>
+    <article class="bl-article" style="--c:#2fbf71">
+      <header class="bl-head">
+        <span class="bl-cat">Hiring a developer</span>
+        <h1>How to Write Software Requirements (Non-Technical Guide)</h1>
+        <p class="bl-lead">How to write software requirements as a business owner: a simple template, user stories, must-haves vs nice-to-haves, and examples a developer can quote from.</p>
+        <p class="bl-by"><img src="/images/evans-headshot-320.jpg" alt="" width="40" height="40"><span><b>Evans Ademilua</b><br>10 December 2026 &middot; 5 min read</span></p>
+      </header>
+      <div class="bl-layout">
+        <aside class="bl-toc" aria-label="In this article"><b>In this article</b><ol><li><a href="#why-do-software-requirements-matter-so-much">Why do software requirements matter so much?</a></li><li><a href="#what-should-a-software-requirements-document-include">What should a software requirements document include?</a></li><li><a href="#how-do-you-write-user-stories">How do you write user stories?</a></li><li><a href="#what-is-the-difference-between-must-have-and-nice-to-have-features">What is the difference between must-have and nice-to-have features?</a></li><li><a href="#how-do-you-describe-screens-without-design-skills">How do you describe screens without design skills?</a></li><li><a href="#what-mistakes-do-people-make-when-writing-requirements">What mistakes do people make when writing requirements?</a></li><li><a href="#how-do-you-check-your-requirements-are-good-enough">How do you check your requirements are good enough?</a></li><li><a href="#what-happens-after-you-send-requirements-to-a-developer">What happens after you send requirements to a developer?</a></li><li><a href="#key-takeaways">Key takeaways</a></li></ol></aside>
+        <div class="bl-body"><p>To write software requirements as a business owner, describe the problem, who will use the software, what each person needs to do, and which features must exist on launch day, all in plain language. You do not need diagrams or technical terms. A clear two to five page document gets you better quotes, fewer surprises and a product that does what you meant.</p>
+<h2 id="why-do-software-requirements-matter-so-much">Why do software requirements matter so much?</h2>
+<p>Requirements are the shared picture of what is being built. Without them, every developer quotes a different product, and arguments later are about what was "obviously" included. With them, quotes are comparable and changes are visible.</p>
+<p>Plenty of small software projects go wrong without a single line of bad code. They go wrong because the client and the developer were picturing different things and found out too late.</p>
+<h2 id="what-should-a-software-requirements-document-include">What should a software requirements document include?</h2>
+<p>A useful requirements document for a small business has eight parts. Each one can be a short paragraph or a list.</p>
+<ol>
+<li><strong>The problem.</strong> What is going wrong today? "Bookings come in by phone and WhatsApp, and we double book about once a week."</li>
+<li><strong>The goal.</strong> What does success look like? "Customers book and pay online, staff see one calendar."</li>
+<li><strong>The users.</strong> Every type of person who will use it: customers, staff, managers, admins.</li>
+<li><strong>What each user needs to do.</strong> Written as user stories (see below).</li>
+<li><strong>Must-haves for launch.</strong> The shortest list that still solves the problem.</li>
+<li><strong>Later features.</strong> Things you want eventually but can live without at first.</li>
+<li><strong>Connections.</strong> Payments, email, WhatsApp, your accounting tool, an existing database.</li>
+<li><strong>Constraints.</strong> Budget, deadline, languages, devices, any rules you must follow (for example data privacy).</li>
+</ol>
+<h2 id="how-do-you-write-user-stories">How do you write user stories?</h2>
+<p>Write each requirement as "As a [type of user], I want to [do something] so that [benefit]." This format forces you to say who needs it and why, which helps the developer suggest a simpler way to meet the same need.</p>
+<p>Some examples for a cleaning company booking app:</p>
+<ul>
+<li>As a customer, I want to pick a date and time online so that I do not have to call.</li>
+<li>As a customer, I want a reminder the day before so that I do not forget.</li>
+<li>As a cleaner, I want to see my jobs for tomorrow on my phone so that I can plan my route.</li>
+<li>As the owner, I want a weekly list of completed jobs and payments so that I can check the money.</li>
+</ul>
+<p>Add a line under each story for anything specific: "Reminder should go by SMS and email."</p>
+<h2 id="what-is-the-difference-between-must-have-and-nice-to-have-features">What is the difference between must-have and nice-to-have features?</h2>
+<p>A must-have is a feature without which the product does not solve the core problem on day one. A nice-to-have improves it but can wait. Sorting features this way is the single best way to protect your budget.</p>
+<table>
+<thead>
+<tr>
+<th>Feature (booking app example)</th>
+<th>Must-have or later?</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Online booking calendar</td>
+<td>Must-have</td>
+<td>It is the whole point</td>
+</tr>
+<tr>
+<td>Card payment at booking</td>
+<td>Must-have</td>
+<td>No-shows are the main cost</td>
+</tr>
+<tr>
+<td>Email confirmation</td>
+<td>Must-have</td>
+<td>Customers expect proof</td>
+</tr>
+<tr>
+<td>SMS reminders</td>
+<td>Later</td>
+<td>Email works for launch</td>
+</tr>
+<tr>
+<td>Loyalty points</td>
+<td>Later</td>
+<td>Nice, but not the problem</td>
+</tr>
+<tr>
+<td>Staff mobile app</td>
+<td>Later</td>
+<td>A mobile-friendly web page will do first</td>
+</tr>
+<tr>
+<td>Reports dashboard</td>
+<td>Later</td>
+<td>A simple export covers week one</td>
+</tr>
+</tbody>
+</table>
+<p>If your must-have list is longer than ten items, look again. Most first versions need fewer. Our guide on <a href="/blog/mvp-development/">MVP development</a> goes deeper on cutting to the core.</p>
+<h2 id="how-do-you-describe-screens-without-design-skills">How do you describe screens without design skills?</h2>
+<p>List each screen and what is on it, in words. Rough sketches on paper, photographed with your phone, are welcome. You can also point to other apps: "a calendar like Calendly's booking page" tells a developer a lot.</p>
+<p>For each screen, note:</p>
+<ul>
+<li>What the user sees</li>
+<li>What they can click or type</li>
+<li>What happens next</li>
+</ul>
+<p>That is enough. Leave the visual design to the designer or developer.</p>
+<h2 id="what-mistakes-do-people-make-when-writing-requirements">What mistakes do people make when writing requirements?</h2>
+<p>The biggest mistake is describing a solution instead of a problem, such as "I need a blockchain" when the real need is a trusted record of payments. Others are common too.</p>
+<ul>
+<li><strong>Writing a wish list.</strong> Everything becomes "essential" and the budget explodes.</li>
+<li><strong>Leaving out the admin side.</strong> Someone has to add products, approve users and fix mistakes. Those screens cost time too.</li>
+<li><strong>Forgetting edge cases.</strong> What happens if a customer cancels? If a payment fails? If two people book the same slot?</li>
+<li><strong>Assuming integrations are simple.</strong> Connecting to another system is often the hardest part. Name every one.</li>
+<li><strong>Skipping the budget.</strong> A developer cannot suggest the right size of solution without knowing it.</li>
+</ul>
+<h2 id="how-do-you-check-your-requirements-are-good-enough">How do you check your requirements are good enough?</h2>
+<p>Give the document to someone outside your business and ask them to explain back what the software does. If they can, a developer can too. Then run through this checklist:</p>
+<ul>
+<li>Every type of user is named.</li>
+<li>Every must-have has a reason.</li>
+<li>Every connection to another tool is listed.</li>
+<li>What happens when things go wrong is covered for the main actions.</li>
+<li>There is a "not in this version" list.</li>
+<li>Budget and deadline are stated.</li>
+</ul>
+<h2 id="what-happens-after-you-send-requirements-to-a-developer">What happens after you send requirements to a developer?</h2>
+<p>A good developer will come back with questions, suggestions and a quote split into milestones. The questions are a good sign. They mean the developer is reading carefully and spotting gaps before they become costs.</p>
+<p>When I receive a brief, I usually return a shorter list of what I would build first, what I would move to later, and anything I think is missing. Expect that conversation to change your document a little. Once both sides agree, that version becomes the scope you build and pay against, and changes after that point are handled openly (see <a href="/blog/scope-creep/">scope creep</a>).</p>
+<p>I'm Evans Ademilua (Evans Large), a full stack developer and CEO of Large Technologies, and the clearest briefs I receive are rarely the longest. They are the ones where the owner says exactly what hurts today.</p>
+<h2 id="key-takeaways">Key takeaways</h2>
+<ul>
+<li>Start with the problem and the goal, not the technology.</li>
+<li>Write requirements as user stories: who, what and why.</li>
+<li>Split features into must-haves for launch and later.</li>
+<li>Include the admin side, connections and what happens when things go wrong.</li>
+<li>State your budget and deadline so the developer can size the solution.</li>
+</ul>
+<p>If you have a rough idea and want help turning it into clear requirements, <a href="/#book">book a free call</a>. We can go through it together and I will tell you what I would build first.</p><section class="bl-faq" aria-labelledby="faq-h"><h2 id="faq-h">Questions people ask</h2><details><summary>What should a software requirements document include?</summary><p>It should describe the problem, the people who will use the software, what each of them needs to do, the must-have features for launch, the tools it connects to, and your budget and deadline. Two to five pages is usually enough for a small business project.</p></details><details><summary>Do I need technical knowledge to write requirements?</summary><p>No. Good requirements describe what people need to do and why, in plain language. The developer&#x27;s job is to turn that into technical decisions, and a good one will ask questions to fill the gaps.</p></details><details><summary>What is a user story?</summary><p>A user story is a one-sentence requirement written from the user&#x27;s point of view, such as &quot;As a customer, I want to book a slot online so I do not have to call.&quot; It keeps the focus on the outcome rather than the technology.</p></details><details><summary>How detailed should software requirements be?</summary><p>Detailed enough that two developers would quote roughly the same thing. Describe every screen or action that must exist at launch, and list anything you know you do not need yet.</p></details></section>
+          <section class="bl-author">
+            <img src="/images/evans-headshot-320.jpg" alt="Evans Ademilua" width="88" height="88" loading="lazy">
+            <div><b>Written by Evans Ademilua</b><p>Full stack software developer, cybersecurity enthusiast and CEO of Large Technologies. Top Rated on Upwork. I build websites, web apps, AI automation and apps for businesses worldwide.</p>
+            <p><a href="/work/">See my work</a> &nbsp;|&nbsp; <a href="https://www.upwork.com/freelancers/~018567da5396e7b2fe" target="_blank" rel="noopener">Upwork reviews</a> &nbsp;|&nbsp; <a href="https://www.linkedin.com/in/evansademilua" target="_blank" rel="noopener">LinkedIn</a></p></div>
+          </section>
+          <section class="bl-cta"><h2>Want this built for your business?</h2><p>Tell me what you need. I will reply fast with a clear plan and a price that fits your budget.</p><a class="btn primary" href="/#book">Book a free call</a></section>
+        </div>
+      </div>
+    </article>
+    <section class="bl-related" aria-label="More articles"><h2>Keep reading</h2><div class="bl-grid"><a class="bl-card" href="/blog/software-project-milestones/" data-cat="Hiring a developer" style="--c:#2fbf71"><span class="bl-cat">Hiring a developer</span><b>Software Project Milestones: Examples and How to Set Them</b><span class="bl-desc">How to set software project milestones that protect your budget: example plans for a website, web app and mobile app, acceptance criteria and payment splits.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/technical-cofounder-vs-hiring/" data-cat="Hiring a developer" style="--c:#2fbf71"><span class="bl-cat">Hiring a developer</span><b>Technical Co-Founder vs Hiring a Developer</b><span class="bl-desc">Technical co-founder vs hiring a developer: what each costs in equity and cash, when each makes sense, how to test a co-founder and a middle path that works.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/developer-handover-checklist/" data-cat="Hiring a developer" style="--c:#2fbf71"><span class="bl-cat">Hiring a developer</span><b>Developer Handover Checklist: What You Should Receive</b><span class="bl-desc">A developer handover checklist for business owners: every account, file, password and document you should receive when a project ends or a developer leaves.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/hire-full-stack-developer/" data-cat="Hiring a developer" style="--c:#2fbf71"><span class="bl-cat">Hiring a developer</span><b>How to Hire a Full Stack Developer: Questions and Rates</b><span class="bl-desc">How to hire a full stack developer: what they do, what to ask, red flags to watch for, typical rates and the engagement models that suit a small business.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/website-project-brief-template/" data-cat="Hiring a developer" style="--c:#2fbf71"><span class="bl-cat">Hiring a developer</span><b>Website Project Brief Template (Free, Copy and Use)</b><span class="bl-desc">A free website project brief template for business owners: the sections to fill in, example answers, and how a clear brief gets you better, comparable quotes.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/take-over-an-existing-codebase/" data-cat="Hiring a developer" style="--c:#2fbf71"><span class="bl-cat">Hiring a developer</span><b>Taking Over an Existing Codebase: An Owner&#x27;s Guide</b><span class="bl-desc">How a new developer should take over an existing codebase: what to gather, the first weeks, how to judge the code and how to avoid an unneeded rewrite.</span><span class="bl-meta">5 min read</span></a></div></section>
+  </main>
+  <footer class="bl-foot">
+    <span>Evans Ademilua, Large Technologies</span>
+    <span><a href="/">Home</a> &nbsp;|&nbsp; <a href="/blog/">Blog</a> &nbsp;|&nbsp; <a href="/work/">Previous works</a> &nbsp;|&nbsp; <a href="/tools/">Tools</a></span>
+  </footer>
+</div>
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>

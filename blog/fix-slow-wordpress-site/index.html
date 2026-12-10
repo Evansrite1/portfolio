@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to Fix a Slow WordPress Site, Step by Step | Evans Ademilua</title>
+<meta name="description" content="How to fix a slow WordPress site: measure first, then fix hosting, caching, images, plugins, themes and the database in the order that gives the biggest gains.">
+<meta name="theme-color" content="#f7f4ef">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Evans Ademilua blog" href="/blog/feed.xml">
+<link rel="stylesheet" href="/css/site.css">
+<link rel="stylesheet" href="/css/blog.css">
+<script src="/js/theme.js"></script>
+<script src="/js/cursor.js" defer></script>
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://evansademilua.vercel.app/blog/fix-slow-wordpress-site/">
+<meta name="author" content="Evans Ademilua">
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2026-12-10">
+<meta property="article:author" content="Evans Ademilua">
+<meta property="og:site_name" content="Evans Ademilua">
+<meta property="og:title" content="How to Fix a Slow WordPress Site, Step by Step | Evans Ademilua">
+<meta property="og:description" content="How to fix a slow WordPress site: measure first, then fix hosting, caching, images, plugins, themes and the database in the order that gives the biggest gains.">
+<meta property="og:url" content="https://evansademilua.vercel.app/blog/fix-slow-wordpress-site/">
+<meta property="og:image" content="https://evansademilua.vercel.app/images/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Evans Ademilua, full stack developer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How to Fix a Slow WordPress Site, Step by Step | Evans Ademilua">
+<meta name="twitter:description" content="How to fix a slow WordPress site: measure first, then fix hosting, caching, images, plugins, themes and the database in the order that gives the biggest gains.">
+<meta name="twitter:image" content="https://evansademilua.vercel.app/images/og-image.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://evansademilua.vercel.app/#website","url":"https://evansademilua.vercel.app/","name":"Evans Ademilua","description":"Evans Ademilua, also known as Evans Large and Olufemi Evans Ademilua, is a full stack software developer, cybersecurity enthusiast and the CEO of Large Technologies, based in Lagos, Nigeria and working with clients worldwide. Top Rated on Upwork with 5-star client reviews, he builds websites, web apps, AI chatbots and agents, workflow automation, booking systems, client portals, dashboards, online stores, mobile and desktop apps and browser games for small businesses and startups, and runs his own apps including Presenter, a video editor and an audio studio.","inLanguage":"en","publisher":{"@id":"https://evansademilua.vercel.app/#person"}},{"@type":"Person","@id":"https://evansademilua.vercel.app/#person","name":"Evans Ademilua","alternateName":["Olufemi Ademilua","Olufemi Evans Ademilua","Evans Large"],"url":"https://evansademilua.vercel.app/","image":"https://evansademilua.vercel.app/images/evans-headshot.jpg","jobTitle":"Full Stack Software Developer, CEO of Large Technologies","description":"Evans Ademilua, also known as Evans Large and Olufemi Evans Ademilua, is a full stack software developer, cybersecurity enthusiast and the CEO of Large Technologies, based in Lagos, Nigeria and working with clients worldwide. Top Rated on Upwork with 5-star client reviews, he builds websites, web apps, AI chatbots and agents, workflow automation, booking systems, client portals, dashboards, online stores, mobile and desktop apps and browser games for small businesses and startups, and runs his own apps including Presenter, a video editor and an audio studio.","address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"worksFor":{"@id":"https://evansademilua.vercel.app/#org"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Obafemi Awolowo University"},"knowsAbout":["Full-stack web development","Web development","Web design","Video, PDF, image and QR code tools","Python","FastAPI","React","Next.js","TypeScript","PostgreSQL","Supabase","Workflow automation","n8n","Zapier","Make.com","LLM and AI integration","AI agents","AI chatbots","Bubble.io","Client portals","Booking systems","Dashboards","E-commerce","Payment integration","Mobile app development","Desktop app development","Electron","Browser games","Chrome extensions","API integration","Cybersecurity","Website design","SaaS and MVP development"],"sameAs":["https://www.linkedin.com/in/evansademilua","https://www.upwork.com/freelancers/~018567da5396e7b2fe","https://github.com/Evansrite1"]},{"@type":"Organization","@id":"https://evansademilua.vercel.app/#org","name":"Large Technologies","url":"https://evansademilua.vercel.app/","logo":"https://evansademilua.vercel.app/favicon-192.png","founder":{"@id":"https://evansademilua.vercel.app/#person"},"description":"Software studio led by Evans Ademilua that builds websites, web apps, AI automation, booking systems, client portals and dashboards for businesses worldwide.","sameAs":["https://www.linkedin.com/in/evansademilua","https://www.upwork.com/freelancers/~018567da5396e7b2fe","https://github.com/Evansrite1"]},{"@type":"ProfessionalService","@id":"https://evansademilua.vercel.app/#service","name":"Large Technologies: software development by Evans Ademilua","url":"https://evansademilua.vercel.app/","image":"https://evansademilua.vercel.app/images/og-image.jpg","provider":{"@id":"https://evansademilua.vercel.app/#person"},"parentOrganization":{"@id":"https://evansademilua.vercel.app/#org"},"address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"areaServed":"Worldwide","knowsLanguage":"en","serviceType":["Website design and development","Web app and SaaS development","AI chatbots and AI agents","Workflow and business automation (n8n, Zapier, Make)","Booking and appointment systems","Client portals and membership platforms","Custom dashboards and internal tools","E-commerce and payment integration","Mobile and desktop app development","Browser game development","Chrome extensions and API integrations","Website redesign and speed optimization"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"What Evans builds","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website design and development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Web app and SaaS development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI chatbots and AI agents"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Workflow and business automation (n8n, Zapier, Make)"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Booking and appointment systems"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Client portals and membership platforms"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Custom dashboards and internal tools"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"E-commerce and payment integration"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Mobile and desktop app development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Browser game development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Chrome extensions and API integrations"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website redesign and speed optimization"}}]}},{"@type":"BlogPosting","@id":"https://evansademilua.vercel.app/blog/fix-slow-wordpress-site/#article","headline":"How to Fix a Slow WordPress Site, Step by Step","description":"How to fix a slow WordPress site: measure first, then fix hosting, caching, images, plugins, themes and the database in the order that gives the biggest gains.","url":"https://evansademilua.vercel.app/blog/fix-slow-wordpress-site/","mainEntityOfPage":"https://evansademilua.vercel.app/blog/fix-slow-wordpress-site/","datePublished":"2026-12-10","dateModified":"2026-12-10","author":{"@id":"https://evansademilua.vercel.app/#person"},"publisher":{"@id":"https://evansademilua.vercel.app/#org"},"image":"https://evansademilua.vercel.app/images/og-image.jpg","articleSection":"Guides","keywords":"fix slow wordpress site, why is my wordpress site so slow, speed up wordpress, wordpress speed optimization, wordpress caching, wordpress image optimization, wordpress hosting speed, website developer for wordpress, hire a wordpress developer, hire freelance wordpress developer, website redesign for seo, wordpress website redesign cost, website maintenance cost for small business","wordCount":1087,"inLanguage":"en","isPartOf":{"@id":"https://evansademilua.vercel.app/blog/#blog"},"about":"Guides","timeRequired":"PT5M","speakable":{"@type":"SpeakableSpecification","cssSelector":[".bl-lead",".bl-body > p:first-of-type","#key-takeaways + ul"]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://evansademilua.vercel.app/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://evansademilua.vercel.app/blog/"},{"@type":"ListItem","position":3,"name":"Guides","item":"https://evansademilua.vercel.app/blog/topic/guides/"},{"@type":"ListItem","position":4,"name":"How to Fix a Slow WordPress Site, Step by Step","item":"https://evansademilua.vercel.app/blog/fix-slow-wordpress-site/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Why is my WordPress site so slow?","acceptedAnswer":{"@type":"Answer","text":"The usual causes are slow hosting, no page caching, oversized images, heavy page builders or themes, too many plugins loading scripts on every page, and an outdated PHP version. Most slow sites have two or three of these at once."}},{"@type":"Question","name":"What is the fastest way to speed up WordPress?","acceptedAnswer":{"@type":"Answer","text":"Turn on proper page caching and compress your images. Those two steps often give the biggest improvement for the least effort, especially on sites with large photos."}},{"@type":"Question","name":"Will changing hosting make WordPress faster?","acceptedAnswer":{"@type":"Answer","text":"Often, yes. If the server takes a long time to start responding, no plugin can fix that. Moving from crowded budget hosting to a good managed or well configured host can make a clear difference."}},{"@type":"Question","name":"Do I need to rebuild my WordPress site to make it fast?","acceptedAnswer":{"@type":"Answer","text":"Not usually. Most sites can be made much faster by fixing hosting, caching, images and plugins. A rebuild makes sense when a heavy theme or page builder is the core problem and every page depends on it."}}]}]}</script>
+</head>
+<body>
+<div class="wrap">
+  <header class="site">
+    <a class="mark" href="/"><span class="name">Evans Ademilua</span></a>
+    <nav class="site" aria-label="Main">
+      <a href="/work/">Previous works</a>
+      <a href="/tools/">Tools</a>
+      <a href="/#book" class="nav-cta">Book a free call</a>
+    </nav>
+  </header>
+  <main id="main" class="bl-main">
+    <nav class="bl-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>/</span> <a href="/blog/">Blog</a> <span>/</span> <a href="/blog/topic/guides/">Guides</a></nav>
+    <article class="bl-article" style="--c:#22c4d6">
+      <header class="bl-head">
+        <span class="bl-cat">Guides</span>
+        <h1>How to Fix a Slow WordPress Site, Step by Step</h1>
+        <p class="bl-lead">How to fix a slow WordPress site: measure first, then fix hosting, caching, images, plugins, themes and the database in the order that gives the biggest gains.</p>
+        <p class="bl-by"><img src="/images/evans-headshot-320.jpg" alt="" width="40" height="40"><span><b>Evans Ademilua</b><br>10 December 2026 &middot; 5 min read</span></p>
+      </header>
+      <div class="bl-layout">
+        <aside class="bl-toc" aria-label="In this article"><b>In this article</b><ol><li><a href="#why-is-my-wordpress-site-so-slow">Why is my WordPress site so slow?</a></li><li><a href="#how-do-i-measure-wordpress-speed-properly">How do I measure WordPress speed properly?</a></li><li><a href="#which-fixes-give-the-biggest-speed-gains">Which fixes give the biggest speed gains?</a></li><li><a href="#the-step-by-step-fix">The step by step fix</a></li><li><a href="#how-does-hosting-affect-wordpress-speed">How does hosting affect WordPress speed?</a></li><li><a href="#what-about-woocommerce-stores">What about WooCommerce stores?</a></li><li><a href="#when-should-i-stop-optimising-and-rebuild">When should I stop optimising and rebuild?</a></li><li><a href="#what-mistakes-should-i-avoid">What mistakes should I avoid?</a></li><li><a href="#how-do-i-keep-it-fast-once-it-is-fixed">How do I keep it fast once it is fixed?</a></li><li><a href="#key-takeaways">Key takeaways</a></li></ol></aside>
+        <div class="bl-body"><p>To fix a slow WordPress site, measure it first, then work through hosting, caching, images, plugins, theme and database in that order, re-testing after each change. Most slow sites have two or three of these problems at once, and the first two fixes usually give the biggest gains. Here is the exact order I use.</p>
+<h2 id="why-is-my-wordpress-site-so-slow">Why is my WordPress site so slow?</h2>
+<p>Usually because of slow hosting, missing caching, huge images, or heavy themes and plugins loading code on every page. Rarely is it one dramatic cause; it is several small ones adding up.</p>
+<p>A slow site costs you twice: visitors leave before it loads, and Google's page experience signals, measured as <a href="/blog/core-web-vitals-explained/">Core Web Vitals</a>, suffer.</p>
+<h2 id="how-do-i-measure-wordpress-speed-properly">How do I measure WordPress speed properly?</h2>
+<p>Use Google PageSpeed Insights on your three most important pages (often home, a key service or product, and contact or checkout), on mobile.</p>
+<p>Write down:</p>
+<ul>
+<li>The field data section, if shown, which reflects real visitors</li>
+<li>Largest Contentful Paint (how fast the main content appears)</li>
+<li>Time to First Byte (how fast the server starts responding)</li>
+<li>The list of opportunities and diagnostics</li>
+</ul>
+<p>Test from a real phone on mobile data too. Your office Wi-Fi and fast laptop hide problems your customers feel.</p>
+<h2 id="which-fixes-give-the-biggest-speed-gains">Which fixes give the biggest speed gains?</h2>
+<p>Here is the order I follow, with the typical effort involved.</p>
+<table>
+<thead>
+<tr>
+<th>Fix</th>
+<th>Typical impact</th>
+<th>Effort</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Page caching</td>
+<td>High</td>
+<td>Low</td>
+</tr>
+<tr>
+<td>Image compression and sizing</td>
+<td>High on photo-heavy sites</td>
+<td>Low to medium</td>
+</tr>
+<tr>
+<td>Better hosting and current PHP</td>
+<td>High if the server is slow</td>
+<td>Medium</td>
+</tr>
+<tr>
+<td>Removing heavy or duplicate plugins</td>
+<td>Medium to high</td>
+<td>Medium</td>
+</tr>
+<tr>
+<td>Replacing a heavy theme or page builder</td>
+<td>High</td>
+<td>High</td>
+</tr>
+<tr>
+<td>Database cleanup</td>
+<td>Low to medium</td>
+<td>Low</td>
+</tr>
+<tr>
+<td>CDN for static files</td>
+<td>Medium, more for global visitors</td>
+<td>Low</td>
+</tr>
+<tr>
+<td>Deferring scripts and trimming fonts</td>
+<td>Medium</td>
+<td>Medium</td>
+</tr>
+</tbody>
+</table>
+<h2 id="the-step-by-step-fix">The step by step fix</h2>
+<p>Back up the site first. Use a staging copy for anything beyond caching and images.</p>
+<ol>
+<li><strong>Check server response time.</strong> If Time to First Byte is consistently slow even on simple pages, the host is the bottleneck. Ask your host for the PHP version (use a current supported one) and whether you are on overcrowded shared hosting.</li>
+<li><strong>Turn on page caching.</strong> Many hosts include it; otherwise use one reputable caching plugin such as WP Rocket, LiteSpeed Cache (on LiteSpeed servers) or W3 Total Cache. Use only one.</li>
+<li><strong>Fix images.</strong> Resize photos to the size they display at, convert them to WebP or AVIF, and compress existing uploads with an optimisation plugin or your host's tools. Lazy-load images below the fold, but not the main hero image.</li>
+<li><strong>Audit plugins.</strong> Remove inactive ones, merge duplicates, and test whether any single plugin is slowing every page. My guide to <a href="/blog/too-many-wordpress-plugins/">too many WordPress plugins</a> walks through this safely.</li>
+<li><strong>Look at the theme and page builder.</strong> Some builders load large amounts of CSS and JavaScript on every page. If the theme is the main weight, consider a lighter theme or rebuilding key pages with the block editor.</li>
+<li><strong>Trim fonts and scripts.</strong> Use one or two font families, host them locally where possible, and remove tracking scripts nobody reads.</li>
+<li><strong>Add a CDN.</strong> A content delivery network serves images and files from locations near each visitor. Cloudflare's free plan is a common starting point.</li>
+<li><strong>Clean the database.</strong> Remove old post revisions, spam comments and expired temporary data with a reputable cleanup tool, after a backup.</li>
+<li><strong>Re-test after each step</strong> and write down the result, so you know what actually helped.</li>
+</ol>
+<h2 id="how-does-hosting-affect-wordpress-speed">How does hosting affect WordPress speed?</h2>
+<p>Hosting decides how quickly your server starts working on each request. If that first response is slow, every page is slow, no matter how well optimised the front end is.</p>
+<p>Signs your host is the problem:</p>
+<ul>
+<li>Slow response times even on a plain text page</li>
+<li>The admin area is sluggish at all hours</li>
+<li>Speed drops sharply at busy times</li>
+<li>An old PHP version that you cannot upgrade</li>
+</ul>
+<p>Moving to a better host is usually less work than people fear: most good hosts offer free migration.</p>
+<h2 id="what-about-woocommerce-stores">What about WooCommerce stores?</h2>
+<p>Stores need extra care, because cart, checkout and account pages cannot be fully cached. Make sure your caching tool excludes those pages, keep product images lean, avoid loading cart scripts on every non-shop page where possible, and choose hosting sized for a store, not a blog. See my <a href="/blog/woocommerce-guide/">WooCommerce guide</a> for more.</p>
+<h2 id="when-should-i-stop-optimising-and-rebuild">When should I stop optimising and rebuild?</h2>
+<p>When the theme or page builder is the core problem and every page depends on it, or when you spend more each year patching speed than a cleaner rebuild would cost.</p>
+<p>I'm Evans Ademilua (Evans Large), a full stack developer and CEO of Large Technologies. I always try the fixes above first, because most sites do not need a rebuild. But when a site is built on a heavy builder with dozens of add-ons, a lean rebuild is sometimes the cheaper path over two or three years.</p>
+<h2 id="what-mistakes-should-i-avoid">What mistakes should I avoid?</h2>
+<ul>
+<li><strong>Installing several speed plugins at once.</strong> They conflict and can break the site.</li>
+<li><strong>Chasing a perfect 100 score.</strong> Aim for good real-world speed, not a number.</li>
+<li><strong>Lazy-loading the main hero image,</strong> which makes the page feel slower.</li>
+<li><strong>Caching checkout or account pages,</strong> which shows customers the wrong data.</li>
+<li><strong>Skipping backups</strong> before database cleanups or theme changes.</li>
+</ul>
+<h2 id="how-do-i-keep-it-fast-once-it-is-fixed">How do I keep it fast once it is fixed?</h2>
+<p>Speed decays unless someone protects it. New plugins, bigger images and extra tracking scripts creep back in over months.</p>
+<p>Simple habits keep the gains:</p>
+<ul>
+<li>Resize and compress every image before uploading, or let an optimisation tool do it automatically.</li>
+<li>Test page speed before and after installing any new plugin.</li>
+<li>Review tracking and marketing scripts every quarter and remove the ones nobody uses.</li>
+<li>Keep PHP and WordPress current, with a backup before each update.</li>
+<li>Re-run PageSpeed Insights on your key pages monthly and note the numbers.</li>
+</ul>
+<h2 id="key-takeaways">Key takeaways</h2>
+<ul>
+<li>Measure first on mobile, on your most important pages.</li>
+<li>Caching and image fixes usually give the biggest gains for the least effort.</li>
+<li>Slow server response means fix hosting before anything else.</li>
+<li>Audit plugins and heavy themes, one change at a time.</li>
+<li>Rebuild only when the theme or builder itself is the bottleneck.</li>
+</ul>
+<p>If your WordPress site is slow and you want a second pair of eyes, <a href="/#book">book a free call</a> and I will point you to the fixes that matter most.</p><section class="bl-faq" aria-labelledby="faq-h"><h2 id="faq-h">Questions people ask</h2><details><summary>Why is my WordPress site so slow?</summary><p>The usual causes are slow hosting, no page caching, oversized images, heavy page builders or themes, too many plugins loading scripts on every page, and an outdated PHP version. Most slow sites have two or three of these at once.</p></details><details><summary>What is the fastest way to speed up WordPress?</summary><p>Turn on proper page caching and compress your images. Those two steps often give the biggest improvement for the least effort, especially on sites with large photos.</p></details><details><summary>Will changing hosting make WordPress faster?</summary><p>Often, yes. If the server takes a long time to start responding, no plugin can fix that. Moving from crowded budget hosting to a good managed or well configured host can make a clear difference.</p></details><details><summary>Do I need to rebuild my WordPress site to make it fast?</summary><p>Not usually. Most sites can be made much faster by fixing hosting, caching, images and plugins. A rebuild makes sense when a heavy theme or page builder is the core problem and every page depends on it.</p></details></section>
+          <section class="bl-author">
+            <img src="/images/evans-headshot-320.jpg" alt="Evans Ademilua" width="88" height="88" loading="lazy">
+            <div><b>Written by Evans Ademilua</b><p>Full stack software developer, cybersecurity enthusiast and CEO of Large Technologies. Top Rated on Upwork. I build websites, web apps, AI automation and apps for businesses worldwide.</p>
+            <p><a href="/work/">See my work</a> &nbsp;|&nbsp; <a href="https://www.upwork.com/freelancers/~018567da5396e7b2fe" target="_blank" rel="noopener">Upwork reviews</a> &nbsp;|&nbsp; <a href="https://www.linkedin.com/in/evansademilua" target="_blank" rel="noopener">LinkedIn</a></p></div>
+          </section>
+          <section class="bl-cta"><h2>Want this built for your business?</h2><p>Tell me what you need. I will reply fast with a clear plan and a price that fits your budget.</p><a class="btn primary" href="/#book">Book a free call</a></section>
+        </div>
+      </div>
+    </article>
+    <section class="bl-related" aria-label="More articles"><h2>Keep reading</h2><div class="bl-grid"><a class="bl-card" href="/blog/wordpress-security/" data-cat="Guides" style="--c:#22c4d6"><span class="bl-cat">Guides</span><b>WordPress Security: A Practical Checklist for Owners</b><span class="bl-desc">WordPress security for business owners: why WordPress sites get hacked, the settings and habits that prevent it, and a simple monthly security checklist.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/hacked-website-recovery/" data-cat="Guides" style="--c:#22c4d6"><span class="bl-cat">Guides</span><b>Hacked Website Recovery: A Step by Step Plan</b><span class="bl-desc">Hacked website recovery for business owners: signs of a hack, what to do first, how to clean or restore the site, remove Google warnings and prevent repeats.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/website-redesign-checklist/" data-cat="Websites" style="--c:#ffb347"><span class="bl-cat">Websites</span><b>Website Redesign Checklist: Signs, Speed, SEO, Cost</b><span class="bl-desc">A website redesign checklist: signs your site needs one, how to fix a slow or broken site, speed and SEO basics, safe migration and what drives redesign cost.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/website-maintenance-cost/" data-cat="Websites" style="--c:#ffb347"><span class="bl-cat">Websites</span><b>Website Maintenance Cost: What You Pay For and Why</b><span class="bl-desc">Website maintenance cost explained: hosting, domain, updates, backups and security, what each site type needs, and whether to do it yourself or pay a developer.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/too-many-wordpress-plugins/" data-cat="Websites" style="--c:#ffb347"><span class="bl-cat">Websites</span><b>Too Many WordPress Plugins? How Many Is Too Many</b><span class="bl-desc">How many WordPress plugins is too many? Why quality matters more than count, the signs plugins are hurting your site, and a safe step by step plugin audit.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/technical-seo-checklist/" data-cat="Guides" style="--c:#22c4d6"><span class="bl-cat">Guides</span><b>Technical SEO Checklist for Small Business Websites</b><span class="bl-desc">A technical SEO checklist for small business websites: crawling, indexing, sitemaps, redirects, canonicals, speed and structured data, explained step by step.</span><span class="bl-meta">5 min read</span></a></div></section>
+  </main>
+  <footer class="bl-foot">
+    <span>Evans Ademilua, Large Technologies</span>
+    <span><a href="/">Home</a> &nbsp;|&nbsp; <a href="/blog/">Blog</a> &nbsp;|&nbsp; <a href="/work/">Previous works</a> &nbsp;|&nbsp; <a href="/tools/">Tools</a></span>
+  </footer>
+</div>
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>

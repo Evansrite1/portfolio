@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ecommerce Checkout Optimization: Fix Lost Sales | Evans Ademilua</title>
+<meta name="description" content="Ecommerce checkout optimization for small stores: guest checkout, fewer fields, wallets, local payment methods, clear totals and tests that win back sales.">
+<meta name="theme-color" content="#f7f4ef">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Evans Ademilua blog" href="/blog/feed.xml">
+<link rel="stylesheet" href="/css/site.css">
+<link rel="stylesheet" href="/css/blog.css">
+<script src="/js/theme.js"></script>
+<script src="/js/cursor.js" defer></script>
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://evansademilua.vercel.app/blog/ecommerce-checkout-optimization/">
+<meta name="author" content="Evans Ademilua">
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2026-12-10">
+<meta property="article:author" content="Evans Ademilua">
+<meta property="og:site_name" content="Evans Ademilua">
+<meta property="og:title" content="Ecommerce Checkout Optimization: Fix Lost Sales | Evans Ademilua">
+<meta property="og:description" content="Ecommerce checkout optimization for small stores: guest checkout, fewer fields, wallets, local payment methods, clear totals and tests that win back sales.">
+<meta property="og:url" content="https://evansademilua.vercel.app/blog/ecommerce-checkout-optimization/">
+<meta property="og:image" content="https://evansademilua.vercel.app/images/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Evans Ademilua, full stack developer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Ecommerce Checkout Optimization: Fix Lost Sales | Evans Ademilua">
+<meta name="twitter:description" content="Ecommerce checkout optimization for small stores: guest checkout, fewer fields, wallets, local payment methods, clear totals and tests that win back sales.">
+<meta name="twitter:image" content="https://evansademilua.vercel.app/images/og-image.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://evansademilua.vercel.app/#website","url":"https://evansademilua.vercel.app/","name":"Evans Ademilua","description":"Evans Ademilua, also known as Evans Large and Olufemi Evans Ademilua, is a full stack software developer, cybersecurity enthusiast and the CEO of Large Technologies, based in Lagos, Nigeria and working with clients worldwide. Top Rated on Upwork with 5-star client reviews, he builds websites, web apps, AI chatbots and agents, workflow automation, booking systems, client portals, dashboards, online stores, mobile and desktop apps and browser games for small businesses and startups, and runs his own apps including Presenter, a video editor and an audio studio.","inLanguage":"en","publisher":{"@id":"https://evansademilua.vercel.app/#person"}},{"@type":"Person","@id":"https://evansademilua.vercel.app/#person","name":"Evans Ademilua","alternateName":["Olufemi Ademilua","Olufemi Evans Ademilua","Evans Large"],"url":"https://evansademilua.vercel.app/","image":"https://evansademilua.vercel.app/images/evans-headshot.jpg","jobTitle":"Full Stack Software Developer, CEO of Large Technologies","description":"Evans Ademilua, also known as Evans Large and Olufemi Evans Ademilua, is a full stack software developer, cybersecurity enthusiast and the CEO of Large Technologies, based in Lagos, Nigeria and working with clients worldwide. Top Rated on Upwork with 5-star client reviews, he builds websites, web apps, AI chatbots and agents, workflow automation, booking systems, client portals, dashboards, online stores, mobile and desktop apps and browser games for small businesses and startups, and runs his own apps including Presenter, a video editor and an audio studio.","address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"worksFor":{"@id":"https://evansademilua.vercel.app/#org"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Obafemi Awolowo University"},"knowsAbout":["Full-stack web development","Web development","Web design","Video, PDF, image and QR code tools","Python","FastAPI","React","Next.js","TypeScript","PostgreSQL","Supabase","Workflow automation","n8n","Zapier","Make.com","LLM and AI integration","AI agents","AI chatbots","Bubble.io","Client portals","Booking systems","Dashboards","E-commerce","Payment integration","Mobile app development","Desktop app development","Electron","Browser games","Chrome extensions","API integration","Cybersecurity","Website design","SaaS and MVP development"],"sameAs":["https://www.linkedin.com/in/evansademilua","https://www.upwork.com/freelancers/~018567da5396e7b2fe","https://github.com/Evansrite1"]},{"@type":"Organization","@id":"https://evansademilua.vercel.app/#org","name":"Large Technologies","url":"https://evansademilua.vercel.app/","logo":"https://evansademilua.vercel.app/favicon-192.png","founder":{"@id":"https://evansademilua.vercel.app/#person"},"description":"Software studio led by Evans Ademilua that builds websites, web apps, AI automation, booking systems, client portals and dashboards for businesses worldwide.","sameAs":["https://www.linkedin.com/in/evansademilua","https://www.upwork.com/freelancers/~018567da5396e7b2fe","https://github.com/Evansrite1"]},{"@type":"ProfessionalService","@id":"https://evansademilua.vercel.app/#service","name":"Large Technologies: software development by Evans Ademilua","url":"https://evansademilua.vercel.app/","image":"https://evansademilua.vercel.app/images/og-image.jpg","provider":{"@id":"https://evansademilua.vercel.app/#person"},"parentOrganization":{"@id":"https://evansademilua.vercel.app/#org"},"address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"areaServed":"Worldwide","knowsLanguage":"en","serviceType":["Website design and development","Web app and SaaS development","AI chatbots and AI agents","Workflow and business automation (n8n, Zapier, Make)","Booking and appointment systems","Client portals and membership platforms","Custom dashboards and internal tools","E-commerce and payment integration","Mobile and desktop app development","Browser game development","Chrome extensions and API integrations","Website redesign and speed optimization"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"What Evans builds","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website design and development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Web app and SaaS development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI chatbots and AI agents"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Workflow and business automation (n8n, Zapier, Make)"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Booking and appointment systems"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Client portals and membership platforms"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Custom dashboards and internal tools"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"E-commerce and payment integration"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Mobile and desktop app development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Browser game development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Chrome extensions and API integrations"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website redesign and speed optimization"}}]}},{"@type":"BlogPosting","@id":"https://evansademilua.vercel.app/blog/ecommerce-checkout-optimization/#article","headline":"Ecommerce Checkout Optimization: Fix Lost Sales","description":"Ecommerce checkout optimization for small stores: guest checkout, fewer fields, wallets, local payment methods, clear totals and tests that win back sales.","url":"https://evansademilua.vercel.app/blog/ecommerce-checkout-optimization/","mainEntityOfPage":"https://evansademilua.vercel.app/blog/ecommerce-checkout-optimization/","datePublished":"2026-12-10","dateModified":"2026-12-10","author":{"@id":"https://evansademilua.vercel.app/#person"},"publisher":{"@id":"https://evansademilua.vercel.app/#org"},"image":"https://evansademilua.vercel.app/images/og-image.jpg","articleSection":"Websites","keywords":"ecommerce checkout optimization, checkout page design, ecommerce website design, ecommerce website development, api integration for payment, api integration for payment gateway, best ecommerce website for small business, online store for small business, website for small business sales, ecommerce website for mobile, ecommerce developer, ecommerce developers for hire, ecommerce website developer cost","wordCount":1045,"inLanguage":"en","isPartOf":{"@id":"https://evansademilua.vercel.app/blog/#blog"},"about":"Websites","timeRequired":"PT5M","speakable":{"@type":"SpeakableSpecification","cssSelector":[".bl-lead",".bl-body > p:first-of-type","#key-takeaways + ul"]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://evansademilua.vercel.app/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://evansademilua.vercel.app/blog/"},{"@type":"ListItem","position":3,"name":"Websites","item":"https://evansademilua.vercel.app/blog/topic/websites/"},{"@type":"ListItem","position":4,"name":"Ecommerce Checkout Optimization: Fix Lost Sales","item":"https://evansademilua.vercel.app/blog/ecommerce-checkout-optimization/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the best number of steps for a checkout?","acceptedAnswer":{"@type":"Answer","text":"As few as the customer needs: usually contact details, delivery, then payment, on one page or a short sequence. The number of fields and the clarity of each step matter more than the number of pages."}},{"@type":"Question","name":"Should I force customers to create an account?","acceptedAnswer":{"@type":"Answer","text":"No. Offer guest checkout and invite people to save their details after payment. Forced account creation is a well known cause of abandoned checkouts, especially for first-time buyers."}},{"@type":"Question","name":"Which payment methods should my checkout offer?","acceptedAnswer":{"@type":"Answer","text":"Cards plus the methods your customers use most in your market: Apple Pay and Google Pay in many countries, bank transfer and USSD in Nigeria, mobile money in parts of Africa, local debit networks in the Gulf, and PayPal or buy now pay later where common."}},{"@type":"Question","name":"How do I know where customers leave the checkout?","acceptedAnswer":{"@type":"Answer","text":"Use analytics events for each checkout step and look at where the numbers drop. Watch session recordings if you can, and try the checkout yourself on a phone using mobile data. The biggest drop usually points to the problem."}}]}]}</script>
+</head>
+<body>
+<div class="wrap">
+  <header class="site">
+    <a class="mark" href="/"><span class="name">Evans Ademilua</span></a>
+    <nav class="site" aria-label="Main">
+      <a href="/work/">Previous works</a>
+      <a href="/tools/">Tools</a>
+      <a href="/#book" class="nav-cta">Book a free call</a>
+    </nav>
+  </header>
+  <main id="main" class="bl-main">
+    <nav class="bl-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>/</span> <a href="/blog/">Blog</a> <span>/</span> <a href="/blog/topic/websites/">Websites</a></nav>
+    <article class="bl-article" style="--c:#ffb347">
+      <header class="bl-head">
+        <span class="bl-cat">Websites</span>
+        <h1>Ecommerce Checkout Optimization: Fix Lost Sales</h1>
+        <p class="bl-lead">Ecommerce checkout optimization for small stores: guest checkout, fewer fields, wallets, local payment methods, clear totals and tests that win back sales.</p>
+        <p class="bl-by"><img src="/images/evans-headshot-320.jpg" alt="" width="40" height="40"><span><b>Evans Ademilua</b><br>10 December 2026 &middot; 5 min read</span></p>
+      </header>
+      <div class="bl-layout">
+        <aside class="bl-toc" aria-label="In this article"><b>In this article</b><ol><li><a href="#why-do-customers-abandon-checkout">Why do customers abandon checkout?</a></li><li><a href="#what-should-a-good-checkout-page-include">What should a good checkout page include?</a></li><li><a href="#how-can-i-shorten-the-checkout-form">How can I shorten the checkout form?</a></li><li><a href="#which-payment-options-increase-conversions">Which payment options increase conversions?</a></li><li><a href="#how-do-i-build-trust-at-checkout">How do I build trust at checkout?</a></li><li><a href="#how-do-i-make-checkout-work-well-on-phones">How do I make checkout work well on phones?</a></li><li><a href="#how-do-i-measure-checkout-improvements">How do I measure checkout improvements?</a></li><li><a href="#what-does-a-recovered-sale-look-like-after-checkout">What does a recovered sale look like after checkout?</a></li><li><a href="#should-checkout-be-one-page-or-several-steps">Should checkout be one page or several steps?</a></li><li><a href="#key-takeaways">Key takeaways</a></li></ol></aside>
+        <div class="bl-body"><p>Ecommerce checkout optimization means removing everything that stops a ready buyer from paying: surprise costs, forced sign-ups, long forms, missing payment methods and confusing errors. Small fixes at checkout often recover more revenue than new traffic, because these people have already decided to buy.</p>
+<p>I'm Evans Ademilua (Evans Large), a full stack developer and CEO of Large Technologies. I build checkouts, and when a client says "people add to cart but don't pay", the cause is nearly always one of the issues below.</p>
+<h2 id="why-do-customers-abandon-checkout">Why do customers abandon checkout?</h2>
+<p>Customers abandon checkout mostly because of unexpected extra costs, being forced to create an account, a long or confusing form, slow delivery, missing payment methods or not trusting the site with their card. Baymard Institute's long running checkout research lists extra costs such as delivery and tax as the top reason.</p>
+<p>Some people were never going to buy and were just checking the total. You cannot win them all. But the ones who leave because of friction are recoverable.</p>
+<h2 id="what-should-a-good-checkout-page-include">What should a good checkout page include?</h2>
+<p>A good checkout includes a clear order summary, the full total before payment, guest checkout, only the fields you need, the payment methods your market uses, and visible contact and returns information.</p>
+<table>
+<thead>
+<tr>
+<th>Element</th>
+<th>Why it matters</th>
+<th>Quick fix</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Order summary</td>
+<td>Buyers check what they are paying for</td>
+<td>Show items, photos, quantities</td>
+</tr>
+<tr>
+<td>Full total early</td>
+<td>Avoids the top abandonment reason</td>
+<td>Show delivery estimate in cart</td>
+</tr>
+<tr>
+<td>Guest checkout</td>
+<td>First-time buyers hate sign-ups</td>
+<td>Offer account creation after payment</td>
+</tr>
+<tr>
+<td>Short form</td>
+<td>Each field is a reason to quit</td>
+<td>Remove optional fields</td>
+</tr>
+<tr>
+<td>Wallets and local methods</td>
+<td>Faster, more trusted</td>
+<td>Turn on what your market uses</td>
+</tr>
+<tr>
+<td>Clear errors</td>
+<td>Confused buyers leave</td>
+<td>Inline messages next to the field</td>
+</tr>
+<tr>
+<td>Trust signals</td>
+<td>Reassures new buyers</td>
+<td>Returns note, contact, secure payment</td>
+</tr>
+</tbody>
+</table>
+<h2 id="how-can-i-shorten-the-checkout-form">How can I shorten the checkout form?</h2>
+<p>Shorten the form by asking only for what you need to deliver and charge. Remove "company name", "second address line" and fax-era fields unless your buyers need them, and combine first and last name where possible.</p>
+<p>Practical changes:</p>
+<ol>
+<li>Use address autocomplete where it works well for your country.</li>
+<li>Set the right keyboard on phones (numbers for phone fields, email keyboard for email).</li>
+<li>Default the country from the visitor's location, but let them change it.</li>
+<li>Use one "name" field if your delivery partner accepts it.</li>
+<li>Remember details for returning customers.</li>
+<li>Do not ask for a phone number unless delivery needs it, and say why if it does.</li>
+</ol>
+<h2 id="which-payment-options-increase-conversions">Which payment options increase conversions?</h2>
+<p>Offering the methods your customers already trust increases conversions more than anything else at the payment step. Wallets such as Apple Pay and Google Pay skip typing card details completely on phones.</p>
+<p>By market:</p>
+<ul>
+<li><strong>US, UK, Europe:</strong> cards, Apple Pay, Google Pay, PayPal, and buy now pay later for higher priced items.</li>
+<li><strong>Nigeria:</strong> cards, bank transfer and USSD. Many buyers prefer transfer.</li>
+<li><strong>Kenya and Ghana:</strong> mobile money alongside cards.</li>
+<li><strong>Gulf:</strong> cards, Apple Pay, local debit networks like KNET and mada, and regional instalment providers.</li>
+</ul>
+<p>For the choice of gateway, see <a href="/blog/stripe-vs-paypal/">Stripe vs PayPal</a>, and for split payments see the <a href="/blog/buy-now-pay-later-checkout/">buy now pay later checkout guide</a>.</p>
+<h2 id="how-do-i-build-trust-at-checkout">How do I build trust at checkout?</h2>
+<p>Build trust by looking consistent and professional all the way through, showing who you are and what happens if something goes wrong. A checkout that suddenly looks different from the rest of the site makes people nervous.</p>
+<ul>
+<li>Keep your logo and colours on the checkout page.</li>
+<li>Show a short returns promise and a contact method.</li>
+<li>Use HTTPS everywhere (modern hosting does this by default).</li>
+<li>Make sure the name on the bank statement matches your brand name.</li>
+<li>Show the delivery date estimate, not just the cost.</li>
+</ul>
+<h2 id="how-do-i-make-checkout-work-well-on-phones">How do I make checkout work well on phones?</h2>
+<p>Most store visits come from phones, so design the checkout for one thumb. Large tap areas, a single column, sticky order total and a pay button that is always easy to reach.</p>
+<p>Test it yourself on a mid-range Android phone with mobile data, not only on office wifi. Slow scripts, pop-ups and chat widgets that cover the pay button are common problems that never show up on a developer's laptop.</p>
+<h2 id="how-do-i-measure-checkout-improvements">How do I measure checkout improvements?</h2>
+<p>Measure the share of people who start checkout and finish payment, before and after each change. Track each step as an analytics event so you can see exactly where people drop.</p>
+<p>A simple testing routine:</p>
+<ol>
+<li>Record your current checkout completion rate for two to four weeks.</li>
+<li>Change one thing at a time.</li>
+<li>Compare the same length of time after.</li>
+<li>Keep the change if completions rose, roll back if not.</li>
+<li>Read failed payment reasons in your gateway dashboard monthly.</li>
+</ol>
+<h2 id="what-does-a-recovered-sale-look-like-after-checkout">What does a recovered sale look like after checkout?</h2>
+<p>Even after improvements, some people will leave. Capture the email early in checkout so you can send a reminder, which is covered in my <a href="/blog/abandoned-cart-recovery/">abandoned cart recovery guide</a>. Respect consent rules in your market when you do.</p>
+<h2 id="should-checkout-be-one-page-or-several-steps">Should checkout be one page or several steps?</h2>
+<p>Either can work well; what matters is that each step is short and the buyer always knows how much is left. One page suits small orders and few fields. A short sequence of steps suits stores with delivery options and several payment methods.</p>
+<p>If you use steps, show a simple progress indicator, keep the order total visible throughout, and never send the buyer back to the start when they fix an error. Save what they have typed so a refresh or a dropped connection does not wipe their details.</p>
+<h2 id="key-takeaways">Key takeaways</h2>
+<ul>
+<li>Show the full total early; surprise costs are the top reason people leave.</li>
+<li>Offer guest checkout and ask only for essential fields.</li>
+<li>Turn on the payment methods your market trusts, including wallets.</li>
+<li>Design and test checkout on a real phone with mobile data.</li>
+<li>Change one thing at a time and measure completions.</li>
+</ul>
+<p>If your store loses buyers at checkout and you want someone to find out why, <a href="/#book">book a free call</a>. I will walk through your checkout on a phone with you and list the fixes in order of impact.</p><section class="bl-faq" aria-labelledby="faq-h"><h2 id="faq-h">Questions people ask</h2><details><summary>What is the best number of steps for a checkout?</summary><p>As few as the customer needs: usually contact details, delivery, then payment, on one page or a short sequence. The number of fields and the clarity of each step matter more than the number of pages.</p></details><details><summary>Should I force customers to create an account?</summary><p>No. Offer guest checkout and invite people to save their details after payment. Forced account creation is a well known cause of abandoned checkouts, especially for first-time buyers.</p></details><details><summary>Which payment methods should my checkout offer?</summary><p>Cards plus the methods your customers use most in your market: Apple Pay and Google Pay in many countries, bank transfer and USSD in Nigeria, mobile money in parts of Africa, local debit networks in the Gulf, and PayPal or buy now pay later where common.</p></details><details><summary>How do I know where customers leave the checkout?</summary><p>Use analytics events for each checkout step and look at where the numbers drop. Watch session recordings if you can, and try the checkout yourself on a phone using mobile data. The biggest drop usually points to the problem.</p></details></section>
+          <section class="bl-author">
+            <img src="/images/evans-headshot-320.jpg" alt="Evans Ademilua" width="88" height="88" loading="lazy">
+            <div><b>Written by Evans Ademilua</b><p>Full stack software developer, cybersecurity enthusiast and CEO of Large Technologies. Top Rated on Upwork. I build websites, web apps, AI automation and apps for businesses worldwide.</p>
+            <p><a href="/work/">See my work</a> &nbsp;|&nbsp; <a href="https://www.upwork.com/freelancers/~018567da5396e7b2fe" target="_blank" rel="noopener">Upwork reviews</a> &nbsp;|&nbsp; <a href="https://www.linkedin.com/in/evansademilua" target="_blank" rel="noopener">LinkedIn</a></p></div>
+          </section>
+          <section class="bl-cta"><h2>Want this built for your business?</h2><p>Tell me what you need. I will reply fast with a clear plan and a price that fits your budget.</p><a class="btn primary" href="/#book">Book a free call</a></section>
+        </div>
+      </div>
+    </article>
+    <section class="bl-related" aria-label="More articles"><h2>Keep reading</h2><div class="bl-grid"><a class="bl-card" href="/blog/ecommerce-website-guide/" data-cat="Websites" style="--c:#ffb347"><span class="bl-cat">Websites</span><b>Ecommerce Website Guide: Build an Online Store That Sells</b><span class="bl-desc">How to build an ecommerce website that sells: Shopify or WooCommerce vs custom, Stripe, Paystack and Flutterwave, subscriptions, checkout pages and costs.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/stripe-integration-guide/" data-cat="Guides" style="--c:#22c4d6"><span class="bl-cat">Guides</span><b>Stripe Integration Guide: Checkout and Subscriptions</b><span class="bl-desc">A plain English Stripe integration guide: Payment Links, Checkout or embedded forms, subscriptions, webhooks, testing, and the mistakes that cost businesses money.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/web-developer-south-africa/" data-cat="Hiring a developer" style="--c:#2fbf71"><span class="bl-cat">Hiring a developer</span><b>Hiring a Web Developer for a South African Business</b><span class="bl-desc">Hiring a web developer for a South African business: POPIA, ECT Act website details, instant EFT and card payments, website design cost drivers and tips.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/shopify-vs-custom-store/" data-cat="Websites" style="--c:#ffb347"><span class="bl-cat">Websites</span><b>Shopify vs Custom Store: Which Should You Build?</b><span class="bl-desc">Shopify vs custom store, plus WooCommerce: real running costs, what apps hide, when custom ecommerce pays off, and how to hire a Shopify developer well.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/payment-integration-nigeria/" data-cat="Guides" style="--c:#22c4d6"><span class="bl-cat">Guides</span><b>Payment Integration in Nigeria: Paystack and Flutterwave</b><span class="bl-desc">Payment integration in Nigeria and Africa explained: Paystack vs Flutterwave, cards, bank transfer and USSD, international payments, webhooks and mistakes to avoid.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/web-developer-saudi-arabia/" data-cat="Hiring a developer" style="--c:#2fbf71"><span class="bl-cat">Hiring a developer</span><b>Hiring a Web or App Developer for Saudi Arabia</b><span class="bl-desc">Hiring a web or app developer for a Saudi business: mada and STC Pay, Arabic first design, ZATCA e-invoicing, PDPL data rules, cost drivers and questions.</span><span class="bl-meta">5 min read</span></a></div></section>
+  </main>
+  <footer class="bl-foot">
+    <span>Evans Ademilua, Large Technologies</span>
+    <span><a href="/">Home</a> &nbsp;|&nbsp; <a href="/blog/">Blog</a> &nbsp;|&nbsp; <a href="/work/">Previous works</a> &nbsp;|&nbsp; <a href="/tools/">Tools</a></span>
+  </footer>
+</div>
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>

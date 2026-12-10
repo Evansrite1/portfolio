@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Customer Support for Small Business: A Setup Guide | Evans Ademilua</title>
+<meta name="description" content="How AI customer support works for a small business: which questions to automate, ticket triage, drafted replies, human handoff, cost drivers and setup.">
+<meta name="theme-color" content="#f7f4ef">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Evans Ademilua blog" href="/blog/feed.xml">
+<link rel="stylesheet" href="/css/site.css">
+<link rel="stylesheet" href="/css/blog.css">
+<script src="/js/theme.js"></script>
+<script src="/js/cursor.js" defer></script>
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://evansademilua.vercel.app/blog/ai-customer-support/">
+<meta name="author" content="Evans Ademilua">
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2026-12-10">
+<meta property="article:author" content="Evans Ademilua">
+<meta property="og:site_name" content="Evans Ademilua">
+<meta property="og:title" content="AI Customer Support for Small Business: A Setup Guide | Evans Ademilua">
+<meta property="og:description" content="How AI customer support works for a small business: which questions to automate, ticket triage, drafted replies, human handoff, cost drivers and setup.">
+<meta property="og:url" content="https://evansademilua.vercel.app/blog/ai-customer-support/">
+<meta property="og:image" content="https://evansademilua.vercel.app/images/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Evans Ademilua, full stack developer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AI Customer Support for Small Business: A Setup Guide | Evans Ademilua">
+<meta name="twitter:description" content="How AI customer support works for a small business: which questions to automate, ticket triage, drafted replies, human handoff, cost drivers and setup.">
+<meta name="twitter:image" content="https://evansademilua.vercel.app/images/og-image.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://evansademilua.vercel.app/#website","url":"https://evansademilua.vercel.app/","name":"Evans Ademilua","description":"Evans Ademilua, also known as Evans Large and Olufemi Evans Ademilua, is a full stack software developer, cybersecurity enthusiast and the CEO of Large Technologies, based in Lagos, Nigeria and working with clients worldwide. Top Rated on Upwork with 5-star client reviews, he builds websites, web apps, AI chatbots and agents, workflow automation, booking systems, client portals, dashboards, online stores, mobile and desktop apps and browser games for small businesses and startups, and runs his own apps including Presenter, a video editor and an audio studio.","inLanguage":"en","publisher":{"@id":"https://evansademilua.vercel.app/#person"}},{"@type":"Person","@id":"https://evansademilua.vercel.app/#person","name":"Evans Ademilua","alternateName":["Olufemi Ademilua","Olufemi Evans Ademilua","Evans Large"],"url":"https://evansademilua.vercel.app/","image":"https://evansademilua.vercel.app/images/evans-headshot.jpg","jobTitle":"Full Stack Software Developer, CEO of Large Technologies","description":"Evans Ademilua, also known as Evans Large and Olufemi Evans Ademilua, is a full stack software developer, cybersecurity enthusiast and the CEO of Large Technologies, based in Lagos, Nigeria and working with clients worldwide. Top Rated on Upwork with 5-star client reviews, he builds websites, web apps, AI chatbots and agents, workflow automation, booking systems, client portals, dashboards, online stores, mobile and desktop apps and browser games for small businesses and startups, and runs his own apps including Presenter, a video editor and an audio studio.","address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"worksFor":{"@id":"https://evansademilua.vercel.app/#org"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Obafemi Awolowo University"},"knowsAbout":["Full-stack web development","Web development","Web design","Video, PDF, image and QR code tools","Python","FastAPI","React","Next.js","TypeScript","PostgreSQL","Supabase","Workflow automation","n8n","Zapier","Make.com","LLM and AI integration","AI agents","AI chatbots","Bubble.io","Client portals","Booking systems","Dashboards","E-commerce","Payment integration","Mobile app development","Desktop app development","Electron","Browser games","Chrome extensions","API integration","Cybersecurity","Website design","SaaS and MVP development"],"sameAs":["https://www.linkedin.com/in/evansademilua","https://www.upwork.com/freelancers/~018567da5396e7b2fe","https://github.com/Evansrite1"]},{"@type":"Organization","@id":"https://evansademilua.vercel.app/#org","name":"Large Technologies","url":"https://evansademilua.vercel.app/","logo":"https://evansademilua.vercel.app/favicon-192.png","founder":{"@id":"https://evansademilua.vercel.app/#person"},"description":"Software studio led by Evans Ademilua that builds websites, web apps, AI automation, booking systems, client portals and dashboards for businesses worldwide.","sameAs":["https://www.linkedin.com/in/evansademilua","https://www.upwork.com/freelancers/~018567da5396e7b2fe","https://github.com/Evansrite1"]},{"@type":"ProfessionalService","@id":"https://evansademilua.vercel.app/#service","name":"Large Technologies: software development by Evans Ademilua","url":"https://evansademilua.vercel.app/","image":"https://evansademilua.vercel.app/images/og-image.jpg","provider":{"@id":"https://evansademilua.vercel.app/#person"},"parentOrganization":{"@id":"https://evansademilua.vercel.app/#org"},"address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"areaServed":"Worldwide","knowsLanguage":"en","serviceType":["Website design and development","Web app and SaaS development","AI chatbots and AI agents","Workflow and business automation (n8n, Zapier, Make)","Booking and appointment systems","Client portals and membership platforms","Custom dashboards and internal tools","E-commerce and payment integration","Mobile and desktop app development","Browser game development","Chrome extensions and API integrations","Website redesign and speed optimization"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"What Evans builds","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website design and development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Web app and SaaS development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI chatbots and AI agents"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Workflow and business automation (n8n, Zapier, Make)"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Booking and appointment systems"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Client portals and membership platforms"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Custom dashboards and internal tools"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"E-commerce and payment integration"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Mobile and desktop app development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Browser game development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Chrome extensions and API integrations"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website redesign and speed optimization"}}]}},{"@type":"BlogPosting","@id":"https://evansademilua.vercel.app/blog/ai-customer-support/#article","headline":"AI Customer Support for Small Business: A Setup Guide","description":"How AI customer support works for a small business: which questions to automate, ticket triage, drafted replies, human handoff, cost drivers and setup.","url":"https://evansademilua.vercel.app/blog/ai-customer-support/","mainEntityOfPage":"https://evansademilua.vercel.app/blog/ai-customer-support/","datePublished":"2026-12-10","dateModified":"2026-12-10","author":{"@id":"https://evansademilua.vercel.app/#person"},"publisher":{"@id":"https://evansademilua.vercel.app/#org"},"image":"https://evansademilua.vercel.app/images/og-image.jpg","articleSection":"AI and automation","keywords":"ai customer support, ai customer support for small business, ai customer service, ai chatbot for website customer service, ai customer support software, automate customer support, ai help desk, ai ticket triage, ai chatbot in business, ai automation for small businesses, ai automation services for small businesses, workflow automation ai, business process automation with ai, ai support agent","wordCount":1071,"inLanguage":"en","isPartOf":{"@id":"https://evansademilua.vercel.app/blog/#blog"},"about":"AI and automation","timeRequired":"PT5M","speakable":{"@type":"SpeakableSpecification","cssSelector":[".bl-lead",".bl-body > p:first-of-type","#key-takeaways + ul"]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://evansademilua.vercel.app/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://evansademilua.vercel.app/blog/"},{"@type":"ListItem","position":3,"name":"AI and automation","item":"https://evansademilua.vercel.app/blog/topic/ai-and-automation/"},{"@type":"ListItem","position":4,"name":"AI Customer Support for Small Business: A Setup Guide","item":"https://evansademilua.vercel.app/blog/ai-customer-support/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Can AI handle all my customer support?","acceptedAnswer":{"@type":"Answer","text":"No. AI handles repeated, well-documented questions well and drafts replies for the rest. Complaints, refunds, complex problems and upset customers should reach a person quickly."}},{"@type":"Question","name":"What is the easiest way to start with AI customer support?","acceptedAnswer":{"@type":"Answer","text":"Start with AI-drafted replies that a person approves, using your existing FAQs and policies. Once the drafts are reliably good for a type of question, let the AI answer that type directly."}},{"@type":"Question","name":"Will customers be annoyed by an AI support bot?","acceptedAnswer":{"@type":"Answer","text":"They are annoyed by bots that loop, guess or block them from a human. A bot that answers clearly, admits when it does not know and hands over fast is usually welcome, especially out of hours."}},{"@type":"Question","name":"What does AI customer support cost?","acceptedAnswer":{"@type":"Answer","text":"Cost depends on whether you use a ready-made help desk feature or a custom build, how many channels you cover, whether the AI must look up orders or bookings, and how many conversations it handles each month."}}]}]}</script>
+</head>
+<body>
+<div class="wrap">
+  <header class="site">
+    <a class="mark" href="/"><span class="name">Evans Ademilua</span></a>
+    <nav class="site" aria-label="Main">
+      <a href="/work/">Previous works</a>
+      <a href="/tools/">Tools</a>
+      <a href="/#book" class="nav-cta">Book a free call</a>
+    </nav>
+  </header>
+  <main id="main" class="bl-main">
+    <nav class="bl-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>/</span> <a href="/blog/">Blog</a> <span>/</span> <a href="/blog/topic/ai-and-automation/">AI and automation</a></nav>
+    <article class="bl-article" style="--c:#ff5b52">
+      <header class="bl-head">
+        <span class="bl-cat">AI and automation</span>
+        <h1>AI Customer Support for Small Business: A Setup Guide</h1>
+        <p class="bl-lead">How AI customer support works for a small business: which questions to automate, ticket triage, drafted replies, human handoff, cost drivers and setup.</p>
+        <p class="bl-by"><img src="/images/evans-headshot-320.jpg" alt="" width="40" height="40"><span><b>Evans Ademilua</b><br>10 December 2026 &middot; 5 min read</span></p>
+      </header>
+      <div class="bl-layout">
+        <aside class="bl-toc" aria-label="In this article"><b>In this article</b><ol><li><a href="#what-can-ai-customer-support-actually-do">What can AI customer support actually do?</a></li><li><a href="#which-support-questions-should-you-automate-first">Which support questions should you automate first?</a></li><li><a href="#how-does-the-ai-know-the-right-answers">How does the AI know the right answers?</a></li><li><a href="#how-should-the-human-handoff-work">How should the human handoff work?</a></li><li><a href="#where-does-ai-support-fit-website-email-or-whatsapp">Where does AI support fit: website, email or WhatsApp?</a></li><li><a href="#how-to-set-up-ai-customer-support-in-eight-steps">How to set up AI customer support in eight steps</a></li><li><a href="#ready-made-help-desk-ai-or-a-custom-build">Ready-made help desk AI or a custom build?</a></li><li><a href="#what-drives-the-cost-of-ai-customer-support">What drives the cost of AI customer support?</a></li><li><a href="#mistakes-that-make-ai-support-worse">Mistakes that make AI support worse</a></li><li><a href="#key-takeaways">Key takeaways</a></li></ol></aside>
+        <div class="bl-body"><p>AI customer support means using AI to answer common questions, sort incoming messages and draft replies, so your team spends its time on the conversations that need a person. For a small business, the best version is rarely a bot that does everything. It is a quiet helper that takes the repeated work off your inbox and passes anything sensitive to you.</p>
+<h2 id="what-can-ai-customer-support-actually-do">What can AI customer support actually do?</h2>
+<p>AI support can answer repeated questions, sort and tag incoming messages, draft replies for staff to approve, and look up simple information such as order status. It works best where answers already exist in your documents.</p>
+<p>The four jobs, from safest to most ambitious:</p>
+<ol>
+<li><strong>Triage.</strong> Read each message, tag it (billing, delivery, complaint, sales lead), set a priority and route it.</li>
+<li><strong>Drafting.</strong> Write a suggested reply that a person edits and sends.</li>
+<li><strong>Direct answers.</strong> Reply on its own to well-defined questions like hours, delivery times and how to reset a password.</li>
+<li><strong>Actions.</strong> Look up an order, rebook an appointment, start a return, within strict limits.</li>
+</ol>
+<p>Most small businesses get the quickest win from steps 1 and 2, because nothing reaches a customer without a human check.</p>
+<h2 id="which-support-questions-should-you-automate-first">Which support questions should you automate first?</h2>
+<p>Automate the questions that are frequent, have one correct answer, and cost little if the AI gets them slightly wrong. Leave anything involving money, blame or emotion with a person.</p>
+<table>
+<thead>
+<tr>
+<th>Question type</th>
+<th>Automate?</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Opening hours, location, parking</td>
+<td>Yes</td>
+<td>One clear answer, low risk</td>
+</tr>
+<tr>
+<td>Delivery times and tracking</td>
+<td>Yes, with a lookup</td>
+<td>Needs live data, otherwise it guesses</td>
+</tr>
+<tr>
+<td>How do I use feature X</td>
+<td>Yes, from your help docs</td>
+<td>Docs are the source of truth</td>
+</tr>
+<tr>
+<td>Price questions</td>
+<td>Partly</td>
+<td>Give ranges or links, avoid quoting custom prices</td>
+</tr>
+<tr>
+<td>Refund requests</td>
+<td>Draft only</td>
+<td>Money and policy judgement</td>
+</tr>
+<tr>
+<td>Complaints</td>
+<td>Route to a person fast</td>
+<td>Tone and trust matter most</td>
+</tr>
+<tr>
+<td>Legal, medical or safety issues</td>
+<td>Never answer directly</td>
+<td>Risk is too high</td>
+</tr>
+</tbody>
+</table>
+<p>A quick way to build this list: export the last three months of support messages and count the topics. A handful of topics usually cover most of the volume.</p>
+<h2 id="how-does-the-ai-know-the-right-answers">How does the AI know the right answers?</h2>
+<p>It answers from a knowledge base you give it, usually your FAQs, help articles, policies and product details. The common method is retrieval: the system finds the relevant passages first, then writes the answer only from them.</p>
+<p>This means your support quality is limited by your documentation. If your returns policy lives in three slightly different versions, the AI will be confused in three slightly different ways. Clean the content before you build. I explain the method in <a href="/blog/rag-chatbot-company-documents/">RAG Chatbot: An AI That Answers From Your Documents</a>.</p>
+<h2 id="how-should-the-human-handoff-work">How should the human handoff work?</h2>
+<p>The handoff should be fast, obvious and carry the full conversation, so the customer never repeats themselves. A bot that traps people is worse than no bot.</p>
+<p>Good handoff rules:</p>
+<ul>
+<li>Hand over when the customer asks for a person, in any wording.</li>
+<li>Hand over after two failed attempts to answer.</li>
+<li>Hand over at once on words linked to complaints, refunds, cancellations or anger.</li>
+<li>Pass the conversation summary and customer details to the staff member.</li>
+<li>Out of hours, say honestly when a person will reply.</li>
+</ul>
+<h2 id="where-does-ai-support-fit-website-email-or-whatsapp">Where does AI support fit: website, email or WhatsApp?</h2>
+<p>AI support can work on any channel, but each has different rules. Website chat is the simplest. Email suits drafted replies. WhatsApp is popular with customers in many markets but uses Meta's official Business Platform with its own setup and fees.</p>
+<p>Pick the channel where most of your questions already arrive. If that is your website, <a href="/blog/ai-chatbot-for-website/">AI Chatbot for Your Website: What It Takes to Build One</a> covers the build in detail.</p>
+<h2 id="how-to-set-up-ai-customer-support-in-eight-steps">How to set up AI customer support in eight steps</h2>
+<ol>
+<li><strong>Export recent support messages</strong> and group them by topic.</li>
+<li><strong>Pick the top five topics</strong> that are frequent and low risk.</li>
+<li><strong>Write or clean one answer document per topic.</strong></li>
+<li><strong>Start in draft mode.</strong> The AI suggests replies, staff approve or edit.</li>
+<li><strong>Track edits.</strong> If staff barely change a topic's drafts for two weeks, it is ready for direct answers.</li>
+<li><strong>Switch that topic to direct answers,</strong> with clear handoff rules.</li>
+<li><strong>Review a sample of conversations weekly.</strong> Fix the documents, not just the prompt.</li>
+<li><strong>Add lookups or actions</strong> (orders, bookings) one at a time once answers are stable.</li>
+</ol>
+<p>This gradual path protects your reputation while you learn what the AI handles well.</p>
+<h2 id="ready-made-help-desk-ai-or-a-custom-build">Ready-made help desk AI or a custom build?</h2>
+<p>Many help desk products now include AI features, and for a business already using one, turning those on is often the cheapest first step. A custom build makes sense when you need it to work across your own systems, your own channels, or with data rules a vendor cannot meet.</p>
+<p>Questions to ask either way:</p>
+<ul>
+<li>Where is our customer data stored and is it used for training?</li>
+<li>Can we see every AI reply and why it was given?</li>
+<li>How do we update the knowledge base, and how quickly does it take effect?</li>
+<li>What is the monthly cost at our expected volume?</li>
+</ul>
+<h2 id="what-drives-the-cost-of-ai-customer-support">What drives the cost of AI customer support?</h2>
+<ul>
+<li><strong>Channels covered.</strong> Each one adds setup and testing.</li>
+<li><strong>Lookups and actions.</strong> Connecting to orders, bookings or a CRM is the biggest build item.</li>
+<li><strong>Volume.</strong> AI models charge per use, so more conversations means higher running costs.</li>
+<li><strong>Languages.</strong> Each language needs its own testing.</li>
+<li><strong>Content clean-up.</strong> Often underestimated, and often the most valuable part.</li>
+</ul>
+<h2 id="mistakes-that-make-ai-support-worse">Mistakes that make AI support worse</h2>
+<ul>
+<li>Launching straight to direct answers with no draft period.</li>
+<li>Measuring "tickets closed by AI" instead of customer satisfaction.</li>
+<li>Letting the AI promise refunds, discounts or dates it cannot guarantee.</li>
+<li>Never reading the logs, which are the best source of FAQ improvements you will ever get.</li>
+</ul>
+<h2 id="key-takeaways">Key takeaways</h2>
+<ul>
+<li>Start with triage and drafted replies, not a fully automatic bot.</li>
+<li>Automate frequent, low-risk questions first; route money and complaints to people.</li>
+<li>The quality of your answers depends on the quality of your documents.</li>
+<li>Make the human handoff fast and keep the conversation history.</li>
+<li>Review conversations weekly and improve the content.</li>
+</ul>
+<p>I'm Evans Ademilua (Evans Large), a full stack developer and CEO of Large Technologies, and I build support tools that connect AI to a business's real systems. If your inbox is full of the same questions, book a free call at <a href="/#book">my booking page</a> and we can work out which ones to hand to AI first.</p><section class="bl-faq" aria-labelledby="faq-h"><h2 id="faq-h">Questions people ask</h2><details><summary>Can AI handle all my customer support?</summary><p>No. AI handles repeated, well-documented questions well and drafts replies for the rest. Complaints, refunds, complex problems and upset customers should reach a person quickly.</p></details><details><summary>What is the easiest way to start with AI customer support?</summary><p>Start with AI-drafted replies that a person approves, using your existing FAQs and policies. Once the drafts are reliably good for a type of question, let the AI answer that type directly.</p></details><details><summary>Will customers be annoyed by an AI support bot?</summary><p>They are annoyed by bots that loop, guess or block them from a human. A bot that answers clearly, admits when it does not know and hands over fast is usually welcome, especially out of hours.</p></details><details><summary>What does AI customer support cost?</summary><p>Cost depends on whether you use a ready-made help desk feature or a custom build, how many channels you cover, whether the AI must look up orders or bookings, and how many conversations it handles each month.</p></details></section>
+          <section class="bl-author">
+            <img src="/images/evans-headshot-320.jpg" alt="Evans Ademilua" width="88" height="88" loading="lazy">
+            <div><b>Written by Evans Ademilua</b><p>Full stack software developer, cybersecurity enthusiast and CEO of Large Technologies. Top Rated on Upwork. I build websites, web apps, AI automation and apps for businesses worldwide.</p>
+            <p><a href="/work/">See my work</a> &nbsp;|&nbsp; <a href="https://www.upwork.com/freelancers/~018567da5396e7b2fe" target="_blank" rel="noopener">Upwork reviews</a> &nbsp;|&nbsp; <a href="https://www.linkedin.com/in/evansademilua" target="_blank" rel="noopener">LinkedIn</a></p></div>
+          </section>
+          <section class="bl-cta"><h2>Want this built for your business?</h2><p>Tell me what you need. I will reply fast with a clear plan and a price that fits your budget.</p><a class="btn primary" href="/#book">Book a free call</a></section>
+        </div>
+      </div>
+    </article>
+    <section class="bl-related" aria-label="More articles"><h2>Keep reading</h2><div class="bl-grid"><a class="bl-card" href="/blog/rag-chatbot-company-documents/" data-cat="AI and automation" style="--c:#ff5b52"><span class="bl-cat">AI and automation</span><b>RAG Chatbot: An AI That Answers From Your Documents</b><span class="bl-desc">How a RAG chatbot answers questions from your company documents, how to keep it accurate and private, what it costs, and how to build one step by step.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/telegram-bot-for-business/" data-cat="AI and automation" style="--c:#ff5b52"><span class="bl-cat">AI and automation</span><b>Telegram Bot for Business: Alerts, Orders and Support</b><span class="bl-desc">How a Telegram bot for business works: instant team alerts, customer bots for orders and support, AI answers, creating one with BotFather and safety tips.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/lead-generation-automation/" data-cat="AI and automation" style="--c:#ff5b52"><span class="bl-cat">AI and automation</span><b>Lead Generation Automation: Never Lose an Enquiry</b><span class="bl-desc">A practical guide to lead generation automation: capture every enquiry, reply fast, follow up on time and keep your CRM updated without copy and paste.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/ai-automation-small-business/" data-cat="AI and automation" style="--c:#ff5b52"><span class="bl-cat">AI and automation</span><b>AI Automation for Small Business: What to Automate First</b><span class="bl-desc">A plain guide to AI automation for small business: which tasks to automate first, how workflow automation works, what drives cost, and the risks to watch.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/n8n-vs-zapier-vs-make/" data-cat="AI and automation" style="--c:#ff5b52"><span class="bl-cat">AI and automation</span><b>n8n vs Zapier vs Make: Which Automation Tool to Choose</b><span class="bl-desc">A practical comparison of n8n vs Zapier vs Make for business automation, CRM and lead generation workflows, and when to hire an n8n developer or Zapier expert.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/automate-invoices-and-emails/" data-cat="AI and automation" style="--c:#ff5b52"><span class="bl-cat">AI and automation</span><b>Automate Invoices, Reminders and Follow-Up Emails</b><span class="bl-desc">How to automate invoices, payment reminders, follow-up emails and weekly reports for a small business, what to build first, and the mistakes to avoid.</span><span class="bl-meta">7 min read</span></a></div></section>
+  </main>
+  <footer class="bl-foot">
+    <span>Evans Ademilua, Large Technologies</span>
+    <span><a href="/">Home</a> &nbsp;|&nbsp; <a href="/blog/">Blog</a> &nbsp;|&nbsp; <a href="/work/">Previous works</a> &nbsp;|&nbsp; <a href="/tools/">Tools</a></span>
+  </footer>
+</div>
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>

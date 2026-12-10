@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marketplace Platform Development: A Founder&#x27;s Guide | Evans Ademilua</title>
+<meta name="description" content="Marketplace platform development connects buyers and sellers in one place. Learn the core features, payment splits, trust tools and how to get first users.">
+<meta name="theme-color" content="#f7f4ef">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Evans Ademilua blog" href="/blog/feed.xml">
+<link rel="stylesheet" href="/css/site.css">
+<link rel="stylesheet" href="/css/blog.css">
+<script src="/js/theme.js"></script>
+<script src="/js/cursor.js" defer></script>
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://evansademilua.vercel.app/blog/marketplace-platform-development/">
+<meta name="author" content="Evans Ademilua">
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2026-12-10">
+<meta property="article:author" content="Evans Ademilua">
+<meta property="og:site_name" content="Evans Ademilua">
+<meta property="og:title" content="Marketplace Platform Development: A Founder&#x27;s Guide | Evans Ademilua">
+<meta property="og:description" content="Marketplace platform development connects buyers and sellers in one place. Learn the core features, payment splits, trust tools and how to get first users.">
+<meta property="og:url" content="https://evansademilua.vercel.app/blog/marketplace-platform-development/">
+<meta property="og:image" content="https://evansademilua.vercel.app/images/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Evans Ademilua, full stack developer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Marketplace Platform Development: A Founder&#x27;s Guide | Evans Ademilua">
+<meta name="twitter:description" content="Marketplace platform development connects buyers and sellers in one place. Learn the core features, payment splits, trust tools and how to get first users.">
+<meta name="twitter:image" content="https://evansademilua.vercel.app/images/og-image.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://evansademilua.vercel.app/#website","url":"https://evansademilua.vercel.app/","name":"Evans Ademilua","description":"Evans Ademilua, also known as Evans Large and Olufemi Evans Ademilua, is a full stack software developer, cybersecurity enthusiast and the CEO of Large Technologies, based in Lagos, Nigeria and working with clients worldwide. Top Rated on Upwork with 5-star client reviews, he builds websites, web apps, AI chatbots and agents, workflow automation, booking systems, client portals, dashboards, online stores, mobile and desktop apps and browser games for small businesses and startups, and runs his own apps including Presenter, a video editor and an audio studio.","inLanguage":"en","publisher":{"@id":"https://evansademilua.vercel.app/#person"}},{"@type":"Person","@id":"https://evansademilua.vercel.app/#person","name":"Evans Ademilua","alternateName":["Olufemi Ademilua","Olufemi Evans Ademilua","Evans Large"],"url":"https://evansademilua.vercel.app/","image":"https://evansademilua.vercel.app/images/evans-headshot.jpg","jobTitle":"Full Stack Software Developer, CEO of Large Technologies","description":"Evans Ademilua, also known as Evans Large and Olufemi Evans Ademilua, is a full stack software developer, cybersecurity enthusiast and the CEO of Large Technologies, based in Lagos, Nigeria and working with clients worldwide. Top Rated on Upwork with 5-star client reviews, he builds websites, web apps, AI chatbots and agents, workflow automation, booking systems, client portals, dashboards, online stores, mobile and desktop apps and browser games for small businesses and startups, and runs his own apps including Presenter, a video editor and an audio studio.","address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"worksFor":{"@id":"https://evansademilua.vercel.app/#org"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Obafemi Awolowo University"},"knowsAbout":["Full-stack web development","Web development","Web design","Video, PDF, image and QR code tools","Python","FastAPI","React","Next.js","TypeScript","PostgreSQL","Supabase","Workflow automation","n8n","Zapier","Make.com","LLM and AI integration","AI agents","AI chatbots","Bubble.io","Client portals","Booking systems","Dashboards","E-commerce","Payment integration","Mobile app development","Desktop app development","Electron","Browser games","Chrome extensions","API integration","Cybersecurity","Website design","SaaS and MVP development"],"sameAs":["https://www.linkedin.com/in/evansademilua","https://www.upwork.com/freelancers/~018567da5396e7b2fe","https://github.com/Evansrite1"]},{"@type":"Organization","@id":"https://evansademilua.vercel.app/#org","name":"Large Technologies","url":"https://evansademilua.vercel.app/","logo":"https://evansademilua.vercel.app/favicon-192.png","founder":{"@id":"https://evansademilua.vercel.app/#person"},"description":"Software studio led by Evans Ademilua that builds websites, web apps, AI automation, booking systems, client portals and dashboards for businesses worldwide.","sameAs":["https://www.linkedin.com/in/evansademilua","https://www.upwork.com/freelancers/~018567da5396e7b2fe","https://github.com/Evansrite1"]},{"@type":"ProfessionalService","@id":"https://evansademilua.vercel.app/#service","name":"Large Technologies: software development by Evans Ademilua","url":"https://evansademilua.vercel.app/","image":"https://evansademilua.vercel.app/images/og-image.jpg","provider":{"@id":"https://evansademilua.vercel.app/#person"},"parentOrganization":{"@id":"https://evansademilua.vercel.app/#org"},"address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"areaServed":"Worldwide","knowsLanguage":"en","serviceType":["Website design and development","Web app and SaaS development","AI chatbots and AI agents","Workflow and business automation (n8n, Zapier, Make)","Booking and appointment systems","Client portals and membership platforms","Custom dashboards and internal tools","E-commerce and payment integration","Mobile and desktop app development","Browser game development","Chrome extensions and API integrations","Website redesign and speed optimization"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"What Evans builds","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website design and development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Web app and SaaS development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI chatbots and AI agents"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Workflow and business automation (n8n, Zapier, Make)"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Booking and appointment systems"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Client portals and membership platforms"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Custom dashboards and internal tools"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"E-commerce and payment integration"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Mobile and desktop app development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Browser game development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Chrome extensions and API integrations"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website redesign and speed optimization"}}]}},{"@type":"BlogPosting","@id":"https://evansademilua.vercel.app/blog/marketplace-platform-development/#article","headline":"Marketplace Platform Development: A Founder's Guide","description":"Marketplace platform development connects buyers and sellers in one place. Learn the core features, payment splits, trust tools and how to get first users.","url":"https://evansademilua.vercel.app/blog/marketplace-platform-development/","mainEntityOfPage":"https://evansademilua.vercel.app/blog/marketplace-platform-development/","datePublished":"2026-12-10","dateModified":"2026-12-10","author":{"@id":"https://evansademilua.vercel.app/#person"},"publisher":{"@id":"https://evansademilua.vercel.app/#org"},"image":"https://evansademilua.vercel.app/images/og-image.jpg","articleSection":"Apps and systems","keywords":"marketplace platform development, build a marketplace website, online marketplace development, multi vendor marketplace, saas development, build saas product, mvp development for startups, ecommerce website platforms, api integration for payment, api integration for payment gateway, custom web application, custom web application development cost, web app development cost, admin panel development","wordCount":1044,"inLanguage":"en","isPartOf":{"@id":"https://evansademilua.vercel.app/blog/#blog"},"about":"Apps and systems","timeRequired":"PT5M","speakable":{"@type":"SpeakableSpecification","cssSelector":[".bl-lead",".bl-body > p:first-of-type","#key-takeaways + ul"]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://evansademilua.vercel.app/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://evansademilua.vercel.app/blog/"},{"@type":"ListItem","position":3,"name":"Apps and systems","item":"https://evansademilua.vercel.app/blog/topic/apps-and-systems/"},{"@type":"ListItem","position":4,"name":"Marketplace Platform Development: A Founder's Guide","item":"https://evansademilua.vercel.app/blog/marketplace-platform-development/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is a marketplace platform?","acceptedAnswer":{"@type":"Answer","text":"A marketplace platform is a website or app where many sellers or service providers offer products or services to many buyers, and the platform handles listings, search, payments and trust, usually earning a commission or fee."}},{"@type":"Question","name":"How do marketplaces make money?","acceptedAnswer":{"@type":"Answer","text":"Common models are a commission on each transaction, a listing fee, a subscription for sellers, paid promotion of listings, or a fee charged to buyers. Many marketplaces combine two of these."}},{"@type":"Question","name":"How do I get the first sellers and buyers on my marketplace?","acceptedAnswer":{"@type":"Answer","text":"Start with one side, usually sellers, and bring them on by hand. Focus on a narrow niche and location, list their offers yourself if needed, then attract buyers to a marketplace that already has useful supply."}},{"@type":"Question","name":"Can I build a marketplace with no code tools?","acceptedAnswer":{"@type":"Answer","text":"You can build a simple first version with no code marketplace tools or templates to test demand. Custom development becomes worth it when you need specific matching, pricing, payment splits or scale."}}]}]}</script>
+</head>
+<body>
+<div class="wrap">
+  <header class="site">
+    <a class="mark" href="/"><span class="name">Evans Ademilua</span></a>
+    <nav class="site" aria-label="Main">
+      <a href="/work/">Previous works</a>
+      <a href="/tools/">Tools</a>
+      <a href="/#book" class="nav-cta">Book a free call</a>
+    </nav>
+  </header>
+  <main id="main" class="bl-main">
+    <nav class="bl-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>/</span> <a href="/blog/">Blog</a> <span>/</span> <a href="/blog/topic/apps-and-systems/">Apps and systems</a></nav>
+    <article class="bl-article" style="--c:#9b6bff">
+      <header class="bl-head">
+        <span class="bl-cat">Apps and systems</span>
+        <h1>Marketplace Platform Development: A Founder&#x27;s Guide</h1>
+        <p class="bl-lead">Marketplace platform development connects buyers and sellers in one place. Learn the core features, payment splits, trust tools and how to get first users.</p>
+        <p class="bl-by"><img src="/images/evans-headshot-320.jpg" alt="" width="40" height="40"><span><b>Evans Ademilua</b><br>10 December 2026 &middot; 5 min read</span></p>
+      </header>
+      <div class="bl-layout">
+        <aside class="bl-toc" aria-label="In this article"><b>In this article</b><ol><li><a href="#what-kinds-of-marketplaces-can-you-build">What kinds of marketplaces can you build?</a></li><li><a href="#which-features-does-a-marketplace-platform-need">Which features does a marketplace platform need?</a></li><li><a href="#how-do-payments-work-on-a-marketplace">How do payments work on a marketplace?</a></li><li><a href="#how-do-you-build-trust-between-strangers">How do you build trust between strangers?</a></li><li><a href="#what-is-the-empty-marketplace-problem">What is the empty marketplace problem?</a></li><li><a href="#should-i-use-a-marketplace-builder-or-custom-development">Should I use a marketplace builder or custom development?</a></li><li><a href="#what-drives-marketplace-development-cost">What drives marketplace development cost?</a></li><li><a href="#which-metrics-should-a-marketplace-track">Which metrics should a marketplace track?</a></li><li><a href="#mistakes-to-avoid">Mistakes to avoid</a></li><li><a href="#key-takeaways">Key takeaways</a></li></ol></aside>
+        <div class="bl-body"><p>Marketplace platform development means building a website or app where many sellers offer products or services to many buyers, with the platform handling listings, search, payments, reviews and trust. It is one of the most exciting things to build and one of the easiest to get wrong, because you have to attract two groups of people at the same time. This guide covers the features, the payments, the trust tools and the launch strategy that actually matter.</p>
+<h2 id="what-kinds-of-marketplaces-can-you-build">What kinds of marketplaces can you build?</h2>
+<p>Marketplaces differ by what is being exchanged, and that choice shapes every feature. Decide clearly which type you are building.</p>
+<ul>
+<li><strong>Product marketplaces:</strong> many shops selling goods (handmade crafts, spare parts, fashion)</li>
+<li><strong>Service marketplaces:</strong> clients hiring providers (cleaners, tutors, photographers, tradespeople)</li>
+<li><strong>Rental marketplaces:</strong> items or spaces rented by time (equipment, cars, venues)</li>
+<li><strong>Booking marketplaces:</strong> appointments with many providers (salons, clinics, coaches)</li>
+<li><strong>B2B marketplaces:</strong> businesses buying from suppliers, often with quotes and bulk pricing</li>
+</ul>
+<h2 id="which-features-does-a-marketplace-platform-need">Which features does a marketplace platform need?</h2>
+<p>Every marketplace needs listings, search, transactions, trust and an admin back office. The details vary, but those five groups are always there.</p>
+<table>
+<thead>
+<tr>
+<th>Area</th>
+<th>Buyer side</th>
+<th>Seller side</th>
+<th>Admin side</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Accounts</td>
+<td>Sign up, profile, saved items</td>
+<td>Onboarding, verification, store profile</td>
+<td>Approve or suspend users</td>
+</tr>
+<tr>
+<td>Listings</td>
+<td>Browse, filter, compare</td>
+<td>Create, edit, set price and stock</td>
+<td>Moderate listings</td>
+</tr>
+<tr>
+<td>Search</td>
+<td>Keywords, filters, location</td>
+<td>See how listings perform</td>
+<td>Tune ranking rules</td>
+</tr>
+<tr>
+<td>Transactions</td>
+<td>Checkout, booking, messaging</td>
+<td>Accept orders, manage calendar</td>
+<td>Refunds, disputes</td>
+</tr>
+<tr>
+<td>Money</td>
+<td>Pay securely</td>
+<td>Earnings, payouts</td>
+<td>Commission rules, reports</td>
+</tr>
+<tr>
+<td>Trust</td>
+<td>Reviews, ratings</td>
+<td>Respond to reviews</td>
+<td>Fraud checks, reports</td>
+</tr>
+</tbody>
+</table>
+<h2 id="how-do-payments-work-on-a-marketplace">How do payments work on a marketplace?</h2>
+<p>The buyer pays through the platform, the payment provider splits the money between the seller and the platform's commission, and the seller is paid out on a schedule. You should never hold card details yourself.</p>
+<p>Providers such as Stripe (with its Connect product) and some African and Middle Eastern providers support split payments or sub accounts for this. Things to plan:</p>
+<ul>
+<li>How sellers are verified before receiving payouts (identity and bank checks)</li>
+<li>When payouts happen: instantly, after delivery, or after a holding period</li>
+<li>How refunds and disputes affect seller balances</li>
+<li>Taxes and invoices for both sides</li>
+<li>Currencies, if sellers and buyers are in different countries</li>
+</ul>
+<p>My <a href="/blog/stripe-integration-guide/">Stripe integration guide</a> and the guide to <a href="/blog/payment-integration-nigeria/">payment integration in Nigeria</a> cover the provider side in more detail.</p>
+<h2 id="how-do-you-build-trust-between-strangers">How do you build trust between strangers?</h2>
+<p>Trust is the real product of a marketplace. Buyers need confidence that sellers are genuine, and sellers need confidence they will be paid.</p>
+<p>Tools that build trust:</p>
+<ul>
+<li>Seller verification badges</li>
+<li>Reviews that can only be left after a real transaction</li>
+<li>Secure in platform messaging (which also discourages deals moving off platform)</li>
+<li>Clear refund and dispute policies</li>
+<li>Payment held until delivery or service completion</li>
+<li>Responsive support and visible contact details</li>
+</ul>
+<h2 id="what-is-the-empty-marketplace-problem">What is the empty marketplace problem?</h2>
+<p>It is the chicken and egg problem: buyers will not come without sellers, and sellers will not join without buyers. Solving it is more about strategy than code.</p>
+<p>Approaches that work:</p>
+<ol>
+<li><strong>Start very narrow:</strong> one category, one city. "Wedding photographers in Lagos" beats "services in Africa."</li>
+<li><strong>Recruit supply by hand:</strong> call sellers, list their offers for them, give them early perks.</li>
+<li><strong>Make the platform useful to one side alone,</strong> for example free booking software for providers that later becomes the marketplace.</li>
+<li><strong>Bring in buyers once there is enough choice</strong> to make the first visit worthwhile.</li>
+<li><strong>Handle early transactions personally</strong> to learn where things break.</li>
+<li><strong>Expand category by category</strong> only after one works.</li>
+</ol>
+<p>My article on <a href="/blog/app-idea-validation/">app idea validation</a> explains how to test demand before building.</p>
+<h2 id="should-i-use-a-marketplace-builder-or-custom-development">Should I use a marketplace builder or custom development?</h2>
+<p>Use a builder or template to test a simple idea quickly. Choose custom marketplace development when your matching, pricing, booking rules or payment splits are specific, or when you plan to scale and need full control.</p>
+<table>
+<thead>
+<tr>
+<th>Option</th>
+<th>Strengths</th>
+<th>Limits</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Marketplace SaaS builders</td>
+<td>Fast launch, payments included</td>
+<td>Fees, generic features, limited matching</td>
+</tr>
+<tr>
+<td>Ecommerce plugins (multi vendor)</td>
+<td>Good for product catalogues</td>
+<td>Strains under custom logic or heavy traffic</td>
+</tr>
+<tr>
+<td>Custom build</td>
+<td>Exact fit, own your data and rules</td>
+<td>Higher upfront cost, needs a good developer</td>
+</tr>
+</tbody>
+</table>
+<h2 id="what-drives-marketplace-development-cost">What drives marketplace development cost?</h2>
+<p>Cost rises with the number of user types, the complexity of search and matching, payment splits and payouts, booking or availability logic, and native mobile apps. An admin panel with moderation, disputes and reports is often a large part of the work and easy to underestimate.</p>
+<p>A sensible first version usually includes web only, one category, basic search, payments with commission, reviews and a solid admin panel. Mobile apps, advanced recommendations and multiple categories can follow.</p>
+<h2 id="which-metrics-should-a-marketplace-track">Which metrics should a marketplace track?</h2>
+<p>Track liquidity first: how often a buyer who searches actually finds something and completes a transaction. A marketplace with lots of listings but few completed deals is not working yet.</p>
+<p>Useful early numbers:</p>
+<ul>
+<li>Share of searches that lead to a contact, booking or order</li>
+<li>Time from listing to first sale for new sellers</li>
+<li>Repeat purchase rate for buyers</li>
+<li>Share of sellers active in the last 30 days</li>
+<li>Disputes and refunds as a share of transactions</li>
+</ul>
+<p>Build these into the admin dashboard from the start. They tell you whether to recruit more sellers, more buyers or fix the experience in between.</p>
+<h2 id="mistakes-to-avoid">Mistakes to avoid</h2>
+<ul>
+<li><strong>Launching broad</strong> with thin supply in every category.</li>
+<li><strong>Letting deals move off platform</strong> because messaging or payments are clumsy.</li>
+<li><strong>Weak seller onboarding,</strong> so listings look poor and buyers leave.</li>
+<li><strong>No moderation tools</strong> until a problem appears.</li>
+<li><strong>Choosing a commission model</strong> without checking what sellers can afford.</li>
+</ul>
+<h2 id="key-takeaways">Key takeaways</h2>
+<ul>
+<li>A marketplace connects many sellers and buyers, handling listings, payments and trust.</li>
+<li>Payment splits and payouts through a provider are central to the build.</li>
+<li>Trust tools like verified reviews and held payments are the real product.</li>
+<li>Solve the empty marketplace problem by starting narrow and recruiting supply by hand.</li>
+<li>Build a lean web first version with a strong admin panel, then expand.</li>
+</ul>
+<p>I'm Evans Ademilua (Evans Large), a full stack developer and CEO of Large Technologies. If you are planning a marketplace, <a href="/#book">book a free call</a> and we can scope a first version focused on one niche, within your budget.</p><section class="bl-faq" aria-labelledby="faq-h"><h2 id="faq-h">Questions people ask</h2><details><summary>What is a marketplace platform?</summary><p>A marketplace platform is a website or app where many sellers or service providers offer products or services to many buyers, and the platform handles listings, search, payments and trust, usually earning a commission or fee.</p></details><details><summary>How do marketplaces make money?</summary><p>Common models are a commission on each transaction, a listing fee, a subscription for sellers, paid promotion of listings, or a fee charged to buyers. Many marketplaces combine two of these.</p></details><details><summary>How do I get the first sellers and buyers on my marketplace?</summary><p>Start with one side, usually sellers, and bring them on by hand. Focus on a narrow niche and location, list their offers yourself if needed, then attract buyers to a marketplace that already has useful supply.</p></details><details><summary>Can I build a marketplace with no code tools?</summary><p>You can build a simple first version with no code marketplace tools or templates to test demand. Custom development becomes worth it when you need specific matching, pricing, payment splits or scale.</p></details></section>
+          <section class="bl-author">
+            <img src="/images/evans-headshot-320.jpg" alt="Evans Ademilua" width="88" height="88" loading="lazy">
+            <div><b>Written by Evans Ademilua</b><p>Full stack software developer, cybersecurity enthusiast and CEO of Large Technologies. Top Rated on Upwork. I build websites, web apps, AI automation and apps for businesses worldwide.</p>
+            <p><a href="/work/">See my work</a> &nbsp;|&nbsp; <a href="https://www.upwork.com/freelancers/~018567da5396e7b2fe" target="_blank" rel="noopener">Upwork reviews</a> &nbsp;|&nbsp; <a href="https://www.linkedin.com/in/evansademilua" target="_blank" rel="noopener">LinkedIn</a></p></div>
+          </section>
+          <section class="bl-cta"><h2>Want this built for your business?</h2><p>Tell me what you need. I will reply fast with a clear plan and a price that fits your budget.</p><a class="btn primary" href="/#book">Book a free call</a></section>
+        </div>
+      </div>
+    </article>
+    <section class="bl-related" aria-label="More articles"><h2>Keep reading</h2><div class="bl-grid"><a class="bl-card" href="/blog/job-board-development/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>Job Board Development: Build a Niche Job Board</b><span class="bl-desc">Job board development covers job posts, search, applications, employer accounts and paid listings. Learn which features matter and how niche boards win.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/multi-vendor-marketplace/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>How to Build a Multi Vendor Marketplace Website</b><span class="bl-desc">How to build a multi vendor marketplace: vendor onboarding, split payments, commissions, payouts, reviews, disputes, platforms vs custom and cost drivers.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/stripe-integration-guide/" data-cat="Guides" style="--c:#22c4d6"><span class="bl-cat">Guides</span><b>Stripe Integration Guide: Checkout and Subscriptions</b><span class="bl-desc">A plain English Stripe integration guide: Payment Links, Checkout or embedded forms, subscriptions, webhooks, testing, and the mistakes that cost businesses money.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/learning-management-system/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>Learning Management System: Build or Use a Platform?</b><span class="bl-desc">How to choose a learning management system or online course platform, which features really matter, and when building a custom LMS beats using a platform.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/bubble-developer-guide/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>Bubble Developer Guide: Build, Fix or Move Your App</b><span class="bl-desc">A Bubble developer&#x27;s guide for founders: when Bubble.io fits, how to fix a slow or broken Bubble app, what to watch on cost, and when to move to custom code.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/inventory-management-system/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>Inventory Management System for Shops and Warehouses</b><span class="bl-desc">How an inventory management system works for shops and warehouses: stock tracking, barcodes, reorder alerts, and ready made tools versus custom software.</span><span class="bl-meta">6 min read</span></a></div></section>
+  </main>
+  <footer class="bl-foot">
+    <span>Evans Ademilua, Large Technologies</span>
+    <span><a href="/">Home</a> &nbsp;|&nbsp; <a href="/blog/">Blog</a> &nbsp;|&nbsp; <a href="/work/">Previous works</a> &nbsp;|&nbsp; <a href="/tools/">Tools</a></span>
+  </footer>
+</div>
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>

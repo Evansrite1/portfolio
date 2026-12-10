@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fine-Tuning vs RAG: Which Does Your Business Need? | Evans Ademilua</title>
+<meta name="description" content="Fine-tuning vs RAG explained in plain words: what each does, when each fits, costs, updating, accuracy and a simple way to decide for your chatbot or AI tool.">
+<meta name="theme-color" content="#f7f4ef">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Evans Ademilua blog" href="/blog/feed.xml">
+<link rel="stylesheet" href="/css/site.css">
+<link rel="stylesheet" href="/css/blog.css">
+<script src="/js/theme.js"></script>
+<script src="/js/cursor.js" defer></script>
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://evansademilua.vercel.app/blog/fine-tuning-vs-rag/">
+<meta name="author" content="Evans Ademilua">
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2026-12-10">
+<meta property="article:author" content="Evans Ademilua">
+<meta property="og:site_name" content="Evans Ademilua">
+<meta property="og:title" content="Fine-Tuning vs RAG: Which Does Your Business Need? | Evans Ademilua">
+<meta property="og:description" content="Fine-tuning vs RAG explained in plain words: what each does, when each fits, costs, updating, accuracy and a simple way to decide for your chatbot or AI tool.">
+<meta property="og:url" content="https://evansademilua.vercel.app/blog/fine-tuning-vs-rag/">
+<meta property="og:image" content="https://evansademilua.vercel.app/images/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Evans Ademilua, full stack developer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Fine-Tuning vs RAG: Which Does Your Business Need? | Evans Ademilua">
+<meta name="twitter:description" content="Fine-tuning vs RAG explained in plain words: what each does, when each fits, costs, updating, accuracy and a simple way to decide for your chatbot or AI tool.">
+<meta name="twitter:image" content="https://evansademilua.vercel.app/images/og-image.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://evansademilua.vercel.app/#website","url":"https://evansademilua.vercel.app/","name":"Evans Ademilua","description":"Evans Ademilua, also known as Evans Large and Olufemi Evans Ademilua, is a full stack software developer, cybersecurity enthusiast and the CEO of Large Technologies, based in Lagos, Nigeria and working with clients worldwide. Top Rated on Upwork with 5-star client reviews, he builds websites, web apps, AI chatbots and agents, workflow automation, booking systems, client portals, dashboards, online stores, mobile and desktop apps and browser games for small businesses and startups, and runs his own apps including Presenter, a video editor and an audio studio.","inLanguage":"en","publisher":{"@id":"https://evansademilua.vercel.app/#person"}},{"@type":"Person","@id":"https://evansademilua.vercel.app/#person","name":"Evans Ademilua","alternateName":["Olufemi Ademilua","Olufemi Evans Ademilua","Evans Large"],"url":"https://evansademilua.vercel.app/","image":"https://evansademilua.vercel.app/images/evans-headshot.jpg","jobTitle":"Full Stack Software Developer, CEO of Large Technologies","description":"Evans Ademilua, also known as Evans Large and Olufemi Evans Ademilua, is a full stack software developer, cybersecurity enthusiast and the CEO of Large Technologies, based in Lagos, Nigeria and working with clients worldwide. Top Rated on Upwork with 5-star client reviews, he builds websites, web apps, AI chatbots and agents, workflow automation, booking systems, client portals, dashboards, online stores, mobile and desktop apps and browser games for small businesses and startups, and runs his own apps including Presenter, a video editor and an audio studio.","address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"worksFor":{"@id":"https://evansademilua.vercel.app/#org"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Obafemi Awolowo University"},"knowsAbout":["Full-stack web development","Web development","Web design","Video, PDF, image and QR code tools","Python","FastAPI","React","Next.js","TypeScript","PostgreSQL","Supabase","Workflow automation","n8n","Zapier","Make.com","LLM and AI integration","AI agents","AI chatbots","Bubble.io","Client portals","Booking systems","Dashboards","E-commerce","Payment integration","Mobile app development","Desktop app development","Electron","Browser games","Chrome extensions","API integration","Cybersecurity","Website design","SaaS and MVP development"],"sameAs":["https://www.linkedin.com/in/evansademilua","https://www.upwork.com/freelancers/~018567da5396e7b2fe","https://github.com/Evansrite1"]},{"@type":"Organization","@id":"https://evansademilua.vercel.app/#org","name":"Large Technologies","url":"https://evansademilua.vercel.app/","logo":"https://evansademilua.vercel.app/favicon-192.png","founder":{"@id":"https://evansademilua.vercel.app/#person"},"description":"Software studio led by Evans Ademilua that builds websites, web apps, AI automation, booking systems, client portals and dashboards for businesses worldwide.","sameAs":["https://www.linkedin.com/in/evansademilua","https://www.upwork.com/freelancers/~018567da5396e7b2fe","https://github.com/Evansrite1"]},{"@type":"ProfessionalService","@id":"https://evansademilua.vercel.app/#service","name":"Large Technologies: software development by Evans Ademilua","url":"https://evansademilua.vercel.app/","image":"https://evansademilua.vercel.app/images/og-image.jpg","provider":{"@id":"https://evansademilua.vercel.app/#person"},"parentOrganization":{"@id":"https://evansademilua.vercel.app/#org"},"address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"areaServed":"Worldwide","knowsLanguage":"en","serviceType":["Website design and development","Web app and SaaS development","AI chatbots and AI agents","Workflow and business automation (n8n, Zapier, Make)","Booking and appointment systems","Client portals and membership platforms","Custom dashboards and internal tools","E-commerce and payment integration","Mobile and desktop app development","Browser game development","Chrome extensions and API integrations","Website redesign and speed optimization"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"What Evans builds","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website design and development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Web app and SaaS development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI chatbots and AI agents"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Workflow and business automation (n8n, Zapier, Make)"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Booking and appointment systems"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Client portals and membership platforms"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Custom dashboards and internal tools"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"E-commerce and payment integration"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Mobile and desktop app development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Browser game development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Chrome extensions and API integrations"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website redesign and speed optimization"}}]}},{"@type":"BlogPosting","@id":"https://evansademilua.vercel.app/blog/fine-tuning-vs-rag/#article","headline":"Fine-Tuning vs RAG: Which Does Your Business Need?","description":"Fine-tuning vs RAG explained in plain words: what each does, when each fits, costs, updating, accuracy and a simple way to decide for your chatbot or AI tool.","url":"https://evansademilua.vercel.app/blog/fine-tuning-vs-rag/","mainEntityOfPage":"https://evansademilua.vercel.app/blog/fine-tuning-vs-rag/","datePublished":"2026-12-10","dateModified":"2026-12-10","author":{"@id":"https://evansademilua.vercel.app/#person"},"publisher":{"@id":"https://evansademilua.vercel.app/#org"},"image":"https://evansademilua.vercel.app/images/og-image.jpg","articleSection":"AI and automation","keywords":"fine-tuning vs rag, fine tuning vs rag, what is rag in ai, what is fine tuning, build ai chatbot with rag, build ai chatbot with custom knowledge base, rag chatbot, train ai on company data, train chatgpt on my data, custom ai model for business, ai development cost breakdown, ai developer for hire, openai api integration, api integration for ai","wordCount":1104,"inLanguage":"en","isPartOf":{"@id":"https://evansademilua.vercel.app/blog/#blog"},"about":"AI and automation","timeRequired":"PT5M","speakable":{"@type":"SpeakableSpecification","cssSelector":[".bl-lead",".bl-body > p:first-of-type","#key-takeaways + ul"]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://evansademilua.vercel.app/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://evansademilua.vercel.app/blog/"},{"@type":"ListItem","position":3,"name":"AI and automation","item":"https://evansademilua.vercel.app/blog/topic/ai-and-automation/"},{"@type":"ListItem","position":4,"name":"Fine-Tuning vs RAG: Which Does Your Business Need?","item":"https://evansademilua.vercel.app/blog/fine-tuning-vs-rag/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the difference between fine-tuning and RAG?","acceptedAnswer":{"@type":"Answer","text":"RAG gives the AI the right information at the moment it answers by searching your documents. Fine-tuning changes the model itself by training it on examples, which mainly changes how it responds rather than what it knows."}},{"@type":"Question","name":"Which is better for a company chatbot?","acceptedAnswer":{"@type":"Answer","text":"For a chatbot that must answer from your policies, products and documents, RAG is usually the right starting point because answers stay tied to sources and updating is as simple as editing a document."}},{"@type":"Question","name":"Can I train ChatGPT on my company data?","acceptedAnswer":{"@type":"Answer","text":"When people say this, they usually need RAG: connecting the AI to your documents so it can look things up. Fine-tuning is possible on some models through APIs but is rarely the first step for a small business."}},{"@type":"Question","name":"When does fine-tuning make sense?","acceptedAnswer":{"@type":"Answer","text":"When you need a consistent style, format or behaviour that instructions and examples cannot achieve reliably, you have hundreds or thousands of good examples, and the task repeats at high volume."}}]}]}</script>
+</head>
+<body>
+<div class="wrap">
+  <header class="site">
+    <a class="mark" href="/"><span class="name">Evans Ademilua</span></a>
+    <nav class="site" aria-label="Main">
+      <a href="/work/">Previous works</a>
+      <a href="/tools/">Tools</a>
+      <a href="/#book" class="nav-cta">Book a free call</a>
+    </nav>
+  </header>
+  <main id="main" class="bl-main">
+    <nav class="bl-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>/</span> <a href="/blog/">Blog</a> <span>/</span> <a href="/blog/topic/ai-and-automation/">AI and automation</a></nav>
+    <article class="bl-article" style="--c:#ff5b52">
+      <header class="bl-head">
+        <span class="bl-cat">AI and automation</span>
+        <h1>Fine-Tuning vs RAG: Which Does Your Business Need?</h1>
+        <p class="bl-lead">Fine-tuning vs RAG explained in plain words: what each does, when each fits, costs, updating, accuracy and a simple way to decide for your chatbot or AI tool.</p>
+        <p class="bl-by"><img src="/images/evans-headshot-320.jpg" alt="" width="40" height="40"><span><b>Evans Ademilua</b><br>10 December 2026 &middot; 5 min read</span></p>
+      </header>
+      <div class="bl-layout">
+        <aside class="bl-toc" aria-label="In this article"><b>In this article</b><ol><li><a href="#what-is-rag">What is RAG?</a></li><li><a href="#what-is-fine-tuning">What is fine-tuning?</a></li><li><a href="#fine-tuning-vs-rag-side-by-side">Fine-tuning vs RAG: side by side</a></li><li><a href="#why-train-the-ai-on-our-data-usually-means-rag">Why &quot;train the AI on our data&quot; usually means RAG</a></li><li><a href="#when-should-you-consider-fine-tuning">When should you consider fine-tuning?</a></li><li><a href="#can-you-use-both">Can you use both?</a></li><li><a href="#how-to-decide-five-questions">How to decide: five questions</a></li><li><a href="#what-drives-the-cost-of-each">What drives the cost of each?</a></li><li><a href="#common-mistakes">Common mistakes</a></li><li><a href="#what-about-a-models-built-in-knowledge">What about a model&#x27;s built-in knowledge?</a></li><li><a href="#who-should-maintain-it">Who should maintain it?</a></li><li><a href="#key-takeaways">Key takeaways</a></li></ol></aside>
+        <div class="bl-body"><p>For most business chatbots and AI tools, RAG is the right starting point: it lets the AI look up your own documents at the moment it answers, so information stays current and answers can show their source. Fine-tuning changes the model's behaviour by training it on examples, which suits consistent style or format at high volume, not keeping facts up to date. This guide explains both in plain words, compares them side by side, and gives you a simple way to decide.</p>
+<h2 id="what-is-rag">What is RAG?</h2>
+<p>RAG stands for retrieval augmented generation. When a question comes in, the system searches your documents for the most relevant passages and hands them to the AI with the question, so the answer is built from your information.</p>
+<p>In practice:</p>
+<ol>
+<li>Your documents are split into small sections and indexed for search.</li>
+<li>A question arrives: "What is your returns window for sale items?"</li>
+<li>The system finds the returns policy section about sale items.</li>
+<li>The AI answers using that section, ideally with a link to it.</li>
+<li>When the policy changes, you update the document. No retraining.</li>
+</ol>
+<p>My full guide to building this on company documents is <a href="/blog/rag-chatbot-company-documents/">RAG Chatbot: An AI That Answers From Your Documents</a>.</p>
+<h2 id="what-is-fine-tuning">What is fine-tuning?</h2>
+<p>Fine-tuning means further training an existing AI model on a set of example inputs and outputs, so it learns to respond in a particular way. It changes the model's habits more than its knowledge.</p>
+<p>Fine-tuning is good at teaching:</p>
+<ul>
+<li>A consistent format, such as always returning a specific structure.</li>
+<li>A house style or tone that prompts cannot hold reliably.</li>
+<li>A narrow classification task, such as sorting support tickets into your categories.</li>
+<li>Shorter prompts at high volume, because the behaviour is built in.</li>
+</ul>
+<p>It is poor at:</p>
+<ul>
+<li>Keeping facts current. New prices or policies mean new training.</li>
+<li>Showing sources. The model cannot point to where it learned something.</li>
+<li>Small datasets. A few dozen examples rarely justify it.</li>
+</ul>
+<h2 id="fine-tuning-vs-rag-side-by-side">Fine-tuning vs RAG: side by side</h2>
+<table>
+<thead>
+<tr>
+<th>Question</th>
+<th>RAG</th>
+<th>Fine-tuning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>What changes?</td>
+<td>The information given at answer time</td>
+<td>The model's behaviour</td>
+</tr>
+<tr>
+<td>Best for</td>
+<td>Answering from your documents</td>
+<td>Consistent style, format or classification</td>
+</tr>
+<tr>
+<td>Updating information</td>
+<td>Edit the document</td>
+<td>Retrain with new examples</td>
+</tr>
+<tr>
+<td>Shows sources</td>
+<td>Yes, if built to</td>
+<td>No</td>
+</tr>
+<tr>
+<td>Data needed</td>
+<td>Your documents</td>
+<td>Hundreds or more good examples</td>
+</tr>
+<tr>
+<td>Reduces made-up facts</td>
+<td>Yes, when grounded well</td>
+<td>Not reliably</td>
+</tr>
+<tr>
+<td>Upfront effort</td>
+<td>Content clean-up and indexing</td>
+<td>Preparing and checking training data</td>
+</tr>
+<tr>
+<td>Typical first choice for small business</td>
+<td>Yes</td>
+<td>Rarely</td>
+</tr>
+</tbody>
+</table>
+<h2 id="why-train-the-ai-on-our-data-usually-means-rag">Why "train the AI on our data" usually means RAG</h2>
+<p>When business owners ask to "train ChatGPT on our data", they almost always want the AI to know their products, prices and policies. That is a knowledge problem, and RAG solves it more cheaply and more safely than fine-tuning. It also lets you remove information instantly, which matters for privacy and accuracy.</p>
+<h2 id="when-should-you-consider-fine-tuning">When should you consider fine-tuning?</h2>
+<p>Consider it when you have already tried strong instructions, examples in the prompt and RAG, and you still cannot get consistent behaviour, and the task runs at high enough volume to justify the effort.</p>
+<p>Examples where it can make sense:</p>
+<ul>
+<li>Classifying thousands of incoming messages a day into your own categories.</li>
+<li>Producing outputs in a strict format that downstream software depends on.</li>
+<li>Writing in a very specific brand voice across large volumes of content.</li>
+<li>Using a smaller, cheaper model for a narrow task it can learn from examples.</li>
+</ul>
+<h2 id="can-you-use-both">Can you use both?</h2>
+<p>Yes. A common pattern is RAG for knowledge and a fine-tuned or carefully instructed model for behaviour. But start with RAG and good instructions, measure the results, and only add fine-tuning if a clear gap remains.</p>
+<h2 id="how-to-decide-five-questions">How to decide: five questions</h2>
+<ol>
+<li><strong>Is the problem about facts or about behaviour?</strong> Facts point to RAG; behaviour points to better instructions, then possibly fine-tuning.</li>
+<li><strong>How often does the information change?</strong> Weekly or monthly changes strongly favour RAG.</li>
+<li><strong>Do answers need sources?</strong> If yes, RAG.</li>
+<li><strong>Do you have hundreds of high-quality examples?</strong> If not, fine-tuning is not ready.</li>
+<li><strong>Is the volume high enough</strong> that savings or consistency justify training and maintaining a custom model?</li>
+</ol>
+<p>If you answer "facts", "often", "yes", "no" and "not really", which is the typical small business pattern, build with RAG.</p>
+<h2 id="what-drives-the-cost-of-each">What drives the cost of each?</h2>
+<table>
+<thead>
+<tr>
+<th>Cost driver</th>
+<th>RAG</th>
+<th>Fine-tuning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Content preparation</td>
+<td>Cleaning and structuring documents</td>
+<td>Creating and checking example pairs</td>
+</tr>
+<tr>
+<td>Build</td>
+<td>Search index, retrieval, interface</td>
+<td>Training runs, evaluation</td>
+</tr>
+<tr>
+<td>Running</td>
+<td>AI usage plus search and storage</td>
+<td>Usage of the tuned model, sometimes higher per use</td>
+</tr>
+<tr>
+<td>Updates</td>
+<td>Edit documents, re-index</td>
+<td>Retrain and re-test</td>
+</tr>
+<tr>
+<td>Testing</td>
+<td>Question sets with known answers</td>
+<td>Evaluation sets, comparison with base model</td>
+</tr>
+</tbody>
+</table>
+<p>Either way, testing with real questions is the part people underestimate. If you are connecting AI to your systems through an API, <a href="/blog/openai-api-integration/">OpenAI API Integration: Add AI to Your App or Website</a> covers the basics.</p>
+<h2 id="common-mistakes">Common mistakes</h2>
+<ul>
+<li>Fine-tuning to add knowledge, then finding answers are out of date next month.</li>
+<li>Building RAG on messy, duplicated documents and blaming the AI.</li>
+<li>Skipping the "I don't know" instruction, so the AI guesses when search finds nothing.</li>
+<li>No evaluation set, so nobody can tell if a change made things better.</li>
+</ul>
+<h2 id="what-about-a-models-built-in-knowledge">What about a model's built-in knowledge?</h2>
+<p>Large models already know a lot about the world, which is useful for general language and reasoning. The problem is that this knowledge has a cut-off date, may be wrong about details, and knows nothing about your private information. RAG adds your current facts on top. Fine-tuning does not reliably fix outdated or missing knowledge, which is another reason to start with RAG for business questions.</p>
+<h2 id="who-should-maintain-it">Who should maintain it?</h2>
+<p>With RAG, a non-technical person can usually maintain the knowledge by editing documents, as long as the sync runs reliably. Fine-tuned models need someone technical to prepare data, run training and test results whenever behaviour must change. Consider who will look after the system in a year before you choose.</p>
+<h2 id="key-takeaways">Key takeaways</h2>
+<ul>
+<li>RAG gives the AI your information at answer time; fine-tuning changes its behaviour.</li>
+<li>For company chatbots and document questions, start with RAG.</li>
+<li>Update RAG by editing documents; fine-tuning needs retraining.</li>
+<li>Consider fine-tuning only for high-volume, consistent behaviour with many good examples.</li>
+<li>Test both approaches with real questions before trusting them.</li>
+</ul>
+<p>I'm Evans Ademilua (Evans Large), a full stack developer and CEO of Large Technologies, and I build AI tools that answer from a business's own documents. If you are unsure which approach your project needs, book a free call at <a href="/#book">my booking page</a> and we can look at your content and goals.</p><section class="bl-faq" aria-labelledby="faq-h"><h2 id="faq-h">Questions people ask</h2><details><summary>What is the difference between fine-tuning and RAG?</summary><p>RAG gives the AI the right information at the moment it answers by searching your documents. Fine-tuning changes the model itself by training it on examples, which mainly changes how it responds rather than what it knows.</p></details><details><summary>Which is better for a company chatbot?</summary><p>For a chatbot that must answer from your policies, products and documents, RAG is usually the right starting point because answers stay tied to sources and updating is as simple as editing a document.</p></details><details><summary>Can I train ChatGPT on my company data?</summary><p>When people say this, they usually need RAG: connecting the AI to your documents so it can look things up. Fine-tuning is possible on some models through APIs but is rarely the first step for a small business.</p></details><details><summary>When does fine-tuning make sense?</summary><p>When you need a consistent style, format or behaviour that instructions and examples cannot achieve reliably, you have hundreds or thousands of good examples, and the task repeats at high volume.</p></details></section>
+          <section class="bl-author">
+            <img src="/images/evans-headshot-320.jpg" alt="Evans Ademilua" width="88" height="88" loading="lazy">
+            <div><b>Written by Evans Ademilua</b><p>Full stack software developer, cybersecurity enthusiast and CEO of Large Technologies. Top Rated on Upwork. I build websites, web apps, AI automation and apps for businesses worldwide.</p>
+            <p><a href="/work/">See my work</a> &nbsp;|&nbsp; <a href="https://www.upwork.com/freelancers/~018567da5396e7b2fe" target="_blank" rel="noopener">Upwork reviews</a> &nbsp;|&nbsp; <a href="https://www.linkedin.com/in/evansademilua" target="_blank" rel="noopener">LinkedIn</a></p></div>
+          </section>
+          <section class="bl-cta"><h2>Want this built for your business?</h2><p>Tell me what you need. I will reply fast with a clear plan and a price that fits your budget.</p><a class="btn primary" href="/#book">Book a free call</a></section>
+        </div>
+      </div>
+    </article>
+    <section class="bl-related" aria-label="More articles"><h2>Keep reading</h2><div class="bl-grid"><a class="bl-card" href="/blog/rag-chatbot-company-documents/" data-cat="AI and automation" style="--c:#ff5b52"><span class="bl-cat">AI and automation</span><b>RAG Chatbot: An AI That Answers From Your Documents</b><span class="bl-desc">How a RAG chatbot answers questions from your company documents, how to keep it accurate and private, what it costs, and how to build one step by step.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/openai-api-integration/" data-cat="AI and automation" style="--c:#ff5b52"><span class="bl-cat">AI and automation</span><b>OpenAI API Integration: Add AI to Your App or Website</b><span class="bl-desc">A plain guide to OpenAI API integration and other LLM APIs like Claude: how adding AI to an existing app works, what it costs to run, and how to protect data.</span><span class="bl-meta">7 min read</span></a><a class="bl-card" href="/blog/ai-chatbot-for-website/" data-cat="AI and automation" style="--c:#ff5b52"><span class="bl-cat">AI and automation</span><b>AI Chatbot for Your Website: What It Takes to Build One</b><span class="bl-desc">How to add an AI chatbot to your website or WhatsApp: customer service bots, RAG chatbots on your own documents, what drives cost, and mistakes to avoid.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/ai-receptionist-voice-agent/" data-cat="AI and automation" style="--c:#ff5b52"><span class="bl-cat">AI and automation</span><b>AI Receptionist and Voice Agents: What They Can Do</b><span class="bl-desc">What an AI receptionist or voice agent can do for your business: answering calls, booking appointments, costs, limits and risks, explained in plain words.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/lead-generation-automation/" data-cat="AI and automation" style="--c:#ff5b52"><span class="bl-cat">AI and automation</span><b>Lead Generation Automation: Never Lose an Enquiry</b><span class="bl-desc">A practical guide to lead generation automation: capture every enquiry, reply fast, follow up on time and keep your CRM updated without copy and paste.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/ai-agent-for-business/" data-cat="AI and automation" style="--c:#ff5b52"><span class="bl-cat">AI and automation</span><b>AI Agent for Business: What It Is and What It Can Do</b><span class="bl-desc">What an AI agent for business is in plain words, what it can and cannot do, how AI agent development works, voice agents and receptionists, and cost drivers.</span><span class="bl-meta">6 min read</span></a></div></section>
+  </main>
+  <footer class="bl-foot">
+    <span>Evans Ademilua, Large Technologies</span>
+    <span><a href="/">Home</a> &nbsp;|&nbsp; <a href="/blog/">Blog</a> &nbsp;|&nbsp; <a href="/work/">Previous works</a> &nbsp;|&nbsp; <a href="/tools/">Tools</a></span>
+  </footer>
+</div>
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>

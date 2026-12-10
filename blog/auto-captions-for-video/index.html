@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Auto Captions for Video: How to Add Them and Get Them Right | Evans Ademilua</title>
+<meta name="description" content="How to add auto captions to business videos: how speech to text works, burned in vs closed captions, SRT files, accuracy checks and caption styling for phones.">
+<meta name="theme-color" content="#f7f4ef">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Evans Ademilua blog" href="/blog/feed.xml">
+<link rel="stylesheet" href="/css/site.css">
+<link rel="stylesheet" href="/css/blog.css">
+<script src="/js/theme.js"></script>
+<script src="/js/cursor.js" defer></script>
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://evansademilua.vercel.app/blog/auto-captions-for-video/">
+<meta name="author" content="Evans Ademilua">
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2026-12-10">
+<meta property="article:author" content="Evans Ademilua">
+<meta property="og:site_name" content="Evans Ademilua">
+<meta property="og:title" content="Auto Captions for Video: How to Add Them and Get Them Right | Evans Ademilua">
+<meta property="og:description" content="How to add auto captions to business videos: how speech to text works, burned in vs closed captions, SRT files, accuracy checks and caption styling for phones.">
+<meta property="og:url" content="https://evansademilua.vercel.app/blog/auto-captions-for-video/">
+<meta property="og:image" content="https://evansademilua.vercel.app/images/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Evans Ademilua, full stack developer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Auto Captions for Video: How to Add Them and Get Them Right | Evans Ademilua">
+<meta name="twitter:description" content="How to add auto captions to business videos: how speech to text works, burned in vs closed captions, SRT files, accuracy checks and caption styling for phones.">
+<meta name="twitter:image" content="https://evansademilua.vercel.app/images/og-image.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://evansademilua.vercel.app/#website","url":"https://evansademilua.vercel.app/","name":"Evans Ademilua","description":"Evans Ademilua, also known as Evans Large and Olufemi Evans Ademilua, is a full stack software developer, cybersecurity enthusiast and the CEO of Large Technologies, based in Lagos, Nigeria and working with clients worldwide. Top Rated on Upwork with 5-star client reviews, he builds websites, web apps, AI chatbots and agents, workflow automation, booking systems, client portals, dashboards, online stores, mobile and desktop apps and browser games for small businesses and startups, and runs his own apps including Presenter, a video editor and an audio studio.","inLanguage":"en","publisher":{"@id":"https://evansademilua.vercel.app/#person"}},{"@type":"Person","@id":"https://evansademilua.vercel.app/#person","name":"Evans Ademilua","alternateName":["Olufemi Ademilua","Olufemi Evans Ademilua","Evans Large"],"url":"https://evansademilua.vercel.app/","image":"https://evansademilua.vercel.app/images/evans-headshot.jpg","jobTitle":"Full Stack Software Developer, CEO of Large Technologies","description":"Evans Ademilua, also known as Evans Large and Olufemi Evans Ademilua, is a full stack software developer, cybersecurity enthusiast and the CEO of Large Technologies, based in Lagos, Nigeria and working with clients worldwide. Top Rated on Upwork with 5-star client reviews, he builds websites, web apps, AI chatbots and agents, workflow automation, booking systems, client portals, dashboards, online stores, mobile and desktop apps and browser games for small businesses and startups, and runs his own apps including Presenter, a video editor and an audio studio.","address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"worksFor":{"@id":"https://evansademilua.vercel.app/#org"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Obafemi Awolowo University"},"knowsAbout":["Full-stack web development","Web development","Web design","Video, PDF, image and QR code tools","Python","FastAPI","React","Next.js","TypeScript","PostgreSQL","Supabase","Workflow automation","n8n","Zapier","Make.com","LLM and AI integration","AI agents","AI chatbots","Bubble.io","Client portals","Booking systems","Dashboards","E-commerce","Payment integration","Mobile app development","Desktop app development","Electron","Browser games","Chrome extensions","API integration","Cybersecurity","Website design","SaaS and MVP development"],"sameAs":["https://www.linkedin.com/in/evansademilua","https://www.upwork.com/freelancers/~018567da5396e7b2fe","https://github.com/Evansrite1"]},{"@type":"Organization","@id":"https://evansademilua.vercel.app/#org","name":"Large Technologies","url":"https://evansademilua.vercel.app/","logo":"https://evansademilua.vercel.app/favicon-192.png","founder":{"@id":"https://evansademilua.vercel.app/#person"},"description":"Software studio led by Evans Ademilua that builds websites, web apps, AI automation, booking systems, client portals and dashboards for businesses worldwide.","sameAs":["https://www.linkedin.com/in/evansademilua","https://www.upwork.com/freelancers/~018567da5396e7b2fe","https://github.com/Evansrite1"]},{"@type":"ProfessionalService","@id":"https://evansademilua.vercel.app/#service","name":"Large Technologies: software development by Evans Ademilua","url":"https://evansademilua.vercel.app/","image":"https://evansademilua.vercel.app/images/og-image.jpg","provider":{"@id":"https://evansademilua.vercel.app/#person"},"parentOrganization":{"@id":"https://evansademilua.vercel.app/#org"},"address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"areaServed":"Worldwide","knowsLanguage":"en","serviceType":["Website design and development","Web app and SaaS development","AI chatbots and AI agents","Workflow and business automation (n8n, Zapier, Make)","Booking and appointment systems","Client portals and membership platforms","Custom dashboards and internal tools","E-commerce and payment integration","Mobile and desktop app development","Browser game development","Chrome extensions and API integrations","Website redesign and speed optimization"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"What Evans builds","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website design and development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Web app and SaaS development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI chatbots and AI agents"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Workflow and business automation (n8n, Zapier, Make)"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Booking and appointment systems"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Client portals and membership platforms"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Custom dashboards and internal tools"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"E-commerce and payment integration"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Mobile and desktop app development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Browser game development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Chrome extensions and API integrations"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website redesign and speed optimization"}}]}},{"@type":"BlogPosting","@id":"https://evansademilua.vercel.app/blog/auto-captions-for-video/#article","headline":"Auto Captions for Video: How to Add Them and Get Them Right","description":"How to add auto captions to business videos: how speech to text works, burned in vs closed captions, SRT files, accuracy checks and caption styling for phones.","url":"https://evansademilua.vercel.app/blog/auto-captions-for-video/","mainEntityOfPage":"https://evansademilua.vercel.app/blog/auto-captions-for-video/","datePublished":"2026-12-10","dateModified":"2026-12-10","author":{"@id":"https://evansademilua.vercel.app/#person"},"publisher":{"@id":"https://evansademilua.vercel.app/#org"},"image":"https://evansademilua.vercel.app/images/og-image.jpg","articleSection":"Guides","keywords":"auto captions, automatic captions, add captions to video, video editor with captions, subtitles for video, srt file, closed captions, burned in captions, video editor, social media video, custom tools","wordCount":1066,"inLanguage":"en","isPartOf":{"@id":"https://evansademilua.vercel.app/blog/#blog"},"about":"Guides","timeRequired":"PT5M","speakable":{"@type":"SpeakableSpecification","cssSelector":[".bl-lead",".bl-body > p:first-of-type","#key-takeaways + ul"]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://evansademilua.vercel.app/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://evansademilua.vercel.app/blog/"},{"@type":"ListItem","position":3,"name":"Guides","item":"https://evansademilua.vercel.app/blog/topic/guides/"},{"@type":"ListItem","position":4,"name":"Auto Captions for Video: How to Add Them and Get Them Right","item":"https://evansademilua.vercel.app/blog/auto-captions-for-video/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do automatic captions work?","acceptedAnswer":{"@type":"Answer","text":"Automatic captions use speech recognition to turn the spoken words in a video into timed text. The software listens to the audio, writes what it hears, and splits it into short lines that appear in sync with the speech."}},{"@type":"Question","name":"Are automatic captions accurate?","acceptedAnswer":{"@type":"Answer","text":"They are often good on clear speech in a quiet room, but they make mistakes with names, accents, jargon, background noise and people talking over each other. Always read through and correct captions before publishing."}},{"@type":"Question","name":"What is the difference between closed captions and burned in captions?","acceptedAnswer":{"@type":"Answer","text":"Closed captions are a separate text track viewers can turn on or off, often in an SRT or VTT file. Burned in captions are part of the video picture itself, so they always show and look the same everywhere."}},{"@type":"Question","name":"Do captions help video SEO?","acceptedAnswer":{"@type":"Answer","text":"Caption files and transcripts give search engines and platforms text they can read, which can help them understand what a video is about. The bigger benefit is that more viewers watch with the sound off and still follow along."}}]}]}</script>
+</head>
+<body>
+<div class="wrap">
+  <header class="site">
+    <a class="mark" href="/"><span class="name">Evans Ademilua</span></a>
+    <nav class="site" aria-label="Main">
+      <a href="/work/">Previous works</a>
+      <a href="/tools/">Tools</a>
+      <a href="/#book" class="nav-cta">Book a free call</a>
+    </nav>
+  </header>
+  <main id="main" class="bl-main">
+    <nav class="bl-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>/</span> <a href="/blog/">Blog</a> <span>/</span> <a href="/blog/topic/guides/">Guides</a></nav>
+    <article class="bl-article" style="--c:#22c4d6">
+      <header class="bl-head">
+        <span class="bl-cat">Guides</span>
+        <h1>Auto Captions for Video: How to Add Them and Get Them Right</h1>
+        <p class="bl-lead">How to add auto captions to business videos: how speech to text works, burned in vs closed captions, SRT files, accuracy checks and caption styling for phones.</p>
+        <p class="bl-by"><img src="/images/evans-headshot-320.jpg" alt="" width="40" height="40"><span><b>Evans Ademilua</b><br>10 December 2026 &middot; 5 min read</span></p>
+      </header>
+      <div class="bl-layout">
+        <aside class="bl-toc" aria-label="In this article"><b>In this article</b><ol><li><a href="#why-should-business-videos-have-captions">Why should business videos have captions?</a></li><li><a href="#how-do-automatic-captions-work">How do automatic captions work?</a></li><li><a href="#what-is-the-difference-between-burned-in-and-closed-captions">What is the difference between burned in and closed captions?</a></li><li><a href="#how-do-you-add-auto-captions-to-a-video-step-by-step">How do you add auto captions to a video, step by step?</a></li><li><a href="#how-accurate-are-automatic-captions">How accurate are automatic captions?</a></li><li><a href="#how-should-captions-be-styled">How should captions be styled?</a></li><li><a href="#a-free-option-i-built">A free option I built</a></li><li><a href="#what-about-captions-in-other-languages">What about captions in other languages?</a></li><li><a href="#mistakes-to-avoid">Mistakes to avoid</a></li><li><a href="#key-takeaways">Key takeaways</a></li></ol></aside>
+        <div class="bl-body"><p>To add automatic captions to a video, you run it through a captioning tool that uses speech recognition to turn the speech into timed text, correct the mistakes, choose a style, and then either burn the captions into the video or export them as a separate caption file such as SRT. The automatic part takes minutes; the checking is what makes captions look professional. This guide explains how auto captions work, which type to use where, and how to get them right.</p>
+<h2 id="why-should-business-videos-have-captions">Why should business videos have captions?</h2>
+<p>Business videos should have captions because many people watch on their phones with the sound off, and captions let them follow along instead of scrolling past. They also make your videos accessible to people who are deaf or hard of hearing, help viewers watching in a second language, and make the content easier for platforms and search engines to understand.</p>
+<p>In practice, captions help:</p>
+<ul>
+<li>Social media clips that autoplay silently in feeds.</li>
+<li>Product demos and tutorials where exact words matter.</li>
+<li>Training videos watched in noisy workplaces.</li>
+<li>Sermons, talks and interviews shared online.</li>
+<li>Videos for audiences in several countries.</li>
+</ul>
+<h2 id="how-do-automatic-captions-work">How do automatic captions work?</h2>
+<p>Automatic captions work in three stages: speech recognition turns audio into words, timing matches each word to the moment it was spoken, and formatting splits the text into short caption lines. Modern speech recognition models, including open source ones like OpenAI's Whisper, can handle many languages and accents reasonably well.</p>
+<p>Some tools process your video on a remote server. Others run the model inside your own browser or computer, which keeps the video private because it is never uploaded.</p>
+<h2 id="what-is-the-difference-between-burned-in-and-closed-captions">What is the difference between burned in and closed captions?</h2>
+<p>Burned in captions (also called open captions) are drawn onto the video picture, so they always appear and look exactly as you designed them. Closed captions are a separate text track that viewers can turn on or off.</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Burned in captions</th>
+<th>Closed captions (SRT, VTT)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Viewer can turn off</td>
+<td>No</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Look and style</td>
+<td>Fully custom, on brand</td>
+<td>Set by the player or platform</td>
+</tr>
+<tr>
+<td>Editing after export</td>
+<td>Must re export video</td>
+<td>Edit the text file</td>
+</tr>
+<tr>
+<td>Best for</td>
+<td>Instagram, TikTok, Reels, Shorts, ads</td>
+<td>YouTube, websites, courses, accessibility</td>
+</tr>
+<tr>
+<td>Search and indexing</td>
+<td>Platforms may read on screen text, less reliably</td>
+<td>Text is readable by platforms</td>
+</tr>
+<tr>
+<td>Multiple languages</td>
+<td>One per video file</td>
+<td>Many tracks on one video</td>
+</tr>
+</tbody>
+</table>
+<p>Many businesses do both: burned in captions for short social clips, and an SRT file uploaded to YouTube or their website for longer videos.</p>
+<h2 id="how-do-you-add-auto-captions-to-a-video-step-by-step">How do you add auto captions to a video, step by step?</h2>
+<ol>
+<li><strong>Start with clean audio.</strong> Use a decent microphone, reduce background music under speech, and avoid echoey rooms. Clean audio is the biggest factor in caption accuracy.</li>
+<li><strong>Run automatic captioning</strong> in your video editor or captioning tool, choosing the spoken language.</li>
+<li><strong>Read every line while watching.</strong> Fix names, brand words, numbers and technical terms.</li>
+<li><strong>Fix timing</strong> where captions appear too early or late, especially around pauses.</li>
+<li><strong>Split long lines.</strong> Aim for one or two short lines on screen at a time.</li>
+<li><strong>Choose a style:</strong> font, size, colour, background box and position.</li>
+<li><strong>Export:</strong> burn into the video for social clips, or export an SRT or VTT file for YouTube and your site.</li>
+<li><strong>Watch the final video on a phone</strong> with the sound off to check readability.</li>
+</ol>
+<h2 id="how-accurate-are-automatic-captions">How accurate are automatic captions?</h2>
+<p>Automatic captions are often good with one clear speaker and weaker with noise, strong accents, overlapping voices, names and specialist terms. Treat the output as a first draft.</p>
+<p>Common errors to look for:</p>
+<ul>
+<li>Company and product names spelled wrong.</li>
+<li>Homophones ("their" vs "there", "four" vs "for").</li>
+<li>Numbers and prices.</li>
+<li>Words cut off when two people talk at once.</li>
+<li>Missing punctuation that changes meaning.</li>
+</ul>
+<p>A wrong word in a caption can look careless, or in the worst case, say something you did not mean. Always proofread.</p>
+<h2 id="how-should-captions-be-styled">How should captions be styled?</h2>
+<p>Captions should be easy to read first and on brand second. Good defaults:</p>
+<ul>
+<li>Plain, bold sans serif font.</li>
+<li>White or yellow text with a dark outline or a semi transparent background box.</li>
+<li>Large enough to read on a phone, but not covering faces or key visuals.</li>
+<li>Positioned in the lower middle, above where social apps place their buttons and descriptions.</li>
+<li>Short lines that change with the rhythm of speech.</li>
+</ul>
+<p>Animated word by word captions are popular on short form video. They grab attention, but keep them readable and avoid effects that make text jump around too much.</p>
+<h2 id="a-free-option-i-built">A free option I built</h2>
+<p>I'm Evans Ademilua (Evans Large), a full stack developer and CEO of Large Technologies. I built a free <a href="/tools/video-editor/">online video editor</a> that can add automatic captions, along with trimming, text, music and filters, and export an MP4. It runs on your phone or computer and nothing is uploaded, which matters if your videos are private. It is good for quick social clips and simple edits; for long productions you may prefer a full desktop editor. There are more video utilities on my <a href="/tools/">tools page</a>.</p>
+<h2 id="what-about-captions-in-other-languages">What about captions in other languages?</h2>
+<p>You can caption in the language spoken, and translate the captions into other languages as separate tracks. Some tools translate automatically, but machine translation of captions needs a fluent speaker to check it, especially for marketing and anything legal or medical. On YouTube and many course platforms, you can upload several caption files so viewers choose their language.</p>
+<h2 id="mistakes-to-avoid">Mistakes to avoid</h2>
+<ul>
+<li>Publishing automatic captions without proofreading.</li>
+<li>Captions so small they cannot be read on a phone.</li>
+<li>Covering faces, product shots or on screen text.</li>
+<li>Long paragraphs on screen instead of short lines.</li>
+<li>Loud background music that ruins recognition accuracy.</li>
+<li>Uploading confidential videos to a service you have not checked.</li>
+</ul>
+<h2 id="key-takeaways">Key takeaways</h2>
+<ul>
+<li>Auto captions turn speech into timed text in minutes, but need a human check.</li>
+<li>Use burned in captions for social clips and SRT or VTT files for YouTube, sites and courses.</li>
+<li>Clean audio is the biggest factor in caption accuracy.</li>
+<li>Style captions for phone readability, clear of faces and app buttons.</li>
+<li>Translate captions as separate tracks and have fluent speakers review them.</li>
+</ul>
+<p>If your business produces a lot of video and needs a custom captioning or video workflow, <a href="/#book">book a free call</a>. For recording tutorials to caption, see my guide to <a href="/blog/screen-recording-for-tutorials/">screen recording for tutorials</a>.</p><section class="bl-faq" aria-labelledby="faq-h"><h2 id="faq-h">Questions people ask</h2><details><summary>How do automatic captions work?</summary><p>Automatic captions use speech recognition to turn the spoken words in a video into timed text. The software listens to the audio, writes what it hears, and splits it into short lines that appear in sync with the speech.</p></details><details><summary>Are automatic captions accurate?</summary><p>They are often good on clear speech in a quiet room, but they make mistakes with names, accents, jargon, background noise and people talking over each other. Always read through and correct captions before publishing.</p></details><details><summary>What is the difference between closed captions and burned in captions?</summary><p>Closed captions are a separate text track viewers can turn on or off, often in an SRT or VTT file. Burned in captions are part of the video picture itself, so they always show and look the same everywhere.</p></details><details><summary>Do captions help video SEO?</summary><p>Caption files and transcripts give search engines and platforms text they can read, which can help them understand what a video is about. The bigger benefit is that more viewers watch with the sound off and still follow along.</p></details></section>
+          <section class="bl-author">
+            <img src="/images/evans-headshot-320.jpg" alt="Evans Ademilua" width="88" height="88" loading="lazy">
+            <div><b>Written by Evans Ademilua</b><p>Full stack software developer, cybersecurity enthusiast and CEO of Large Technologies. Top Rated on Upwork. I build websites, web apps, AI automation and apps for businesses worldwide.</p>
+            <p><a href="/work/">See my work</a> &nbsp;|&nbsp; <a href="https://www.upwork.com/freelancers/~018567da5396e7b2fe" target="_blank" rel="noopener">Upwork reviews</a> &nbsp;|&nbsp; <a href="https://www.linkedin.com/in/evansademilua" target="_blank" rel="noopener">LinkedIn</a></p></div>
+          </section>
+          <section class="bl-cta"><h2>Want this built for your business?</h2><p>Tell me what you need. I will reply fast with a clear plan and a price that fits your budget.</p><a class="btn primary" href="/#book">Book a free call</a></section>
+        </div>
+      </div>
+    </article>
+    <section class="bl-related" aria-label="More articles"><h2>Keep reading</h2><div class="bl-grid"><a class="bl-card" href="/blog/ai-video-captions-for-business/" data-cat="AI and automation" style="--c:#ff5b52"><span class="bl-cat">AI and automation</span><b>AI Video Captions for Business: Faster, More Views</b><span class="bl-desc">How AI video captions help business videos: why captions matter, accuracy, burned-in vs caption files, accessibility, translation and quick review steps.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/screen-recording-for-tutorials/" data-cat="Guides" style="--c:#22c4d6"><span class="bl-cat">Guides</span><b>Screen Recording for Tutorials: A Practical Guide</b><span class="bl-desc">How to record clear screen tutorials for customers and staff: planning, settings, audio, webcam, editing, captions and where to share them so people find them.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/podcast-setup-small-business/" data-cat="Guides" style="--c:#22c4d6"><span class="bl-cat">Guides</span><b>Podcast Setup for Small Business: Gear, Software, Steps</b><span class="bl-desc">How to set up a podcast for a small business: format, microphones, recording software, remote guests, editing, loudness, hosting and short video clips.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/send-large-files/" data-cat="Guides" style="--c:#22c4d6"><span class="bl-cat">Guides</span><b>How to Send Large Files: Options for Business</b><span class="bl-desc">How to send large files that are too big for email: cloud links, transfer services, local Wi-Fi transfer, compression and how to share sensitive files securely.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/prompt-writing-for-business/" data-cat="Guides" style="--c:#22c4d6"><span class="bl-cat">Guides</span><b>Prompt Writing for Business: Get Useful AI Answers</b><span class="bl-desc">Prompt writing for business made simple: a six-part structure, before and after examples, reusable templates, and quick fixes when AI answers miss the mark.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/automate-social-media-posting/" data-cat="AI and automation" style="--c:#ff5b52"><span class="bl-cat">AI and automation</span><b>How to Automate Social Media Posting the Right Way</b><span class="bl-desc">How to automate social media posting: schedulers, content pipelines, AI drafts, platform rules, what to keep manual and a simple weekly routine that lasts.</span><span class="bl-meta">5 min read</span></a></div></section>
+  </main>
+  <footer class="bl-foot">
+    <span>Evans Ademilua, Large Technologies</span>
+    <span><a href="/">Home</a> &nbsp;|&nbsp; <a href="/blog/">Blog</a> &nbsp;|&nbsp; <a href="/work/">Previous works</a> &nbsp;|&nbsp; <a href="/tools/">Tools</a></span>
+  </footer>
+</div>
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>

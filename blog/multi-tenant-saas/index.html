@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Multi Tenant SaaS: What It Means and How to Build It | Evans Ademilua</title>
+<meta name="description" content="Multi tenant SaaS serves many customer organisations from one app while keeping data separate. Learn the models, data isolation, billing and common pitfalls.">
+<meta name="theme-color" content="#f7f4ef">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Evans Ademilua blog" href="/blog/feed.xml">
+<link rel="stylesheet" href="/css/site.css">
+<link rel="stylesheet" href="/css/blog.css">
+<script src="/js/theme.js"></script>
+<script src="/js/cursor.js" defer></script>
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://evansademilua.vercel.app/blog/multi-tenant-saas/">
+<meta name="author" content="Evans Ademilua">
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2026-12-10">
+<meta property="article:author" content="Evans Ademilua">
+<meta property="og:site_name" content="Evans Ademilua">
+<meta property="og:title" content="Multi Tenant SaaS: What It Means and How to Build It | Evans Ademilua">
+<meta property="og:description" content="Multi tenant SaaS serves many customer organisations from one app while keeping data separate. Learn the models, data isolation, billing and common pitfalls.">
+<meta property="og:url" content="https://evansademilua.vercel.app/blog/multi-tenant-saas/">
+<meta property="og:image" content="https://evansademilua.vercel.app/images/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Evans Ademilua, full stack developer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Multi Tenant SaaS: What It Means and How to Build It | Evans Ademilua">
+<meta name="twitter:description" content="Multi tenant SaaS serves many customer organisations from one app while keeping data separate. Learn the models, data isolation, billing and common pitfalls.">
+<meta name="twitter:image" content="https://evansademilua.vercel.app/images/og-image.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://evansademilua.vercel.app/#website","url":"https://evansademilua.vercel.app/","name":"Evans Ademilua","description":"Evans Ademilua, also known as Evans Large and Olufemi Evans Ademilua, is a full stack software developer, cybersecurity enthusiast and the CEO of Large Technologies, based in Lagos, Nigeria and working with clients worldwide. Top Rated on Upwork with 5-star client reviews, he builds websites, web apps, AI chatbots and agents, workflow automation, booking systems, client portals, dashboards, online stores, mobile and desktop apps and browser games for small businesses and startups, and runs his own apps including Presenter, a video editor and an audio studio.","inLanguage":"en","publisher":{"@id":"https://evansademilua.vercel.app/#person"}},{"@type":"Person","@id":"https://evansademilua.vercel.app/#person","name":"Evans Ademilua","alternateName":["Olufemi Ademilua","Olufemi Evans Ademilua","Evans Large"],"url":"https://evansademilua.vercel.app/","image":"https://evansademilua.vercel.app/images/evans-headshot.jpg","jobTitle":"Full Stack Software Developer, CEO of Large Technologies","description":"Evans Ademilua, also known as Evans Large and Olufemi Evans Ademilua, is a full stack software developer, cybersecurity enthusiast and the CEO of Large Technologies, based in Lagos, Nigeria and working with clients worldwide. Top Rated on Upwork with 5-star client reviews, he builds websites, web apps, AI chatbots and agents, workflow automation, booking systems, client portals, dashboards, online stores, mobile and desktop apps and browser games for small businesses and startups, and runs his own apps including Presenter, a video editor and an audio studio.","address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"worksFor":{"@id":"https://evansademilua.vercel.app/#org"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Obafemi Awolowo University"},"knowsAbout":["Full-stack web development","Web development","Web design","Video, PDF, image and QR code tools","Python","FastAPI","React","Next.js","TypeScript","PostgreSQL","Supabase","Workflow automation","n8n","Zapier","Make.com","LLM and AI integration","AI agents","AI chatbots","Bubble.io","Client portals","Booking systems","Dashboards","E-commerce","Payment integration","Mobile app development","Desktop app development","Electron","Browser games","Chrome extensions","API integration","Cybersecurity","Website design","SaaS and MVP development"],"sameAs":["https://www.linkedin.com/in/evansademilua","https://www.upwork.com/freelancers/~018567da5396e7b2fe","https://github.com/Evansrite1"]},{"@type":"Organization","@id":"https://evansademilua.vercel.app/#org","name":"Large Technologies","url":"https://evansademilua.vercel.app/","logo":"https://evansademilua.vercel.app/favicon-192.png","founder":{"@id":"https://evansademilua.vercel.app/#person"},"description":"Software studio led by Evans Ademilua that builds websites, web apps, AI automation, booking systems, client portals and dashboards for businesses worldwide.","sameAs":["https://www.linkedin.com/in/evansademilua","https://www.upwork.com/freelancers/~018567da5396e7b2fe","https://github.com/Evansrite1"]},{"@type":"ProfessionalService","@id":"https://evansademilua.vercel.app/#service","name":"Large Technologies: software development by Evans Ademilua","url":"https://evansademilua.vercel.app/","image":"https://evansademilua.vercel.app/images/og-image.jpg","provider":{"@id":"https://evansademilua.vercel.app/#person"},"parentOrganization":{"@id":"https://evansademilua.vercel.app/#org"},"address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"areaServed":"Worldwide","knowsLanguage":"en","serviceType":["Website design and development","Web app and SaaS development","AI chatbots and AI agents","Workflow and business automation (n8n, Zapier, Make)","Booking and appointment systems","Client portals and membership platforms","Custom dashboards and internal tools","E-commerce and payment integration","Mobile and desktop app development","Browser game development","Chrome extensions and API integrations","Website redesign and speed optimization"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"What Evans builds","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website design and development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Web app and SaaS development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI chatbots and AI agents"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Workflow and business automation (n8n, Zapier, Make)"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Booking and appointment systems"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Client portals and membership platforms"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Custom dashboards and internal tools"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"E-commerce and payment integration"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Mobile and desktop app development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Browser game development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Chrome extensions and API integrations"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website redesign and speed optimization"}}]}},{"@type":"BlogPosting","@id":"https://evansademilua.vercel.app/blog/multi-tenant-saas/#article","headline":"Multi Tenant SaaS: What It Means and How to Build It","description":"Multi tenant SaaS serves many customer organisations from one app while keeping data separate. Learn the models, data isolation, billing and common pitfalls.","url":"https://evansademilua.vercel.app/blog/multi-tenant-saas/","mainEntityOfPage":"https://evansademilua.vercel.app/blog/multi-tenant-saas/","datePublished":"2026-12-10","dateModified":"2026-12-10","author":{"@id":"https://evansademilua.vercel.app/#person"},"publisher":{"@id":"https://evansademilua.vercel.app/#org"},"image":"https://evansademilua.vercel.app/images/og-image.jpg","articleSection":"Apps and systems","keywords":"multi tenant saas, multi tenant architecture, saas development, saas development services, saas development and deployment model, build saas application, build saas app, build saas product, saas app development cost, saas product development cost, saas developer for hire, saas mvp development cost, custom web application, web app development","wordCount":1051,"inLanguage":"en","isPartOf":{"@id":"https://evansademilua.vercel.app/blog/#blog"},"about":"Apps and systems","timeRequired":"PT5M","speakable":{"@type":"SpeakableSpecification","cssSelector":[".bl-lead",".bl-body > p:first-of-type","#key-takeaways + ul"]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://evansademilua.vercel.app/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://evansademilua.vercel.app/blog/"},{"@type":"ListItem","position":3,"name":"Apps and systems","item":"https://evansademilua.vercel.app/blog/topic/apps-and-systems/"},{"@type":"ListItem","position":4,"name":"Multi Tenant SaaS: What It Means and How to Build It","item":"https://evansademilua.vercel.app/blog/multi-tenant-saas/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What does multi tenant mean in SaaS?","acceptedAnswer":{"@type":"Answer","text":"Multi tenant means one running application serves many customer organisations, called tenants, while keeping each tenant's data, users and settings separate. Each customer feels they have their own system, but they share the same code and infrastructure."}},{"@type":"Question","name":"What is the difference between single tenant and multi tenant?","acceptedAnswer":{"@type":"Answer","text":"Single tenant gives each customer their own separate copy of the application and database. Multi tenant serves all customers from one shared application, with separation enforced in the software and database. Multi tenant is cheaper to run and update; single tenant offers stronger isolation and customisation."}},{"@type":"Question","name":"How do you keep tenants' data separate?","acceptedAnswer":{"@type":"Answer","text":"Common approaches are a tenant ID on every record with strict filtering, database level row level security, a separate schema per tenant, or a separate database per tenant. The right choice depends on security needs, scale and budget."}},{"@type":"Question","name":"Can I turn an existing internal app into multi tenant SaaS?","acceptedAnswer":{"@type":"Answer","text":"Often yes, but it usually needs real changes: adding tenant IDs to data, tenant aware logins and permissions, per tenant settings, billing and an onboarding flow. It is easier if planned from the start."}}]}]}</script>
+</head>
+<body>
+<div class="wrap">
+  <header class="site">
+    <a class="mark" href="/"><span class="name">Evans Ademilua</span></a>
+    <nav class="site" aria-label="Main">
+      <a href="/work/">Previous works</a>
+      <a href="/tools/">Tools</a>
+      <a href="/#book" class="nav-cta">Book a free call</a>
+    </nav>
+  </header>
+  <main id="main" class="bl-main">
+    <nav class="bl-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>/</span> <a href="/blog/">Blog</a> <span>/</span> <a href="/blog/topic/apps-and-systems/">Apps and systems</a></nav>
+    <article class="bl-article" style="--c:#9b6bff">
+      <header class="bl-head">
+        <span class="bl-cat">Apps and systems</span>
+        <h1>Multi Tenant SaaS: What It Means and How to Build It</h1>
+        <p class="bl-lead">Multi tenant SaaS serves many customer organisations from one app while keeping data separate. Learn the models, data isolation, billing and common pitfalls.</p>
+        <p class="bl-by"><img src="/images/evans-headshot-320.jpg" alt="" width="40" height="40"><span><b>Evans Ademilua</b><br>10 December 2026 &middot; 5 min read</span></p>
+      </header>
+      <div class="bl-layout">
+        <aside class="bl-toc" aria-label="In this article"><b>In this article</b><ol><li><a href="#what-is-a-tenant">What is a tenant?</a></li><li><a href="#single-tenant-vs-multi-tenant-which-is-better">Single tenant vs multi tenant: which is better?</a></li><li><a href="#how-do-you-keep-tenant-data-separate">How do you keep tenant data separate?</a></li><li><a href="#what-else-must-be-tenant-aware">What else must be tenant aware?</a></li><li><a href="#how-does-billing-work-in-multi-tenant-saas">How does billing work in multi tenant SaaS?</a></li><li><a href="#how-do-tenant-admins-manage-their-own-accounts">How do tenant admins manage their own accounts?</a></li><li><a href="#what-are-the-most-common-multi-tenant-mistakes">What are the most common multi tenant mistakes?</a></li><li><a href="#how-do-i-plan-a-multi-tenant-saas">How do I plan a multi tenant SaaS?</a></li><li><a href="#key-takeaways">Key takeaways</a></li></ol></aside>
+        <div class="bl-body"><p>Multi tenant SaaS is software where one application serves many customer organisations (tenants) at once, while keeping each tenant's data, users and settings completely separate. It is how most modern SaaS products work, from accounting tools to booking systems, because one codebase and one deployment can serve thousands of businesses. If you are planning a SaaS product, the multi tenant decisions you make early affect security, cost and how fast you can grow.</p>
+<h2 id="what-is-a-tenant">What is a tenant?</h2>
+<p>A tenant is one customer organisation using your SaaS: a school, a clinic, a gym, a company. Each tenant has its own users, data and settings, and must never see another tenant's information.</p>
+<p>A simple example: a gym management SaaS. Gym A and Gym B both log into the same app, but Gym A sees only its members, classes and payments. Behind the scenes, both gyms' data sits in the same system, separated by rules the software enforces on every request.</p>
+<h2 id="single-tenant-vs-multi-tenant-which-is-better">Single tenant vs multi tenant: which is better?</h2>
+<p>Multi tenant is usually better for SaaS products that serve many small and medium customers, because it is cheaper to run and simpler to update. Single tenant suits a small number of large customers with strict security or customisation demands.</p>
+<table>
+<thead>
+<tr>
+<th>Factor</th>
+<th>Multi tenant</th>
+<th>Single tenant</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Infrastructure cost per customer</td>
+<td>Low, shared</td>
+<td>Higher, separate per customer</td>
+</tr>
+<tr>
+<td>Updates</td>
+<td>Once for everyone</td>
+<td>Repeated per customer</td>
+</tr>
+<tr>
+<td>Data isolation</td>
+<td>Enforced by software and database rules</td>
+<td>Physical separation</td>
+</tr>
+<tr>
+<td>Customisation per customer</td>
+<td>Through settings and features</td>
+<td>Can go deeper</td>
+</tr>
+<tr>
+<td>Onboarding a new customer</td>
+<td>Minutes, often self service</td>
+<td>Provisioning work each time</td>
+</tr>
+<tr>
+<td>Best for</td>
+<td>Many SMB customers</td>
+<td>Few enterprise or regulated customers</td>
+</tr>
+</tbody>
+</table>
+<p>Some products use both: multi tenant for most customers and a dedicated instance for large clients who pay for it.</p>
+<h2 id="how-do-you-keep-tenant-data-separate">How do you keep tenant data separate?</h2>
+<p>There are four common approaches, from most shared to most isolated. Each balances cost, complexity and security differently.</p>
+<ol>
+<li><strong>Shared database, tenant ID on every row.</strong> Cheapest and simplest to scale, but every query must filter by tenant. A single missed filter can leak data.</li>
+<li><strong>Shared database with row level security.</strong> The database itself enforces that users only see rows for their tenant, a strong safety net on top of application checks.</li>
+<li><strong>Separate schema per tenant.</strong> Each tenant's tables live in their own schema in one database. Stronger separation, more work for migrations.</li>
+<li><strong>Separate database per tenant.</strong> Strongest isolation and easy per tenant backups, but higher cost and more operational work.</li>
+</ol>
+<p>I used row level security on <a href="/work/sky-team-ife/">Sky Team Ife</a>, a live operations dashboard for a multi location organisation built on Supabase and Vercel. Each location's group sees only its own data, enforced by the database. The same technique is a strong foundation for multi tenant SaaS.</p>
+<h2 id="what-else-must-be-tenant-aware">What else must be tenant aware?</h2>
+<p>Data is only one part. Almost every feature in a multi tenant product needs to know which tenant it is serving.</p>
+<ul>
+<li><strong>Authentication:</strong> users belong to one or more tenants, sometimes with different roles in each</li>
+<li><strong>Permissions:</strong> tenant admins manage their own users and settings</li>
+<li><strong>Settings and branding:</strong> logos, colours, time zones, currencies, custom fields</li>
+<li><strong>Subdomains or custom domains:</strong> for example tenant.yourapp.com</li>
+<li><strong>Billing:</strong> plans, limits and usage per tenant</li>
+<li><strong>Files:</strong> storage paths separated by tenant</li>
+<li><strong>Emails:</strong> sent with the tenant's name and branding</li>
+<li><strong>Background jobs and reports:</strong> always scoped to one tenant</li>
+<li><strong>Support tools:</strong> safe ways for your team to help a tenant without broad access</li>
+</ul>
+<h2 id="how-does-billing-work-in-multi-tenant-saas">How does billing work in multi tenant SaaS?</h2>
+<p>Each tenant subscribes to a plan, and the app enforces what that plan allows: number of users, records, locations or features. Payment providers like Stripe handle recurring billing, trials, upgrades and failed payments.</p>
+<p>Common pricing models:</p>
+<ul>
+<li>Flat monthly plans by tier</li>
+<li>Per user or per seat pricing</li>
+<li>Usage based pricing (per booking, per message, per transaction)</li>
+<li>A base fee plus usage</li>
+</ul>
+<p>My <a href="/blog/saas-development-guide/">SaaS development guide</a> covers pricing, billing and launch in more depth, and my <a href="/blog/stripe-integration-guide/">Stripe integration guide</a> covers the subscription mechanics.</p>
+<h2 id="how-do-tenant-admins-manage-their-own-accounts">How do tenant admins manage their own accounts?</h2>
+<p>In a multi tenant product, each customer usually has its own admin who invites users, sets roles and changes settings without contacting you. This self service admin is a big part of what makes SaaS scale.</p>
+<p>A good tenant admin area includes:</p>
+<ul>
+<li>User invites, roles and removal</li>
+<li>Company settings such as name, logo, time zone and currency</li>
+<li>Plan details, invoices and upgrade options</li>
+<li>Data export for their own records</li>
+<li>An activity log of important changes</li>
+</ul>
+<p>Your own internal admin sits above this, letting your support team see tenant health and help when asked, with every action logged.</p>
+<h2 id="what-are-the-most-common-multi-tenant-mistakes">What are the most common multi tenant mistakes?</h2>
+<p>The worst mistake is a data leak between tenants. Most others come from treating multi tenancy as an afterthought.</p>
+<ul>
+<li>Missing tenant filters in one query or report</li>
+<li>Admin tools that can see across tenants without logging</li>
+<li>Caches or search indexes that mix tenants' data</li>
+<li>Background jobs running without tenant context</li>
+<li>Hard coded settings that should vary by tenant</li>
+<li>No automated tests that try to read another tenant's data</li>
+</ul>
+<h2 id="how-do-i-plan-a-multi-tenant-saas">How do I plan a multi tenant SaaS?</h2>
+<ol>
+<li><strong>Define who a tenant is</strong> and how users relate to tenants.</li>
+<li><strong>Choose a data isolation model</strong> based on your customers' security needs.</li>
+<li><strong>Add tenant context to every layer:</strong> auth, data, files, jobs, emails.</li>
+<li><strong>Design tenant onboarding:</strong> sign up, first admin, initial settings, trial.</li>
+<li><strong>Connect billing</strong> with plan limits enforced in the app.</li>
+<li><strong>Write isolation tests</strong> that try to access another tenant's data.</li>
+<li><strong>Plan support and monitoring</strong> per tenant.</li>
+</ol>
+<h2 id="key-takeaways">Key takeaways</h2>
+<ul>
+<li>Multi tenant SaaS serves many organisations from one app with separated data.</li>
+<li>It is cheaper to run and update than single tenant for many SMB customers.</li>
+<li>Row level security or separate schemas add strong data protection.</li>
+<li>Auth, settings, files, jobs and billing must all be tenant aware.</li>
+<li>Test isolation deliberately; a cross tenant leak is the worst failure.</li>
+</ul>
+<p>I'm Evans Ademilua (Evans Large), a full stack developer and CEO of Large Technologies. If you are planning a SaaS product or turning an internal tool into one, <a href="/#book">book a free call</a> and we can design a multi tenant setup that fits your customers and budget.</p><section class="bl-faq" aria-labelledby="faq-h"><h2 id="faq-h">Questions people ask</h2><details><summary>What does multi tenant mean in SaaS?</summary><p>Multi tenant means one running application serves many customer organisations, called tenants, while keeping each tenant&#x27;s data, users and settings separate. Each customer feels they have their own system, but they share the same code and infrastructure.</p></details><details><summary>What is the difference between single tenant and multi tenant?</summary><p>Single tenant gives each customer their own separate copy of the application and database. Multi tenant serves all customers from one shared application, with separation enforced in the software and database. Multi tenant is cheaper to run and update; single tenant offers stronger isolation and customisation.</p></details><details><summary>How do you keep tenants&#x27; data separate?</summary><p>Common approaches are a tenant ID on every record with strict filtering, database level row level security, a separate schema per tenant, or a separate database per tenant. The right choice depends on security needs, scale and budget.</p></details><details><summary>Can I turn an existing internal app into multi tenant SaaS?</summary><p>Often yes, but it usually needs real changes: adding tenant IDs to data, tenant aware logins and permissions, per tenant settings, billing and an onboarding flow. It is easier if planned from the start.</p></details></section>
+          <section class="bl-author">
+            <img src="/images/evans-headshot-320.jpg" alt="Evans Ademilua" width="88" height="88" loading="lazy">
+            <div><b>Written by Evans Ademilua</b><p>Full stack software developer, cybersecurity enthusiast and CEO of Large Technologies. Top Rated on Upwork. I build websites, web apps, AI automation and apps for businesses worldwide.</p>
+            <p><a href="/work/">See my work</a> &nbsp;|&nbsp; <a href="https://www.upwork.com/freelancers/~018567da5396e7b2fe" target="_blank" rel="noopener">Upwork reviews</a> &nbsp;|&nbsp; <a href="https://www.linkedin.com/in/evansademilua" target="_blank" rel="noopener">LinkedIn</a></p></div>
+          </section>
+          <section class="bl-cta"><h2>Want this built for your business?</h2><p>Tell me what you need. I will reply fast with a clear plan and a price that fits your budget.</p><a class="btn primary" href="/#book">Book a free call</a></section>
+        </div>
+      </div>
+    </article>
+    <section class="bl-related" aria-label="More articles"><h2>Keep reading</h2><div class="bl-grid"><a class="bl-card" href="/blog/saas-development-guide/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>SaaS Development Guide: Build, Bill and Launch in 2026</b><span class="bl-desc">A plain SaaS development guide for founders: architecture, multi-tenant data, subscription billing, launch steps, and what drives SaaS development cost.</span><span class="bl-meta">7 min read</span></a><a class="bl-card" href="/blog/custom-software-vs-off-the-shelf/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>Custom Software vs Off-the-Shelf for Small Business</b><span class="bl-desc">Custom software vs off-the-shelf tools for small business: CRM, ERP, inventory, school, church and property management, and when a custom build pays off.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/bubble-developer-guide/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>Bubble Developer Guide: Build, Fix or Move Your App</b><span class="bl-desc">A Bubble developer&#x27;s guide for founders: when Bubble.io fits, how to fix a slow or broken Bubble app, what to watch on cost, and when to move to custom code.</span><span class="bl-meta">6 min read</span></a><a class="bl-card" href="/blog/no-code-limitations/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>No-Code Limitations: 9 Signs You Have Outgrown It</b><span class="bl-desc">The real limitations of no-code tools for business apps and websites, the signs you have outgrown them, and how to plan the next step without losing work.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/marketplace-platform-development/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>Marketplace Platform Development: A Founder&#x27;s Guide</b><span class="bl-desc">Marketplace platform development connects buyers and sellers in one place. Learn the core features, payment splits, trust tools and how to get first users.</span><span class="bl-meta">5 min read</span></a><a class="bl-card" href="/blog/migrate-from-bubble/" data-cat="Apps and systems" style="--c:#9b6bff"><span class="bl-cat">Apps and systems</span><b>How to Migrate From Bubble to Custom Code Safely</b><span class="bl-desc">How to migrate a Bubble.io app to custom code: exporting data, rebuilding workflows, moving users and logins, and switching over without downtime.</span><span class="bl-meta">5 min read</span></a></div></section>
+  </main>
+  <footer class="bl-foot">
+    <span>Evans Ademilua, Large Technologies</span>
+    <span><a href="/">Home</a> &nbsp;|&nbsp; <a href="/blog/">Blog</a> &nbsp;|&nbsp; <a href="/work/">Previous works</a> &nbsp;|&nbsp; <a href="/tools/">Tools</a></span>
+  </footer>
+</div>
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>
