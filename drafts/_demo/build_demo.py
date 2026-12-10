@@ -77,13 +77,27 @@ def services_from(bio, niche):
     return out[:4]
 
 
+NAMES = {'jamiecorso': 'Jamie Corso', 'themiamifacialist': 'The Miami Facialist', 'kslskin': 'KSL Skin', 'chicnailsatd': 'Chic Nails ATD', 'keiananguyen': 'Keiana Nguyen', 'getfitwithfaryn': 'Get Fit With Faryn', 'cinthiasbeautyy': "Cinthia's Beauty", 'joelmelchor': 'Joel Melchor', 'leswanbakery': 'Leswan Bakery', 'memorialbakeryhtx': 'Memorial Bakery HTX', 'phillyblackdabarber': 'Philly Black Da Barber', 'amairanymua': 'Amairany MUA', 'bpaynee': 'B. Paynee', 'alyonaveklenko': 'Alyona Veklenko', 'maciecrumb': 'Macie Crumb', 'flamedongphoto': 'Flamedong Photo', 'juliahitzphotography': 'Julia Hitz Photography', 'carmelcakery': 'Carmel Cakery', 'grandmasbakerydfw': "Grandma's Bakery DFW", 'irrrresistablenails': 'Irresistable Nails', 'adimiztattoo': 'Adimiz Tattoo', 'lyndseyphotoandfilm': 'Lyndsey Photo and Film', 'minaliakhud': 'Mina Liakhud', 'fluffnbuffatx': 'Fluff n Buff ATX', 'mgdetailing': 'MG Detailing', 'dottiedosmobilegrooming': "Dottie Do's Mobile Grooming", 'epicdjsent': 'Epic DJs Ent', 'bossaflor': 'Bossa Flor', 'djaboutbusinessatl': 'DJ About Business ATL', 'davesflowersla': "Dave's Flowers LA", 'nailsbyyosary': 'Nails by Yosary', 'tadollstudios': 'Ta Doll Studios', 'linkaodomphotography': 'Linka Odom Photography', 'iamaudibeatz': 'I Am Audi Beatz', 'dewybydej': 'Dewy by Dej', 'amiraclebraidsllc': 'A Miracle Braids', 'illestbeauty': 'Illest Beauty', 'loveslashbar': 'Loves Lash Bar', 'outnailedd': 'Out Nailed', 'lashedbyjas1': 'Lashed by Jas', 'msmakeupartistry': 'MS Makeup Artistry', 'natalyadidit': 'Natalya Did It', 'nickstcmua': 'Nick STC MUA', 'beetchabraids': 'Beetcha Braids', 'crownedbykrys': 'Crowned by Krys', 'steffxink': 'Steff x Ink', 'sarahbnails': 'Sarah B Nails', 'fabsnailbar': "Fab's Nail Bar", 'slayedbyzeyy': 'Slayed by Zeyy', 'orgnailsbyming': 'Nails by Ming', 'wsignaturetouch': 'W Signature Touch', 'hannahairsd': 'Hanna Hair SD', 'lashesxs0highly': 'Lashes So Highly', 'idovideographyatlanta': 'I Do Videography Atlanta', 'opalnaillabvb': 'Opal Nail Lab VB', 'garagebarbershopsac': 'Garage Barbershop SAC', 'naildbyshorty': 'Naild by Shorty', 'browdphx': 'Browd PHX', 'lashexcluzive': 'Lash Excluzive', 'blendsnailstudio': 'Blends Nail Studio', 'acrylicsbyallyse': 'Acrylics by Allyse', 'finelinesbykayla': 'Fine Lines by Kayla', 'nailsbyle': 'Nails by Le', 'sprayberrystudios': 'Sprayberry Studios', 'southfieldsalon': 'Southfield Salon', 'braidedbymo': 'Braided by Mo', 'lavenderwlashes': 'Lavender Wink Lashes', 'newyorkthenailguy': 'New York the Nail Guy', 'theartant': 'The Art Ant', 'enchantingchair': 'Enchanting Chair', 'timalooks': 'Tima Looks', 'nailsxmai': 'Nails x Mai'}
+
+
 def display_name(lead):
+    k = re.sub(r"[^a-z0-9]", "", lead["handle"].lower())
+    if k in NAMES:
+        return NAMES[k]
     try:
         import wordninja
         parts = wordninja.split(re.sub(r"[^a-z]", "", lead["handle"].lower()))
         ok = {"by", "of", "the", "and", "my", "on", "in", "co", "la", "atl", "tx", "htx", "nyc"}
-        if parts and all(len(w) >= 3 or w in ok for w in parts):
-            return " ".join(w.upper() if w in ("atl", "tx", "htx", "nyc", "la") else ("by" if w == "by" else w.title()) for w in parts)
+        merged = []
+        for w in parts:  # "beautyy" -> beauty + y: fold a repeated letter back in
+            if len(w) == 1 and merged and merged[-1].endswith(w):
+                merged[-1] += w
+            else:
+                merged.append(w)
+        parts = merged
+        short = [w for w in parts if len(w) < 3 and w not in ok]
+        if parts and len(parts) <= 5 and (not short or (len(short) == 1 and parts[-1] in short and len(parts) > 1)):
+            return " ".join(w.upper() if w in ("atl", "tx", "htx", "nyc", "la") or (len(w) < 3 and w not in ok) else (w if w in ("by", "of", "the", "and", "on", "in") and i else w.title()) for i, w in enumerate(parts))
     except ImportError:
         pass
     return re.sub(r"[_.]+", " ", lead["handle"]).strip().title()
