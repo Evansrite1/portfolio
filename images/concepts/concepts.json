@@ -1,0 +1,1359 @@
+{
+"all": [
+{
+"slug": "soulscribe-atl",
+"name": "Soul Scribe ATL",
+"niche": "tattoo",
+"group": "Tattoo",
+"colour": "#b08a4a",
+"solution": "Booking and deposit system",
+"line": "Tattoo in Atlanta"
+},
+{
+"slug": "jamiecorso",
+"name": "Jamiecorso",
+"niche": "coach",
+"group": "Fitness",
+"colour": "#3fa874",
+"solution": "Coaching platform",
+"line": "Online coach in Dallas area"
+},
+{
+"slug": "cave-coach",
+"name": "Cave Coach",
+"niche": "coach",
+"group": "Fitness",
+"colour": "#3fa874",
+"solution": "Coaching platform",
+"line": "Dallas personal trainer"
+},
+{
+"slug": "themiamifacialist",
+"name": "Themiamifacialist",
+"niche": "lash",
+"group": "Lashes",
+"colour": "#8d5a7b",
+"solution": "Own website with booking built in",
+"line": "Facials in PMU and Korean lash lifts"
+},
+{
+"slug": "skinritualsmiami",
+"name": "Skin Rituals Miami",
+"niche": "skin",
+"group": "Skin",
+"colour": "#5f7d6a",
+"solution": "One page that converts",
+"line": "Miami esthetician"
+},
+{
+"slug": "kslskin",
+"name": "Kslskin",
+"niche": "skin",
+"group": "Skin",
+"colour": "#5f7d6a",
+"solution": "Website fix that brings enquiries",
+"line": "Acne specialist in Miami"
+},
+{
+"slug": "chicnailsatd",
+"name": "Chicnailsatd",
+"niche": "nail",
+"group": "Nails",
+"colour": "#b0526d",
+"solution": "Own website with booking built in",
+"line": "Nail tech in Chicago"
+},
+{
+"slug": "keiananguyen",
+"name": "Keiananguyen",
+"niche": "coach",
+"group": "Fitness",
+"colour": "#3fa874",
+"solution": "Coaching platform",
+"line": "Online fitness coach in Dallas"
+},
+{
+"slug": "getfitwithfaryn",
+"name": "Getfitwithfaryn",
+"niche": "coach",
+"group": "Fitness",
+"colour": "#3fa874",
+"solution": "Website fix that brings enquiries",
+"line": "Prenatal and postpartum trainer in Dallas"
+},
+{
+"slug": "beautyandbrows-studio",
+"name": "Beauty And Brows Studio",
+"niche": "brow",
+"group": "Brows",
+"colour": "#9a6a4a",
+"solution": "Website with booking",
+"line": "Microblading and pmu in San Antonio"
+},
+{
+"slug": "bethanyerinweddings",
+"name": "Bethany Erin Weddings",
+"niche": "photo",
+"group": "Photo and film",
+"colour": "#6b6255",
+"solution": "Website fix that brings enquiries",
+"line": "Dallas wedding photographer"
+},
+{
+"slug": "sweetpeasbakeshop",
+"name": "Sweet Peas Bake Shop",
+"niche": "cake",
+"group": "Cakes and food",
+"colour": "#c46a52",
+"solution": "Online cake ordering system",
+"line": "Custom cakes in Atlanta and NW Georgia"
+},
+{
+"slug": "cinthiasbeautyy",
+"name": "Cinthiasbeautyy",
+"niche": "nail",
+"group": "Nails",
+"colour": "#b0526d",
+"solution": "One page that converts",
+"line": "Gel-x nail tech in Chicago"
+},
+{
+"slug": "joelmelchor",
+"name": "Joel Mel Chor",
+"niche": "photo",
+"group": "Photo and film",
+"colour": "#6b6255",
+"solution": "Website fix that brings enquiries",
+"line": "Videographer and editor in Los Angeles"
+},
+{
+"slug": "goldeneventsbyap",
+"name": "Goldeneventsbyap",
+"niche": "event",
+"group": "Events and florals",
+"colour": "#9b7b4f",
+"solution": "Booking with travel pricing",
+"line": "Wedding planner in Florida"
+},
+{
+"slug": "surrealbeautytx",
+"name": "Surreal Beauty TX",
+"niche": "hair",
+"group": "Hair",
+"colour": "#8a5a3b",
+"solution": "Booking with travel pricing",
+"line": "Soft glam and bridal hair and makeup in Houston"
+},
+{
+"slug": "dashofinktattoo",
+"name": "Dash Of Ink Tattoo",
+"niche": "tattoo",
+"group": "Tattoo",
+"colour": "#b08a4a",
+"solution": "Waitlist and booking-release system",
+"line": "Tiny fine line tattoos in Lakeview Chicago"
+},
+{
+"slug": "justwhitneyv",
+"name": "Justwhitneyv",
+"niche": "nail",
+"group": "Nails",
+"colour": "#b0526d",
+"solution": "Own website with booking built in",
+"line": "Gel-x nail tech in Atlanta"
+},
+{
+"slug": "nailsbyle",
+"name": "Nailsbyle",
+"niche": "nail",
+"group": "Nails",
+"colour": "#b0526d",
+"solution": "Course and class booking",
+"line": "Licensed nail tech in Atlanta"
+},
+{
+"slug": "scoobythebarber",
+"name": "Scooby The Barber",
+"niche": "barber",
+"group": "Barbers",
+"colour": "#c98a3a",
+"solution": "Booking with travel pricing",
+"line": "Barber with a private suite in Chicago"
+},
+{
+"slug": "thesilkoutbar",
+"name": "The Silk Out Bar",
+"niche": "hair",
+"group": "Hair",
+"colour": "#8a5a3b",
+"solution": "Own website with booking built in",
+"line": "Walk-in silk press bar in Houston and Dallas"
+},
+{
+"slug": "spaceghosttattoo",
+"name": "Space Ghost Tattoo",
+"niche": "tattoo",
+"group": "Tattoo",
+"colour": "#b08a4a",
+"solution": "Waitlist and booking-release system",
+"line": "Biology and art history tattoos in Chicago"
+},
+{
+"slug": "high-onart",
+"name": "High On Art",
+"niche": "tattoo",
+"group": "Tattoo",
+"colour": "#b08a4a",
+"solution": "Waitlist and booking-release system",
+"line": "Fine line tattoo artist in Chicago"
+},
+{
+"slug": "hellbunnytattoos",
+"name": "Hell Bunny Tattoos",
+"niche": "tattoo",
+"group": "Tattoo",
+"colour": "#b08a4a",
+"solution": "Waitlist and booking-release system",
+"line": "Ornamental gothic blackwork in Chicago"
+},
+{
+"slug": "donebyrosie",
+"name": "Done by Rosie",
+"niche": "nail",
+"group": "Nails",
+"colour": "#b0526d",
+"solution": "Waitlist and booking-release system",
+"line": "Gel-x and structure gel nail artist in Fayetteville GA"
+},
+{
+"slug": "baked-tasty-houston",
+"name": "Baked Tasty Houston",
+"niche": "cake",
+"group": "Cakes and food",
+"colour": "#c46a52",
+"solution": "Online cake ordering system",
+"line": "Custom cakes in balloons and gifts"
+},
+{
+"slug": "leswanbakery",
+"name": "Leswanbakery",
+"niche": "cake",
+"group": "Cakes and food",
+"colour": "#c46a52",
+"solution": "Website fix that brings enquiries",
+"line": "Bespoke cake studio in Houston"
+},
+{
+"slug": "memorialbakeryhtx",
+"name": "Memorialbakeryhtx",
+"niche": "cake",
+"group": "Cakes and food",
+"colour": "#c46a52",
+"solution": "Website fix that brings enquiries",
+"line": "Bakery in Houston"
+},
+{
+"slug": "jennbrowncoaching",
+"name": "Jenn Brown Coaching",
+"niche": "coach",
+"group": "Fitness",
+"colour": "#3fa874",
+"solution": "Course and class booking",
+"line": "Teen and young adult coach in Dallas"
+},
+{
+"slug": "elanorganicbeauty",
+"name": "Elan Organic Beauty",
+"niche": "nail",
+"group": "Nails",
+"colour": "#b0526d",
+"solution": "One page that converts",
+"line": "Russian manicure and clean beauty in Atlanta"
+},
+{
+"slug": "divinelashbar",
+"name": "Divine Lash Bar",
+"niche": "lash",
+"group": "Lashes",
+"colour": "#8d5a7b",
+"solution": "Booking and deposit system",
+"line": "Lash and brow artist in Las Vegas"
+},
+{
+"slug": "phillyblackdabarber",
+"name": "Phillyblackdabarber",
+"niche": "barber",
+"group": "Barbers",
+"colour": "#c98a3a",
+"solution": "Own website with booking built in",
+"line": "Barber in Philadelphia"
+},
+{
+"slug": "belkis-artistry",
+"name": "Belkis Artistry",
+"niche": "makeup",
+"group": "Makeup",
+"colour": "#a85f5f",
+"solution": "Booking and deposit system",
+"line": "Bridal makeup artist in Orlando"
+},
+{
+"slug": "scorpionink",
+"name": "Scorpion Ink",
+"niche": "tattoo",
+"group": "Tattoo",
+"colour": "#b08a4a",
+"solution": "Booking and deposit system",
+"line": "Private tattoo studio in downtown Phoenix"
+},
+{
+"slug": "amairanymua",
+"name": "Amairanymua",
+"niche": "hair",
+"group": "Hair",
+"colour": "#8a5a3b",
+"solution": "Booking with travel pricing",
+"line": "Bridal hair and makeup in Orlando and Tampa"
+},
+{
+"slug": "darlingphotosnc",
+"name": "Darlingphotosnc",
+"niche": "photo",
+"group": "Photo and film",
+"colour": "#6b6255",
+"solution": "Website fix that brings enquiries",
+"line": "Wedding and portrait photographer in Charlotte"
+},
+{
+"slug": "finelinesbykayla",
+"name": "Fine Lines by Kay LA",
+"niche": "tattoo",
+"group": "Tattoo",
+"colour": "#b08a4a",
+"solution": "Waitlist and booking-release system",
+"line": "Fine line tattoos in Phoenix"
+},
+{
+"slug": "b-paynee",
+"name": "B Paynee",
+"niche": "coach",
+"group": "Fitness",
+"colour": "#3fa874",
+"solution": "Website fix that brings enquiries",
+"line": "Nashville fitness trainer"
+},
+{
+"slug": "rachelpixiefit",
+"name": "Rachel Pixie Fit",
+"niche": "coach",
+"group": "Fitness",
+"colour": "#3fa874",
+"solution": "Coaching platform",
+"line": "Nashville personal trainer"
+},
+{
+"slug": "nondiet-trainer",
+"name": "Non Diet Trainer",
+"niche": "coach",
+"group": "Fitness",
+"colour": "#3fa874",
+"solution": "Coaching platform",
+"line": "Personal trainer and online programs in Nashville"
+},
+{
+"slug": "modlash",
+"name": "Mod Lash",
+"niche": "lash",
+"group": "Lashes",
+"colour": "#8d5a7b",
+"solution": "Course and class booking",
+"line": "Lash extensions in waxing and trainings"
+},
+{
+"slug": "lavender-w-lashes",
+"name": "Lavender W Lashes",
+"niche": "lash",
+"group": "Lashes",
+"colour": "#8d5a7b",
+"solution": "Own website with booking built in",
+"line": "Custom lash artist and esthetician in Midtown Atlanta"
+},
+{
+"slug": "alex-pintia",
+"name": "Alex Pintia",
+"niche": "coach",
+"group": "Fitness",
+"colour": "#3fa874",
+"solution": "Coaching platform",
+"line": "Fitness coach in Oakbrook Terrace IL"
+},
+{
+"slug": "thattrainertommy",
+"name": "That Trainer Tommy",
+"niche": "coach",
+"group": "Fitness",
+"colour": "#3fa874",
+"solution": "Course and class booking",
+"line": "Kettlebell instructor and personal trainer in Chicago"
+},
+{
+"slug": "alyona-veklenko",
+"name": "Alyona Veklenko",
+"niche": "coach",
+"group": "Fitness",
+"colour": "#3fa874",
+"solution": "Coaching platform",
+"line": "Personal trainer in downtown Chicago"
+},
+{
+"slug": "maciecrumb",
+"name": "Maciecrumb",
+"niche": "coach",
+"group": "Fitness",
+"colour": "#3fa874",
+"solution": "Coaching platform",
+"line": "Strength coach and prenatal specialist in Chicago"
+},
+{
+"slug": "shotsbylc",
+"name": "Shotsbylc",
+"niche": "photo",
+"group": "Photo and film",
+"colour": "#6b6255",
+"solution": "One page that converts",
+"line": "Wedding in engagement and branding photographer"
+},
+{
+"slug": "flamedongphoto",
+"name": "Flame Dong Photo",
+"niche": "photo",
+"group": "Photo and film",
+"colour": "#6b6255",
+"solution": "Waitlist and booking-release system",
+"line": "Dallas and austin wedding photographer"
+},
+{
+"slug": "juliahitzphotography",
+"name": "Juliahitzphotography",
+"niche": "photo",
+"group": "Photo and film",
+"colour": "#6b6255",
+"solution": "Website fix that brings enquiries",
+"line": "Documentary wedding photographer in Dallas"
+},
+{
+"slug": "carmelcakery",
+"name": "Carmelcakery",
+"niche": "cake",
+"group": "Cakes and food",
+"colour": "#c46a52",
+"solution": "Online cake ordering system",
+"line": "Custom cakes and sugar cookies in Dallas"
+},
+{
+"slug": "grandmasbakerydfw",
+"name": "Grandmasbakerydfw",
+"niche": "cake",
+"group": "Cakes and food",
+"colour": "#c46a52",
+"solution": "Website with booking",
+"line": "Bakery in Dallas"
+},
+{
+"slug": "meganmurrayphotography",
+"name": "Megan Murray Photography",
+"niche": "photo",
+"group": "Photo and film",
+"colour": "#6b6255",
+"solution": "Course and class booking",
+"line": "Headshot in family and pet photographer"
+},
+{
+"slug": "daydreamcakes",
+"name": "Daydream Cakes",
+"niche": "cake",
+"group": "Cakes and food",
+"colour": "#c46a52",
+"solution": "Online cake ordering system",
+"line": "Custom cake decorator and instructor in Dallas"
+},
+{
+"slug": "mateo-tats",
+"name": "Mateo Tats",
+"niche": "tattoo",
+"group": "Tattoo",
+"colour": "#b08a4a",
+"solution": "Website with booking",
+"line": "Tattoo artist at kame house in Miami"
+},
+{
+"slug": "thebraidspot",
+"name": "The Braid Spot",
+"niche": "braid",
+"group": "Braids and locs",
+"colour": "#a0612e",
+"solution": "One page that converts",
+"line": "Houston braider and educator"
+},
+{
+"slug": "makeupbymonet",
+"name": "Makeup by Monet",
+"niche": "makeup",
+"group": "Makeup",
+"colour": "#a85f5f",
+"solution": "Course and class booking",
+"line": "Dallas makeup artist and educator"
+},
+{
+"slug": "nailsbymons",
+"name": "Nails by Mons",
+"niche": "nail",
+"group": "Nails",
+"colour": "#b0526d",
+"solution": "Waitlist and booking-release system",
+"line": "Gel-x and builder gel nail tech in Duncanville TX"
+},
+{
+"slug": "irr-rresistable-nails",
+"name": "Irr Rresistable Nails",
+"niche": "nail",
+"group": "Nails",
+"colour": "#b0526d",
+"solution": "Own website with booking built in",
+"line": "Licensed nail tech in Dallas"
+},
+{
+"slug": "blendz-barbershop",
+"name": "Blendz Barbershop",
+"niche": "barber",
+"group": "Barbers",
+"colour": "#c98a3a",
+"solution": "Website with booking",
+"line": "Barbershop in Miami"
+},
+{
+"slug": "adimiz-tattoo",
+"name": "Adi Miz Tattoo",
+"niche": "tattoo",
+"group": "Tattoo",
+"colour": "#b08a4a",
+"solution": "Website fix that brings enquiries",
+"line": "Fine line tattoo artist in San Jose"
+},
+{
+"slug": "alisa-inks",
+"name": "Alisa Inks",
+"niche": "tattoo",
+"group": "Tattoo",
+"colour": "#b08a4a",
+"solution": "Waitlist and booking-release system",
+"line": "Tattoo artist in Denver"
+},
+{
+"slug": "sprayberrystudios",
+"name": "Spray Berry Studios",
+"niche": "photo",
+"group": "Photo and film",
+"colour": "#6b6255",
+"solution": "Booking with travel pricing",
+"line": "Wedding photographer in Atlanta"
+},
+{
+"slug": "lyndseyphotoandfilm",
+"name": "Lynd Sey Photo And Film",
+"niche": "photo",
+"group": "Photo and film",
+"colour": "#6b6255",
+"solution": "One page that converts",
+"line": "Wedding and film photographer in Atlanta"
+},
+{
+"slug": "andreslopezfilms",
+"name": "Andres Lopez Films",
+"niche": "photo",
+"group": "Photo and film",
+"colour": "#6b6255",
+"solution": "Course and class booking",
+"line": "Wedding photo and video team in Atlanta"
+},
+{
+"slug": "minaliakhud",
+"name": "Minaliakhud",
+"niche": "hair",
+"group": "Hair",
+"colour": "#8a5a3b",
+"solution": "Booking with travel pricing",
+"line": "Dallas bridal makeup and hair artist"
+},
+{
+"slug": "jordangrimesphotography",
+"name": "Jordan Grimes Photography",
+"niche": "photo",
+"group": "Photo and film",
+"colour": "#6b6255",
+"solution": "Waitlist and booking-release system",
+"line": "Atlanta and destination wedding photographer"
+},
+{
+"slug": "fluffnbuffatx",
+"name": "Fluffnbuffatx",
+"niche": "detail",
+"group": "Detailing and grooming",
+"colour": "#3a8fcf",
+"solution": "Website with booking",
+"line": "Kennel free dog groomer in Eastside Austin"
+},
+{
+"slug": "hennacreationsbymaria",
+"name": "Henna Creations by Maria",
+"niche": "event",
+"group": "Events and florals",
+"colour": "#9b7b4f",
+"solution": "Booking and deposit system",
+"line": "Texas henna artist in Dallas"
+},
+{
+"slug": "mg-detailing",
+"name": "Mg Detailing",
+"niche": "detail",
+"group": "Detailing and grooming",
+"colour": "#3a8fcf",
+"solution": "Website with booking",
+"line": "Auto detailing in South Florida"
+},
+{
+"slug": "dottiedosmobilegrooming",
+"name": "Dottiedosmobilegrooming",
+"niche": "hair",
+"group": "Hair",
+"colour": "#8a5a3b",
+"solution": "Booking with travel pricing",
+"line": "Mobile pet stylist in Arizona"
+},
+{
+"slug": "epicdjsent",
+"name": "Epicdjsent",
+"niche": "event",
+"group": "Events and florals",
+"colour": "#9b7b4f",
+"solution": "One page that converts",
+"line": "Atlanta and athens wedding dj"
+},
+{
+"slug": "bossaflor",
+"name": "Bossaflor",
+"niche": "event",
+"group": "Events and florals",
+"colour": "#9b7b4f",
+"solution": "Website with booking",
+"line": "Los angeles florist"
+},
+{
+"slug": "lorisflowersweddings",
+"name": "Loris Flowers Weddings",
+"niche": "event",
+"group": "Events and florals",
+"colour": "#9b7b4f",
+"solution": "Website fix that brings enquiries",
+"line": "Los angeles wedding and event florist"
+},
+{
+"slug": "djaboutbusinessatl",
+"name": "Djaboutbusinessatl",
+"niche": "event",
+"group": "Events and florals",
+"colour": "#9b7b4f",
+"solution": "Website fix that brings enquiries",
+"line": "Atlanta dj and event production"
+},
+{
+"slug": "davesflowersla",
+"name": "Davesflowersla",
+"niche": "braid",
+"group": "Braids and locs",
+"colour": "#a0612e",
+"solution": "Website with booking",
+"line": "Hollywood floral designer"
+},
+{
+"slug": "nailsby-yosary",
+"name": "Nailsby Yosary",
+"niche": "nail",
+"group": "Nails",
+"colour": "#b0526d",
+"solution": "Own website with booking built in",
+"line": "Memphis nail and lash tech"
+},
+{
+"slug": "enchantingchair",
+"name": "Enchanting Chair",
+"niche": "hair",
+"group": "Hair",
+"colour": "#8a5a3b",
+"solution": "Own website with booking built in",
+"line": "Dallas wig install stylist"
+},
+{
+"slug": "timmytips",
+"name": "Timmy Tips",
+"niche": "makeup",
+"group": "Makeup",
+"colour": "#a85f5f",
+"solution": "Course and class booking",
+"line": "Metro detroit makeup artist"
+},
+{
+"slug": "lavishlydesigns",
+"name": "Lavishly Designs",
+"niche": "event",
+"group": "Events and florals",
+"colour": "#9b7b4f",
+"solution": "Booking and deposit system",
+"line": "Houston balloon styling and backdrops"
+},
+{
+"slug": "detailcleanings",
+"name": "Detail Cleanings",
+"niche": "default",
+"group": "Other",
+"colour": "#6c5a45",
+"solution": "Website with booking",
+"line": "Houston residential cleaning"
+},
+{
+"slug": "tadollstudios",
+"name": "Tadollstudios",
+"niche": "photo",
+"group": "Photo and film",
+"colour": "#6b6255",
+"solution": "Website with booking",
+"line": "New orleans portrait and event photographer in Harahan LA"
+},
+{
+"slug": "linkaodomphotography",
+"name": "Linkaodomphotography",
+"niche": "photo",
+"group": "Photo and film",
+"colour": "#6b6255",
+"solution": "Waitlist and booking-release system",
+"line": "New orleans wedding photographer"
+},
+{
+"slug": "iamaudibeatz",
+"name": "Iam Audi Beatz",
+"niche": "makeup",
+"group": "Makeup",
+"colour": "#a85f5f",
+"solution": "Website fix that brings enquiries",
+"line": "Detroit bridal makeup artist in Redford MI"
+},
+{
+"slug": "dewybydej",
+"name": "Dewybydej",
+"niche": "makeup",
+"group": "Makeup",
+"colour": "#a85f5f",
+"solution": "One page that converts",
+"line": "Royal oak detroit makeup artist"
+},
+{
+"slug": "amiraclebraidsllc",
+"name": "Amiraclebraidsllc",
+"niche": "braid",
+"group": "Braids and locs",
+"colour": "#a0612e",
+"solution": "Own website with booking built in",
+"line": "Raleigh stitch and knotless braider"
+},
+{
+"slug": "illestbeauty",
+"name": "Ill Est Beauty",
+"niche": "nail",
+"group": "Nails",
+"colour": "#b0526d",
+"solution": "Website with booking",
+"line": "Jacksonville nail tech"
+},
+{
+"slug": "loveslashbar",
+"name": "Love Slash Bar",
+"niche": "lash",
+"group": "Lashes",
+"colour": "#8d5a7b",
+"solution": "Own website with booking built in",
+"line": "Jacksonville lash and brow tech"
+},
+{
+"slug": "outnailedd",
+"name": "Outnailedd",
+"niche": "nail",
+"group": "Nails",
+"colour": "#b0526d",
+"solution": "Own website with booking built in",
+"line": "Jacksonville nail tech and salon suite owner"
+},
+{
+"slug": "lashedbyjas1",
+"name": "Lashedbyjas1",
+"niche": "lash",
+"group": "Lashes",
+"colour": "#8d5a7b",
+"solution": "Course and class booking",
+"line": "Kansas city lash artist and trainer"
+},
+{
+"slug": "brookmadephotography",
+"name": "Brook Made Photography",
+"niche": "photo",
+"group": "Photo and film",
+"colour": "#6b6255",
+"solution": "Website fix that brings enquiries",
+"line": "Columbus ohio wedding photographer"
+},
+{
+"slug": "photosbymac",
+"name": "Photos by Mac",
+"niche": "photo",
+"group": "Photo and film",
+"colour": "#6b6255",
+"solution": "Waitlist and booking-release system",
+"line": "Columbus ohio photographer"
+},
+{
+"slug": "lakinnicolephoto",
+"name": "Lakin Nicole Photo",
+"niche": "photo",
+"group": "Photo and film",
+"colour": "#6b6255",
+"solution": "Course and class booking",
+"line": "Columbus ohio wedding photographer"
+},
+{
+"slug": "amandaeloisephotography",
+"name": "Amanda Eloise Photography",
+"niche": "photo",
+"group": "Photo and film",
+"colour": "#6b6255",
+"solution": "Website fix that brings enquiries",
+"line": "Columbus ohio wedding and portrait photographer"
+},
+{
+"slug": "bellewilliamsphotography",
+"name": "Belle Williams Photography",
+"niche": "photo",
+"group": "Photo and film",
+"colour": "#6b6255",
+"solution": "Website fix that brings enquiries",
+"line": "Columbus ohio and nyc wedding photographer"
+},
+{
+"slug": "msmakeupartistry",
+"name": "Msmakeupartistry",
+"niche": "makeup",
+"group": "Makeup",
+"colour": "#a85f5f",
+"solution": "Website fix that brings enquiries",
+"line": "Kansas city bridal makeup artist"
+},
+{
+"slug": "sarahharringtonphoto",
+"name": "Sarah Harrington Photo",
+"niche": "photo",
+"group": "Photo and film",
+"colour": "#6b6255",
+"solution": "Waitlist and booking-release system",
+"line": "Columbus ohio photographer and videographer"
+},
+{
+"slug": "braidedbymo",
+"name": "Braidedbymo",
+"niche": "braid",
+"group": "Braids and locs",
+"colour": "#a0612e",
+"solution": "Own website with booking built in",
+"line": "St. louis natural hair and braid stylist in St. Charles MO"
+},
+{
+"slug": "natalyadidit",
+"name": "Natalyadidit",
+"niche": "hair",
+"group": "Hair",
+"colour": "#8a5a3b",
+"solution": "Own website with booking built in",
+"line": "St. louis hair stylist"
+},
+{
+"slug": "armaniminks",
+"name": "Armani Minks",
+"niche": "lash",
+"group": "Lashes",
+"colour": "#8d5a7b",
+"solution": "Own website with booking built in",
+"line": "Indianapolis lash tech"
+},
+{
+"slug": "makeupbyedson",
+"name": "Makeup by Edson",
+"niche": "hair",
+"group": "Hair",
+"colour": "#8a5a3b",
+"solution": "Website with booking",
+"line": "Makeup artist and hairstylist in Broken Arrow OK"
+},
+{
+"slug": "nailedbybridgett",
+"name": "Nailedbybridgett",
+"niche": "nail",
+"group": "Nails",
+"colour": "#b0526d",
+"solution": "Website with booking",
+"line": "Tulsa nail in toe and lash tech"
+},
+{
+"slug": "nickstcmua",
+"name": "Nickstcmua",
+"niche": "makeup",
+"group": "Makeup",
+"colour": "#a85f5f",
+"solution": "Website with booking",
+"line": "Oklahoma city makeup artist"
+},
+{
+"slug": "jakewhite-tattoo",
+"name": "Jake White Tattoo",
+"niche": "tattoo",
+"group": "Tattoo",
+"colour": "#b08a4a",
+"solution": "Course and class booking",
+"line": "Birmingham alabama tattoo artist"
+},
+{
+"slug": "beetchabraids",
+"name": "Beetchabraids",
+"niche": "braid",
+"group": "Braids and locs",
+"colour": "#a0612e",
+"solution": "Own website with booking built in",
+"line": "Oakland braider"
+},
+{
+"slug": "marisalyonphotography",
+"name": "Marisa Lyon Photography",
+"niche": "photo",
+"group": "Photo and film",
+"colour": "#6b6255",
+"solution": "Website fix that brings enquiries",
+"line": "Cleveland wedding photographer"
+},
+{
+"slug": "crownedbykrys",
+"name": "Crownedbykrys",
+"niche": "braid",
+"group": "Braids and locs",
+"colour": "#a0612e",
+"solution": "Website fix that brings enquiries",
+"line": "Oakland home based braider"
+},
+{
+"slug": "chelseamortonphotography",
+"name": "Chelsea Morton Photography",
+"niche": "photo",
+"group": "Photo and film",
+"colour": "#6b6255",
+"solution": "Course and class booking",
+"line": "Birmingham alabama wedding and family photographer"
+},
+{
+"slug": "divasbraiding",
+"name": "Divas Braiding",
+"niche": "braid",
+"group": "Braids and locs",
+"colour": "#a0612e",
+"solution": "Website with booking",
+"line": "Fort worth hair braider"
+},
+{
+"slug": "hairbysabrinajewel",
+"name": "Hair by Sabrina Jewel",
+"niche": "hair",
+"group": "Hair",
+"colour": "#8a5a3b",
+"solution": "Website with booking",
+"line": "Greenville sc balayage and color stylist"
+},
+{
+"slug": "theartant",
+"name": "The Art Ant",
+"niche": "tattoo",
+"group": "Tattoo",
+"colour": "#b08a4a",
+"solution": "Waitlist and booking-release system",
+"line": "Salt lake city tattoo artist"
+},
+{
+"slug": "steffxink",
+"name": "Steffxink",
+"niche": "tattoo",
+"group": "Tattoo",
+"colour": "#b08a4a",
+"solution": "Waitlist and booking-release system",
+"line": "Salt lake city area fine line and dotwork tattoo artist"
+},
+{
+"slug": "timalooks",
+"name": "Tima Looks",
+"niche": "braid",
+"group": "Braids and locs",
+"colour": "#a0612e",
+"solution": "Own website with booking built in",
+"line": "Bronx nyc hair braider"
+},
+{
+"slug": "sarahbnails",
+"name": "Sarahbnails",
+"niche": "nail",
+"group": "Nails",
+"colour": "#b0526d",
+"solution": "Website with booking",
+"line": "Queens nyc licensed nail tech"
+},
+{
+"slug": "fineartunbound",
+"name": "Fine Art Unbound",
+"niche": "tattoo",
+"group": "Tattoo",
+"colour": "#b08a4a",
+"solution": "One page that converts",
+"line": "Salt lake city tattoo artist"
+},
+{
+"slug": "nailartbyclover",
+"name": "Nail Art by Clover",
+"niche": "nail",
+"group": "Nails",
+"colour": "#b0526d",
+"solution": "Own website with booking built in",
+"line": "Denver licensed nail tech"
+},
+{
+"slug": "samuelthebarberla",
+"name": "Samuel The Barber LA",
+"niche": "barber",
+"group": "Barbers",
+"colour": "#c98a3a",
+"solution": "Own website with booking built in",
+"line": "Los angeles barber"
+},
+{
+"slug": "fabsnailbar",
+"name": "Fab Snail Bar",
+"niche": "nail",
+"group": "Nails",
+"colour": "#b0526d",
+"solution": "Own website with booking built in",
+"line": "Nj nail tech"
+},
+{
+"slug": "setsbyshani",
+"name": "Sets by Shani",
+"niche": "nail",
+"group": "Nails",
+"colour": "#b0526d",
+"solution": "Own website with booking built in",
+"line": "Philadelphia nail tech and nail course teacher"
+},
+{
+"slug": "getpolishe-d",
+"name": "Get Polished",
+"niche": "nail",
+"group": "Nails",
+"colour": "#b0526d",
+"solution": "Website with booking",
+"line": "Philadelphia short to medium luxury nail sets"
+},
+{
+"slug": "slayedbyzeyy",
+"name": "Slayedbyzeyy",
+"niche": "nail",
+"group": "Nails",
+"colour": "#b0526d",
+"solution": "Own website with booking built in",
+"line": "North philadelphia nail artist"
+},
+{
+"slug": "bri-nicole-nails",
+"name": "Bri Nicole Nails",
+"niche": "nail",
+"group": "Nails",
+"colour": "#b0526d",
+"solution": "Own website with booking built in",
+"line": "St. clair shores michigan nail artist"
+},
+{
+"slug": "org-nailsbyming",
+"name": "Org Nails by Ming",
+"niche": "nail",
+"group": "Nails",
+"colour": "#b0526d",
+"solution": "Waitlist and booking-release system",
+"line": "Livonia michigan nail artist"
+},
+{
+"slug": "wsignaturetouch",
+"name": "Wsignaturetouch",
+"niche": "braid",
+"group": "Braids and locs",
+"colour": "#a0612e",
+"solution": "Booking with travel pricing",
+"line": "Miami braider"
+},
+{
+"slug": "hannahair-sd",
+"name": "Hannahair Sd",
+"niche": "hair",
+"group": "Hair",
+"colour": "#8a5a3b",
+"solution": "Booking with travel pricing",
+"line": "San diego wedding and event hair stylist"
+},
+{
+"slug": "aestheticsofdenver",
+"name": "Aesthetics Of Denver",
+"niche": "lash",
+"group": "Lashes",
+"colour": "#8d5a7b",
+"solution": "Own website with booking built in",
+"line": "Denver lash and nano brow artist"
+},
+{
+"slug": "lashesxs0highly",
+"name": "Lashesxs0Highly",
+"niche": "lash",
+"group": "Lashes",
+"colour": "#8d5a7b",
+"solution": "Own website with booking built in",
+"line": "Newark nj home studio lash artist"
+},
+{
+"slug": "orlando-lush-brows",
+"name": "Orlando Lush Brows",
+"niche": "brow",
+"group": "Brows",
+"colour": "#9a6a4a",
+"solution": "Own website with booking built in",
+"line": "Orlando pmu artist and trainer"
+},
+{
+"slug": "bellanails-5280",
+"name": "Bella Nails",
+"niche": "nail",
+"group": "Nails",
+"colour": "#b0526d",
+"solution": "Website with booking",
+"line": "Denver nail tech"
+},
+{
+"slug": "dee-be-stylin",
+"name": "Dee Be Stylin",
+"niche": "braid",
+"group": "Braids and locs",
+"colour": "#a0612e",
+"solution": "Own website with booking built in",
+"line": "Miami braider"
+},
+{
+"slug": "blendsnailstudio",
+"name": "Blend Snail Studio",
+"niche": "nail",
+"group": "Nails",
+"colour": "#b0526d",
+"solution": "One page that converts",
+"line": "Newark nj licensed nail studio"
+},
+{
+"slug": "alexisthestylist888",
+"name": "Alexis The Stylist",
+"niche": "hair",
+"group": "Hair",
+"colour": "#8a5a3b",
+"solution": "One page that converts",
+"line": "San diego hair and makeup artist"
+},
+{
+"slug": "southfieldsalon",
+"name": "South Field Salon",
+"niche": "lash",
+"group": "Lashes",
+"colour": "#8d5a7b",
+"solution": "Course and class booking",
+"line": "Detroit celebrity lash artist"
+},
+{
+"slug": "emotivelash",
+"name": "Emotive Lash",
+"niche": "lash",
+"group": "Lashes",
+"colour": "#8d5a7b",
+"solution": "Course and class booking",
+"line": "Baton rouge lash tech"
+},
+{
+"slug": "nailsbydestinyrose",
+"name": "Nails by Destiny Rose",
+"niche": "nail",
+"group": "Nails",
+"colour": "#b0526d",
+"solution": "Own website with booking built in",
+"line": "New orleans licensed nail tech"
+},
+{
+"slug": "nailsxmai",
+"name": "Nailsxmai",
+"niche": "nail",
+"group": "Nails",
+"colour": "#b0526d",
+"solution": "Own website with booking built in",
+"line": "New orleans licensed nail artist in private studio in Harvey LA"
+},
+{
+"slug": "acrylicsbyallyse",
+"name": "Acrylicsbyallyse",
+"niche": "nail",
+"group": "Nails",
+"colour": "#b0526d",
+"solution": "Own website with booking built in",
+"line": "Columbus ohio acrylic nail tech"
+},
+{
+"slug": "columbus-nails",
+"name": "Columbus Nails",
+"niche": "nail",
+"group": "Nails",
+"colour": "#b0526d",
+"solution": "Website with booking",
+"line": "Columbus ohio nail artist in Upper Arlington and Hilliard"
+},
+{
+"slug": "klipsprobarber",
+"name": "Klips Pro Barber",
+"niche": "barber",
+"group": "Barbers",
+"colour": "#c98a3a",
+"solution": "Own website with booking built in",
+"line": "Phoenix barbershop owner in members only barbershop"
+},
+{
+"slug": "shearsavage",
+"name": "Shear Savage",
+"niche": "braid",
+"group": "Braids and locs",
+"colour": "#a0612e",
+"solution": "Course and class booking",
+"line": "Oklahoma city master barber instructor and private braider"
+},
+{
+"slug": "idovideographyatlanta",
+"name": "Idovideographyatlanta",
+"niche": "photo",
+"group": "Photo and film",
+"colour": "#6b6255",
+"solution": "Website with booking",
+"line": "Atlanta wedding videographer and photographer"
+},
+{
+"slug": "opalnaillab-vb",
+"name": "Opal Nail LA Bvb",
+"niche": "nail",
+"group": "Nails",
+"colour": "#b0526d",
+"solution": "Own website with booking built in",
+"line": "Virginia beach licensed nail tech"
+},
+{
+"slug": "wispbeautybykm",
+"name": "Wispbeautybykm",
+"niche": "lash",
+"group": "Lashes",
+"colour": "#8d5a7b",
+"solution": "Course and class booking",
+"line": "Baton rouge lash specialist and educator"
+},
+{
+"slug": "lash-bee",
+"name": "Lash Bee",
+"niche": "lash",
+"group": "Lashes",
+"colour": "#8d5a7b",
+"solution": "Own website with booking built in",
+"line": "Savannah lash and brow esthetician"
+},
+{
+"slug": "newyorkthenailguy",
+"name": "New York The Nail Guy",
+"niche": "nail",
+"group": "Nails",
+"colour": "#b0526d",
+"solution": "Own website with booking built in",
+"line": "Houston home based male nail tech"
+},
+{
+"slug": "naildbyshorty",
+"name": "Naildbyshorty",
+"niche": "default",
+"group": "Other",
+"colour": "#6c5a45",
+"solution": "Own website with booking built in",
+"line": "Houston state licensed manicurist"
+},
+{
+"slug": "garagebarbershopsac",
+"name": "Garagebarbershopsac",
+"niche": "barber",
+"group": "Barbers",
+"colour": "#c98a3a",
+"solution": "Website with booking",
+"line": "Sacramento natomas barbershop"
+},
+{
+"slug": "beautybylex",
+"name": "Beauty by Lex",
+"niche": "brow",
+"group": "Brows",
+"colour": "#9a6a4a",
+"solution": "Course and class booking",
+"line": "Baton rouge brow specialist"
+},
+{
+"slug": "browdphx",
+"name": "Browdphx",
+"niche": "brow",
+"group": "Brows",
+"colour": "#9a6a4a",
+"solution": "Website fix that brings enquiries",
+"line": "Downtown phoenix brow artist"
+},
+{
+"slug": "lashexcluzive",
+"name": "Lashexcluzive",
+"niche": "lash",
+"group": "Lashes",
+"colour": "#8d5a7b",
+"solution": "Booking and deposit system",
+"line": "Columbia sc lash tech"
+}
+],
+"featured": [
+"soulscribe-atl",
+"jamiecorso",
+"themiamifacialist",
+"skinritualsmiami",
+"chicnailsatd",
+"beautyandbrows-studio",
+"bethanyerinweddings",
+"sweetpeasbakeshop",
+"goldeneventsbyap",
+"surrealbeautytx",
+"scoobythebarber",
+"belkis-artistry"
+]
+}

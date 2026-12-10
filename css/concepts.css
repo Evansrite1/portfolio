@@ -1,0 +1,26 @@
+/* Concept sites for small businesses: featured cards on /work/ and the full gallery on /work/concepts/ */
+.cc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.cc{display:block;text-decoration:none;color:inherit;border-radius:22px;overflow:hidden;background:var(--card,rgba(127,127,127,.06));border:1px solid rgba(127,127,127,.16);transition:transform .45s cubic-bezier(.2,.7,.2,1),box-shadow .45s}
+.cc:hover{transform:translateY(-6px);box-shadow:0 30px 60px -36px rgba(0,0,0,.55)}
+.cc-shot,.cc-body,.cc-kind,.cc-line{display:block}
+.cc-shot{position:relative;aspect-ratio:16/11;overflow:hidden;background:#111}
+.cc-shot .bar{position:absolute;inset:0 0 auto 0;height:26px;background:rgba(20,20,22,.86);display:flex;align-items:center;gap:6px;padding:0 10px;z-index:2}
+.cc-shot .bar i{display:block;width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.28)}
+.cc-shot img{position:absolute;left:0;top:26px;width:100%;height:auto;min-height:calc(100% - 26px);object-fit:cover;object-position:top;transition:transform 3.2s cubic-bezier(.3,.6,.2,1)}
+.cc:hover .cc-shot img{transform:translateY(calc(-100% + 100% * .66))}
+.cc-tag{position:absolute;right:12px;bottom:12px;z-index:2;font-size:11.5px;font-weight:600;letter-spacing:.02em;padding:5px 10px;border-radius:99px;background:var(--c,#ff5b52);color:#fff}
+.cc-body{padding:18px 20px 20px}
+.cc-kind{font-size:12px;letter-spacing:.08em;text-transform:uppercase;opacity:.6}
+.cc-name{display:block;font-size:20px;font-weight:600;margin:6px 0 4px}
+.cc-line{font-size:14.5px;opacity:.75;line-height:1.5}
+.cc-more{display:flex;width:max-content;align-items:center;gap:6px;margin-top:12px;font-size:14px;font-weight:600}
+.cc-more svg{width:16px;height:16px;transition:transform .3s}.cc:hover .cc-more svg{transform:translateX(4px)}
+.cc-actions{margin-top:28px;display:flex;justify-content:center}
+.cc-filters{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 26px}
+.cc-filters button{font:inherit;font-size:14px;padding:8px 14px;border-radius:99px;border:1px solid rgba(127,127,127,.35);background:transparent;color:inherit;cursor:pointer;transition:background .25s,color .25s}
+.cc-filters button[aria-pressed="true"]{background:var(--accent,#ff5b52);border-color:transparent;color:#fff}
+.cc[hidden]{display:none}
+@media (max-width:980px){.cc-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:620px){.cc-grid{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){.cc,.cc-shot img{transition:none}.cc:hover .cc-shot img{transform:none}}
+.cc-filters small{color:inherit;opacity:.75}
