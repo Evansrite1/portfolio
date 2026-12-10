@@ -30,11 +30,11 @@ NAMES = {c[0]: c[4] for c in CARDS}
 # ------------------------------------------------------------------ shared markup
 def header(current=None):
     fab = ('<a href="/#embedded" class="nav-fab" aria-label="Embedded systems, coming soon" title="Embedded systems, coming soon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="7" width="10" height="10" rx="1.6"/><path d="M9.5 3v4M14.5 3v4M9.5 17v4M14.5 17v4M3 9.5h4M3 14.5h4M17 9.5h4M17 14.5h4"/></svg></a>')
-    site = '<a href="/#work">Recent builds</a><a href="/tools/" aria-current="page">Tools</a>' + fab
+    site = '<a href="/work/">Previous works</a><a href="/tools/" aria-current="page">Tools</a>'
     return ('<a class="skip" href="#main">Skip to the tool</a>\n<header class="th"><div class="wrap top">'
             '<a class="brand" href="/" title="Evans Ademilua, portfolio"><img src="/favicon-32.png" width="30" height="30" alt=""><span>Evans Ademilua</span></a>'
             '<nav aria-label="Site">%s</nav>'
-            '<a class="cta" href="/#book" title="Book a call with Evans"><span class="cta-long">Book a call with Evans</span><span class="cta-short">Book a call</span></a></div></header>' % site)
+            '<a class="cta" href="/#book" title="Book a call with Evans"><span class="cta-long">Book a free call</span><span class="cta-short">Book a free call</span></a></div></header>' % site)
 
 ICO = {
  'chat': '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.4 8.4 0 0 1 3.8-.9h.5a8.5 8.5 0 0 1 8 8v.5z"/></svg>',
@@ -59,7 +59,7 @@ FOOTER = '''<footer>
     </div>
   </div>
 </section>
-<div class="legal"><div class="wrap"><span>&copy; Evans Ademilua. These tools are free to use. Your data stays in your browser.</span><span><a href="/">Portfolio</a> &nbsp;|&nbsp; <a href="/tools/">All tools</a> &nbsp;|&nbsp; </span></div></div>
+<div class="legal"><div class="wrap"><span>&copy; Evans Ademilua. Your data stays in your browser.</span><span><a href="/">Portfolio</a> &nbsp;|&nbsp; <a href="/tools/">All tools</a> &nbsp;|&nbsp; </span></div></div>
 </footer>
 <div id="print-sheet" aria-hidden="true"></div>''' % (WA, ICO['chat'], EMAIL, ICO['mail'], LINKEDIN, ICO['in'])
 
@@ -73,11 +73,12 @@ def head(title, desc, path, nodes, js_vendor, js_own, image=None):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>%s</title>
 <meta name="description" content="%s">
-<meta name="theme-color" content="#0a0a0a">
+<meta name="theme-color" content="#f7f4ef">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 %s<link rel="stylesheet" href="/tools/tools.css">
+<script src="/js/theme.js"></script>
 </head>
 <body>
 ''' % (e(title), e(desc), tags)
@@ -260,14 +261,14 @@ def faq_html(items):
     return '<section class="block prose faq"><h2>Frequently asked questions</h2>' + ''.join('<details><summary>%s</summary><p>%s</p></details>' % (e(q), a) for q, a in items) + '</section>'
 
 def related_html(slugs):
-    return '<section class="block prose"><h2>More free tools</h2><ul class="related">' + ''.join('<li><a href="/tools/%s/">%s</a></li>' % (s, e(NAMES[s])) for s in slugs if s in NAMES) + '<li><a href="/tools/">All tools</a></li></ul></section>'
+    return '<section class="block prose"><h2>More tools and apps</h2><ul class="related">' + ''.join('<li><a href="/tools/%s/">%s</a></li>' % (s, e(NAMES[s])) for s in slugs if s in NAMES) + '<li><a href="/tools/">All tools</a></li></ul></section>'
 
 PAGES = {}
 
 PAGES['qr-code-generator'] = dict(
     title='Free QR Code Generator: No Sign-Up, Never Expires',
     desc='Create a free QR code for a link, text, WiFi, WhatsApp, email, phone, SMS, location or contact card. Add your logo, choose colors, download PNG or SVG. No sign-up, no expiry.',
-    h1='Free QR code generator', app='Free QR Code Generator',
+    h1='QR code generator', app='Free QR Code Generator',
     lead='Make a QR code for a link, text, WiFi, WhatsApp, email, phone number, SMS, location or contact card. Choose your colors and shape, add your logo, then download a sharp PNG or SVG. No sign-up, no watermark and no expiry.',
     pills=['No sign-up', 'No watermark', 'Never expires', 'Runs in your browser'],
     tool=qr_tool(['url', 'text', 'email', 'phone', 'sms', 'whatsapp', 'wifi', 'vcard', 'geo'], 'url'), vendor=['qrcode.js'], own=['bgremove.js', 'qr.js'],
@@ -379,7 +380,7 @@ PAGES['qr-code-scanner'] = dict(
 PAGES['remove-background'] = dict(
     title='Free Background Remover: Remove Image Background Online',
     desc='Remove the background from any image online, free. Plain backgrounds are removed exactly and photos get an AI cutout. Download a transparent PNG. No sign-up, nothing uploaded.',
-    h1='Free background remover', app='Free Background Remover',
+    h1='Background remover', app='Free Background Remover',
     lead='Remove the background from any image in seconds. Logos and graphics on a plain background are cleaned exactly, and photos get an AI cutout. Download a transparent PNG or place your subject on a solid color. Nothing is uploaded.',
     pills=['No sign-up', 'No watermark', 'Transparent PNG', 'Runs in your browser'],
     tool=BG_TOOL, vendor=[], own=['bgremove.js', 'bgtool.js'],
@@ -426,7 +427,7 @@ def schema_nodes(slug, p):
     faq = {'@type': 'FAQPage', 'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': html.unescape(__import__('re').sub(r'<[^>]+>', '', a))}} for q, a in p['faq']]}
     crumbs = {'@type': 'BreadcrumbList', 'itemListElement': [
         {'@type': 'ListItem', 'position': 1, 'name': 'Home', 'item': SITE + '/'},
-        {'@type': 'ListItem', 'position': 2, 'name': 'Free tools', 'item': SITE + '/tools/'},
+        {'@type': 'ListItem', 'position': 2, 'name': 'Tools and apps', 'item': SITE + '/tools/'},
         {'@type': 'ListItem', 'position': 3, 'name': p['app'], 'item': url}]}
     return [app, crumbs]          # no FAQ on any tool page, so none in the schema either
 
@@ -459,6 +460,8 @@ def build_page(slug, p):
     extra = ''.join('<link rel="stylesheet" href="/tools/css/%s">\n' % c for c in p.get('css', ()))
     extra += '<link rel="stylesheet" href="/tools/css/skin.css">\n'
     out = (h + body).replace('</head>', extra + '</head>', 1).replace('<body>', '<body data-tool="%s">' % slug, 1) + '</body>\n</html>\n'
+    if slug in PRIVATE:
+        out = __import__('re').sub(r'<meta name="robots" content="[^"]*">', '<meta name="robots" content="noindex, nofollow">', out, 1)
     d = os.path.join(ROOT, 'tools', slug)
     os.makedirs(d, exist_ok=True)
     open(os.path.join(d, 'index.html'), 'w', encoding='utf-8', newline='\n').write(out)
@@ -520,7 +523,6 @@ HOWTO = {
 VIEW_SCRIPT = """<script>
 (function () {
   var grid = document.getElementById('tl-grid'), q = document.getElementById('tl-q'), none = document.getElementById('tl-none');
-  grid.className = 'tl-grid tl-tiles';
   function filter() {
     var t = q.value.trim().toLowerCase(), shown = 0;
     [].forEach.call(grid.children, function (c) { var ok = !t || c.dataset.q.indexOf(t) >= 0; c.hidden = !ok; if (ok) shown++; });
@@ -537,6 +539,46 @@ VIEW_SCRIPT = """<script>
 })();
 </script>"""
 
+# Tools page cards: slug -> kind, three highlights, colour, icon (a file in /images/apps/ or a glyph name below)
+HUB_CARDS = {
+    'second-screen-presenter': ('Desktop app, Windows and Mac', ['Bible verses, song lyrics, videos and cameras on a TV', 'Works with no internet', 'Your phone becomes the remote'], '#f2b134', 'presenter.png'),
+    'video-editor': ('Web and desktop app', ['Automatic captions in 17 looks', 'Cuts, transitions, music and filters', 'Exports an MP4 on your computer'], '#4aa3ff', 'video-editor.png'),
+    'qr-code-generator': ('Web app', ['Links, WiFi, WhatsApp and contact cards', 'Your logo and colours in the code', 'Download as PNG or SVG'], '#ff5b52', 'qr'),
+    'video-tools': ('Web app', ['Shrink a big video to a small file', 'Convert to MP4, MP3, GIF and more', 'Trim or cut it in two, nothing uploaded'], '#4aa3ff', 'video'),
+    'send-app': ('Desktop app', ['Sends big files between computers', 'Straight across your own network', 'No cloud upload, no account'], '#2dd4bf', 'send-app.png'),
+    'remove-background': ('Web app', ['Removes the background from any image', 'Exact for logos, AI cutout for photos', 'Download a transparent PNG'], '#a78bfa', 'cutout'),
+    'audio-mastering': ('Desktop app, Windows and Mac', ['Unlimited tracks, MIDI and plugins', 'Noise removal and spectral repair', 'Loudness mastering to WAV or MP3'], '#22d3ee', 'audio.png'),
+    'quiz-live': ('Web app', ['Host a live quiz with a game PIN', 'Write up to 50 questions', 'Teams, a timer and a podium at the end'], '#8b5cf6', 'quiz'),
+    'qr-code-scanner': ('Web app', ['Reads a code from a photo or screenshot', 'Or scan with your camera', 'Nothing leaves your device'], '#3ddc84', 'scan'),
+    'invoice-receipt-generator': ('Web app', ['51 invoice and receipt designs', 'Fill it in and see it live', 'Download a PDF or print it'], '#818cf8', 'invoice'),
+    'currency-calculator': ('Web app', ['160 currencies', 'Live rates', 'Quick pairs like USD to NGN'], '#34d399', 'currency'),
+    'pdf-converter': ('Web app', ['Turns files into PDF and back', 'Edits and joins PDF pages', 'Your files never leave your computer'], '#ff6b6b', 'pdf'),
+    'screen-recorder': ('Desktop and web app', ['Records the whole screen or one window', 'Saves straight to your computer', 'Nothing is uploaded'], '#ff4d4d', 'screen-recorder.png'),
+    'watermark-maker': ('Web app', ['Adds your name or logo to photos', 'Many photos at once', 'Choose the size, place and look'], '#f2b134', 'mark'),
+    'weather': ('Web app', ['Weather now for almost any place', 'The next 24 hours and 7 days', 'Rain chance, wind, UV and sunrise'], '#60a5fa', 'weather'),
+    'games': ('Games', ['Offline runner you can design', 'Snake with boards and speeds', 'Tic tac toe against the computer or a friend'], '#84cc16', 'games'),
+}
+GLYPHS = {  # drawn in the same style as the desktop app icons: dark tile, coral strokes
+    'qr': '<rect x="30" y="30" width="44" height="44" rx="6"/><rect x="42" y="42" width="20" height="20" rx="3" fill="#ff5b52" stroke="none"/><rect x="108" y="30" width="44" height="44" rx="6"/><rect x="120" y="42" width="20" height="20" rx="3" fill="#ff5b52" stroke="none"/><rect x="30" y="108" width="44" height="44" rx="6"/><rect x="42" y="120" width="20" height="20" rx="3" fill="#ff5b52" stroke="none"/><path d="M108 108h14v14h-14zM136 108h16M108 138h20v14M144 130v22"/>',
+    'invoice': '<path d="M52 26h64l26 26v104l-12-8-12 8-12-8-12 8-12-8-12 8-12-8-6 4z"/><path d="M68 70h40M68 92h56M68 114h30"/><path d="M116 26v26h26"/>',
+    'pdf': '<path d="M56 26h56l30 30v100H56z"/><path d="M112 26v30h30"/><path d="M72 104c14-22 22-44 18-50-4-6-12 4-6 18 6 14 24 30 36 30 8 0 8-8-4-8-16 0-36 12-44 20-6 6 0 10 0 0"/>',
+    'video': '<rect x="26" y="50" width="94" height="80" rx="12"/><path d="M120 76l34-20v68l-34-20z"/><path d="M52 104h40M72 84v40" opacity=".6"/>',
+    'cutout': '<path d="M40 40h100v100H40z" stroke-dasharray="10 10"/><circle cx="90" cy="78" r="18"/><path d="M58 140c4-22 18-34 32-34s28 12 32 34"/>',
+    'quiz': '<circle cx="90" cy="90" r="56"/><path d="M72 74c0-12 8-20 18-20s18 8 18 18c0 14-18 16-18 30"/><circle cx="90" cy="124" r="4" fill="#ff5b52" stroke="none"/>',
+    'scan': '<path d="M30 60V40a10 10 0 0 1 10-10h20M120 30h20a10 10 0 0 1 10 10v20M150 120v20a10 10 0 0 1-10 10h-20M60 150H40a10 10 0 0 1-10-10v-20"/><path d="M40 90h100"/>',
+    'currency': '<circle cx="90" cy="90" r="58"/><path d="M110 64c-6-8-14-10-22-10-12 0-22 7-22 17 0 24 46 14 46 38 0 10-10 17-24 17-10 0-18-4-24-12M90 44v92"/>',
+    'mark': '<rect x="28" y="36" width="124" height="108" rx="12"/><path d="M28 120l34-30 26 22 20-16 44 34"/><text x="96" y="78" font-family="Arial" font-size="26" font-weight="700" fill="#ff5b52" stroke="none">EL</text>',
+    'weather': '<circle cx="74" cy="72" r="22"/><path d="M74 34v-10M74 120v-8M36 72h-10M122 72h-8M47 45l-7-7M101 99l7 7M101 45l7-7"/><path d="M68 140h62a22 22 0 0 0 0-44 30 30 0 0 0-56 10 18 18 0 0 0-6 34z"/>',
+    'games': '<rect x="24" y="58" width="132" height="70" rx="34"/><path d="M58 80v24M46 92h24"/><circle cx="118" cy="84" r="6" fill="#ff5b52" stroke="none"/><circle cx="132" cy="100" r="6" fill="#ff5b52" stroke="none"/>',
+}
+
+
+def hub_icon(icon):
+    if icon.endswith('.png'):
+        return '<img src="/images/apps/%s" alt="" width="64" height="64" loading="lazy" decoding="async">' % icon
+    return '<svg viewBox="0 0 180 180" aria-hidden="true"><rect width="180" height="180" rx="40" fill="#17191e"/><g fill="none" stroke="#ff5b52" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">%s</g></svg>' % GLYPHS[icon]
+
+
 def build_hub():
     cats = []
     for s, k, t, d, n in CARDS:
@@ -548,10 +590,13 @@ def build_hub():
         if not how and s in PAGES:
             how = [PAGES[s].get('lead', '')]
         steps = ''.join('<li>%s</li>' % e(x) for x in (how or []))
-        return ('<a class="tile" href="/tools/%s/" data-k="%s" data-q="%s"><b>%s</b><span>%s</span></a>') % (
-            s, e(k), e((t + ' ' + d + ' ' + k).lower()), e(t), e(d))
+        kind, points, colour, icon = HUB_CARDS.get(s, (k, [d], '#ff5b52', 'qr'))
+        return ('<a class="ap" href="/tools/%s/" data-k="%s" data-q="%s" style="--c:%s"><span class="ap-ic">%s</span><span class="ap-kind">%s</span>'
+                '<span class="ap-name">%s</span><ul>%s</ul><span class="ap-more">Open %s &rarr;</span></a>') % (
+            s, e(k), e((t + ' ' + d + ' ' + k + ' ' + ' '.join(points)).lower()), colour, hub_icon(icon), e(kind), e(t),
+            ''.join('<li>%s</li>' % e(x) for x in points), e(t))
     ordered = sorted(CARDS, key=lambda c: 0 if c[0] == 'second-screen-presenter' else 1)
-    tiles = ''.join(card(s, k, t, d).replace('class="tile"', 'class="tile feat"' if i == 0 else 'class="tile"', 1) for i, (s, k, t, d, n) in enumerate(ordered))
+    tiles = ''.join(card(s, k, t, d) for s, k, t, d, n in ordered)
     bar = ('<div class="tl-bar">'
            '<label class="tl-s"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>'
            '<input type="search" id="tl-q" placeholder="Search the tools" aria-label="Search the tools, press slash to jump here"></label></div>')
@@ -569,7 +614,7 @@ def build_hub():
   <h1>Tools by Evans Large</h1>
   <p class="lead">Apps and tools I built to get real work done, fast. Start with the Presenter, then explore the rest.</p>
 </section>
-<section class="block" id="tl">%s<div class="tl-grid tl-tiles" id="tl-grid">%s</div><p class="help" id="tl-none" hidden>No tool matches that. Try another word.</p></section>
+<section class="block" id="tl">%s<div class="ap-grid" id="tl-grid">%s</div><p class="help" id="tl-none" hidden>No tool matches that. Try another word.</p></section>
 </div>
 </main>
 %s
@@ -584,13 +629,13 @@ def update_seo_lists():
     i = [p[0] for p in pages].index('/solutions.html') + 1
     import os
     top = ('qr-code-generator', 'remove-background', 'video-tools', 'video-editor')
-    slugs = sorted(d for d in os.listdir(os.path.join(ROOT, 'tools')) if os.path.isfile(os.path.join(ROOT, 'tools', d, 'index.html')) and d not in ('church-presenter', 'am', 'css', 'vendor'))
+    slugs = sorted(d for d in os.listdir(os.path.join(ROOT, 'tools')) if os.path.isfile(os.path.join(ROOT, 'tools', d, 'index.html')) and d not in ('church-presenter', 'am', 'css', 'vendor') + REMOVED + PRIVATE)
     tool_pages = [('/tools/', '0.9')] + [('/tools/%s/' % d, '0.9' if d in top else '0.8') for d in slugs]
-    tool_pages += [('/tools/%s/' % d, '0.6') for d in sorted(PAGES) if '/' in d]
+    tool_pages += [('/tools/%s/' % d, '0.6') for d in sorted(PAGES) if '/' in d and d.split('/')[0] not in REMOVED + PRIVATE]
     make_seo.PUBLIC_PAGES = pages[:i] + tool_pages + pages[i:]
-    lines = ['- [Free online tools]({site}/tools/): video, audio, PDF, image and QR code tools that run in the browser']
+    lines = ['- [Tools and apps]({site}/tools/): video, audio, PDF, image and QR code tools that run in the browser']
     lines += ['- [%s]({site}/tools/%s/): %s' % (c[2], c[0], c[3]) for c in CARDS]
-    old_start = make_seo.LLMS.index('- [Free online tools]')
+    old_start = make_seo.LLMS.index('- [Tools and apps]')
     old_end = make_seo.LLMS.index('- [Solutions]')
     make_seo.LLMS = make_seo.LLMS[:old_start] + '\n'.join(lines) + '\n' + make_seo.LLMS[old_end:]
     make_seo.write_static()
@@ -601,8 +646,51 @@ CARDS[:] = [c for c in CARDS if c[0] not in MERGED]
 for _k in MERGED:
     PAGES.pop(_k, None)
 
+# Taken off the site (Dec 2026). Their folders stay on disk but are not deployed (.vercelignore); old links redirect to /tools/.
+REMOVED = ('choir-assistant', 'crypto-prices', 'business-card', 'color-picker', 'image-converter')
+# Private: the pages still build and work by direct link, but they are not listed, not in the sitemap and not indexed.
+PRIVATE = ('large-lead-finder', 'ig-outreach', 'mailer')
+# The three games share one page, /tools/games/, instead of three tiles.
+GAMES = ('offline-runner', 'snake', 'tic-tac-toe')
+GAMES_CARD = ('games', 'Games', 'Games', 'Offline runner, Snake and Tic tac toe. Quick games that play in your browser, no install.', 'Games')
+
+def trim_cards():
+    names = {c[0]: c for c in CARDS}
+    CARDS[:] = [c for c in CARDS if c[0] not in REMOVED + PRIVATE + GAMES]
+    CARDS.append(GAMES_CARD)
+    for k in REMOVED:
+        PAGES.pop(k, None)
+    return names
+
+def build_games(names):
+    url = SITE + '/tools/games/'
+    title = 'Games by Evans Large: Offline Runner, Snake and Tic Tac Toe'
+    desc = 'Three quick games that play in your browser on a phone or a computer: an offline runner, Snake and Tic tac toe. No install, no account.'
+    nodes = [
+        {'@type': 'CollectionPage', '@id': url + '#page', 'url': url, 'name': title, 'description': desc, 'isPartOf': {'@id': SITE + '/#website'}, 'author': {'@id': SITE + '/#person'}},
+        {'@type': 'BreadcrumbList', 'itemListElement': [{'@type': 'ListItem', 'position': 1, 'name': 'Home', 'item': SITE + '/'}, {'@type': 'ListItem', 'position': 2, 'name': 'Tools', 'item': SITE + '/tools/'}, {'@type': 'ListItem', 'position': 3, 'name': 'Games', 'item': url}]},
+    ]
+    tiles = ''.join('<a class="tile" href="/tools/%s/"><b>%s</b><span>%s</span></a>' % (g, e(names[g][2]), e(names[g][3])) for g in GAMES if g in names)
+    body = header() + '''
+<main id="main">
+<div class="wrap">
+<section class="hero-t center">
+  <h1>Games</h1>
+  <p class="lead">Three quick games that play in your browser, on a phone or a computer. Pick one and start.</p>
+</section>
+<section class="block"><div class="tl-grid tl-tiles">%s</div></section>
+</div>
+</main>
+%s''' % (tiles, FOOTER)
+    page = (head(title, desc, '/tools/games/', nodes, [], []) + body).replace('</head>', '<link rel="stylesheet" href="/tools/css/skin.css">\n</head>', 1).replace('<body>', '<body data-tool="games">', 1)
+    d = os.path.join(ROOT, 'tools', 'games')
+    os.makedirs(d, exist_ok=True)
+    open(os.path.join(d, 'index.html'), 'w', encoding='utf-8', newline='\n').write(page + '\n</body>\n</html>\n')
+
 if __name__ == '__main__':
     load_new_tools()
+    names = trim_cards()
+    build_games(names)
     for slug, p in PAGES.items():
         out = build_page(slug, p)
         assert chr(0x2014) not in out, 'em dash in ' + slug

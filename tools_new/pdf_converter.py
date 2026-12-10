@@ -138,7 +138,7 @@ SECTIONS = '''<section class="block prose"><h2>How to use the PDF converter</h2>
 PAGE = dict(
     title='Free PDF Converter: Word, Excel, JPG to PDF and PDF to Word, JPG',
     desc='Convert files to PDF and PDF to other formats, free. Word, Excel, PowerPoint, JPG, PNG, HEIC, text to PDF. PDF to JPG, Word, Excel, CSV, PowerPoint. Merge, split, compress. Runs in your browser.',
-    h1='Free PDF converter', app='PDF converter',
+    h1='PDF converter', app='PDF converter',
     lead='Turn Word, Excel, PowerPoint, images and text into a PDF, or turn a PDF into pictures, Word, Excel, PowerPoint or text. Merge, split, rotate and compress PDFs too. Everything runs in your browser, so your files are never uploaded.',
     tool=TOOL, vendor=['pdf-lib/pdf-lib.min.js', 'fflate/fflate.min.js'], own=[], module=['pdfconv.js'], css=['pdf-tools.css'],
     sections=SECTIONS,

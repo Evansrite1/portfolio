@@ -32,12 +32,12 @@
     },
     {
       "source": "/tools/keyboard-key-finder",
-      "destination": "/tools/choir-assistant/",
+      "destination": "/tools/",
       "permanent": true
     },
     {
       "source": "/tools/keyboard-key-finder/",
-      "destination": "/tools/choir-assistant/",
+      "destination": "/tools/",
       "permanent": true
     },
     {
@@ -199,9 +199,139 @@
       "source": "/tools/whatsapp-link-generator/",
       "destination": "/tools/qr-code-generator/?type=whatsapp",
       "permanent": true
+    },
+    {
+      "source": "/tools/choir-assistant",
+      "destination": "/tools/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/choir-assistant/",
+      "destination": "/tools/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/choir-assistant/:path*",
+      "destination": "/tools/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/crypto-prices",
+      "destination": "/tools/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/crypto-prices/",
+      "destination": "/tools/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/crypto-prices/:path*",
+      "destination": "/tools/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/business-card",
+      "destination": "/tools/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/business-card/",
+      "destination": "/tools/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/business-card/:path*",
+      "destination": "/tools/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/color-picker",
+      "destination": "/tools/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/color-picker/",
+      "destination": "/tools/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/color-picker/:path*",
+      "destination": "/tools/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/image-converter",
+      "destination": "/tools/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/image-converter/",
+      "destination": "/tools/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/image-converter/:path*",
+      "destination": "/tools/",
+      "permanent": true
+    },
+    {
+      "source": "/work/caretrac.html",
+      "destination": "/work/caretrac/",
+      "permanent": true
+    },
+    {
+      "source": "/work/sky-team-ife.html",
+      "destination": "/work/sky-team-ife/",
+      "permanent": true
+    },
+    {
+      "source": "/work/billionaire-club.html",
+      "destination": "/work/billionaire-club/",
+      "permanent": true
+    },
+    {
+      "source": "/work/chillwireless.html",
+      "destination": "/work/chillwireless/",
+      "permanent": true
+    },
+    {
+      "source": "/work/cge.html",
+      "destination": "/work/cge/",
+      "permanent": true
+    },
+    {
+      "source": "/drafts/stratum/:path*",
+      "destination": "/stratum/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/drafts/ocgpro/:path*",
+      "destination": "/ocgpro/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/drafts/kelcie-mae/:path*",
+      "destination": "/kelcie-mae/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/work/billionaire-club",
+      "destination": "/work/",
+      "permanent": true
+    },
+    {
+      "source": "/work/billionaire-club/",
+      "destination": "/work/",
+      "permanent": true
     }
   ],
-  "rewrites": [{ "source": "/o/:token", "destination": "/api/o?token=:token" }],
+  "rewrites": [
+    {
+      "source": "/o/:token",
+      "destination": "/api/o?token=:token"
+    }
+  ],
   "headers": [
     {
       "source": "/scout/(.*)",

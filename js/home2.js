@@ -18,23 +18,23 @@
   };
   var ITEMS = [
     { t: 'Games', c: '#ff5b52', art: 'game', p: 'Proper games that run in the browser, with no download. A live multiplayer quiz, tic-tac-toe with three levels of smartness, snake and a runner you can customise.',
-      ex: [['QuizBlast', 'Host a live quiz with a game PIN, teams and a podium', '/tools/quiz-live/'], ['Tic-tac-toe', 'Easy, hard and very hard, or two players', '/tools/tic-tac-toe/'], ['Snake', 'Speeds, boards, walls and your own colours', '/tools/snake/'], ['Offline runner', 'Jump and duck, and design everything about it', '/tools/offline-runner/']] },
+      ex: [['Kahoot by Evans Large', 'Host a live quiz with a game PIN, teams and a podium', '/tools/quiz-live/'], ['Tic-tac-toe', 'Easy, hard and very hard, or two players', '/tools/tic-tac-toe/'], ['Snake', 'Speeds, boards, walls and your own colours', '/tools/snake/'], ['Offline runner', 'Jump and duck, and design everything about it', '/tools/offline-runner/']] },
     { t: 'Web apps', c: '#9b6bff', art: 'web', p: 'From a small tool that does one job well to a whole product with accounts, roles and data behind it. I have built both kinds.',
-      ex: [['CareTRAC', 'A client portal for a construction company: progress, photos, approvals and messages', '/work/caretrac.html'], ['Billionaire Club', 'A membership platform with a Learn, Build, Lead journey', '/work/billionaire-club.html'], ['QuizBlast', 'A live quiz platform with a host screen and player screens', '/tools/quiz-live/'], ['Invoice and receipt generator', '51 designs, PDF download, no sign-up', '/tools/invoice-receipt-generator/'], ['Video editor', 'Cut, auto captions and export, all in the browser', '/tools/video-editor/'], ['Weather', 'Any place in the world, now and 7 days ahead', '/tools/weather/']] },
+      ex: [['CareTRAC', 'A client portal for a construction company: progress, photos, approvals and messages', '/work/caretrac/'], ['Kahoot by Evans Large', 'A live quiz platform with a host screen and player screens', '/tools/quiz-live/'], ['Invoice and receipt generator', '51 designs, PDF download, no sign-up', '/tools/invoice-receipt-generator/'], ['Video editor', 'Cut, auto captions and export, all in the browser', '/tools/video-editor/'], ['Weather', 'Any place in the world, now and 7 days ahead', '/tools/weather/']] },
     { t: 'Dashboards', c: '#2fbf71', art: 'dash', p: 'One screen that shows how the business is doing: live numbers, charts and the things that need you today. Here is a sample, with made-up numbers.', sample: true,
-      ex: [['Outreach Mailer', 'Live sent, opened, replied and bounced numbers for up to 25 mailboxes', '/tools/mailer/'], ['IG Outreach', 'Statistics for the whole outreach and for each Instagram account', '/tools/ig-outreach/'], ['Crypto prices', 'A live price table with charts and a watchlist', '/tools/crypto-prices/']] },
+      ex: [['Sky Team Ife', 'An operations dashboard for a multi-location team', '/work/sky-team-ife/'], ['CareTRAC', 'Progress, approvals and messages for every project', '/work/caretrac/']] },
     { t: 'Websites and landing pages', c: '#ffb347', art: 'site', p: 'A site that explains what you do and brings in enquiries, or a single focused page for a launch, an offer or a campaign.',
       ex: [['Natasha Cadman', 'Photographer: filterable portfolio, quiz and booking flow', '/natashacadman/'], ['Dinero en Orden', 'A Spanish-language site for a financial educator', '/dineroenorden/'], ['Maison Gray', 'Luxury custom homes, Chicago', '/maisongray/'], ['More recent websites', 'All fifteen builds on one page', '/work/']] },
     { t: 'Everyday tools', c: '#22c4d6', art: 'tool', p: 'The useful little things people reach for every day, free and without a sign-up.',
-      ex: [['Invoice and receipt generator', '', '/tools/invoice-receipt-generator/'], ['Currency calculator', '160 currencies', '/tools/currency-calculator/'], ['PDF converter', '', '/tools/pdf-converter/'], ['QR code generator', '', '/tools/qr-code-generator/'], ['Digital business card', '', '/tools/business-card/'], ['Weather and crypto prices', '', '/tools/weather/']] },
-    { t: 'Entertainment apps', c: '#ff8a3d', art: 'play', p: 'Things people open for fun: quizzes, games, a music keyboard that finds the key of a song, and a video editor.',
-      ex: [['QuizBlast', 'Live quizzes with friends or a class', '/tools/quiz-live/'], ['Choir Assistant', 'A keyboard, a key finder and a chord breakdown', '/tools/choir-assistant/'], ['Video editor', 'Auto edit with captions and transitions', '/tools/video-editor/'], ['Audio by Evans Large', 'A music studio for Windows and Mac', '/tools/audio-mastering/']] },
+      ex: [['Invoice and receipt generator', '', '/tools/invoice-receipt-generator/'], ['Currency calculator', '160 currencies', '/tools/currency-calculator/'], ['PDF converter', '', '/tools/pdf-converter/'], ['QR code generator', '', '/tools/qr-code-generator/'], ['Weather', '', '/tools/weather/']] },
+    { t: 'Entertainment apps', c: '#ff8a3d', art: 'play', p: 'Things people open for fun: quizzes, games, an audio studio and a video editor.',
+      ex: [['Kahoot by Evans Large', 'Live quizzes with friends or a class', '/tools/quiz-live/'], ['Games', 'An offline runner, Snake and Tic tac toe', '/tools/games/'], ['Video editor', 'Auto edit with captions and transitions', '/tools/video-editor/'], ['Audio by Evans Large', 'A music studio for Windows and Mac', '/tools/audio-mastering/']] },
     { t: 'Extensions and bots', c: '#e8d44d', art: 'ext', p: 'Chrome extensions and chat bots that save a click or a conversation.',
-      ex: [['Color Picker extension', 'Pick the colour of any pixel on your screen', '/tools/color-picker/'], ['Slack and automation bots', 'Built for clients, with n8n and custom code', '/solutions.html']] },
+      ex: [['Slack and automation bots', 'Built for clients, with n8n and custom code', '/solutions.html']] },
     { t: 'Desktop and mobile apps', c: '#5fd3a0', art: 'app', p: 'Apps you install. Nine of mine run on Windows and Mac, and the web tools work well on a phone. Native phone apps are something we can plan together.',
-      ex: [['IG Outreach', 'Send Instagram messages from up to 10 accounts', '/tools/ig-outreach/'], ['Outreach Mailer', '25 Gmail accounts with a full inbox', '/tools/mailer/'], ['Large Lead Finder', 'Leads for 126 niches in any country', '/tools/large-lead-finder/'], ['Screen Recorder', 'Record any window, saved on your computer', '/tools/screen-recorder/'], ['Color Picker', 'Pick any pixel on the screen', '/tools/color-picker/'], ['Audio by Evans Large', 'A music studio', '/tools/audio-mastering/'], ['File Share', 'Send big files between computers', '/tools/send-app/']] },
-    { t: 'Creative visual projects', c: '#c06cff', art: 'art', p: 'Design-led builds with motion: a video editor with automatic captions, a business card maker, an audio studio and concept sites.',
-      ex: [['Video editor', 'Auto edit, 27 caption looks, transitions', '/tools/video-editor/'], ['Digital business card', 'Eight styles, QR code, PDF and share link', '/tools/business-card/'], ['Natasha Cadman concept site', 'Editorial photography, rebuilt', '/natashacadman/']] }
+      ex: [['Presenter', 'Bible, songs and videos on a TV, for Windows and Mac', '/tools/second-screen-presenter/'], ['Screen Recorder', 'Record any window, saved on your computer', '/tools/screen-recorder/'], ['Audio by Evans Large', 'A music studio', '/tools/audio-mastering/'], ['File Share', 'Send big files between computers', '/tools/send-app/']] },
+    { t: 'Creative visual projects', c: '#c06cff', art: 'art', p: 'Design-led builds with motion: a video editor with automatic captions, an audio studio and concept sites.',
+      ex: [['Video editor', 'Auto edit, 27 caption looks, transitions', '/tools/video-editor/'], ['Natasha Cadman concept site', 'Editorial photography, rebuilt', '/natashacadman/']] }
   ];
 
   /* ------------------------------------------------------------ the sample dashboard, with made-up numbers */
@@ -120,4 +120,51 @@
     document.addEventListener('click', function (e) { var a = e.target.closest('a[href="#embedded"]'); if (a) { e.preventDefault(); open(true); } });
     if (location.hash === '#embedded') open(true);
   }
+})();
+
+/* hero: roll the middle line through the list, then jump back to the start without a visible jump */
+(function () {
+  var rot = document.querySelector('.hx h1 .rot');
+  if (!rot || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var items = [].slice.call(rot.children), n = items.length - 1, i = 0;
+  function go(k, anim) { items.forEach(function (s) { s.style.transition = anim ? '' : 'none'; s.style.transform = 'translateY(' + (-100 * k) + '%)'; }); }
+  setInterval(function () {
+    i++; go(i, true);
+    if (i === n) setTimeout(function () { i = 0; go(0, false); }, 760);
+  }, 2100);
+})();
+
+/* recent work: Websites, Systems, Tools and apps tabs */
+(function () {
+  var tabs = [].slice.call(document.querySelectorAll('.mk-tab'));
+  if (!tabs.length) return;
+  function pick(t) {
+    tabs.forEach(function (b) { var on = b === t; b.setAttribute('aria-selected', on); b.tabIndex = on ? 0 : -1; document.getElementById(b.getAttribute('aria-controls')).hidden = !on; });
+  }
+  tabs.forEach(function (b, i) {
+    b.addEventListener('click', function () { pick(b); });
+    b.addEventListener('keydown', function (e) {
+      var k = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+      if (k) { e.preventDefault(); var n = tabs[(i + k + tabs.length) % tabs.length]; pick(n); n.focus(); }
+    });
+  });
+})();
+
+/* What I can build: point at (or tap) a line to open it; on a phone tapping an open line closes it */
+(function () {
+  var items = [].slice.call(document.querySelectorAll('#solutions .cap-i'));
+  if (!items.length) return;
+  var wide = matchMedia('(min-width: 861px)');
+  function open(li, toggle) {
+    var was = li.classList.contains('on');
+    items.forEach(function (x) { x.classList.remove('on'); x.querySelector('.cap-b').setAttribute('aria-expanded', 'false'); });
+    if (toggle && was && !wide.matches) return;
+    li.classList.add('on'); li.querySelector('.cap-b').setAttribute('aria-expanded', 'true');
+  }
+  items.forEach(function (li) {
+    var b = li.querySelector('.cap-b');
+    b.addEventListener('click', function () { open(li, true); });
+    b.addEventListener('mouseenter', function () { if (wide.matches) open(li); });
+    b.addEventListener('focus', function () { if (wide.matches) open(li); });
+  });
 })();

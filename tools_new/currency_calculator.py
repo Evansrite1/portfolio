@@ -59,8 +59,8 @@ SECTIONS = '''<section class="block prose"><h2>How to convert currency</h2>
 
 PAGE = dict(
     title='Currency Converter: Live Exchange Rates, 160 Currencies',
-    desc='Free currency calculator with about 160 currencies, live mid-market rates, a bank margin option and a table of your favourite currencies. Naira, dollar, euro, pound and more.',
-    h1='Free currency calculator', app='Free Currency Calculator',
+    desc='Currency calculator with about 160 currencies, live mid-market rates, a bank margin option and a table of your favourite currencies. Naira, dollar, euro, pound and more.',
+    h1='Currency calculator', app='Free Currency Calculator',
     lead='Convert between about 160 currencies using reference exchange rates, see the rate and when it was published, and add a bank or exchange margin to estimate what you would really get.',
     tool=TOOL, vendor=[], own=['fxtool.js'], module=[], css=['currency-calculator.css'],
     sections=SECTIONS,

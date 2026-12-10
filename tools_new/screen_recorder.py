@@ -71,7 +71,7 @@ SECTIONS = '''<section class="block prose"><h2>How to record your screen</h2>
 PAGE = dict(
     title='Free Screen Recorder Online: Record Screen, No Download',
     desc='Record your screen, a window or a browser tab with sound and a webcam circle. Free, in your browser. Save as WebM or convert to MP4. Nothing is uploaded, no watermark.',
-    h1='Free online screen recorder', app='Free Screen Recorder',
+    h1='Screen recorder', app='Free Screen Recorder',
     lead='Record your whole screen, one window or one browser tab, with computer sound, your microphone and an optional webcam circle. Save it as WebM or MP4. The recording stays on your computer.',
     tool=TOOL, vendor=[], own=['appdl.js', 'getapp.js'], module=['srtool.js'], css=['screen-recorder.css'],
     sections=SECTIONS,

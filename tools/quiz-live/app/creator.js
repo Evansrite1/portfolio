@@ -50,7 +50,8 @@
   QL.editor = function (kahoot, mount, cb) {
     var k = QL.clone(kahoot), sel = 0, dirty = false, timer = null;
     if (!k.questions.length) k.questions.push(QL.newQuestion('quiz'));
-    function touch() { dirty = true; clearTimeout(timer); timer = setTimeout(persist, 500); status('Saving...'); }
+    // a quiz holds up to QL.MAX_Q questions; anything added past that is dropped with a note
+    function touch() { if (k.questions.length > QL.MAX_Q) { k.questions.length = QL.MAX_Q; if (sel >= QL.MAX_Q) sel = QL.MAX_Q - 1; QL.toast('A quiz can have up to ' + QL.MAX_Q + ' questions.', true); } dirty = true; clearTimeout(timer); timer = setTimeout(persist, 500); status('Saving...'); }
     function persist() { if (QL.lib.put(k)) status('Saved'); dirty = false; }
     function status(t) { var s = QL.$('#ed-status'); if (s) s.textContent = t; }
     function leave() { if (dirty) persist(); cb.onExit && cb.onExit(); }
@@ -120,7 +121,9 @@
       });
       var types = h('div', { class: 'addmenu' });
       Object.keys(QL.TYPES).forEach(function (t) { types.appendChild(h('button', { class: 'addtype', title: QL.TYPES[t].hint, text: QL.TYPES[t].label, onclick: function () { k.questions.push(QL.newQuestion(t)); sel = k.questions.length - 1; touch(); draw(); } })); });
-      return h('aside', { class: 'ed-side' }, list, h('h4', { text: 'Add a question' }), types, h('div', { class: 'stack', style: 'margin-top:12px' },
+      var full = k.questions.length >= QL.MAX_Q;
+      if (full) types.classList.add('full');
+      return h('aside', { class: 'ed-side' }, h('p', { class: 'qcount' + (full ? ' full' : '') }, h('b', { text: String(k.questions.length) }), h('span', { text: ' of ' + QL.MAX_Q + ' questions' })), list, h('h4', { text: full ? 'This quiz is full' : 'Add a question' }), types, h('div', { class: 'stack', style: 'margin-top:12px' },
         h('button', { class: 'btn', text: 'Add from the question bank', onclick: fromBank }),
         h('button', { class: 'btn', text: 'Import a spreadsheet (CSV)', onclick: importCsv }),
         h('button', { class: 'btn', text: 'Make questions from text', onclick: generator })));

@@ -560,7 +560,7 @@ async function buildTo() {
   try {
     const { PDFDocument } = needPdfLib();
     const made = [];
-    const fresh = async () => { const d = await PDFDocument.create(); d.setProducer('Free PDF converter'); d.setCreator('Free PDF converter'); made.push(d); return d; };
+    const fresh = async () => { const d = await PDFDocument.create(); d.setProducer('PDF converter'); d.setCreator('PDF converter'); made.push(d); return d; };
     let pdf = combine ? await fresh() : null;
     for (let i = 0; i < TO.length; i++) {
       const it = TO[i];
@@ -919,7 +919,7 @@ async function buildEdit() {
   try {
     const before = ED.files.reduce((s, f) => s + f.file.size, 0);
     const final = await PDFDocument.create();
-    final.setProducer('Free PDF converter');
+    final.setProducer('PDF converter');
     if (comp === 'flatten') {
       for (let k = 0; k < count; k++) {
         const pg = ED.pages[k];

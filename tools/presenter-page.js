@@ -22,7 +22,7 @@
     var host = document.querySelector('.ph-bg'); if (!host || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
     var cv = document.createElement('canvas'); cv.className = 'ph-geo'; host.insertBefore(cv, host.querySelector('.ph-stars')); var x = cv.getContext('2d'), W = 0, H = 0, D = Math.min(window.devicePixelRatio || 1, 1.5), shapes = [], run = true, last = 0;
     function size() { var r = host.getBoundingClientRect(); W = r.width; H = r.height; cv.width = W * D; cv.height = H * D; x.setTransform(D, 0, 0, D, 0, 0); }
-    function make() { shapes = []; var n = W < 700 ? 14 : 28; for (var i = 0; i < n; i++) shapes.push({ x: Math.random() * W, y: Math.random() * H, r: 18 + Math.random() * 60, n: [3, 4, 6, 0][i % 4], a: Math.random() * 6.28, va: (Math.random() - .5) * .004, vx: (Math.random() - .5) * .22, vy: -.06 - Math.random() * .22, c: ['255,138,128', '150,130,255', '120,200,255', '255,255,255'][i % 4], f: Math.random() < .35 }); }
+    function make() { shapes = []; var n = W < 700 ? 14 : 28; for (var i = 0; i < n; i++) shapes.push({ x: Math.random() * W, y: Math.random() * H, r: 18 + Math.random() * 60, n: [3, 4, 6, 0][i % 4], a: Math.random() * 6.28, va: (Math.random() - .5) * .004, vx: (Math.random() - .5) * .22, vy: -.06 - Math.random() * .22, c: ['209,39,47', '124,98,230', '40,140,200', '27,23,20'][i % 4], f: Math.random() < .35 }); }
     function draw(t) {
       if (!run) return; requestAnimationFrame(draw); if (t - last < 33) return; last = t; x.clearRect(0, 0, W, H);
       shapes.forEach(function (s) {

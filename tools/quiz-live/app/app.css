@@ -140,3 +140,19 @@ select.input{cursor:pointer}
 @media (max-width:860px){.ed-wrap{grid-template-columns:1fr}.ed-side{border-right:0;border-bottom:1px solid var(--line)}.lobby{grid-template-columns:1fr}.opts{grid-template-columns:1fr}.ans-grid{grid-template-columns:1fr 1fr}.ans.host{font-size:1rem;min-height:70px}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 :focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* question count at the top of the list: "12 of 50 questions"; when the quiz is full the add buttons rest */
+.qcount{margin:0 0 10px;padding:9px 12px;border-radius:10px;background:rgba(127,127,127,.08);font-size:.86rem;color:inherit;opacity:.85}
+.qcount b{font-size:1.05rem}
+.qcount.full{background:rgba(209,39,47,.12);color:#d1272f;opacity:1}
+.addmenu.full{opacity:.45;pointer-events:none}
+
+/* a cleaner look: calmer colours, more room, rounder cards, one font */
+:root{--bg:#0f1220;--bg2:#141829;--card:#1a1f33;--card2:#222842;--line:#2a3150;--text:#f3f5fb;--muted:#9aa3c0}
+body{font:15.5px/1.55 Roboto,system-ui,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;background:radial-gradient(80% 60% at 50% -10%,rgba(255,176,32,.08),transparent 60%),var(--bg)}
+.hdr{padding:14px 28px;background:rgba(20,24,41,.85);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);position:sticky;top:0;z-index:20}
+.page{padding:32px 28px}
+.btn{border-radius:12px;padding:10px 18px;transition:background .2s,transform .2s}
+.btn:hover:not(:disabled){transform:translateY(-1px)}
+.input{border-radius:12px;padding:11px 14px;background:#11152a}
+h1{letter-spacing:-.02em}h2{letter-spacing:-.015em}

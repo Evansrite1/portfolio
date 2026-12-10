@@ -1,4 +1,4 @@
-/* Free online video editor. Everything runs in the browser; files are never uploaded.
+/* Video editor. Everything runs in the browser; files are never uploaded.
    Preview and export share one renderer (renderFrame), so what you see is what you export. */
 import { compose } from './ve/layers.js';
 import { layoutText } from './ve/text.js';

@@ -53,7 +53,7 @@ SECTIONS = '''
 PAGE = dict(
     title='Free Online Video Editor: Cut, Text, Music, No Upload',
     desc='A free online video editor for your phone or computer. Trim, split, add automatic captions, text, music and filters, change speed and size, and export an MP4. Nothing is uploaded.',
-    h1='Free online video editor', app='Free Online Video Editor',
+    h1='Video editor', app='Free Online Video Editor',
     lead='Cut your video, add automatic captions, text and music, pick a filter and save an MP4, on your phone or your computer. Simple to use, and your files never leave your device.',
     minimal=True, tool=TOOL, vendor=[], own=['appdl.js', 'editor-download.js'], module=[], css=[],
     sections=SECTIONS,

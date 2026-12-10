@@ -1,7 +1,7 @@
-/* QuizBlast core: names, data model, storage, scoring, sounds, sharing, CSV. Everything stays in this browser. */
+/* Kahoot by Evans Large core: names, data model, storage, scoring, sounds, sharing, CSV. Everything stays in this browser. */
 (function () {
   'use strict';
-  var QL = window.QL = { NAME: 'QuizBlast' };
+  var QL = window.QL = { NAME: 'Kahoot by Evans Large', MAX_Q: 50 };
 
   /* ---------- tiny helpers ---------- */
   QL.$ = function (s, r) { return (r || document).querySelector(s); };
