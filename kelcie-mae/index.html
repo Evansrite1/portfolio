@@ -185,5 +185,26 @@ footer a{color:var(--plum)}
 <script>
 document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();document.getElementById('ok').style.display='block';});
 </script>
+<style id="lt-motion">
+@media (prefers-reduced-motion: no-preference){
+  .lt-rv{opacity:0;transform:translateY(28px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
+  .lt-rv.lt-in{opacity:1;transform:none}
+  .lt-rv img{transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+  .lt-rv:not(.lt-in) img{transform:scale(1.04)}
+  .lt-hero>*{animation:ltUp .9s cubic-bezier(.2,.7,.2,1) both}
+  .lt-hero>*:nth-child(2){animation-delay:.12s}.lt-hero>*:nth-child(3){animation-delay:.24s}.lt-hero>*:nth-child(4){animation-delay:.36s}
+  @keyframes ltUp{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+}
+</style>
+<script>
+(function(){
+  var first = document.querySelector('header .wrap, .hero .wrap, header, .hero');
+  if (first) first.classList.add('lt-hero');
+  var els = [].slice.call(document.querySelectorAll('section > .wrap > *, section figure, .finding, .card, .grid > *')).filter(function(el){ return !el.closest('.lt-hero'); });
+  if (!('IntersectionObserver' in window)) return;
+  var io = new IntersectionObserver(function(es){ es.forEach(function(e){ if (e.isIntersecting){ e.target.classList.add('lt-in'); io.unobserve(e.target); } }); }, {threshold:.12, rootMargin:'0px 0px -6% 0px'});
+  els.forEach(function(el, i){ el.classList.add('lt-rv'); el.style.transitionDelay = (i % 3) * 0.08 + 's'; io.observe(el); });
+})();
+</script>
 </body>
 </html>
