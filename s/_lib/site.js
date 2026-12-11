@@ -5,6 +5,21 @@
   const fine = matchMedia('(hover:hover)').matches;
   document.documentElement.classList.add('js');
 
+  /* extra motion layer (wow.js): the intro cover goes up now so the page never flashes before it */
+  (() => {
+    const base = (document.currentScript && document.currentScript.src || '../_lib/site.js').replace(/site\.js.*$/, '');
+    const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = base + 'wow.css?v=1'; document.head.appendChild(l);
+    let seen = true; try { const k = 'wow-intro-' + (C.handle || location.pathname); seen = !!sessionStorage.getItem(k); sessionStorage.setItem(k, '1') } catch (_) { }
+    if (!reduce && !seen && window.gsap) {
+      const cv = document.createElement('div'); cv.className = 'wow-intro'; cv.setAttribute('aria-hidden', 'true');
+      cv.style.cssText = 'position:fixed;inset:0;z-index:9999;background:var(--acc)'; B.appendChild(cv);
+      gsap.globalTimeline.pause();
+      setTimeout(() => { if (document.body.contains(cv) && cv.style.cssText) { cv.remove(); gsap.globalTimeline.resume() } }, 4000);
+    }
+    const s = document.createElement('script'); s.src = base + 'wow.js?v=1'; s.defer = true;
+    addEventListener('DOMContentLoaded', () => document.body.appendChild(s)); if (document.readyState !== 'loading') document.body.appendChild(s);
+  })();
+
   /* ---------- enquiry: builds a message and opens the business's Instagram DMs ---------- */
   const root = document.getElementById('enqRoot');
   const st = { svc: (C.svcs || [])[0] || 'An appointment', q2: '', day: '', note: '' };

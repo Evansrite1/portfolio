@@ -1,0 +1,43 @@
+/* Extra motion layer for the concept sites: intro, living backdrop, tilt and glare, section wipes, grain, progress ring. */
+.wow-intro{position:fixed;inset:0;z-index:9999;pointer-events:none;overflow:hidden;display:grid;place-items:center}
+.wow-intro .pan{position:absolute;background:var(--acc)}
+.wow-intro .pan.b{background:var(--ink)}
+.wow-intro .nm{position:relative;z-index:2;font-family:var(--disp),serif;font-weight:var(--dw);font-size:clamp(34px,8vw,120px);line-height:1;color:var(--on);letter-spacing:-.02em;text-align:center;padding:0 20px;max-width:100vw}
+.wow-intro .nm span{display:inline-block;will-change:transform}
+.wow-intro .ct{position:absolute;right:clamp(18px,4vw,48px);bottom:clamp(18px,4vw,40px);z-index:2;color:var(--on);font:600 13px var(--body),sans-serif;letter-spacing:.2em}
+.wow-intro.v0 .pan{inset:0}
+.wow-intro.v1 .pan{left:0;right:0;height:50.5%}.wow-intro.v1 .pan.t{top:0}.wow-intro.v1 .pan.u{bottom:0}
+.wow-intro.v2 .pan{top:0;bottom:0;width:20.5%}
+
+.wow-host{isolation:isolate}
+.wow-bg{position:absolute;inset:0;z-index:-1;pointer-events:none;overflow:hidden}
+.wow-bg i{position:absolute;border-radius:50%;filter:blur(60px);opacity:.38;background:var(--acc);will-change:transform}
+.wow-bg i:nth-child(2){background:var(--soft);opacity:.45}
+.wow-bg i:nth-child(3){background:var(--ink);opacity:.12}
+.wow-spot{position:absolute;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(420px circle at var(--mx,50%) var(--my,40%),color-mix(in srgb,var(--acc) 26%,transparent),transparent 70%);opacity:0;transition:opacity .5s}
+.wow-host:hover .wow-spot{opacity:1}
+
+.wow-tilt{transform-style:preserve-3d;will-change:transform}
+.wow-glare{position:absolute;inset:0;pointer-events:none;z-index:3;border-radius:inherit;background:radial-gradient(circle at var(--gx,50%) var(--gy,50%),rgba(255,255,255,.35),transparent 55%);opacity:0;transition:opacity .4s;mix-blend-mode:overlay}
+.wow-tilt:hover .wow-glare{opacity:1}
+
+.wow-wipe{position:absolute;inset:0;z-index:4;background:var(--acc);pointer-events:none;transform-origin:left center}
+.wow-wrap{position:relative;overflow:hidden}
+
+.wow-grain{position:fixed;inset:-50%;z-index:9000;pointer-events:none;opacity:.05;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");animation:wow-grain 1.2s steps(6) infinite}
+.mood-dark .wow-grain{opacity:.08}
+@keyframes wow-grain{0%{transform:translate(0,0)}20%{transform:translate(-6%,4%)}40%{transform:translate(5%,-3%)}60%{transform:translate(-3%,-6%)}80%{transform:translate(6%,5%)}100%{transform:translate(0,0)}}
+
+.wow-ring{position:fixed;right:18px;bottom:18px;z-index:60;width:52px;height:52px;border:0;border-radius:50%;background:var(--ink);color:var(--bg);cursor:pointer;display:grid;place-items:center;opacity:0;transform:scale(.6);transition:opacity .4s,transform .4s;box-shadow:0 8px 30px rgba(0,0,0,.2)}
+.wow-ring.on{opacity:1;transform:scale(1)}
+.wow-ring svg{position:absolute;inset:0;transform:rotate(-90deg)}
+.wow-ring circle{fill:none;stroke:var(--acc);stroke-width:3}
+.wow-ring b{font:600 16px var(--body),sans-serif;line-height:1}
+
+.wow-ripple{position:absolute;border-radius:50%;background:currentColor;opacity:.3;transform:scale(0);pointer-events:none;animation:wow-rip .7s ease-out forwards}
+@keyframes wow-rip{to{transform:scale(1);opacity:0}}
+.mag,.navcta{position:relative;overflow:hidden}
+
+
+@media (prefers-reduced-motion:reduce){.wow-grain{animation:none}.wow-intro{display:none}}
+@media (max-width:700px){.wow-ring{width:46px;height:46px;right:14px;bottom:14px}.wow-bg i{filter:blur(40px)}}
