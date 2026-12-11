@@ -241,7 +241,7 @@
       "permanent": true
     },
     {
-      "source": "/tools/choir-assistant/:path*",
+      "source": "/tools/choir-assistant/(.*)",
       "destination": "/tools/",
       "permanent": true
     },
@@ -256,7 +256,7 @@
       "permanent": true
     },
     {
-      "source": "/tools/crypto-prices/:path*",
+      "source": "/tools/crypto-prices/(.*)",
       "destination": "/tools/",
       "permanent": true
     },
@@ -271,7 +271,7 @@
       "permanent": true
     },
     {
-      "source": "/tools/business-card/:path*",
+      "source": "/tools/business-card/(.*)",
       "destination": "/tools/",
       "permanent": true
     },
@@ -286,7 +286,7 @@
       "permanent": true
     },
     {
-      "source": "/tools/color-picker/:path*",
+      "source": "/tools/color-picker/(.*)",
       "destination": "/tools/",
       "permanent": true
     },
@@ -301,7 +301,7 @@
       "permanent": true
     },
     {
-      "source": "/tools/image-converter/:path*",
+      "source": "/tools/image-converter/(.*)",
       "destination": "/tools/",
       "permanent": true
     },
@@ -366,7 +366,7 @@
       "permanent": true
     },
     {
-      "source": "/tools/remove-background/:path*",
+      "source": "/tools/remove-background/(.*)",
       "destination": "/tools/",
       "permanent": true
     },
@@ -381,7 +381,7 @@
       "permanent": true
     },
     {
-      "source": "/tools/currency-calculator/:path*",
+      "source": "/tools/currency-calculator/(.*)",
       "destination": "/tools/",
       "permanent": true
     },
@@ -396,7 +396,7 @@
       "permanent": true
     },
     {
-      "source": "/tools/watermark-maker/:path*",
+      "source": "/tools/watermark-maker/(.*)",
       "destination": "/tools/",
       "permanent": true
     },
@@ -411,7 +411,7 @@
       "permanent": true
     },
     {
-      "source": "/tools/weather/:path*",
+      "source": "/tools/weather/(.*)",
       "destination": "/tools/",
       "permanent": true
     },
@@ -426,7 +426,7 @@
       "permanent": true
     },
     {
-      "source": "/tools/qr-code-scanner/:path*",
+      "source": "/tools/qr-code-scanner/(.*)",
       "destination": "/tools/qr-code-generator/#scan",
       "permanent": true
     }
