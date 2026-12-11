@@ -75,7 +75,7 @@ svg.i.lg{width:24px;height:24px}
 .si .tag{font-size:.62rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--c)}
 .si .at{color:var(--ok);font-weight:700}
 .si .ib{width:26px;height:26px}
-.k-song{--c:var(--blue)}.k-bible{--c:var(--ok)}.k-image{--c:var(--amber)}.k-video{--c:var(--purple)}.k-pdf{--c:var(--amber)}.k-link{--c:var(--cyan)}.k-camera,.k-screen{--c:#ff7ad9}.k-timer{--c:var(--acc)}
+.k-design{--c:#ff9f5a}.k-song{--c:var(--blue)}.k-bible{--c:var(--ok)}.k-image{--c:var(--amber)}.k-video{--c:var(--purple)}.k-pdf{--c:var(--amber)}.k-link{--c:var(--cyan)}.k-camera,.k-screen{--c:#ff7ad9}.k-timer{--c:var(--acc)}
 .autobar{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;padding:7px 10px;border-bottom:1px solid var(--line);font-size:.74rem;color:var(--soft);background:#1a1d1b}
 .autobar.on{background:#14261c;color:#bfeed3}
 .autobar span:not(.sp){min-width:0;flex:1 1 90px}
@@ -480,6 +480,26 @@ body{background:transparent}
   .sgrid{grid-template-columns:repeat(auto-fill,minmax(140px,1fr))}
 }
 @media (max-width:520px){.pill span.t{display:none}.mlab span.cap{display:none}.ctrl .big{padding:8px 12px}}
+.dsl{position:relative;width:100%;height:100%;overflow:hidden;background:#000}
+.sl>.tw{display:grid;grid-template-columns:1fr 1fr;gap:4cqw;width:100%;align-items:start}
+.sl>.tw>div{font-size:inherit;min-width:0}
+.vbar .v2{display:inline-flex;align-items:center;gap:5px;margin-left:auto;font-size:.7rem;font-weight:700;color:var(--soft)}
+.vbar .v2 select{background:var(--p2);border:1px solid var(--line2);border-radius:7px;padding:3px 6px;font-size:.74rem}
+.updbar{position:fixed;left:50%;top:10px;transform:translateX(-50%);z-index:190;display:flex;align-items:center;gap:10px;background:var(--h);color:var(--ink);border:1px solid var(--acc);border-radius:999px;padding:6px 8px 6px 16px;box-shadow:0 10px 30px rgba(0,0,0,.45);font-size:.82rem;font-weight:600;max-width:94vw}
+.impbox{display:grid;gap:8px;border:1px solid var(--line2);border-radius:10px;padding:10px;background:var(--p2)}
+.impbox .note{border-left:3px solid var(--amber);padding:6px 10px;background:var(--p);border-radius:6px;font-size:.76rem;color:var(--soft)}
+.impbox ul{margin:0;padding-left:18px;color:var(--soft);font-size:.76rem;display:grid;gap:2px}
+.vrow.own b .lic{background:rgba(76,141,255,.16);color:#9fc0ff}
+.keys kbd{font:600 .7rem ui-monospace,Consolas,monospace;border:1px solid var(--line2);border-bottom-width:2px;border-radius:4px;padding:0 4px;color:var(--soft)}
+/* nothing scrolls sideways: bars wrap, lists shrink, long names are cut with dots */
+.tabs{flex-wrap:wrap;overflow:visible}
+.si{grid-template-columns:auto minmax(0,1fr) auto}
+.libdock .pane .row{flex-wrap:wrap}
+.libdock .pane .row>.b{min-width:0;white-space:normal}
+.db,.pane,.pscroll{overflow-x:hidden}
+.ctrl,.top,.bot,.vbar{flex-wrap:wrap;min-width:0}
+.dlg .dbody{overflow-x:hidden}
+.dlg .dbody>*{min-width:0;max-width:100%}
 </style>
 </head>
 <body>
@@ -555,13 +575,15 @@ body{background:transparent}
         <button type="button" role="tab" data-tab="media" aria-selected="false">Media</button>
         <button type="button" role="tab" data-tab="capture" aria-selected="false">Capture</button>
         <button type="button" role="tab" data-tab="timer" aria-selected="false">Countdown</button>
+        <button type="button" role="tab" data-tab="designs" aria-selected="false">Designs</button>
+        <button type="button" role="tab" data-tab="overlay" aria-selected="false">Messages</button>
       </div>
       <div class="db">
         <div class="pane" data-pane="songs">
           <div class="row"><div class="gw"><div class="ghost" id="song-ghost" aria-hidden="true"></div><input id="song-q" class="inp" type="text" autocomplete="off" spellcheck="false" placeholder="Search titles and lyrics" aria-label="Search songs by title or lyrics. Press Tab to finish the suggestion."></div></div>
           <div class="row"><button class="b pri" id="song-new" type="button" style="flex:1"><svg class="i sm"><use href="#i-plus"/></svg>New song</button><button class="b" id="song-bg" type="button" style="flex:1" title="One background for all songs"><svg class="i sm"><use href="#i-image"/></svg>Song background</button><button class="b" id="song-ts" type="button" style="flex:1" title="Font, size and where the words go on the screen"><svg class="i sm"><use href="#i-sliders"/></svg>Text layout</button></div>
-          <div class="row"><button class="b sm" id="song-text" type="button" style="flex:1" title="Make many songs at once from a text file">Songs from a text file</button></div>
-          <input type="file" id="song-text-file" accept=".txt,text/plain" multiple hidden aria-label="Choose text files with songs">
+          <div class="row"><button class="b sm" id="song-text" type="button" style="flex:1" title="Text files, OpenLyrics, ProPresenter 4 to 6, ChordPro and CCLI SongSelect files">Import songs from files</button></div>
+          <input type="file" id="song-text-file" accept=".txt,text/plain,.xml,.pro6,.pro5,.pro4,.cho,.chordpro,.chopro,.crd,.usr,.json" multiple hidden aria-label="Choose song files">
           <div class="row"><button class="b sm" id="song-hymns" type="button" style="flex:1" title="Adds well known hymns whose words are free to use">Add starter hymns</button></div>
           <ul class="list" id="song-list"></ul>
           <div class="row"><button class="b sm" id="song-export" type="button" style="flex:1" title="Save a copy of your songs as a file">Back up songs</button><button class="b sm" id="song-import" type="button" style="flex:1" title="Load songs from a backup file">Restore from backup</button></div>
@@ -585,8 +607,8 @@ body{background:transparent}
               <div class="gw"><div class="ghost" id="bb-ghost" aria-hidden="true"></div><input id="bb-ref" class="inp" type="text" placeholder="John 3:16" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="bb-sug"></div>
               <button class="b" id="bb-listen" type="button" aria-pressed="false" title="The app listens to the message and picks out the verses the speaker reads or mentions. It works without internet."><svg class="i sm"><use href="#i-mic"/></svg><span>Listen</span></button>
               <button class="ib" id="bb-search" type="button" aria-expanded="false" title="Search the Bible for words" aria-label="Search the Bible for words"><svg class="i"><use href="#i-search"/></svg></button>
-              <button class="ib mic" id="bb-mic" type="button" hidden aria-label="Search by voice"><svg class="i"><use href="#i-mic"/></svg></button><button class="b" id="bb-go" type="button" hidden>Find</button></div>
-              <p class="help" style="margin-top:2px">Type a book and press Space, type the chapter and press Space, type the verse, then press Enter to show it. Tab works the same way.</p></div>
+              <button class="ib mic" id="bb-mic" type="button" aria-label="Say a passage" title="Say a passage, for example John 3 16. It works without internet once the voice files are saved."><svg class="i"><use href="#i-mic"/></svg></button><button class="b" id="bb-go" type="button" hidden>Find</button></div>
+              <p class="help" style="margin-top:2px">Type it any way you like: jn 3 16, john3:16, 1 cor 13 4-7 or ps23. Tab finishes the book name, Enter shows it, Up and Down move a verse, Esc clears. Type words instead to search the whole Bible.</p></div>
             <div class="f" id="bb-wbox" hidden><label for="bb-words">Search the Bible for words</label><input id="bb-words" class="inp" type="text" autocomplete="off" placeholder="For example: suffereth long" aria-label="Words to search for in the Bible"></div>
             <div class="drop" id="bb-drop" hidden role="listbox" aria-label="Verses that match your words"></div>
             <div class="sug" id="bb-sug" role="listbox"></div>
@@ -628,6 +650,8 @@ body{background:transparent}
           <p class="help" id="cap-msg" role="status"></p>
         </div>
 
+        <div class="pane" data-pane="designs" hidden id="pane-designs"></div>
+        <div class="pane" data-pane="overlay" hidden id="pane-overlay"></div>
         <div class="pane" data-pane="timer" hidden>
           <p class="help">Pick a countdown. A box opens where you set the details.</p>
           <button class="tbig" id="tm-for" type="button"><svg class="i lg"><use href="#i-clock"/></svg><span><b>Count down for a length of time</b><small>For example 5 minutes</small></span></button>
@@ -684,7 +708,7 @@ body{background:transparent}
 
   <footer class="bot">
     <span class="msg" id="msg" role="status"></span>
-    <span class="keys">Arrows: next and back | Enter: go live | B: black | Space: play or pause | Double-click anything to show it live</span>
+    <span class="keys"><kbd>Arrows</kbd> or <kbd>Space</kbd> next and back | <kbd>Enter</kbd> go live | <kbd>1</kbd> to <kbd>9</kbd> jump to a slide | <kbd>B</kbd> black | <kbd>C</kbd> clear | <kbd>L</kbd> logo</span>
   </footer>
 </div>
 
@@ -719,6 +743,9 @@ body{background:transparent}
     <label class="row" style="gap:7px;color:var(--soft)"><input type="checkbox" id="sg-titleonly"> Show only the title on the screen (the media team shows the words)</label>
     <div class="r2"><div class="f"><label for="sg-per">Lines per slide</label><select id="sg-per"><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4" selected>4</option><option value="0">Whole section</option></select></div><div class="f"><label for="sg-style">Colours</label><select id="sg-style"><option value="dark">White on black</option><option value="light">Black on white</option><option value="coral">Navy and coral</option></select></div></div>
     <div class="f"><span class="lbl" id="sg-count">Slides</span><div class="slpv" id="sg-slides"></div></div>
+    <div class="r2"><div class="f"><label for="sg-author">Written by</label><input id="sg-author" type="text" autocomplete="off" placeholder="For example John Newton"></div><div class="f"><label for="sg-copy">Copyright</label><input id="sg-copy" type="text" autocomplete="off" placeholder="For example Public domain"></div></div>
+    <div class="r2"><div class="f"><label for="sg-ccli">CCLI song number</label><input id="sg-ccli" type="text" inputmode="numeric" autocomplete="off" placeholder="For example 4768151"></div><div class="f"><label for="sg-lic">Your church CCLI licence number (all songs)</label><input id="sg-lic" type="text" inputmode="numeric" autocomplete="off"></div></div>
+    <label class="row" style="gap:7px;color:var(--soft)"><input type="checkbox" id="sg-foot" checked> Show the copyright line under the words on the first and last slide</label>
   </div>
   <div class="dfoot"><button class="b sm" id="sg-del" type="button" style="margin-right:auto">Delete song</button><button class="b" id="sg-save" type="button">Save song</button><button class="b pri" id="sg-add" type="button">Save and add to service</button></div>
 </div></dialog>
@@ -760,12 +787,26 @@ body{background:transparent}
 <dialog id="dlg-ver"><div class="dlg">
   <div class="dt"><svg class="i"><use href="#i-book"/></svg>Add a Bible version<span class="sp"></span><button class="ib flat" type="button" data-close aria-label="Close"><svg class="i"><use href="#i-x"/></svg></button></div>
   <div class="dbody">
-    <div class="row"><input id="ver-q" class="inp" type="search" placeholder="Search by name or language, for example Yoruba, French, Message" autocomplete="off" aria-label="Search Bible versions"></div>
+    <div class="row"><input id="ver-q" class="inp" type="search" placeholder="Search by name or language, for example Yoruba, French or Spanish" autocomplete="off" aria-label="Search Bible versions"></div>
     <p class="help" id="ver-msg">Loading the list of versions...</p>
     <div class="vlist" id="ver-list"></div>
-    <p class="help">Versions are downloaded once and then kept on this computer. They come from the free Free Use Bible API. Some are public domain; others are free to use with credit.</p>
-    <div class="vrow"><div class="vi"><b>Import your own Bible file</b><small>For versions your church is licensed to use, such as NIV, NKJV, MSG, Amplified or TPT. Choose a .txt file with one verse per line, like "John 3:16 For God so loved the world...", or a .json file.</small></div><button type="button" class="b sm" id="ver-import">Import</button></div>
-    <input type="file" id="ver-import-file" accept=".txt,.json,text/plain,application/json" hidden aria-label="Choose a Bible file">
+    <p class="help">Versions in this list are downloaded once and then kept on this computer. They come from the free Free Use Bible API. Some are public domain; others are free to use with credit.</p>
+    <div id="ver-builtin"></div>
+    <div class="impbox" id="ver-impbox">
+      <b>Add a Bible version from a file</b>
+      <div class="note">NIV, NKJV, AMP (Amplified), MSG (The Message) and TPT (The Passion Translation) are owned by their publishers and cannot come with the app. If your church has a Bible file it is allowed to use, add it here. Showing a modern version on a screen usually needs permission from the publisher or a licence such as CCLI or the publisher's own church licence. Please check yours before you show it.</div>
+      <ul><li>Zefania XML, OSIS XML or Beblia XML (.xml)</li><li>USFM: choose all the book files, a folder, or one .zip</li><li>JSON (.json) and spreadsheets saved as CSV or TSV with book, chapter, verse and text</li><li>Plain text with one verse per line, like "John 3:16 For God so loved the world..."</li></ul>
+      <div class="row wrap"><button type="button" class="b pri sm" id="imp-files">Choose a file</button><button type="button" class="b sm" id="imp-folder">Choose a folder (USFM)</button></div>
+      <input type="file" id="imp-file" accept=".xml,.osis,.zip,.usfm,.sfm,.json,.csv,.tsv,.txt,text/plain,application/json,text/xml" multiple hidden aria-label="Choose a Bible file">
+      <input type="file" id="imp-dir" webkitdirectory multiple hidden aria-label="Choose a folder of USFM files">
+      <div id="imp-found" hidden class="f">
+        <p class="help" id="imp-sum"></p>
+        <div class="r2"><div class="f"><label for="imp-abbr">Short name on the button</label><input id="imp-abbr" type="text" maxlength="8" autocomplete="off"></div><div class="f"><label for="imp-name">Full name</label><input id="imp-name" type="text" autocomplete="off"></div></div>
+        <label class="row" style="gap:7px;color:var(--soft)"><input type="checkbox" id="imp-ok"> Our church is allowed to use and show this version</label>
+        <div class="row"><button type="button" class="b ok sm" id="imp-save" disabled>Add to my versions</button><button type="button" class="b sm" id="imp-cancel">Cancel</button></div>
+      </div>
+      <p class="help" id="imp-msg" role="status"></p>
+    </div>
   </div>
 </div></dialog>
 
@@ -816,6 +857,10 @@ body{background:transparent}
 <script src="/tools/vendor/qrcode.js"></script>
 <script src="/tools/appdl.js"></script>
 <script src="/tools/presenter-download.js"></script>
-<script src="/tools/ssapp.js"></script>
+<script src="/tools/second-screen-presenter/app/design-render.js"></script>
+<script src="/tools/second-screen-presenter/app/bible-import.js"></script>
+<script src="/tools/second-screen-presenter/app/ssapp.js"></script>
+<script src="/tools/second-screen-presenter/app/designer.js"></script>
+<script src="/tools/second-screen-presenter/app/extras.js"></script>
 </body>
 </html>

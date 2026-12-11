@@ -52,16 +52,35 @@
   body.fs #tip, body.idle #tip { opacity: 0; pointer-events: none; }
   #sound { position: absolute; inset: 0; z-index: 9; display: none; place-items: center; background: rgba(0,0,0,.55); }
   #sound.on { display: grid; }
+  .dz { position: absolute; inset: 0; }
+  .half .dz { position: absolute; inset: 0; }
+  .txt.two .inner { display: grid; grid-template-columns: 1fr 1fr; gap: 4vw; align-items: start; width: 100%; }
+  .txt.two .col { display: flex; flex-direction: column; gap: 2vh; min-width: 0; }
+  body[data-trans=slide] .layer { transform: translateX(6%); transition: opacity var(--fade, .5s) ease, transform var(--fade, .5s) ease; }
+  body[data-trans=zoom] .layer { transform: scale(1.06); transition: opacity var(--fade, .5s) ease, transform var(--fade, .5s) ease; }
+  body[data-trans] .layer.on { transform: none; }
+  #ov { position: absolute; inset: 0; z-index: 4; pointer-events: none; }
+  #ov .alert { position: absolute; left: 0; right: 0; padding: 1.6vh 4vw; font-weight: 700; font-size: clamp(18px, 4.2vh, 60px); text-align: center; opacity: 0; transition: opacity .4s; }
+  #ov .alert.on { opacity: 1; }
+  #ov .alert.top { top: 0; } #ov .alert.bottom { bottom: 0; }
+  #ov .lower { position: absolute; left: 5vw; bottom: 8vh; max-width: 70vw; padding: 1.8vh 2.4vw; border-left: .8vh solid var(--lc, #e8453c); background: rgba(10,10,14,.82); opacity: 0; transform: translateY(2vh); transition: opacity .45s, transform .45s; }
+  #ov .lower.on { opacity: 1; transform: none; }
+  #ov .lower b { display: block; font-size: clamp(18px, 4.6vh, 64px); line-height: 1.15; }
+  #ov .lower span { display: block; font-size: clamp(14px, 2.8vh, 38px); opacity: .85; margin-top: .6vh; }
+  #ov .lower.center { left: 50%; transform: translateX(-50%); text-align: center; border-left: 0; border-bottom: .8vh solid var(--lc, #e8453c); }
+  #ov .lower.center.on { transform: translateX(-50%); }
   #sound button { font: inherit; font-size: clamp(16px, 2vw, 24px); font-weight: 700; padding: 18px 30px; border-radius: 999px; border: 0; background: #e8453c; color: #fff; cursor: pointer; }
 </style>
 </head>
 <body>
 <div class="layer" id="la"></div>
 <div class="layer" id="lb"></div>
+<div id="ov"><div class="alert top" id="ov-alert"></div><div class="lower" id="ov-lower"><b></b><span></span></div></div>
 <div id="black"></div>
 <div id="wait"><div><div class="dot"></div><h1>Display ready</h1><p>Waiting for the presenter. Click anywhere to go full screen.</p></div></div>
 <div id="sound"><button type="button" id="soundBtn">Click once to turn on sound</button></div>
 <div id="tip">Click anywhere to go full screen</div>
+<script src="/tools/second-screen-presenter/app/design-render.js"></script>
 <script>
 (function () {
   'use strict';
@@ -116,6 +135,12 @@
     el.style.fontSize = (lo * sc) + 'px';
   }
 
+  function fitTwo(box) {
+    var cols = box.querySelectorAll('.main'), lo = 10, hi = 300, H = box.clientHeight * 0.8;
+    function ok() { for (var k = 0; k < cols.length; k++) { var c = cols[k].parentNode; if (c.scrollHeight > H || cols[k].scrollWidth > cols[k].clientWidth + 2) return false; } return true; }
+    for (var i = 0; i < 13; i++) { var mid = (lo + hi) / 2; [].forEach.call(cols, function (c) { c.style.fontSize = mid + 'px'; }); if (ok()) lo = mid; else hi = mid; }
+    [].forEach.call(cols, function (c) { c.style.fontSize = lo + 'px'; });
+  }
   var countdown = null, urlSink = [];
   function keepUrl(f) { var u = URL.createObjectURL(f); urlSink.push(u); return u; }
   /* camera, capture card and screen pictures arrive from the presenter over a local WebRTC link */
@@ -171,6 +196,17 @@
       var inner = document.createElement('div'); inner.className = 'inner';
       var mt = document.createElement('div'); mt.className = 'main'; mt.textContent = item.text || ''; inner.appendChild(mt);
       var rf = null; if (item.ref) { rf = document.createElement('div'); rf.className = 'ref'; rf.textContent = item.ref; inner.appendChild(rf); }
+      if (item.text2) {
+        /* two Bible versions side by side */
+        sb.classList.add('two'); inner.innerHTML = '';
+        [[item.text, item.ref], [item.text2, item.ref2]].forEach(function (c) {
+          var col = document.createElement('div'); col.className = 'col';
+          var a = document.createElement('div'); a.className = 'main'; a.textContent = c[0] || ''; col.appendChild(a);
+          if (c[1]) { var b = document.createElement('div'); b.className = 'ref'; b.textContent = c[1]; col.appendChild(b); }
+          inner.appendChild(col);
+        });
+        mt = inner.querySelector('.main'); rf = null;
+      }
       if (item.bg) {
         sb.classList.add('hasbg');
         var bl = document.createElement('div'); bl.className = 'bgl';
@@ -180,8 +216,11 @@
         sb.appendChild(bl);
       }
       sb.appendChild(inner); back.appendChild(sb);
-      applyTs(sb, inner, mt, rf, item.ts);
-      setTimeout(function () { fitText(sb); }, 30);
+      if (!item.text2) applyTs(sb, inner, mt, rf, item.ts);
+      setTimeout(function () { if (item.text2) fitTwo(sb); else fitText(sb); }, 30);
+    } else if (item.kind === 'design') {
+      var dz = document.createElement('div'); dz.className = 'dz'; back.appendChild(dz);
+      if (window.PDesign) window.PDesign.mount(dz, { w: item.w, h: item.h, page: item.page, end: item.end, endText: item.endText }, { urlFor: keepUrl });
     } else if (item.kind === 'camera' || item.kind === 'screen') {
       var cv = document.createElement('video'); cv.className = 'cam'; cv.muted = true; cv.autoplay = true; cv.playsInline = true;
       if (opts.fit === 'cover') cv.style.objectFit = 'cover';
@@ -233,7 +272,8 @@
 
   function show(item, opts, item2) {
     opts = opts || {};
-    document.documentElement.style.setProperty('--fade', opts.fade === false ? '0s' : '.5s');
+    document.documentElement.style.setProperty('--fade', opts.fade === false || opts.trans === 'none' ? '0s' : '.5s');
+    if (opts.trans === 'slide' || opts.trans === 'zoom') document.body.dataset.trans = opts.trans; else delete document.body.dataset.trans;
     document.getElementById('wait').style.display = 'none';
     var back = layers[1 - front], old = layers[front];
     clearLayer(back); urlSink = [];
@@ -322,7 +362,8 @@
     else if (m.type === 'black') { document.getElementById('black').classList.toggle('on', !!m.on); status(); }
     else if (m.type === 'control') control(m);
     else if (m.type === 'fit') { layers.forEach(function (L) { L.classList.toggle('fill', m.value === 'cover'); }); }
-    else if (m.type === 'clear') { layers.forEach(function (L) { clearLayer(L); L.classList.remove('on'); }); cur = null; media = null; frame = null; ytInfo = null; document.getElementById('wait').style.display = ''; status(); }
+    else if (m.type === 'clear') { layers.forEach(function (L) { clearLayer(L); L.classList.remove('on'); }); cur = null; media = null; frame = null; ytInfo = null; if (!m.quiet) document.getElementById('wait').style.display = ''; status(); }
+    else if (m.type === 'overlay') overlay(m);
     else if (m.type === 'ping') status();
     else if (m.type === 'tvfs') { document.body.classList.toggle('fs', !!m.on); status(); }
     else if (m.type === 'unmute') unlockSound();
@@ -332,6 +373,28 @@
       setTimeout(function () { w.querySelector('h1').textContent = 'Display ready'; if (cur) w.style.display = was || 'none'; }, 2500);
     }
   };
+
+  /* ---------- alerts and lower thirds over whatever is showing ---------- */
+  var alertT = null;
+  function overlay(m) {
+    var a = document.getElementById('ov-alert'), l = document.getElementById('ov-lower');
+    if ('alert' in m) {
+      clearTimeout(alertT);
+      var al = m.alert;
+      if (al && al.text) {
+        a.textContent = al.text; a.className = 'alert on ' + (al.pos === 'top' ? 'top' : 'bottom');
+        a.style.background = al.bg || '#e8453c'; a.style.color = al.color || '#fff';
+        if (al.until && al.until > Date.now()) alertT = setTimeout(function () { a.classList.remove('on'); }, al.until - Date.now());
+      } else a.classList.remove('on');
+    }
+    if ('lower' in m) {
+      var lo = m.lower;
+      if (lo && (lo.name || lo.title)) {
+        l.querySelector('b').textContent = lo.name || ''; l.querySelector('span').textContent = lo.title || ''; l.querySelector('span').style.display = lo.title ? '' : 'none';
+        l.style.setProperty('--lc', lo.accent || '#e8453c'); l.className = 'lower on' + (lo.center ? ' center' : '');
+      } else l.classList.remove('on');
+    }
+  }
 
   /* ---------- full screen, sound and cursor ---------- */
   function goFull() {
@@ -348,7 +411,7 @@
   var idle;
   function wake() { document.body.classList.remove('idle'); clearTimeout(idle); idle = setTimeout(function () { document.body.classList.add('idle'); }, 2500); }
   document.addEventListener('mousemove', wake); wake();
-  window.addEventListener('resize', function () { document.querySelectorAll('.layer.on .txt').forEach(function (t) { if (!t.querySelector('.digits')) fitText(t); }); });
+  window.addEventListener('resize', function () { document.querySelectorAll('.layer.on .txt').forEach(function (t) { if (t.classList.contains('two')) fitTwo(t); else if (!t.querySelector('.digits')) fitText(t); }); });
 
   send({ type: 'hello' });
   setInterval(function () { send({ type: 'beat', fs: !!document.fullscreenElement }); }, 2000);
