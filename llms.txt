@@ -25,7 +25,7 @@
 - [Invoice and receipt generator](https://evansademilua.vercel.app/tools/invoice-receipt-generator/): Make an invoice or a receipt in one tool: 18 invoice designs and 33 receipt designs, with PDF, PNG and print. No sign-up, no watermark.
 - [PDF converter](https://evansademilua.vercel.app/tools/pdf-converter/): Turn Word, Excel, PowerPoint, images and text into PDF, or PDF into JPG, Word, Excel and more. Merge, split and compress.
 - [Screen recorder](https://evansademilua.vercel.app/tools/screen-recorder/): Record your screen, a window or a tab with sound. Free in the browser, or install the Windows and Mac app to record any app. Saved on your computer.
-- [Games](https://evansademilua.vercel.app/tools/games/): Offline runner, Snake and Tic tac toe. Quick games that play in your browser, no install.
+- [Games](https://evansademilua.vercel.app/tools/games/): Ten quick games made for phones and computers: Snake, an offline runner, Tic-tac-toe and seven new ones. No install.
 - [Solutions](https://evansademilua.vercel.app/solutions.html): the kinds of systems he builds and what each one does for the owner
 - [CareTRAC case study](https://evansademilua.vercel.app/work/caretrac/): client portal for a construction company (FastAPI, React)
 - [Sky Team Ife case study](https://evansademilua.vercel.app/work/sky-team-ife/): operations dashboard (Vercel, Supabase)

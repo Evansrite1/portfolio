@@ -29,8 +29,8 @@ SECTIONS = '''<section class="block prose"><h2>About this game</h2>
 
 PAGE = dict(
     title='Offline Runner Game: Customize Your Runner, World and Speed',
-    desc='A jump-and-duck runner game you can customize: your runner, the world, speed, jump height, obstacles and coins. Free, works offline once loaded, saves your best distance.',
-    h1='Offline runner', app='Offline Runner Game', lead='The jump-and-duck runner, but you design it: your runner, the world, the speed, the jump and the obstacles.',
+    desc='A jump-and-duck runner game you can customize: your runner, the world, speed, jump height and obstacles. Tap the left side to jump and the right side to duck. Free, full screen on phones, works offline once loaded.',
+    h1='Offline runner', app='Offline Runner Game', lead='Tap the left side to jump, the right side to duck. Design your runner, the world and the speed.',
     tool=TOOL, vendor=[], own=['runner.js'], module=[], css=['games.css'], sections=SECTIONS,
     faq=[('Is this the Chrome dinosaur game?', 'No. It is an original game in the same spirit, drawn with simple shapes, and it has settings the browser game does not have.'),
          ('How do I play on a phone?', 'Tap the game to jump and hold the Hold to duck button to duck.'),

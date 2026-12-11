@@ -22,9 +22,9 @@ SECTIONS = '''<section class="block prose"><h2>How to play Snake</h2>
 <p>Pick a speed from Slow to Insane, a board from Small to Large, a world and your own snake colour. Fill the whole board and you win.</p></section>'''
 
 PAGE = dict(
-    title='Snake Game Online: Free, Customizable, Works on Phone',
-    desc='Play the classic snake game free in your browser. Four speeds, three board sizes, walls or wrap-around, your own colours and a saved high score. Arrow keys, WASD or swipe.',
-    h1='Snake', app='Snake Game', lead='The classic snake game. Choose the speed, the board, the walls and your own colour. Your best score is saved.',
+    title='Snake Game Online: Free, Smooth, Made for Phones',
+    desc='Play snake free in your browser, made for phones: swipe, an on-screen joystick or a d-pad, smooth movement, full screen play and a saved best score. Arrow keys or WASD on a computer.',
+    h1='Snake', app='Snake Game', lead='Swipe, use the joystick or the arrow keys. Smooth, full screen on your phone, and your best score is saved.',
     tool=TOOL, vendor=[], own=['snake-core.js', 'snake.js'], module=[], css=['games.css'], sections=SECTIONS,
     faq=[('How do I control the snake?', 'Arrow keys or W A S D on a keyboard. On a phone, swipe on the board or use the buttons under it.'),
          ('What does Wrap around do?', 'The snake comes out on the opposite side of the board instead of crashing into the wall.'),

@@ -31,7 +31,7 @@ PAGE = dict(
     title='Tic-Tac-Toe Online: Play the Computer (Easy, Hard, Very Hard) or a Friend',
     desc='Play tic-tac-toe free in your browser. Choose easy, hard or very hard against the computer, or play a friend on the same screen. No sign-up.',
     h1='Tic-tac-toe', app='Tic-Tac-Toe',
-    lead='Play the computer on easy, hard or very hard, or play a friend on the same screen. The very hard level never loses.',
+    lead='Play the computer on easy, hard or unbeatable, or a friend on the same screen.',
     tool=TOOL, vendor=[], own=['ttt-ai.js', 'ttt.js'], module=[], css=['games.css'], sections=SECTIONS,
     faq=[('Can I beat the very hard level?', 'No. Very hard checks every possible game, so the best result you can get is a draw.'),
          ('What is the difference between hard and very hard?', 'Hard always wins when it can and always blocks you, but it only looks one move ahead, so a fork can beat it. Very hard looks at the whole game.'),

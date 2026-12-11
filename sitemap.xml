@@ -36,7 +36,32 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://evansademilua.vercel.app/tools/glyph-pairs/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://evansademilua.vercel.app/tools/hue-rush/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://evansademilua.vercel.app/tools/invoice-receipt-generator/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://evansademilua.vercel.app/tools/lantern-glide/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://evansademilua.vercel.app/tools/lumen-maze/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://evansademilua.vercel.app/tools/nova-merge/</loc>
     <lastmod>2026-12-11</lastmod>
     <priority>0.8</priority>
   </url>
@@ -47,6 +72,11 @@
   </url>
   <url>
     <loc>https://evansademilua.vercel.app/tools/pdf-converter/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://evansademilua.vercel.app/tools/prism-breaker/</loc>
     <lastmod>2026-12-11</lastmod>
     <priority>0.8</priority>
   </url>
@@ -72,6 +102,11 @@
   </url>
   <url>
     <loc>https://evansademilua.vercel.app/tools/send-app/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://evansademilua.vercel.app/tools/skyline-stack/</loc>
     <lastmod>2026-12-11</lastmod>
     <priority>0.8</priority>
   </url>

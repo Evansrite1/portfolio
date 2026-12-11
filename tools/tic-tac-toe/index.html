@@ -30,6 +30,7 @@
 <script src="/js/theme.js"></script>
 <link rel="stylesheet" href="/tools/css/games.css">
 <link rel="stylesheet" href="/tools/css/skin.css">
+<link rel="stylesheet" href="/tools/games/kit.css">
 </head>
 <body data-tool="tic-tac-toe">
 <a class="skip" href="#main">Skip to the tool</a>
@@ -38,7 +39,7 @@
 <div class="wrap">
 <section class="hero-t center">
   <h1>Tic-tac-toe</h1>
-  <p class="lead">Play the computer on easy, hard or very hard, or play a friend on the same screen. The very hard level never loses.</p>
+  <p class="lead">Play the computer on easy, hard or unbeatable, or a friend on the same screen.</p>
 </section>
 <div class="tool" id="ttt"><div class="card"><div class="gm-stats"><div><b id="ttt-w">0</b><span id="ttt-wl">You</span></div><div><b id="ttt-d">0</b><span>Draws</span></div><div><b id="ttt-l">0</b><span id="ttt-ll">Computer</span></div></div><p class="gm-msg" id="ttt-status" role="status" aria-live="polite"></p><div class="ttt-grid" id="ttt-grid" role="group" aria-label="Tic-tac-toe board"></div><div class="btns" style="margin-top:16px;justify-content:center"><button type="button" class="btn primary" id="ttt-new">New game</button><button type="button" class="btn" id="ttt-reset">Reset the score</button></div></div><div class="card gm-card"><h2 style="margin:0 0 6px;font-size:1.1rem">Settings</h2><span class="gm-label">Play against</span><div class="seg-row" id="ttt-mode" role="group" aria-label="Play against"><button type="button" class="chip" data-v="cpu" aria-pressed="false">The computer</button><button type="button" class="chip" data-v="two" aria-pressed="false">A friend</button></div><div id="ttt-cpuopts"><span class="gm-label">How smart is the computer?</span><div class="seg-row" id="ttt-level" role="group" aria-label="How smart is the computer?"><button type="button" class="chip" data-v="easy" aria-pressed="false">Easy</button><button type="button" class="chip" data-v="hard" aria-pressed="false">Hard</button><button type="button" class="chip" data-v="veryhard" aria-pressed="false">Very hard</button></div><span class="gm-label">You play</span><div class="seg-row" id="ttt-me" role="group" aria-label="You play"><button type="button" class="chip" data-v="X" aria-pressed="false">X</button><button type="button" class="chip" data-v="O" aria-pressed="false">O</button></div><span class="gm-label">Who goes first?</span><div class="seg-row" id="ttt-first" role="group" aria-label="Who goes first?"><button type="button" class="chip" data-v="me" aria-pressed="false">Me</button><button type="button" class="chip" data-v="cpu" aria-pressed="false">Computer</button><button type="button" class="chip" data-v="alt" aria-pressed="false">Take turns</button></div></div><p class="help">Easy plays mostly at random. Hard always takes a win and always blocks yours, but a clever fork can beat it. Very hard looks at every possible game to the end, so the best you can do against it is a draw.</p></div></div>
 
@@ -65,5 +66,7 @@
 <div id="print-sheet" aria-hidden="true"></div>
 <script src="/tools/ttt-ai.js" defer></script>
 <script src="/tools/ttt.js" defer></script>
+
+<script src="/tools/games/kit.js" defer></script>
 </body>
 </html>

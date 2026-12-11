@@ -1,0 +1,25 @@
+/* The games page: one card per game, with art drawn in SVG. */
+.gh { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; margin: 6px 0 40px; }
+.gh-c { --c: var(--a); position: relative; display: flex; flex-direction: column; border-radius: 24px; overflow: hidden; text-decoration: none; color: var(--ink); background: var(--raised); border: 1px solid color-mix(in srgb, var(--line) 75%, var(--c)); box-shadow: 0 24px 50px -40px color-mix(in srgb, var(--c) 70%, rgba(0,0,0,.6)); transition: transform .35s cubic-bezier(.2,.7,.2,1), border-color .3s, box-shadow .35s; -webkit-tap-highlight-color: transparent; }
+.gh-c:hover, .gh-c:focus-visible { transform: translateY(-5px); border-color: var(--c); box-shadow: 0 30px 60px -34px color-mix(in srgb, var(--c) 80%, rgba(0,0,0,.6)); }
+.gh-c:active { transform: scale(.985); }
+.gh-art { position: relative; aspect-ratio: 16 / 9; background: radial-gradient(120% 100% at 50% 0%, color-mix(in srgb, var(--c) 26%, var(--raised)), color-mix(in srgb, var(--c) 6%, var(--paper)) 75%); border-bottom: 1px solid color-mix(in srgb, var(--line) 70%, var(--c)); overflow: hidden; }
+.gh-art svg { position: absolute; inset: 0; width: 100%; height: 100%; transition: transform .6s cubic-bezier(.2,.7,.2,1); }
+.gh-c:hover .gh-art svg { transform: scale(1.06); }
+.gh-tx { display: flex; flex-direction: column; gap: 6px; padding: 16px 18px 18px; flex: 1; }
+.gh-tx small { font: 600 .64rem/1 var(--mono); letter-spacing: .18em; text-transform: uppercase; color: color-mix(in srgb, var(--c) 65%, var(--ink)); }
+.gh-tx b { font-size: 1.28rem; font-weight: 800; letter-spacing: -.03em; line-height: 1.1; }
+.gh-tx span:not(.gh-go) { color: var(--soft); font-size: .9rem; line-height: 1.45; }
+.gh-go { margin-top: auto; padding-top: 10px; display: inline-flex; align-items: center; gap: 6px; font-weight: 700; font-size: .88rem; color: color-mix(in srgb, var(--c) 70%, var(--ink)); }
+.gh-go::after { content: ''; width: 7px; height: 7px; border-top: 2px solid currentColor; border-right: 2px solid currentColor; transform: rotate(45deg); transition: transform .25s; }
+.gh-c:hover .gh-go::after { transform: translateX(4px) rotate(45deg); }
+@media (max-width: 560px) {
+  .gh { grid-template-columns: 1fr 1fr; gap: 10px; }
+  .gh-c { border-radius: 18px; }
+  .gh-tx { padding: 11px 12px 13px; gap: 4px; }
+  .gh-tx b { font-size: 1.02rem; }
+  .gh-tx span:not(.gh-go) { font-size: .78rem; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+  .gh-tx .gh-go { display: none; }
+}
+@media (prefers-reduced-motion: reduce) { .gh-c, .gh-art svg { transition: none; } }
+html, body { overflow-x: clip; }

@@ -459,6 +459,9 @@ def build_page(slug, p):
          FOOTER.replace('Your data stays in your browser.', 'Your files are never uploaded.') if p.get('minimal') else FOOTER, scripts(p['vendor'], p['own'] + (['keys.js'] if slug in KEYS_PAGES else []), p.get('module', ())))
     extra = ''.join('<link rel="stylesheet" href="/tools/css/%s">\n' % c for c in p.get('css', ()))
     extra += '<link rel="stylesheet" href="/tools/css/skin.css">\n'
+    if slug in GAMES:  # the shared touch kit: full screen, joystick, swipe and tap zones
+        extra += '<link rel="stylesheet" href="/tools/games/kit.css">\n'
+        body += '\n<script src="/tools/games/kit.js" defer></script>\n'
     out = (h + body).replace('</head>', extra + '</head>', 1).replace('<body>', '<body data-tool="%s">' % slug, 1) + '</body>\n</html>\n'
     if slug in PRIVATE:
         out = __import__('re').sub(r'<meta name="robots" content="[^"]*">', '<meta name="robots" content="noindex, nofollow">', out, 1)
@@ -653,7 +656,7 @@ REMOVED = ('choir-assistant', 'crypto-prices', 'business-card', 'color-picker', 
 PRIVATE = ('large-lead-finder', 'ig-outreach', 'mailer')
 # The three games share one page, /tools/games/, instead of three tiles.
 GAMES = ('offline-runner', 'snake', 'tic-tac-toe')
-GAMES_CARD = ('games', 'Games', 'Games', 'Offline runner, Snake and Tic tac toe. Quick games that play in your browser, no install.', 'Games')
+GAMES_CARD = ('games', 'Games', 'Games', 'Ten quick games made for phones and computers: Snake, an offline runner, Tic-tac-toe and seven new ones. No install.', 'Games')
 
 def trim_cards():
     names = {c[0]: c for c in CARDS}
@@ -666,25 +669,25 @@ def trim_cards():
 
 def build_games(names):
     url = SITE + '/tools/games/'
-    title = 'Games by Evans Large: Offline Runner, Snake and Tic Tac Toe'
-    desc = 'Three quick games that play in your browser on a phone or a computer: an offline runner, Snake and Tic tac toe. No install, no account.'
+    title = 'Games by Evans Large: 10 Free Browser Games for Phone and Computer'
+    desc = 'Ten quick games that play in your browser on a phone or a computer: Snake, an offline runner, Tic-tac-toe, Nova Merge, Skyline Stack, Glyph Pairs, Prism Breaker, Lantern Glide, Hue Rush and Lumen Maze. No install, no account.'
     nodes = [
         {'@type': 'CollectionPage', '@id': url + '#page', 'url': url, 'name': title, 'description': desc, 'isPartOf': {'@id': SITE + '/#website'}, 'author': {'@id': SITE + '/#person'}},
         {'@type': 'BreadcrumbList', 'itemListElement': [{'@type': 'ListItem', 'position': 1, 'name': 'Home', 'item': SITE + '/'}, {'@type': 'ListItem', 'position': 2, 'name': 'Tools', 'item': SITE + '/tools/'}, {'@type': 'ListItem', 'position': 3, 'name': 'Games', 'item': url}]},
     ]
-    tiles = ''.join('<a class="tile" href="/tools/%s/"><b>%s</b><span>%s</span></a>' % (g, e(names[g][2]), e(names[g][3])) for g in GAMES if g in names)
+    tiles = open(os.path.join(ROOT, 'tools_new', '_parts', 'games_hub.html'), encoding='utf-8').read()  # the ten game cards with their art
     body = header() + '''
 <main id="main">
 <div class="wrap">
 <section class="hero-t center">
   <h1>Games</h1>
-  <p class="lead">Three quick games that play in your browser, on a phone or a computer. Pick one and start.</p>
+  <p class="lead">Ten quick games that play in your browser, made for phones and computers. Pick one and start. No install, no account.</p>
 </section>
-<section class="block"><div class="tl-grid tl-tiles">%s</div></section>
+%s
 </div>
 </main>
 %s''' % (tiles, FOOTER)
-    page = (head(title, desc, '/tools/games/', nodes, [], []) + body).replace('</head>', '<link rel="stylesheet" href="/tools/css/skin.css">\n</head>', 1).replace('<body>', '<body data-tool="games">', 1)
+    page = (head(title, desc, '/tools/games/', nodes, [], []) + body).replace('</head>', '<link rel="stylesheet" href="/tools/css/skin.css">\n<link rel="stylesheet" href="/tools/games/hub.css">\n</head>', 1).replace('<body>', '<body data-tool="games">', 1)
     d = os.path.join(ROOT, 'tools', 'games')
     os.makedirs(d, exist_ok=True)
     open(os.path.join(d, 'index.html'), 'w', encoding='utf-8', newline='\n').write(page + '\n</body>\n</html>\n')
