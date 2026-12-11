@@ -354,6 +354,81 @@
       "source": "/work/billionaire-club/",
       "destination": "/work/",
       "permanent": true
+    },
+    {
+      "source": "/tools/remove-background",
+      "destination": "/tools/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/remove-background/",
+      "destination": "/tools/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/remove-background/:path*",
+      "destination": "/tools/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/currency-calculator",
+      "destination": "/tools/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/currency-calculator/",
+      "destination": "/tools/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/currency-calculator/:path*",
+      "destination": "/tools/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/watermark-maker",
+      "destination": "/tools/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/watermark-maker/",
+      "destination": "/tools/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/watermark-maker/:path*",
+      "destination": "/tools/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/weather",
+      "destination": "/tools/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/weather/",
+      "destination": "/tools/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/weather/:path*",
+      "destination": "/tools/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/qr-code-scanner",
+      "destination": "/tools/qr-code-generator/#scan",
+      "permanent": true
+    },
+    {
+      "source": "/tools/qr-code-scanner/",
+      "destination": "/tools/qr-code-generator/#scan",
+      "permanent": true
+    },
+    {
+      "source": "/tools/qr-code-scanner/:path*",
+      "destination": "/tools/qr-code-generator/#scan",
+      "permanent": true
     }
   ],
   "rewrites": [

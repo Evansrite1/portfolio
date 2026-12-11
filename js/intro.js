@@ -85,30 +85,40 @@
     [6.6, function (s) { brass([48, 55, 60, 64, 67], s, 3.2, 0.14); }],
   ];
 
-  function play() {
-    if (playing || done) return;
+  function schedule() {
+    // the score starts once the audio is really running, wherever the intro has got to
+    if (playing || done || !ac || ac.state !== 'running') return;
     playing = true;
     try {
-      if (!setup()) return;
-      if (ac.state === 'suspended') ac.resume();
       var now = (performance.now() - START) / 1000, t0 = ac.currentTime + 0.03;
       SCORE.forEach(function (ev) { var when = ev[0] - now; if (when > -0.3) ev[1](t0 + Math.max(0, when)); });
       master.gain.setValueAtTime(0.85, t0 + Math.max(0, 9 - now)); master.gain.linearRampToValueAtTime(0.0001, t0 + Math.max(0.5, 12.5 - now));
       if (sndBtn) sndBtn.hidden = true;
+      stopListening();
     } catch (e) {}
   }
 
-  function tryNow() {
-    // works when the browser allows it (for example a returning visitor it trusts); otherwise wait for the first gesture
+  function play() {
+    if (playing || done) return;
     try {
-      var AC = window.AudioContext || window.webkitAudioContext; if (!AC) return;
-      var probe = new AC(); var ok = probe.state === 'running'; probe.close();
-      if (ok) play();
+      if (!ac && !setup()) return;
+      if (ac.state === 'running') { schedule(); return; }
+      var p = ac.resume();
+      if (p && p.then) p.then(schedule, function () {}); else schedule();
     } catch (e) {}
   }
-  var GESTURES = ['pointerdown', 'keydown', 'touchstart', 'wheel'];
-  function onGesture() { GESTURES.forEach(function (g) { window.removeEventListener(g, onGesture, true); }); play(); }
-  GESTURES.forEach(function (g) { window.addEventListener(g, onGesture, true); });
+
+  /* Only these count as permission to play sound in browsers. Scrolling with the wheel and the first touch of a
+     finger do not, so listening for them used up the one chance and left the intro silent. We keep listening
+     until the sound is really running. */
+  var GESTURES = ['pointerdown', 'pointerup', 'mousedown', 'keydown', 'touchend', 'click'];
+  function stopListening() { GESTURES.forEach(function (g) { window.removeEventListener(g, play, true); }); }
+  GESTURES.forEach(function (g) { window.addEventListener(g, play, true); });
+
+  function tryNow() {
+    // a browser that already trusts the visitor lets the music start with no gesture
+    try { if (setup() && ac.state === 'running') schedule(); } catch (e) {}
+  }
 
   /* ------------------------------------------------------------ the words and the photo */
   function show(n) { lines.forEach(function (l, i) { if (i === n) l.classList.add('on'); else if (l.classList.contains('on')) { l.classList.remove('on'); l.classList.add('off'); } }); }
@@ -116,7 +126,7 @@
   function end(fast) {
     if (done) return; done = true;
     timers.forEach(clearTimeout);
-    GESTURES.forEach(function (g) { window.removeEventListener(g, onGesture, true); });
+    stopListening();
     try { sessionStorage.setItem('imp', '1'); } catch (e) {}
     if (fast && ac && master) { var n = ac.currentTime; master.gain.cancelScheduledValues(n); master.gain.setValueAtTime(master.gain.value, n); master.gain.linearRampToValueAtTime(0.0001, n + 0.4); }
     el.classList.add('out');

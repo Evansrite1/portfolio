@@ -261,17 +261,17 @@ def faq_html(items):
     return '<section class="block prose faq"><h2>Frequently asked questions</h2>' + ''.join('<details><summary>%s</summary><p>%s</p></details>' % (e(q), a) for q, a in items) + '</section>'
 
 def related_html(slugs):
-    return '<section class="block prose"><h2>More tools and apps</h2><ul class="related">' + ''.join('<li><a href="/tools/%s/">%s</a></li>' % (s, e(NAMES[s])) for s in slugs if s in NAMES) + '<li><a href="/tools/">All tools</a></li></ul></section>'
+    return '<section class="block prose"><h2>More tools and apps</h2><ul class="related">' + ''.join('<li><a href="/tools/%s/">%s</a></li>' % (s, e(NAMES[s])) for s in slugs if s in NAMES and s not in REMOVED + MERGED) + '<li><a href="/tools/">All tools</a></li></ul></section>'
 
 PAGES = {}
 
 PAGES['qr-code-generator'] = dict(
     title='Free QR Code Generator: No Sign-Up, Never Expires',
     desc='Create a free QR code for a link, text, WiFi, WhatsApp, email, phone, SMS, location or contact card. Add your logo, choose colors, download PNG or SVG. No sign-up, no expiry.',
-    h1='QR code generator', app='Free QR Code Generator',
+    h1='QR code generator and scanner', app='Free QR Code Generator and Scanner',
     lead='Make a QR code for a link, text, WiFi, WhatsApp, email, phone number, SMS, location or contact card. Choose your colors and shape, add your logo, then download a sharp PNG or SVG. No sign-up, no watermark and no expiry.',
     pills=['No sign-up', 'No watermark', 'Never expires', 'Runs in your browser'],
-    tool=qr_tool(['url', 'text', 'email', 'phone', 'sms', 'whatsapp', 'wifi', 'vcard', 'geo'], 'url'), vendor=['qrcode.js'], own=['bgremove.js', 'qr.js'],
+    tool='<nav class="qr-modes" aria-label="QR tools"><a href="#make" class="on">Make a code</a><a href="#scan">Scan a code</a></nav><div id="make">' + qr_tool(['url', 'text', 'email', 'phone', 'sms', 'whatsapp', 'wifi', 'vcard', 'geo'], 'url') + '</div><div id="scan" class="qr-scan-part"><h2 class="qr-scan-h">Scan a QR code</h2><p class="qr-scan-p">Read a code from a photo, a screenshot or your camera. Nothing is uploaded.</p>' + SCAN_TOOL + '</div>', vendor=['qrcode.js', 'jsQR.js'], own=['bgremove.js', 'qr.js', 'scanner.js'],
     sections='''
 <section class="block prose"><h2>How to create a QR code</h2>
 <ol>
@@ -313,7 +313,7 @@ PAGES['qr-code-generator'] = dict(
         ('Is my data private?', 'Yes. The code is generated in your browser. Nothing you type is uploaded or stored by this site.'),
         ('Can I track how many people scan my code?', 'Not with a static code. If you need scan counts, point the code to a link that you control, add tracking parameters to it, and read the results in your analytics tool.'),
     ],
-    related=['remove-background', 'barcode-generator', 'wifi-qr-code-generator', 'whatsapp-link-generator', 'vcard-qr-code-generator', 'qr-code-scanner'])
+    related=['barcode-generator', 'vcard-qr-code-generator', 'pdf-converter', 'invoice-receipt-generator'])
 
 PAGES['wifi-qr-code-generator'] = dict(
     title='WiFi QR Code Generator: Share Your Password With a Scan',
@@ -613,6 +613,7 @@ def build_hub():
 <section class="hero-t center">
   <h1>Tools by Evans Large</h1>
   <p class="lead">Apps and tools I built to get real work done, fast. Start with the Presenter, then explore the rest.</p>
+  <nav class="hub-links" aria-label="Back to the main site"><a href="/">Home</a><a href="/work/">Previous works</a><a href="/blog/">Blog</a><a href="/tools/games/">Games</a><a href="/#book" class="go">Book a free call</a></nav>
 </section>
 <section class="block" id="tl">%s<div class="ap-grid" id="tl-grid">%s</div><p class="help" id="tl-none" hidden>No tool matches that. Try another word.</p></section>
 </div>
@@ -629,7 +630,7 @@ def update_seo_lists():
     i = [p[0] for p in pages].index('/solutions.html') + 1
     import os
     top = ('qr-code-generator', 'remove-background', 'video-tools', 'video-editor')
-    slugs = sorted(d for d in os.listdir(os.path.join(ROOT, 'tools')) if os.path.isfile(os.path.join(ROOT, 'tools', d, 'index.html')) and d not in ('church-presenter', 'am', 'css', 'vendor') + REMOVED + PRIVATE)
+    slugs = sorted(d for d in os.listdir(os.path.join(ROOT, 'tools')) if os.path.isfile(os.path.join(ROOT, 'tools', d, 'index.html')) and d not in ('church-presenter', 'am', 'css', 'vendor') + REMOVED + PRIVATE + MERGED)
     tool_pages = [('/tools/', '0.9')] + [('/tools/%s/' % d, '0.9' if d in top else '0.8') for d in slugs]
     tool_pages += [('/tools/%s/' % d, '0.6') for d in sorted(PAGES) if '/' in d and d.split('/')[0] not in REMOVED + PRIVATE]
     make_seo.PUBLIC_PAGES = pages[:i] + tool_pages + pages[i:]
@@ -640,14 +641,14 @@ def update_seo_lists():
     make_seo.LLMS = make_seo.LLMS[:old_start] + '\n'.join(lines) + '\n' + make_seo.LLMS[old_end:]
     make_seo.write_static()
 
-# These tools were merged into the QR code generator (use ?type=wifi or ?type=whatsapp there). Keep them from coming back.
-MERGED = ('wifi-qr-code-generator', 'whatsapp-link-generator', 'video-compressor', 'video-converter', 'video-trimmer', 'invoice-generator', 'receipt-generator')
+# These tools were merged into the QR code generator (use ?type=wifi or ?type=whatsapp there; the scanner is its #scan part). Keep them from coming back.
+MERGED = ('wifi-qr-code-generator', 'whatsapp-link-generator', 'video-compressor', 'video-converter', 'video-trimmer', 'invoice-generator', 'receipt-generator', 'qr-code-scanner')
 CARDS[:] = [c for c in CARDS if c[0] not in MERGED]
 for _k in MERGED:
     PAGES.pop(_k, None)
 
 # Taken off the site (Dec 2026). Their folders stay on disk but are not deployed (.vercelignore); old links redirect to /tools/.
-REMOVED = ('choir-assistant', 'crypto-prices', 'business-card', 'color-picker', 'image-converter')
+REMOVED = ('choir-assistant', 'crypto-prices', 'business-card', 'color-picker', 'image-converter', 'remove-background', 'currency-calculator', 'watermark-maker', 'weather')
 # Private: the pages still build and work by direct link, but they are not listed, not in the sitemap and not indexed.
 PRIVATE = ('large-lead-finder', 'ig-outreach', 'mailer')
 # The three games share one page, /tools/games/, instead of three tiles.
@@ -658,8 +659,9 @@ def trim_cards():
     names = {c[0]: c for c in CARDS}
     CARDS[:] = [c for c in CARDS if c[0] not in REMOVED + PRIVATE + GAMES]
     CARDS.append(GAMES_CARD)
-    for k in REMOVED:
-        PAGES.pop(k, None)
+    for k in list(PAGES):
+        if k.split('/')[0] in REMOVED + MERGED:
+            PAGES.pop(k, None)
     return names
 
 def build_games(names):
