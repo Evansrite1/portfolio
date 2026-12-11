@@ -47,6 +47,7 @@ const checker = createChecker({ ports: PORTS, store, discoveryOk: () => discover
 let session_ = null;            /* the receive session: { host, port, token, offer, dest, abort, running } */
 let blockerId = null;
 
+function announce() { if (share.active) discovery.setAnnounce({ name: myName, platform: process.platform, port: share.port, files: share.files.size, bytes: share.total() }); }
 const send = (ch, data) => { if (win && !win.isDestroyed()) win.webContents.send(ch, data); };
 function keepAwake(on) {                       /* the computer must not sleep in the middle of a transfer */
   if (on && blockerId === null) blockerId = powerSaveBlocker.start('prevent-app-suspension');
@@ -63,13 +64,14 @@ const H = {
   },
 
   async 'files:pick'(kind) {
-    if (share.active) throw new Error('Stop sharing before changing the files.');
     const r = await dialog.showOpenDialog(win, {
       title: kind === 'folder' ? 'Choose a folder to send' : 'Choose files to send',
       properties: kind === 'folder' ? ['openDirectory', 'multiSelections'] : ['openFile', 'multiSelections']
     });
     if (r.canceled || !r.filePaths.length) return { added: 0, skipped: 0, files: share.list() };
-    return share.addPaths(r.filePaths);
+    const res = await share.addPaths(r.filePaths);
+    if (share.active) announce();
+    return res;
   },
   async 'files:add'(paths) {
     if (!Array.isArray(paths) || paths.length > 5000 || !paths.every((p) => isStr(p, 4096))) throw new Error('Those files could not be added.');
@@ -78,14 +80,18 @@ const H = {
   async 'files:remove'(id) { if (!isStr(id, 20)) throw new Error('Bad request'); share.remove(id); return share.list(); },
   async 'files:clear'() { share.clear(); return share.list(); },
 
-  async 'share:start'() {
-    const info = await share.start({ port: PORTS.tcp });
+  /* phone: true also lets a phone or tablet send files to this computer (saved in the receive folder). */
+  async 'share:start'(opts) {
+    const phone = !!(opts && opts.phone);
+    const info = await share.start({ port: PORTS.tcp, acceptUploads: phone, uploadDir: defaultDest() });
     const addrs = lanAddresses();
-    const links = addrs.map((a) => ({ ip: a.ip, name: a.name, url: 'http://' + a.ip + ':' + info.port + '/?t=' + info.token }));
-    discovery.setAnnounce({ name: myName, platform: process.platform, port: info.port, files: share.files.size, bytes: share.total() });
+    /* The same link opens the app on another computer, or the File Share page in a phone browser. */
+    const links = addrs.map((a) => ({ ip: a.ip, name: a.name, url: 'http://' + a.ip + ':' + info.port + '/?t=' + info.token, address: 'http://' + a.ip + ':' + info.port }));
+    announce();
     keepAwake(true);
-    return { code: info.code, port: info.port, expiresAt: info.expiresAt, links, files: share.list() };
+    return { code: info.code, port: info.port, expiresAt: info.expiresAt, links, files: share.list(), uploads: info.uploads, dest: defaultDest() };
   },
+  async 'shell:open-received'() { const d = defaultDest(); fs.mkdirSync(d, { recursive: true }); const e = await shell.openPath(d); return e || null; },
   async 'share:stop'() { share.stop(); return true; },
 
   async 'net:check'() { return checker.check(); },
@@ -201,6 +207,9 @@ for (const [ch, fn] of Object.entries(H)) {
 /* ------------------------------------------------------------------ events to the screen */
 share.on('progress', (sent) => send('share:progress', { sent }));
 share.on('hashed', (h) => send('share:hashed', h));
+share.on('files', (files) => send('share:files', { files }));
+share.on('uploads', (list) => send('share:uploads', { list }));
+share.on('uploaded', (u) => send('share:uploaded', u));
 share.on('client', (ip) => send('share:client', { ip }));
 share.on('paired', (ip) => send('share:paired', { ip }));
 share.on('wrong-code', (w) => send('share:wrong-code', w));

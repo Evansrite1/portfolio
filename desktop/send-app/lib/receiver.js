@@ -5,11 +5,18 @@ const http = require('http');
 const fs = require('fs');
 const path = require('path');
 const crypto = require('crypto');
-const { safeJoin, uniquePath } = require('./safe');
+const { safeJoin } = require('./safe');
+const { BlockWriter, Hasher } = require('./fastio');
 
-function request(host, port, method, p, { body, headers, signal, timeout = 30000 } = {}) {
+/* How many files travel at the same time. Several streams hide the per-file start-up time (many small
+   photos) and keep a Wi-Fi link busy; more than this mostly makes the disk jump around. */
+const PARALLEL = 4;
+/* One keep-alive connection pool per receive, so files and checks reuse open connections. */
+function makeAgent() { return new http.Agent({ keepAlive: true, maxSockets: PARALLEL + 2, keepAliveMsecs: 10000 }); }
+
+function request(host, port, method, p, { body, headers, signal, timeout = 30000, agent } = {}) {
   return new Promise((resolve, reject) => {
-    const req = http.request({ host, port, method, path: p, headers: Object.assign({ Connection: 'close' }, headers || {}), agent: false }, resolve);
+    const req = http.request({ host, port, method, path: p, headers: Object.assign(agent ? {} : { Connection: 'close' }, headers || {}), agent: agent || false }, (res) => { if (res.socket) res.socket.setNoDelay(true); resolve(res); });
     req.setTimeout(timeout, () => req.destroy(Object.assign(new Error('The other computer stopped answering'), { code: 'ETIMEDOUT' })));
     req.on('error', reject);
     if (signal) {
@@ -82,20 +89,30 @@ async function getOffer(host, port, token, opts = {}) {
 
 async function getHash(host, port, token, id, opts = {}) {
   const deadline = Date.now() + (opts.waitMs == null ? 20 * 60 * 1000 : opts.waitMs);
+  let wait = 100;
   for (;;) {
     if (opts.signal && opts.signal.aborted) throw Object.assign(new Error('Cancelled'), { code: 'ABORT' });
-    const res = await request(host, port, 'GET', '/api/hash/' + id + '?t=' + encodeURIComponent(token), { signal: opts.signal });
+    const res = await request(host, port, 'GET', '/api/hash/' + id + '?t=' + encodeURIComponent(token) + '&wait=1', { signal: opts.signal, agent: opts.agent });
     const j = await readJson(res);
     if (res.statusCode === 409) throw Object.assign(new Error('The file changed on the sender\'s computer while it was being shared.'), { code: 'CHANGED' });
     if (res.statusCode !== 200) throw new Error('Could not get the safety check (' + res.statusCode + ')');
     if (j.ready && /^[0-9a-f]{64}$/.test(j.sha256)) return j.sha256;
     if (Date.now() > deadline) throw new Error('The sender is still checking this file. Try again in a moment.');
-    await new Promise((r) => setTimeout(r, 700));
+    await new Promise((r) => setTimeout(r, wait));
+    wait = Math.min(1000, wait * 2);
   }
 }
 
-/* Download one file into `finalPath` (via finalPath + ".part"), resuming and retrying on a bad network. */
-async function downloadOne({ host, port, token, file, finalPath, onBytes, onStatus, signal, retries = 6 }) {
+/* Hash the first `upTo` bytes of a file already on disk (used when a download resumes). */
+function hashExisting(file, upTo, hash) {
+  if (upTo <= 0) return Promise.resolve();
+  return new Promise((resolve, reject) => fs.createReadStream(file, { end: upTo - 1, highWaterMark: 4 * 1024 * 1024 }).on('data', (c) => hash.update(c)).on('error', reject).on('end', resolve));
+}
+
+/* Download one file into `finalPath` (via finalPath + ".part"), resuming and retrying on a bad network.
+   Bytes go from the socket into large disk blocks (lib/fastio.js) and through the SHA-256 at the same time,
+   so nothing is read twice and the whole file is never held in memory. */
+async function downloadOne({ host, port, token, file, finalPath, onBytes, onStatus, signal, retries = 6, agent }) {
   const part = finalPath + '.part';
   await fs.promises.mkdir(path.dirname(finalPath), { recursive: true });
   let attempt = 0, restarted = false;
@@ -104,16 +121,12 @@ async function downloadOne({ host, port, token, file, finalPath, onBytes, onStat
     let offset = 0;
     try { offset = (await fs.promises.stat(part)).size; } catch (e) { offset = 0; }
     if (offset > file.size) { await fs.promises.rm(part, { force: true }); offset = 0; }
-    const hash = crypto.createHash('sha256');
-    if (offset > 0 && offset < file.size) {            /* hash what we already have */
-      await new Promise((resolve, reject) => fs.createReadStream(part, { end: offset - 1 }).on('data', (c) => hash.update(c)).on('error', reject).on('end', resolve));
-    } else if (offset === file.size && file.size > 0) {
-      await new Promise((resolve, reject) => fs.createReadStream(part).on('data', (c) => hash.update(c)).on('error', reject).on('end', resolve));
-    }
+    const hash = new Hasher(file.size);
+    await hashExisting(part, offset, hash);            /* hash what we already have */
     onBytes && onBytes(offset);
     try {
       if (offset < file.size || file.size === 0) {
-        const res = await request(host, port, 'GET', '/api/file/' + file.id + '?t=' + encodeURIComponent(token), { headers: offset ? { Range: 'bytes=' + offset + '-' } : {}, signal });
+        const res = await request(host, port, 'GET', '/api/file/' + file.id + '?t=' + encodeURIComponent(token), { headers: offset ? { Range: 'bytes=' + offset + '-' } : {}, signal, agent });
         if (res.statusCode === 409) { res.resume(); throw Object.assign(new Error('The file changed on the sender\'s computer while it was being shared.'), { code: 'CHANGED' }); }
         if (res.statusCode === 404 || res.statusCode === 410 || res.statusCode === 401) { res.resume(); throw Object.assign(new Error('The sender stopped sharing or removed this file.'), { code: 'GONE' }); }
         if (res.statusCode !== 200 && res.statusCode !== 206) { res.resume(); throw new Error('The sender answered with an error (' + res.statusCode + ')'); }
@@ -122,31 +135,36 @@ async function downloadOne({ host, port, token, file, finalPath, onBytes, onStat
           const m = /^bytes (\d+)-(\d+)\/(\d+)$/.exec(res.headers['content-range'] || '');
           if (!m || Number(m[1]) !== offset || Number(m[3]) !== file.size) { res.destroy(); throw Object.assign(new Error('The sender answered with the wrong part of the file'), { code: 'BADRANGE' }); }
         }
-        const out = fs.createWriteStream(part, { flags: offset ? 'a' : 'w' });
+        const out = new BlockWriter(part, { offset });
         let got = offset;
         await new Promise((resolve, reject) => {
-          let done = false; const fin = (e) => { if (done) return; done = true; e ? reject(e) : resolve(); };
+          let done = false;
+          const fin = (e) => {
+            if (done) return; done = true;
+            if (e) { res.destroy(); out.end(() => reject(e)); }        /* keep what arrived so a retry can resume */
+            else out.end((err) => (err ? reject(err) : resolve()));
+          };
           res.on('data', (c) => {
             got += c.length;
-            if (got > file.size) { res.destroy(); return fin(new Error('The sender sent more data than expected')); }
+            if (got > file.size) return fin(new Error('The sender sent more data than expected'));
             hash.update(c);
-            if (!out.write(c)) { res.pause(); out.once('drain', () => res.resume()); }
+            if (!out.push(c)) res.pause();
             onBytes && onBytes(got);
           });
-          res.on('end', () => out.end(() => (got === file.size ? fin() : fin(Object.assign(new Error('The connection ended early'), { code: 'SHORT' })))));
-          res.on('aborted', () => { out.end(() => fin(Object.assign(new Error('The connection was interrupted'), { code: 'SHORT' }))); });
-          res.on('close', () => { if (!res.complete) out.end(() => fin(Object.assign(new Error('The connection was interrupted'), { code: 'SHORT' }))); });
-          res.on('error', (e) => { out.end(() => fin(e)); });
+          out.on('drain', () => res.resume());
+          out.on('error', (e) => fin(e));
+          res.on('end', () => (got === file.size ? fin() : fin(Object.assign(new Error('The connection ended early'), { code: 'SHORT' }))));
+          res.on('aborted', () => fin(Object.assign(new Error('The connection was interrupted'), { code: 'SHORT' })));
+          res.on('close', () => { if (!res.complete) fin(Object.assign(new Error('The connection was interrupted'), { code: 'SHORT' })); });
+          res.on('error', (e) => fin(e));
           res.setTimeout(30000, () => res.destroy(Object.assign(new Error('The other computer stopped answering'), { code: 'ETIMEDOUT' })));
-          out.on('error', (e) => { res.destroy(); fin(e); });
         });
       } else {
         onBytes && onBytes(file.size);
       }
       /* got every byte: now the safety check */
       onStatus && onStatus('checking');
-      const expected = await getHash(host, port, token, file.id, { signal });
-      const actual = hash.digest('hex');
+      const [expected, actual] = await Promise.all([getHash(host, port, token, file.id, { signal, agent }), hash.digest()]);
       if (actual !== expected) {
         await fs.promises.rm(part, { force: true });
         if (!restarted) { restarted = true; attempt = 0; continue; }       /* one fresh start, then give up */
@@ -155,7 +173,9 @@ async function downloadOne({ host, port, token, file, finalPath, onBytes, onStat
       await fs.promises.rename(part, finalPath);
       return { path: finalPath, size: file.size, sha256: actual };
     } catch (e) {
+      hash.discard();
       if (e.code === 'RESTART') { continue; }
+      if (signal && signal.aborted) throw Object.assign(new Error('Cancelled'), { code: 'ABORT' });
       if (e.code === 'ABORT' || e.code === 'CHANGED' || e.code === 'GONE' || e.code === 'HASH' || e.code === 'BADRANGE' || e.code === 'ENOSPC' || e.code === 'EACCES' || e.code === 'EPERM') throw e;
       if (++attempt > retries) throw e;
       onStatus && onStatus('retrying');
@@ -164,32 +184,61 @@ async function downloadOne({ host, port, token, file, finalPath, onBytes, onStat
   }
 }
 
-/* Download everything in the offer into destDir. Returns { done: [...], failed: [...] }. */
-async function downloadAll({ host, port, token, offer, destDir, onFile, onBytes, signal }) {
-  const done = [], failed = [];
-  await fs.promises.mkdir(destDir, { recursive: true });
-  for (const file of offer.files) {
-    if (signal && signal.aborted) break;
-    let finalPath;
-    try { finalPath = uniquePath(safeJoin(destDir, file.name)); }
-    catch (e) { failed.push({ id: file.id, name: file.name, error: 'Skipped: unsafe file name' }); onFile && onFile({ id: file.id, state: 'failed', error: 'Skipped: unsafe file name' }); continue; }
-    onFile && onFile({ id: file.id, state: 'downloading', path: finalPath });
-    try {
-      const r = await downloadOne({
-        host, port, token, file, finalPath, signal,
-        onBytes: (n) => onBytes && onBytes(file.id, n),
-        onStatus: (s) => onFile && onFile({ id: file.id, state: s })
-      });
-      done.push({ id: file.id, name: file.name, path: r.path, size: r.size });
-      onFile && onFile({ id: file.id, state: 'done', path: r.path });
-    } catch (e) {
-      if (e.code === 'ABORT') { onFile && onFile({ id: file.id, state: 'cancelled' }); break; }
-      failed.push({ id: file.id, name: file.name, error: e.message });
-      onFile && onFile({ id: file.id, state: 'failed', error: e.message });
-      if (e.code === 'GONE') break;
+/* Choose a free, safe name for every file before any download starts, so files that travel at the same
+   time can never pick the same name. */
+function planPaths(destDir, files) {
+  const taken = new Set(), plan = new Map();
+  for (const file of files) {
+    let p;
+    try { p = safeJoin(destDir, file.name); } catch (e) { plan.set(file.id, null); continue; }
+    if (taken.has(p.toLowerCase()) || fs.existsSync(p) || fs.existsSync(p + '.part')) {
+      const dir = path.dirname(p), ext = path.extname(p), base = path.basename(p, ext);
+      for (let i = 1; i < 10000; i++) {
+        const c = path.join(dir, base + ' (' + i + ')' + ext);
+        if (!taken.has(c.toLowerCase()) && !fs.existsSync(c) && !fs.existsSync(c + '.part')) { p = c; break; }
+      }
     }
+    taken.add(p.toLowerCase()); plan.set(file.id, p);
   }
+  return plan;
+}
+
+/* Download everything in the offer into destDir, several files at a time. Returns { done: [...], failed: [...] }
+   in the order of the offer. */
+async function downloadAll({ host, port, token, offer, destDir, onFile, onBytes, signal, parallel = PARALLEL }) {
+  const results = new Map();
+  await fs.promises.mkdir(destDir, { recursive: true });
+  const plan = planPaths(destDir, offer.files);
+  const agent = makeAgent();
+  let next = 0, stop = false;
+  const worker = async () => {
+    while (!stop && next < offer.files.length) {
+      if (signal && signal.aborted) return;
+      const file = offer.files[next++];
+      const finalPath = plan.get(file.id);
+      if (!finalPath) { results.set(file.id, { failed: { id: file.id, name: file.name, error: 'Skipped: unsafe file name' } }); onFile && onFile({ id: file.id, state: 'failed', error: 'Skipped: unsafe file name' }); continue; }
+      onFile && onFile({ id: file.id, state: 'downloading', path: finalPath });
+      try {
+        const r = await downloadOne({
+          host, port, token, file, finalPath, signal, agent,
+          onBytes: (n) => onBytes && onBytes(file.id, n),
+          onStatus: (s) => onFile && onFile({ id: file.id, state: s })
+        });
+        results.set(file.id, { done: { id: file.id, name: file.name, path: r.path, size: r.size } });
+        onFile && onFile({ id: file.id, state: 'done', path: r.path });
+      } catch (e) {
+        if (e.code === 'ABORT') { onFile && onFile({ id: file.id, state: 'cancelled' }); stop = true; return; }
+        results.set(file.id, { failed: { id: file.id, name: file.name, error: e.message } });
+        onFile && onFile({ id: file.id, state: 'failed', error: e.message });
+        if (e.code === 'GONE') stop = true;
+      }
+    }
+  };
+  try { await Promise.all(Array.from({ length: Math.max(1, Math.min(parallel, offer.files.length)) }, worker)); }
+  finally { agent.destroy(); }
+  const done = [], failed = [];
+  for (const f of offer.files) { const r = results.get(f.id); if (r && r.done) done.push(r.done); else if (r && r.failed) failed.push(r.failed); }
   return { done, failed };
 }
 
-module.exports = { explain, ping, pickHost, pair, getOffer, getHash, downloadOne, downloadAll };
+module.exports = { explain, ping, pickHost, pair, getOffer, getHash, downloadOne, downloadAll, PARALLEL };

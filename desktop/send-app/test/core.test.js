@@ -86,7 +86,7 @@ test('the server serves only chosen files, behind the token', async () => {
   try {
     const secret = path.join(os.tmpdir(), 'secret-' + Date.now() + '.txt'); fs.writeFileSync(secret, 'TOP SECRET');
     const t = info.token, port = info.port;
-    assert.strictEqual((await get(port, '/')).status, 401);
+    assert.strictEqual((await get(port, '/')).status, 200); /* the phone page, which holds no file data */
     assert.strictEqual((await get(port, '/api/offer')).status, 401);
     assert.strictEqual((await get(port, '/api/offer?t=' + 'b'.repeat(32))).status, 401);
     assert.strictEqual((await get(port, '/api/offer?t=../../x')).status, 401);
@@ -127,12 +127,16 @@ test('pairing: the right code gives the token, five wrong codes lock it', async 
   } finally { s.stop(); }
 });
 
-test('the sender serves no web page: the other computer must use the app', async () => {
-  const { s, info } = await makeShare({ 'a.txt': 'x' });
+test('the phone page is public but shares nothing; the files and their names still need the token', async () => {
+  const { s, info } = await makeShare({ 'secret-name.txt': 'x' });
   try {
-    assert.strictEqual((await get(info.port, '/')).status, 401);
-    assert.strictEqual((await get(info.port, '/?t=' + info.token)).status, 404);
-    assert.strictEqual((await get(info.port, '/index.html?t=' + info.token)).status, 404);
+    const page = await get(info.port, '/');
+    assert.strictEqual(page.status, 200);
+    assert.ok(!page.body.toString().includes('secret-name'), 'the page must not list file names');
+    assert.ok(!page.body.toString().includes(info.token), 'the page must not hold the token');
+    assert.strictEqual((await get(info.port, '/api/offer')).status, 401);
+    assert.strictEqual((await get(info.port, '/api/offer?t=wrongtoken')).status, 401);
+    assert.strictEqual((await get(info.port, '/api/offer?t=' + info.token)).status, 200);
   } finally { s.stop(); }
 });
 
@@ -300,7 +304,7 @@ test('speed: 300 MB over the loopback, with checksum', async () => {
     assert.strictEqual(res.failed.length, 0, JSON.stringify(res.failed));
     assert.strictEqual(fs.statSync(path.join(out, 'speed.bin')).size, 300 * 1024 * 1024);
     console.log('# 300 MB in ' + secs.toFixed(1) + ' s = ' + (300 / secs).toFixed(0) + ' MB/s (checksum included)');
-  } finally { s.stop(); }
+  } finally { s.stop(); fs.rmSync(dir, { recursive: true, force: true }); fs.rmSync(out, { recursive: true, force: true }); }
 });
 
 /* ------------------------------------------------------------------ finding each other */

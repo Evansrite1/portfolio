@@ -109,3 +109,19 @@ input[type=checkbox]{accent-color:var(--accent);width:16px;height:16px;margin:0;
 :focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 @media (max-width:860px){#flow{grid-template-columns:1fr}.steps{position:static}.steps ol{grid-auto-flow:column}.cards,.how{grid-template-columns:1fr}.code{font-size:36px}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+
+/* phone or tablet (1.3.0) */
+.phonecard{width:100%;display:flex;align-items:center;gap:14px;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:12px 18px;margin:0 0 16px;color:var(--text);cursor:pointer;font:inherit;text-align:left;transition:transform .15s,border-color .15s,background .15s}
+.phonecard:hover{transform:translateY(-2px);border-color:var(--accent);background:var(--surface2)}
+.phonecard svg{width:46px;height:46px;flex:none}
+.phonecard>span{flex:1;display:flex;flex-direction:column}
+.phonecard b{font-size:1.05rem}.phonecard>span>span{color:var(--muted);font-size:.88rem}
+.phonecard em{font-style:normal;font-weight:600;color:var(--accent);flex:none}
+.phonebox{display:flex;gap:16px;align-items:center;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px;margin:12px 0}
+.phonebox canvas{flex:none;background:#fff;border-radius:8px;padding:6px;image-rendering:pixelated}
+.phonebox p{margin:4px 0 0}
+.phonebox code,.panel code{background:var(--surface2);border-radius:5px;padding:1px 6px;font-size:.85em;user-select:all;word-break:break-all}
+.phonebox.big .help-list{margin:0}
+.code-inline{font-size:1.05rem;letter-spacing:.08em;font-variant-numeric:tabular-nums}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:10px}
+.two .card{margin:0}

@@ -5,19 +5,34 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'">
 <title>Recording</title>
 <style>
-html,body{margin:0;height:100%;background:#14171c;color:#eef1f6;font:14px system-ui,-apple-system,"Segoe UI",sans-serif;overflow:hidden}
-.bar{display:flex;align-items:center;gap:10px;height:100%;padding:0 12px;-webkit-app-region:drag}
-.dot{width:12px;height:12px;border-radius:50%;background:#ff3b3b;animation:b 1.2s infinite}
+html,body{margin:0;height:100%;background:#14171c;color:#eef1f6;font:13px system-ui,-apple-system,"Segoe UI",sans-serif;overflow:hidden;user-select:none}
+.bar{display:flex;align-items:center;gap:8px;height:100%;padding:0 10px;-webkit-app-region:drag}
+.dot{width:12px;height:12px;border-radius:50%;background:#ff3b3b;animation:b 1.2s infinite;flex:none}
 .paused .dot{animation:none;background:#e8a92e}
 @keyframes b{50%{opacity:.35}}
-.t{font:600 16px ui-monospace,Consolas,monospace;flex:1}
-button{-webkit-app-region:no-drag;font:inherit;cursor:pointer;border-radius:9px;border:1px solid #323945;background:#252a33;color:#eef1f6;padding:6px 12px}
+.t{font:600 16px ui-monospace,Consolas,monospace;min-width:58px}
+.sp{flex:1}
+button{-webkit-app-region:no-drag;font:inherit;cursor:pointer;border-radius:9px;border:1px solid #323945;background:#252a33;color:#eef1f6;padding:6px 10px;display:inline-flex;align-items:center;gap:6px}
+button.on{border-color:#ff5b52;background:#3a2326}
+button.muted{color:#9aa4b2;text-decoration:line-through}
 button.stop{background:#ff3b3b;border-color:#ff3b3b;color:#fff;font-weight:700}
 button:focus-visible{outline:2px solid #ff5b52;outline-offset:2px}
+.lv{width:5px;height:18px;background:#323945;border-radius:3px;position:relative;overflow:hidden;flex:none}
+.lv i{position:absolute;left:0;right:0;bottom:0;height:0;background:#3ddc84;transition:height .08s}
+[hidden]{display:none!important}
 </style>
 </head>
 <body>
-<div class="bar" id="bar"><span class="dot"></span><span class="t" id="t">00:00</span><button type="button" id="p">Pause</button><button type="button" class="stop" id="s">Stop</button></div>
+<div class="bar" id="bar">
+  <span class="dot"></span><span class="t" id="t">00:00</span>
+  <button type="button" id="mic" title="Mute or unmute the microphone (Alt+Shift+M)" hidden><span class="lv"><i id="lv-mic"></i></span>Mic</button>
+  <button type="button" id="sys" title="Mute or unmute the computer sound" hidden><span class="lv"><i id="lv-sys"></i></span>Sound</button>
+  <button type="button" id="draw" title="Draw on the screen (Alt+Shift+D). Esc stops drawing." hidden>Draw</button>
+  <button type="button" id="clear" title="Clear the drawing (Alt+Shift+C)" hidden>Clear</button>
+  <span class="sp"></span>
+  <button type="button" id="p" title="Pause or resume (Alt+Shift+P)">Pause</button>
+  <button type="button" class="stop" id="s" title="Stop and save (Ctrl+Shift+R)">Stop</button>
+</div>
 <script src="controller.js"></script>
 </body>
 </html>

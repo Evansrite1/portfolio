@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self' blob:">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self' blob: file: mediastream:; script-src 'self'; worker-src 'self' blob:">
 <title>Screen Recorder by Evans Large</title>
 <style>
 :root{--bg:#14171c;--panel:#1d2128;--raised:#252a33;--line:#323945;--ink:#eef1f6;--soft:#9aa4b2;--accent:#ff5b52;--ok:#3ddc84;--rec:#ff3b3b}
@@ -39,6 +39,17 @@ select{width:100%;background:var(--raised);color:var(--ink);border:1px solid var
 .saved b{color:var(--ok)}
 .hide{display:none}
 .row{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+.meter{height:6px;border-radius:4px;background:var(--raised);overflow:hidden;margin:6px 0 2px}
+.meter i{display:block;height:100%;width:0;background:var(--ok);transition:width .08s}
+.review video{width:100%;max-height:340px;background:#000;border-radius:10px;display:block}
+.trim{display:grid;grid-template-columns:auto 1fr auto;gap:6px 10px;align-items:center;margin-top:10px}
+.trim input[type=range]{width:100%;accent-color:var(--accent)}
+.trim span{font:12px ui-monospace,Consolas,monospace;color:var(--soft);min-width:64px}
+.bar{height:8px;border-radius:5px;background:var(--raised);overflow:hidden;margin-top:8px}
+.bar i{display:block;height:100%;width:0;background:var(--accent)}
+.keys{margin:0;padding-left:18px;color:var(--soft);font-size:.78rem}
+.keys b{color:var(--ink);font-weight:600}
+button.primary{background:var(--accent);border-color:var(--accent);color:#161616;font-weight:700}
 </style>
 </head>
 <body>
@@ -46,11 +57,19 @@ select{width:100%;background:var(--raised);color:var(--ink);border:1px solid var
 <div class="wrap">
   <div>
     <div id="notice" class="notice hide" role="alert"></div>
-    <div class="card" id="saved-card" hidden>
+    <div class="card saved review" id="saved-card" hidden>
       <h2>Saved</h2>
       <p style="margin:0 0 6px"><b>Your recording is saved.</b></p>
-      <p class="hint" id="saved-path" style="word-break:break-all;margin:0"></p>
-      <div class="row"><button type="button" id="open-file">Play it</button><button type="button" id="show-file">Show in folder</button></div>
+      <p class="hint" id="saved-path" style="word-break:break-all;margin:0 0 10px"></p>
+      <video id="review" controls playsinline preload="metadata"></video>
+      <div class="trim" id="trim">
+        <span>Start</span><input type="range" id="t-start" min="0" max="1000" value="0" aria-label="Trim start"><span id="t-start-l">0:00.0</span>
+        <span>End</span><input type="range" id="t-end" min="0" max="1000" value="1000" aria-label="Trim end"><span id="t-end-l">0:00.0</span>
+      </div>
+      <div class="chk"><input type="checkbox" id="keep-full"><label for="keep-full" style="margin:0;color:var(--ink)">Keep the full-length file too</label></div>
+      <p class="hint" id="trim-note" style="margin:0">Move Start and End to cut the beginning or the end. The full-length file goes to the Recycle Bin, so you can still get it back.</p>
+      <div class="row"><button type="button" class="primary" id="save-trim" disabled>Save trimmed</button><button type="button" id="to-mp4" hidden>Make an MP4 copy</button><button type="button" id="open-file">Play it</button><button type="button" id="show-file">Show in folder</button></div>
+      <div id="work" hidden><p class="hint" id="work-l" style="margin:10px 0 0">Working... 0%</p><div class="bar"><i id="work-b"></i></div><div class="row"><button type="button" id="work-stop">Stop</button></div></div>
     </div>
     <div class="card">
       <h2>What do you want to record?</h2>
@@ -67,6 +86,14 @@ select{width:100%;background:var(--raised);color:var(--ink);border:1px solid var
       <p class="hint" id="sys-note" style="margin:0 0 6px">Records what you hear from the computer. Windows only.</p>
       <div class="chk"><input type="checkbox" id="mic"><label for="mic" style="margin:0;color:var(--ink)">Microphone</label></div>
       <label for="mic-dev" id="mic-l" class="hide">Microphone</label><select id="mic-dev" class="hide"></select>
+      <div class="meter hide" id="mic-meter" aria-hidden="true"><i id="mic-meter-i"></i></div>
+      <div class="chk" style="margin-top:12px"><input type="checkbox" id="cam"><label for="cam" style="margin:0;color:var(--ink)">Camera bubble</label></div>
+      <div id="cam-opts" class="hide">
+        <label for="cam-dev">Camera</label><select id="cam-dev"></select>
+        <label for="cam-shape">Shape</label><select id="cam-shape"><option value="circle">Circle</option><option value="rounded">Rounded square</option></select>
+        <p class="hint" style="margin:6px 0 0" id="cam-note">The bubble floats on your screen and is part of the video. Drag it anywhere. Point at it for the bigger and smaller buttons, or use the mouse wheel.</p>
+      </div>
+      <div class="chk" style="margin-top:12px"><input type="checkbox" id="hl"><label for="hl" style="margin:0;color:var(--ink)">Highlight the cursor</label></div>
       <label for="q">Quality</label>
       <select id="q"><option value="1080">1080p, sharp</option><option value="720">720p, smaller file</option><option value="0">Original size</option></select>
       <label for="fps">Frames per second</label>
@@ -76,7 +103,17 @@ select{width:100%;background:var(--raised);color:var(--ink);border:1px solid var
       <div class="chk" style="margin-top:12px"><input type="checkbox" id="cd" checked><label for="cd" style="margin:0;color:var(--ink)">3 second countdown</label></div>
     </div>
     <button type="button" class="rec" id="rec" disabled>Choose what to record</button>
-    <p class="hint" style="text-align:center;margin-top:8px">Shortcut to start and stop: <b id="key">Ctrl+Shift+R</b></p>
+    <div class="card" style="margin-top:14px">
+      <h2>Shortcuts</h2>
+      <ul class="keys">
+        <li><b id="key">Ctrl+Shift+R</b> start and stop</li>
+        <li><b>Alt+Shift+P</b> pause and resume</li>
+        <li><b>Alt+Shift+M</b> mute the microphone</li>
+        <li><b>Alt+Shift+D</b> draw on the screen, <b>Esc</b> to stop drawing</li>
+        <li><b>Alt+Shift+C</b> clear the drawing</li>
+      </ul>
+      <p class="hint" style="margin:6px 0 0">Drawing and the cursor highlight work when you record a whole screen.</p>
+    </div>
     <div class="row" style="justify-content:center"><button type="button" id="folder">Open my recordings</button></div>
   </div>
 </div>

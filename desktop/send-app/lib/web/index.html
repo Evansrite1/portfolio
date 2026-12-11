@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>File Share</title>
+<meta name="theme-color" content="#1e1e20">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="File Share">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="referrer" content="no-referrer">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/logo.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/icon-180.png">
+<link rel="stylesheet" href="/phone.css">
+</head>
+<body>
+<header class="top"><img src="/logo.svg" alt="" width="28" height="28"><span>File Share <i>by Evans Large</i></span></header>
+<main>
+  <div id="alert" class="alert" role="alert" hidden></div>
+
+  <!-- 1. pair -->
+  <section id="v-pair" class="card">
+    <h1>Connect to the computer</h1>
+    <p class="muted">Type the 6 digit code shown in File Share on the computer.</p>
+    <form id="pair-form" class="row" autocomplete="off">
+      <input id="code" class="input code" inputmode="numeric" pattern="[0-9 ]*" maxlength="7" placeholder="000 000" aria-label="6 digit code" autocomplete="one-time-code">
+      <button class="btn primary" id="pair-go" type="submit">Connect</button>
+    </form>
+    <p class="muted small">This phone and the computer must be on the same Wi-Fi. Nothing goes through the internet.</p>
+  </section>
+
+  <!-- 2. connected -->
+  <section id="v-main" hidden>
+    <p class="who" id="who"></p>
+    <nav class="tabs" role="tablist">
+      <button class="tab on" id="t-get" role="tab" aria-selected="true">Get files</button>
+      <button class="tab" id="t-send" role="tab" aria-selected="false">Send files</button>
+    </nav>
+
+    <div id="p-get" class="card">
+      <div class="head"><b id="get-title">Files on the computer</b><button class="link" id="refresh">Refresh</button></div>
+      <p class="muted small" id="get-empty" hidden>The computer is not sharing any files yet. On the computer, press Add files, then press Refresh here.</p>
+      <ul id="get-list" class="files"></ul>
+      <button class="btn primary wide" id="save-all" hidden>Save all</button>
+      <p class="muted small" id="save-tip"></p>
+    </div>
+
+    <div id="p-send" class="card" hidden>
+      <div class="head"><b>Send to the computer</b></div>
+      <p class="muted small" id="send-off" hidden>The computer is not taking files right now. On the computer, open File Share and choose Phone or tablet.</p>
+      <div id="send-on">
+        <label class="btn primary wide pick">Choose photos, videos or files<input type="file" id="pick" multiple hidden></label>
+        <ul id="up-list" class="files"></ul>
+        <div class="bar" id="up-bar" hidden><div class="fill" id="up-fill"></div></div>
+        <p class="status" id="up-status" role="status"></p>
+        <p class="muted small">Keep this page open and the screen on until it says Done. If the Wi-Fi drops, it carries on from where it stopped.</p>
+      </div>
+    </div>
+
+    <details class="card more">
+      <summary>Put File Share on your Home Screen</summary>
+      <p class="muted small" id="a2hs"></p>
+    </details>
+    <button class="link" id="disconnect">Disconnect</button>
+  </section>
+</main>
+<footer class="foot muted small">Files go straight between this phone and the computer over your Wi-Fi. Use a network you trust.</footer>
+<script src="/phone.js"></script>
+</body>
+</html>

@@ -64,6 +64,11 @@
         <em>Start receiving</em>
       </button>
     </div>
+    <button class="phonecard" id="go-phone">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><rect x="18" y="6" width="28" height="52" rx="6" fill="#2a2a2e" stroke="#505057" stroke-width="3"/><rect x="27" y="11" width="10" height="3" rx="1.5" fill="#505057"/><path d="M26 30h12M32 24v12" stroke="#0a84ff" stroke-width="4" stroke-linecap="round"/></svg>
+      <span><b>Phone or tablet</b><span>iPhone, iPad or Android: send and receive in the phone's browser. Nothing to install on the phone.</span></span>
+      <em>Connect a phone</em>
+    </button>
     <ol class="how">
       <li><b>1</b><span>Connect both computers to the same Wi-Fi.</span></li>
       <li><b>2</b><span>On one, press Send, pick files and start sharing.</span></li>
@@ -126,8 +131,39 @@
           </div>
           <p class="muted small">On the other computer, press Receive, open "Nothing showing up?" and paste this link.</p>
         </details>
+        <div class="phonebox" id="share-phone">
+          <canvas id="share-qr" width="132" height="132" aria-label="QR code for a phone"></canvas>
+          <div><b>On a phone or tablet?</b><p class="muted small">Scan this with the camera, or open <code id="share-addr"></code> in Safari or Chrome on the same Wi-Fi and type the code.</p></div>
+        </div>
         <ul id="live-list" class="files"></ul>
         <p class="muted small" id="expires"></p>
+      </div>
+
+      <div class="panel" id="p-phone" hidden>
+        <h2>Connect the phone or tablet</h2>
+        <div class="phonebox big">
+          <canvas id="phone-qr" width="196" height="196" aria-label="QR code to open File Share on the phone"></canvas>
+          <ol class="help-list">
+            <li>Connect the phone to the same Wi-Fi as this computer.</li>
+            <li>Open the camera and point it at this code, then tap the link. Or open Safari or Chrome and go to <code id="phone-addr"></code></li>
+            <li>If the phone asks for a code, type <b id="phone-code" class="code-inline"></b></li>
+          </ol>
+        </div>
+        <select id="phone-pick" aria-label="Which network address to use" hidden></select>
+        <p id="phone-status" class="status" role="status">Waiting for the phone...</p>
+        <div class="two">
+          <div class="card">
+            <div class="list-head"><b>From the phone</b><button class="link" id="phone-open">Open the folder</button></div>
+            <p class="muted small">Files the phone sends are saved in <code id="phone-dest"></code></p>
+            <ul id="phone-in" class="files"></ul>
+          </div>
+          <div class="card">
+            <div class="list-head"><b>To the phone</b><button class="link" id="phone-add">Add files</button></div>
+            <p class="muted small" id="phone-out-empty">Add files here and they appear on the phone under Get files.</p>
+            <ul id="phone-out" class="files"></ul>
+          </div>
+        </div>
+        <p class="muted small" id="phone-expires"></p>
       </div>
 
       <div class="panel" id="p-find" hidden>
@@ -184,6 +220,7 @@
 </main>
 
 <footer class="foot muted small">Files go straight between the two computers over your Wi-Fi and are checked on arrival. Use a network you trust. <span id="version"></span></footer>
+<script src="vendor/qrcode.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

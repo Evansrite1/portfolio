@@ -1,9 +1,15 @@
 /* srtool.js : browser screen recorder. Nothing is uploaded.
    Screen (getDisplayMedia) + optional mic + optional webcam bubble -> MediaRecorder -> WebM/MP4,
-   with a remux to MP4 through mediabunny so the file has a correct duration. */
+   with a remux to MP4 through mediabunny so the file has a correct duration.
+   Since December 2026: camera only mode (phones: front, back, or both together where the phone allows),
+   a camera bubble that can be dragged and resized on the preview, sound meters and mute buttons,
+   keyboard shortcuts, saving straight to a file while recording (Chrome and Edge), and trimming. */
 import {
-  Input, Output, Conversion, ALL_FORMATS, BlobSource, BufferTarget, Mp4OutputFormat, canEncodeVideo
+  Input, Output, Conversion, ALL_FORMATS, BlobSource, BufferTarget, Mp4OutputFormat, WebMOutputFormat, canEncodeVideo
 } from '/tools/vendor/mediabunny/mediabunny.min.mjs';
+
+/* extra layout for the new controls, kept next to this tool */
+(() => { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = '/tools/screen-recorder/sr-extra.css'; document.head.appendChild(l); })();
 
 const $ = (id) => document.getElementById(id);
 const show = (id, on) => { $(id).hidden = !on; };
@@ -20,7 +26,8 @@ const S = {
   phase: 'idle', // idle | countdown | recording | paused | busy
   streams: [], rec: null, chunks: [], mime: '', ac: null, worker: null, srcVideo: null, camVideo: null,
   t0: 0, acc: 0, timer: 0, cancelled: false,
-  blob: null, mp4: null, url: null, urlMp4: null, duration: 0, mp4Duration: 0
+  blob: null, mp4: null, url: null, urlMp4: null, duration: 0, mp4Duration: 0,
+  bubble: { x: 0.85, y: 0.8, d: 0.26 }, gains: {}, meters: {}, levelTimer: 0, file: null, fileWrites: null
 };
 
 function fmtTime(s) {
@@ -40,15 +47,82 @@ function status(msg, bad) {
 function sleep(ms) { return new Promise((r) => setTimeout(r, ms)); }
 
 /* ---------- support check ---------- */
-const isPhone = /Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent || '');
-const canCapture = !!(navigator.mediaDevices && navigator.mediaDevices.getDisplayMedia) && !!window.MediaRecorder;
+const isPhone = /Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent || '') || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+const canCapture = !!(navigator.mediaDevices && navigator.mediaDevices.getDisplayMedia) && !!window.MediaRecorder && !isPhone;
+const canCamera = !!(navigator.mediaDevices && navigator.mediaDevices.getUserMedia) && !!window.MediaRecorder;
 const testing = () => !!(hook() && hook().stream);
+
+/* ---------- the new controls, added to the page by this script ---------- */
+function el(tag, attrs, text) { const e = document.createElement(tag); for (const k in attrs || {}) e.setAttribute(k, attrs[k]); if (text != null) e.textContent = text; return e; }
+(function addControls() {
+  const setup = $('sr-setup');
+  const modeF = el('div', { class: 'field', id: 'sr-mode-f' });
+  modeF.append(el('label', { for: 'sr-mode' }, 'What to record'));
+  const mode = el('select', { id: 'sr-mode' });
+  if (canCapture) { mode.append(el('option', { value: 'screen' }, 'My screen')); mode.append(el('option', { value: 'screencam' }, 'My screen and my camera')); }
+  mode.append(el('option', { value: 'cam' }, 'My camera only'));
+  modeF.append(mode);
+  const facingF = el('div', { class: 'field', id: 'sr-facing-f', hidden: '' });
+  facingF.append(el('label', { for: 'sr-facing' }, 'Which camera'));
+  const facing = el('select', { id: 'sr-facing' });
+  facing.append(el('option', { value: 'user' }, 'Front (selfie)'));
+  facing.append(el('option', { value: 'environment' }, 'Back'));
+  facing.append(el('option', { value: 'both' }, 'Front and back together'));
+  facingF.append(facing);
+  const phoneNote = el('p', { class: 'sr-note', id: 'sr-phone-note', hidden: '' }, 'Phones and tablets cannot record their own screen from a web page (iPhone, iPad and most Android browsers do not allow it). To record the phone screen, use its built-in screen recorder: on iPhone and iPad, add Screen Recording in Control Centre; on Android, swipe down and tap Screen record. Here you can record with the camera.');
+  setup.insertBefore(phoneNote, setup.firstChild);
+  setup.insertBefore(facingF, setup.children[2] || null);
+  setup.insertBefore(modeF, facingF);
+  const disk = el('label', { class: 'check', id: 'sr-disk-l', hidden: '' }); const diskBox = el('input', { type: 'checkbox', id: 'sr-disk' }); disk.append(diskBox, document.createTextNode(' Save straight to a file on my computer while recording'));
+  const btns = setup.querySelector('.btns'); setup.insertBefore(disk, btns);
+  if (window.showSaveFilePicker && !isPhone) disk.hidden = false;
+  const keys = el('p', { class: 'help sr-keys' }, isPhone ? '' : 'Shortcuts while this page is open: Alt+Shift+R start and stop, Alt+Shift+P pause, Alt+Shift+M mute the microphone.');
+  setup.appendChild(keys);
+  /* during recording: meters and mute buttons */
+  const ctl = $('sr-controls');
+  const mix = el('div', { class: 'sr-mix', id: 'sr-mix' });
+  for (const [k, label] of [['mic', 'Microphone'], ['sys', 'Computer sound']]) {
+    const b = el('button', { type: 'button', class: 'btn sr-mute', id: 'sr-mute-' + k, hidden: '' });
+    const m = el('span', { class: 'sr-meter' }); m.append(el('i', { id: 'sr-lv-' + k }));
+    b.append(m, el('span', { id: 'sr-mute-' + k + '-t' }, label));
+    mix.append(b);
+  }
+  ctl.insertBefore(mix, ctl.querySelector('.btns'));
+  $('sr-stage').append(el('div', { class: 'sr-bubble', id: 'sr-bubble', hidden: '', title: 'Drag to move, use the corner to resize' }));
+  $('sr-bubble').append(el('span', { class: 'sr-grip', id: 'sr-grip', 'aria-hidden': 'true' }));
+  /* after recording: trim */
+  const res = $('sr-result');
+  const trim = el('div', { class: 'sr-trim', id: 'sr-trim' });
+  trim.append(el('label', { for: 'sr-ts' }, 'Start'), el('input', { type: 'range', id: 'sr-ts', min: '0', max: '1000', value: '0' }), el('span', { id: 'sr-ts-l' }, '0:00'));
+  trim.append(el('label', { for: 'sr-te' }, 'End'), el('input', { type: 'range', id: 'sr-te', min: '0', max: '1000', value: '1000' }), el('span', { id: 'sr-te-l' }, '0:00'));
+  res.insertBefore(trim, res.querySelector('.btns'));
+  const tb = el('button', { type: 'button', class: 'btn', id: 'sr-trim-go', disabled: '' }, 'Save trimmed copy');
+  res.querySelector('.btns').insertBefore(tb, $('sr-again'));
+})();
+
+function mode() { return $('sr-mode').value; }
+function syncMode() {
+  const m = mode();
+  show('sr-facing-f', m === 'cam');
+  $('sr-sys').closest('label').hidden = m === 'cam';
+  $('sr-cam').closest('label').hidden = m !== 'screen';
+  if (m === 'screencam') $('sr-cam').checked = true;
+  if (m === 'cam') $('sr-mic').checked = true;
+  show('sr-corner-f', m === 'screencam' || (m === 'screen' && $('sr-cam').checked) || (m === 'cam' && $('sr-facing').value === 'both'));
+  $('sr-start').textContent = m === 'cam' ? 'Start camera recording' : 'Start recording';
+}
+$('sr-mode').addEventListener('change', syncMode);
+$('sr-facing').addEventListener('change', syncMode);
+if (isPhone) { show('sr-phone-note', true); $('sr-mode').value = 'cam'; }
+syncMode();
+
 function gate() {
   if (testing()) return true;
-  if (isPhone || !canCapture) {
+  const m = mode();
+  if (m === 'cam' ? !canCamera : !canCapture) {
     show('sr-unsupported', true);
-    $('sr-unsupported').textContent = isPhone
-      ? 'Screen recording from a web page does not work on phones. Please open this page in Chrome, Edge or Firefox on a laptop or desktop computer.'
+    $('sr-unsupported').textContent = m === 'cam'
+      ? 'This browser cannot record from the camera. Please use an up to date Safari, Chrome, Edge or Firefox.'
       : 'This browser cannot record the screen. Please use an up to date Chrome, Edge or Firefox on a laptop or desktop computer.';
     return false;
   }
@@ -58,7 +132,8 @@ function gate() {
 if (!gate()) $('sr-start').disabled = true;
 
 /* ---------- settings ---------- */
-$('sr-cam').addEventListener('change', () => { show('sr-corner-f', $('sr-cam').checked); });
+$('sr-cam').addEventListener('change', syncMode);
+$('sr-corner').addEventListener('change', () => { const c = $('sr-corner').value; S.bubble.x = c.indexOf('l') >= 0 ? 0.15 : 0.85; S.bubble.y = c.indexOf('t') >= 0 ? 0.2 : 0.8; });
 
 function pickMime(force) {
   if (!window.MediaRecorder) return '';
@@ -79,7 +154,9 @@ function cleanupCapture() {
   if (S.ac) { try { S.ac.close(); } catch (e) { /* ignore */ } S.ac = null; }
   [S.srcVideo, S.camVideo].forEach((v) => { if (v) { v.pause(); v.srcObject = null; } });
   S.srcVideo = S.camVideo = null;
-  clearInterval(S.timer);
+  clearInterval(S.timer); clearInterval(S.levelTimer);
+  S.gains = {}; S.meters = {};
+  show('sr-bubble', false); show('sr-mute-mic', false); show('sr-mute-sys', false);
   const live = $('sr-live');
   live.pause(); live.srcObject = null;
 }
@@ -117,34 +194,54 @@ async function start() {
   $('sr-start').disabled = true;
 
   let screen, mic = null, cam = null;
+  const m = mode(), facing = $('sr-facing').value;
+  const notes = [];
   try {
     if (testing()) screen = hook().stream;
-    else {
+    else if (m === 'cam') {
+      /* camera only: the main picture is the back camera when both are wanted, the bubble is the front one */
+      const h = resH || 1080;
+      const want = (f) => ({ facingMode: { ideal: f }, height: { ideal: h }, width: { ideal: Math.round(h * 16 / 9) }, frameRate: { ideal: fps } });
+      screen = await navigator.mediaDevices.getUserMedia({ video: want(facing === 'both' ? 'environment' : facing), audio: false });
+      if (facing === 'both') {
+        try {
+          cam = await navigator.mediaDevices.getUserMedia({ video: { facingMode: { exact: 'user' }, width: { ideal: 640 }, height: { ideal: 480 } }, audio: false });
+          await sleep(400);
+          if (screen.getVideoTracks()[0].readyState === 'ended' || screen.getVideoTracks()[0].muted) throw new Error('one camera at a time');
+          S.streams.push(cam);
+        } catch (e) {
+          if (cam) stopStream(cam); cam = null;
+          if (screen.getVideoTracks()[0].readyState === 'ended') screen = await navigator.mediaDevices.getUserMedia({ video: want('environment'), audio: false });
+          notes.push('This phone or browser can only use one camera at a time, so only the back camera is recorded.');
+        }
+      }
+    } else {
       const v = { frameRate: { ideal: fps } };
       if (resH) { v.height = { ideal: resH }; v.width = { ideal: Math.round(resH * 16 / 9) }; }
-      screen = await navigator.mediaDevices.getDisplayMedia({ video: v, audio: wantSys });
+      screen = await navigator.mediaDevices.getDisplayMedia({ video: v, audio: wantSys, selfBrowserSurface: 'include', systemAudio: 'include' });
     }
   } catch (e) {
     S.phase = 'idle'; $('sr-start').disabled = false;
-    status(e && e.name === 'NotAllowedError'
-      ? 'Recording was cancelled or the browser blocked screen sharing. Press Start recording and pick a screen, window or tab.'
-      : 'Could not start the screen capture: ' + (e && e.message ? e.message : e), true);
+    status(m === 'cam'
+      ? 'The camera could not be opened. Allow the camera for this page and try again.'
+      : e && e.name === 'NotAllowedError'
+        ? 'Recording was cancelled or the browser blocked screen sharing. Press Start recording and pick a screen, window or tab.'
+        : 'Could not start the screen capture: ' + (e && e.message ? e.message : e), true);
     return;
   }
   S.streams.push(screen);
   const vtrack = screen.getVideoTracks()[0];
   if (!vtrack) { cleanupCapture(); S.phase = 'idle'; $('sr-start').disabled = false; status('No video was shared. Try again.', true); return; }
 
-  const notes = [];
-  if (wantMic) {
+  if (wantMic || m === 'cam') {
     try { mic = (hook() && hook().mic) || await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: true, noiseSuppression: true } }); S.streams.push(mic); }
     catch (e) { notes.push('The microphone was blocked, so it is not recorded.'); }
   }
-  if (wantCam) {
+  if ((wantCam || m === 'screencam') && m !== 'cam') {
     try { cam = (hook() && hook().cam) || await navigator.mediaDevices.getUserMedia({ video: { width: { ideal: 640 }, height: { ideal: 480 } } }); S.streams.push(cam); }
     catch (e) { notes.push('The webcam was blocked, so no camera circle is added.'); }
   }
-  if (wantSys && !testing() && !screen.getAudioTracks().length) {
+  if (wantSys && m !== 'cam' && !testing() && !screen.getAudioTracks().length) {
     notes.push('No computer or tab audio was shared. To record sound, tick Share audio in the browser box (available for tabs, and for the whole screen on Windows and ChromeOS).');
   }
 
@@ -168,13 +265,12 @@ async function start() {
       const canvas = document.createElement('canvas');
       canvas.width = outW; canvas.height = outH;
       const ctx = canvas.getContext('2d');
-      const corner = $('sr-corner').value;
-      const d = Math.round(outH * 0.24), m = Math.round(outH * 0.035);
-      const cx = corner.indexOf('l') >= 0 ? m + d / 2 : outW - m - d / 2;
-      const cy = corner.indexOf('t') >= 0 ? m + d / 2 : outH - m - d / 2;
       const draw = () => {
         ctx.drawImage(S.srcVideo, 0, 0, outW, outH);
         const cv = S.camVideo; if (!cv || !cv.videoWidth) return;
+        /* the bubble can be moved and resized on the preview while recording */
+        const d = Math.round(outH * S.bubble.d);
+        const cx = Math.max(d / 2, Math.min(outW - d / 2, S.bubble.x * outW)), cy = Math.max(d / 2, Math.min(outH - d / 2, S.bubble.y * outH));
         const s = Math.min(cv.videoWidth, cv.videoHeight);
         ctx.save();
         ctx.beginPath(); ctx.arc(cx, cy, d / 2, 0, Math.PI * 2); ctx.closePath(); ctx.clip();
@@ -186,6 +282,7 @@ async function start() {
       draw();
       makeTicker(Math.round(1000 / fps), draw);
       outTrack = canvas.captureStream(fps).getVideoTracks()[0];
+      show('sr-bubble', true); S.bubbleOut = { w: outW, h: outH }; placeBubble();
     }
 
     /* Mix system or tab audio and microphone into one track. */
@@ -195,7 +292,14 @@ async function start() {
       const AC = window.AudioContext || window.webkitAudioContext;
       S.ac = new AC();
       const dest = S.ac.createMediaStreamDestination();
-      audioStreams.forEach((s) => S.ac.createMediaStreamSource(new MediaStream(s.getAudioTracks())).connect(dest));
+      audioStreams.forEach((s) => {
+        const k = s === mic ? 'mic' : 'sys';
+        const g = S.ac.createGain(), an = S.ac.createAnalyser(); an.fftSize = 512;
+        S.ac.createMediaStreamSource(new MediaStream(s.getAudioTracks())).connect(g); g.connect(dest); g.connect(an);
+        S.gains[k] = g; S.meters[k] = an; show('sr-mute-' + k, true);
+      });
+      const buf = new Float32Array(512);
+      S.levelTimer = setInterval(() => { for (const k in S.meters) { S.meters[k].getFloatTimeDomainData(buf); let sum = 0; for (let i = 0; i < buf.length; i++) sum += buf[i] * buf[i]; const db = 20 * Math.log10(Math.sqrt(sum / buf.length) + 1e-9); $('sr-lv-' + k).style.width = Math.max(0, Math.min(100, (db + 60) / 60 * 100)) + '%'; } }, 90);
       if (S.ac.state === 'suspended') await S.ac.resume();
       tracks.push(dest.stream.getAudioTracks()[0]);
     }
@@ -206,7 +310,19 @@ async function start() {
     const bps = Math.max(2.5e6, Math.min(14e6, Math.round(outW * outH * fps * 0.07)));
     S.rec = new MediaRecorder(recStream, { mimeType: S.mime, videoBitsPerSecond: bps, audioBitsPerSecond: 128000 });
     S.chunks = [];
-    S.rec.ondataavailable = (e) => { if (e.data && e.data.size) S.chunks.push(e.data); };
+    S.file = null; S.fileWrites = Promise.resolve();
+    if ($('sr-disk').checked && window.showSaveFilePicker && !testing()) {
+      try {
+        const ext = extOf(S.mime);
+        const h = await window.showSaveFilePicker({ suggestedName: baseName() + '.' + ext, types: [{ description: labelOf(ext) + ' video', accept: { [ext === 'mp4' ? 'video/mp4' : 'video/webm']: ['.' + ext] } }] });
+        S.file = { handle: h, w: await h.createWritable() };
+      } catch (e) { notes.push('No file was chosen, so the recording stays in this tab until you download it.'); }
+    }
+    S.rec.ondataavailable = (e) => {
+      if (!e.data || !e.data.size) return;
+      S.chunks.push(e.data);
+      if (S.file) { const d = e.data; S.fileWrites = S.fileWrites.then(() => S.file && S.file.w.write(d)).catch(() => { status('Writing to the file failed. The recording is still kept in this tab.', true); }); }
+    };
     S.rec.onerror = (e) => { status('Recording error: ' + (e.error && e.error.message ? e.error.message : 'unknown'), true); };
     S.rec.onstop = finish;
 
@@ -289,11 +405,13 @@ async function finish() {
   if (!S.chunks.length) { show('sr-stage', false); show('sr-empty', true); status('Nothing was recorded. Try again and let it run for a second or two.', true); return; }
   S.blob = new Blob(S.chunks, { type: type.split(';')[0] });
   S.chunks = [];
+  let savedNote = '';
+  if (S.file) { try { await S.fileWrites; await S.file.w.close(); savedNote = ' It is also saved as ' + S.file.handle.name + ' on your computer.'; } catch (e) { savedNote = ' Saving to the file failed; download it below.'; } S.file = null; }
   S.duration = secs;
   S.url = URL.createObjectURL(S.blob);
   show('sr-stage', false);
   showResult();
-  status('Recording saved in this tab. Nothing was uploaded.');
+  status('Recording saved in this tab. Nothing was uploaded.' + savedNote);
   if (hook()) { hook().out = hook().out || {}; hook().out.blob = S.blob; hook().out.mime = type; hook().out.wallSeconds = secs; }
   /* Measure the real duration of the file with mediabunny. */
   try {
@@ -419,3 +537,92 @@ $('sr-pause').addEventListener('click', pauseResume);
 $('sr-stop').addEventListener('click', stop);
 $('sr-again').addEventListener('click', () => { clearResult(); show('sr-empty', true); status(''); });
 window.addEventListener('pagehide', () => { cleanupCapture(); });
+
+/* ---------- camera bubble: drag to move, drag the corner to resize (on the live preview) ---------- */
+function videoRect() {
+  const v = $('sr-live'), st = $('sr-stage').getBoundingClientRect();
+  const o = S.bubbleOut || { w: 16, h: 9 }, k = Math.min(st.width / o.w, st.height / o.h);
+  const w = o.w * k, h = o.h * k;
+  return { left: (st.width - w) / 2, top: (st.height - h) / 2, w, h, st };
+}
+function placeBubble() {
+  const r = videoRect(), b = $('sr-bubble'), d = S.bubble.d * r.h;
+  b.style.width = b.style.height = d + 'px';
+  b.style.left = (r.left + S.bubble.x * r.w - d / 2) + 'px';
+  b.style.top = (r.top + S.bubble.y * r.h - d / 2) + 'px';
+}
+(function bubbleDrag() {
+  const b = $('sr-bubble');
+  let drag = null;
+  b.addEventListener('pointerdown', (e) => {
+    e.preventDefault(); b.setPointerCapture(e.pointerId);
+    drag = { resize: e.target.id === 'sr-grip', x: e.clientX, y: e.clientY, start: Object.assign({}, S.bubble) };
+  });
+  b.addEventListener('pointermove', (e) => {
+    if (!drag) return;
+    const r = videoRect(), dx = (e.clientX - drag.x), dy = (e.clientY - drag.y);
+    if (drag.resize) S.bubble.d = Math.max(0.12, Math.min(0.6, drag.start.d + (dx + dy) / 2 / r.h));
+    else { S.bubble.x = Math.max(0, Math.min(1, drag.start.x + dx / r.w)); S.bubble.y = Math.max(0, Math.min(1, drag.start.y + dy / r.h)); }
+    placeBubble();
+  });
+  const end = () => { drag = null; };
+  b.addEventListener('pointerup', end); b.addEventListener('pointercancel', end);
+  b.addEventListener('wheel', (e) => { e.preventDefault(); S.bubble.d = Math.max(0.12, Math.min(0.6, S.bubble.d * (e.deltaY < 0 ? 1.08 : 0.92))); placeBubble(); }, { passive: false });
+  window.addEventListener('resize', () => { if (!$('sr-bubble').hidden) placeBubble(); });
+})();
+
+/* ---------- mute buttons ---------- */
+function toggleMute(k) {
+  const g = S.gains[k]; if (!g) return;
+  const muted = g.gain.value > 0.5;
+  g.gain.value = muted ? 0 : 1;
+  $('sr-mute-' + k).classList.toggle('muted', muted);
+  $('sr-mute-' + k).setAttribute('aria-pressed', muted ? 'true' : 'false');
+  $('sr-mute-' + k + '-t').textContent = (k === 'mic' ? 'Microphone' : 'Computer sound') + (muted ? ' (muted)' : '');
+}
+$('sr-mute-mic').addEventListener('click', () => toggleMute('mic'));
+$('sr-mute-sys').addEventListener('click', () => toggleMute('sys'));
+
+/* ---------- keyboard shortcuts (while this page has focus) ---------- */
+window.addEventListener('keydown', (e) => {
+  if (!e.altKey || !e.shiftKey || e.ctrlKey || e.metaKey) return;
+  const k = e.key.toLowerCase();
+  if (k === 'r') { e.preventDefault(); if (S.phase === 'idle') start(); else stop(); }
+  else if (k === 'p') { e.preventDefault(); pauseResume(); }
+  else if (k === 'm') { e.preventDefault(); toggleMute('mic'); }
+});
+
+/* ---------- trim ---------- */
+function trimRange() { const d = S.duration || 0, a = +$('sr-ts').value / 1000 * d, b = +$('sr-te').value / 1000 * d; return { start: Math.min(a, b), end: Math.max(a, b) }; }
+function trimLabels() {
+  const t = trimRange();
+  $('sr-ts-l').textContent = fmtTime(t.start); $('sr-te-l').textContent = fmtTime(t.end);
+  $('sr-trim-go').disabled = !S.blob || !(t.start > 0.05 || t.end < S.duration - 0.05) || t.end - t.start < 0.5 || !!conv;
+}
+['sr-ts', 'sr-te'].forEach((id) => $(id).addEventListener('input', () => { trimLabels(); const v = $('sr-result-video'); const t = trimRange(); try { v.currentTime = id === 'sr-ts' ? t.start : Math.max(0, t.end - 0.1); } catch (e) { /* not ready */ } }));
+new MutationObserver(() => { if (!$('sr-result').hidden) { $('sr-ts').value = 0; $('sr-te').value = 1000; trimLabels(); } }).observe($('sr-result'), { attributes: true, attributeFilter: ['hidden'] });
+setInterval(() => { if (!$('sr-result').hidden) trimLabels(); }, 1000);      /* the real length arrives a moment after stopping */
+
+$('sr-trim-go').addEventListener('click', async () => {
+  if (!S.blob || conv) return;
+  const t = trimRange();
+  $('sr-trim-go').disabled = true; show('sr-convprog', true); $('sr-cpl').textContent = 'Trimming... 0%'; $('sr-cpb').style.width = '0%';
+  let input;
+  try {
+    input = new Input({ source: new BlobSource(S.mp4 || S.blob), formats: ALL_FORMATS });
+    const isMp4 = !!S.mp4 || extOf(S.blob.type) === 'mp4';
+    const target = new BufferTarget();
+    const output = new Output({ format: isMp4 ? new Mp4OutputFormat() : new WebMOutputFormat(), target });
+    conv = await Conversion.init({ input, output, trim: t, showWarnings: false });
+    if (!conv.isValid) throw new Error('This recording cannot be trimmed in your browser.');
+    conv.onProgress = (p) => { $('sr-cpb').style.width = (p * 100) + '%'; $('sr-cpl').textContent = 'Trimming... ' + Math.floor(p * 100) + '%'; };
+    await conv.execute();
+    const out = new Blob([target.buffer], { type: isMp4 ? 'video/mp4' : 'video/webm' });
+    if (hook()) { hook().out = hook().out || {}; hook().out.trimmed = out; hook().out.trimmedDuration = await readDuration(out); }
+    save(out, baseName() + '-trimmed.' + (isMp4 ? 'mp4' : 'webm'));
+    status('The trimmed copy (' + fmtTime(t.end - t.start) + ') was downloaded.');
+  } catch (e) {
+    const cancelled = e && /cancel/i.test(e.name || e.message || '');
+    status(cancelled ? 'Trimming stopped.' : 'Trimming failed: ' + (e && e.message ? e.message : e), !cancelled);
+  } finally { conv = null; if (input && input.dispose) input.dispose(); show('sr-convprog', false); trimLabels(); }
+});

@@ -27,7 +27,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - run: node --test "test/*.test.js"
+      - run: node --test --test-force-exit "test/*.test.js"
 
   build:
     needs: test

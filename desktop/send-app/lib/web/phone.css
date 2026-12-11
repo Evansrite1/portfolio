@@ -1,0 +1,44 @@
+/* The phone page served by File Share on the computer. Same dark look and blue accent as the app. */
+:root{--bg:#1e1e20;--bar:#2a2a2d;--surface:#2a2a2e;--surface2:#343439;--line:#3d3d43;--text:#f5f5f7;--muted:#a1a1a8;--accent:#0a84ff;--ok:#32d74b;--bad:#ff6961;color-scheme:dark}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.45 -apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",system-ui,Roboto,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased;min-height:100vh;display:flex;flex-direction:column;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+[hidden]{display:none!important}
+h1{font-size:1.35rem;margin:0 0 6px}
+p{margin:0 0 10px}
+.muted{color:var(--muted)}.small{font-size:.86rem}
+.top{display:flex;align-items:center;gap:10px;padding:12px 16px;background:var(--bar);border-bottom:1px solid #000;font-weight:600}
+.top img{border-radius:7px}.top i{font-style:normal;font-weight:400;color:var(--muted)}
+main{flex:1;width:100%;max-width:640px;margin:0 auto;padding:14px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:12px}
+.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:10px 0}
+.input{flex:1;min-width:0;background:var(--bg);color:var(--text);border:1px solid var(--line);border-radius:10px;padding:12px 14px;font:inherit}
+.input:focus{outline:2px solid var(--accent);outline-offset:1px}
+.code{font-size:1.6rem;letter-spacing:.12em;text-align:center;font-variant-numeric:tabular-nums;max-width:220px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:46px;padding:10px 18px;border-radius:11px;border:1px solid var(--line);background:var(--surface2);color:var(--text);font:600 1rem inherit;font-family:inherit;cursor:pointer;text-decoration:none;-webkit-tap-highlight-color:transparent}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn.small{min-height:36px;padding:6px 12px;font-size:.9rem}
+.btn:disabled{opacity:.5}
+.btn.wide{width:100%;margin-top:10px}
+.pick{position:relative}
+.link{background:none;border:0;color:var(--accent);font:inherit;padding:8px 0;cursor:pointer}
+.alert{background:#3a1d1d;border:1px solid #6b2b2b;color:#ffd7d4;border-radius:11px;padding:11px 14px;margin-bottom:12px}
+.who{margin:2px 2px 10px;color:var(--muted)}
+.who b{color:var(--text)}
+.tabs{display:grid;grid-template-columns:1fr 1fr;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:4px;margin-bottom:12px}
+.tab{background:none;border:0;color:var(--muted);font:600 .98rem inherit;font-family:inherit;padding:10px;border-radius:9px;cursor:pointer}
+.tab.on{background:var(--surface2);color:var(--text)}
+.head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:6px}
+.files{list-style:none;margin:8px 0 0;padding:0}
+.files li{display:grid;grid-template-columns:1fr auto;gap:4px 10px;align-items:center;padding:10px 0;border-top:1px solid var(--line)}
+.files li:first-child{border-top:0}
+.files .name{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
+.files .meta{color:var(--muted);font-size:.85rem;white-space:nowrap}
+.files .bar{grid-column:1/-1}
+.bar{height:6px;background:var(--bg);border-radius:4px;overflow:hidden;margin-top:6px}
+.fill{height:100%;width:0;background:var(--accent);transition:width .2s}
+.fill.ok{background:var(--ok)}
+.status{margin-top:10px;font-weight:600}.status.ok{color:var(--ok)}.status.bad{color:var(--bad)}
+.more summary{cursor:pointer;font-weight:600}
+.more p{margin-top:10px}
+.foot{text-align:center;padding:14px 16px 20px}

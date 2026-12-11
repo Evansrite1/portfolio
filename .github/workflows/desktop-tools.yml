@@ -51,7 +51,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - run: if [ -d test ]; then node --test "test/*.test.js"; else echo "no tests for this app"; fi
+      - run: if [ -d test ]; then node --test --test-force-exit "test/*.test.js"; else echo "no tests for this app"; fi
 
   build:
     needs: [meta, test]

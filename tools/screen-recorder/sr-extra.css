@@ -1,0 +1,20 @@
+/* Screen recorder additions (camera mode, bubble, meters, trim). Loaded by /tools/srtool.js. */
+#sr-tool, #sr-tool .card { min-width: 0; max-width: 100%; }
+#sr-tool select, #sr-tool input[type=range] { max-width: 100%; }
+#sr-tool .btns { flex-wrap: wrap; }
+#sr-tool video { max-width: 100%; }
+.sr-bubble { position: absolute; border-radius: 50%; border: 3px dashed rgba(255,255,255,.9); box-shadow: 0 0 0 9999px rgba(0,0,0,0); cursor: move; touch-action: none; z-index: 2; }
+.sr-grip { position: absolute; right: 2px; bottom: 2px; width: 18px; height: 18px; border-radius: 50%; background: #fff; border: 2px solid #000; cursor: nwse-resize; }
+.sr-mix { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0 4px; }
+.sr-mute { display: inline-flex; align-items: center; gap: 8px; padding: 8px 12px; }
+.sr-mute.muted { opacity: .7; text-decoration: line-through; }
+.sr-meter { width: 54px; height: 8px; border-radius: 4px; background: var(--line); overflow: hidden; display: inline-block; flex: none; }
+.sr-meter i { display: block; height: 100%; width: 0; background: #3ddc84; transition: width .08s; }
+.sr-trim { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 6px 10px; align-items: center; margin: 12px 0 4px; font-size: .86rem; }
+.sr-trim span { font-family: var(--mono); color: var(--faint); min-width: 48px; text-align: right; }
+.sr-keys { margin-top: 10px; }
+@media (max-width: 560px) {
+  #sr-tool .card { padding: 16px; }
+  .sr-time { font-size: 2rem; }
+  #sr-tool .btns .btn { flex: 1 1 auto; }
+}

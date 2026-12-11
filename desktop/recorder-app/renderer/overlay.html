@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'">
+<title>Drawing</title>
+<style>
+html,body{margin:0;height:100%;background:transparent;overflow:hidden}
+canvas{position:fixed;inset:0;width:100%;height:100%}
+body.drawing{cursor:crosshair}
+.ring{position:fixed;left:0;top:0;width:44px;height:44px;margin:-22px 0 0 -22px;border-radius:50%;background:rgba(255,214,10,.28);border:2px solid rgba(255,214,10,.9);pointer-events:none;will-change:transform}
+.pal{position:fixed;left:50%;top:84px;transform:translateX(-50%);display:none;gap:8px;background:rgba(20,23,28,.92);border-radius:12px;padding:8px 10px;font:13px system-ui;color:#eef1f6;align-items:center}
+.drawing .pal{display:flex}
+.pal button{width:24px;height:24px;border-radius:50%;border:2px solid transparent;cursor:pointer;padding:0}
+.pal button.on{border-color:#fff}
+.pal .txt{width:auto;border-radius:8px;padding:0 10px;background:#252a33;color:#eef1f6;border:1px solid #323945}
+</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<div class="ring" id="ring" hidden></div>
+<div class="pal" id="pal"><span>Drawing</span><button type="button" data-c="#ff3b3b" class="on" aria-label="Red"></button><button type="button" data-c="#ffd60a" aria-label="Yellow"></button><button type="button" data-c="#32d74b" aria-label="Green"></button><button type="button" data-c="#0a84ff" aria-label="Blue"></button><button type="button" data-c="#ffffff" aria-label="White"></button><button type="button" class="txt" id="undo">Undo</button><button type="button" class="txt" id="clr">Clear</button><button type="button" class="txt" id="done">Done (Esc)</button></div>
+<script src="overlay.js"></script>
+</body>
+</html>

@@ -7,7 +7,8 @@
 
   var FLOWS = {
     send: [['wifi', 'Connect to Wi-Fi'], ['allow', 'Check connection'], ['choose', 'Choose files'], ['share', 'Share the code']],
-    recv: [['wifi', 'Connect to Wi-Fi'], ['allow', 'Check connection'], ['find', 'Find the sender'], ['get', 'Download']]
+    recv: [['wifi', 'Connect to Wi-Fi'], ['allow', 'Check connection'], ['find', 'Find the sender'], ['get', 'Download']],
+    phone: [['wifi', 'Connect to Wi-Fi'], ['allow', 'Check connection'], ['phone', 'Connect the phone']]
   };
   if (window.platform === 'darwin') $('lights').hidden = true;          /* a Mac draws its own three buttons */
   $('w-close').onclick = function () { window.api.win('close'); };
@@ -40,11 +41,12 @@
   function startFlow(flow) {
     clearError(); state.flow = flow;
     $('home').hidden = true; $('flow').hidden = false; $('tb-home').hidden = false;
-    $('flow-title').textContent = flow === 'send' ? 'Send files' : 'Receive files';
+    $('flow-title').textContent = flow === 'send' ? 'Send files' : flow === 'phone' ? 'Phone or tablet' : 'Receive files';
     go('wifi');
   }
   $('go-send').onclick = function () { startFlow('send'); };
   $('go-recv').onclick = function () { startFlow('recv'); };
+  $('go-phone').onclick = function () { startFlow('phone'); };
   $('tb-home').onclick = guard(function () {
     if (state.sending) return window.api.stopShare().then(showHome);
     if (state.running) return window.api.cancel().then(showHome);
@@ -59,7 +61,7 @@
     list.forEach(function (s, i) {
       var li = el('li', i < idx ? 'done' : i === idx ? 'now' : '');
       li.appendChild(el('b', null, i < idx ? '✓' : String(i + 1))); li.appendChild(el('span', null, s[1]));
-      if (i < idx && s[0] !== 'share' && s[0] !== 'get') li.onclick = function () { go(s[0]); };
+      if (i < idx && s[0] !== 'share' && s[0] !== 'get' && s[0] !== 'phone') li.onclick = function () { go(s[0]); };
       ol.appendChild(li);
     });
   }
@@ -75,7 +77,7 @@
   }
 
   function go(id) {
-    var panels = ['wifi', 'allow', 'choose', 'share', 'find', 'get'];
+    var panels = ['wifi', 'allow', 'choose', 'share', 'find', 'get', 'phone'];
     panels.forEach(function (p) { $('p-' + p).hidden = p !== id; });
     state.step = id; drawSteps(); clearError();
     var list = FLOWS[state.flow], idx = list.findIndex(function (s) { return s[0] === id; });
@@ -83,6 +85,10 @@
     stopWifiPoll(); clearTimeout(peersHintTimer);
     if (id === 'wifi') { startWifiPoll(); renderWifi(state.net); nav({ back: showHome, next: { label: 'Next', enabled: !!(state.net && state.net.ok), click: function () { go('allow'); } } }); }
     else if (id === 'allow') { prepAllow(); runFullCheck(); renderAllow(); }
+    else if (id === 'phone') {
+      nav({ next: { label: 'Stop', enabled: true, danger: true, click: function () { return window.api.stopShare(); } } });
+      if (!state.sending) { $('p-phone').hidden = true; return startPhone(); }
+    }
     else if (id === 'choose') { nav({ back: prev, next: { label: 'Start sharing', enabled: state.files.length > 0, click: startSharing } }); }
     else if (id === 'share') { nav({ next: { label: 'Stop sharing', enabled: true, danger: true, click: function () { return window.api.stopShare(); } } }); }
     else if (id === 'find') {
@@ -195,6 +201,64 @@
     return window.api.add(paths).then(added);
   }));
 
+  /* ------------------------------------------------------------ QR codes for phones */
+  function drawQR(canvas, text) {
+    var ctx = canvas.getContext('2d'); ctx.fillStyle = '#fff'; ctx.fillRect(0, 0, canvas.width, canvas.height);
+    if (!text || typeof qrcode === 'undefined') return;
+    var qr = qrcode(0, 'M'); qr.addData(text); qr.make();
+    var n = qr.getModuleCount(), cell = Math.floor(canvas.width / n), off = Math.floor((canvas.width - cell * n) / 2);
+    ctx.fillStyle = '#000';
+    for (var r = 0; r < n; r++) for (var c = 0; c < n; c++) if (qr.isDark(r, c)) ctx.fillRect(off + c * cell, off + r * cell, cell, cell);
+  }
+
+  /* ------------------------------------------------------------ phone or tablet */
+  var phoneExp = null;
+  function startPhone() {
+    clearError();
+    return window.api.startShare({ phone: true }).then(function (r) {
+      state.sending = true; state.links = r.links; state.phoneIn = {};
+      $('phone-code').textContent = formatCode(r.code);
+      $('phone-dest').textContent = r.dest;
+      var sel = $('phone-pick'); sel.textContent = '';
+      r.links.forEach(function (l, i) { var o = el('option', null, l.ip + (l.name ? ' (' + l.name + ')' : '')); o.value = i; sel.appendChild(o); });
+      sel.hidden = r.links.length < 2;
+      showPhoneLink(0);
+      setPhoneOut(r.files);
+      $('phone-in').textContent = '';
+      $('phone-status').textContent = r.links.length ? 'Waiting for the phone...' : 'No network found. Connect to Wi-Fi first.'; $('phone-status').className = 'status';
+      clearInterval(phoneExp);
+      function left() { var m = Math.max(0, Math.round((r.expiresAt - Date.now()) / 60000)); $('phone-expires').textContent = 'This ends by itself in ' + (m >= 60 ? plural(Math.round(m / 60), 'hour', 'hours') : plural(m, 'minute', 'minutes')) + '. Press Stop when you are done.'; }
+      left(); phoneExp = setInterval(left, 30000);
+      $('p-phone').hidden = false;
+    });
+  }
+  function showPhoneLink(i) {
+    var l = state.links[i];
+    drawQR($('phone-qr'), l ? l.url : '');
+    $('phone-addr').textContent = l ? l.address : '';
+  }
+  $('phone-pick').onchange = function () { showPhoneLink(Number(this.value)); };
+  function setPhoneOut(files) {
+    var ul = $('phone-out'); ul.textContent = '';
+    (files || []).forEach(function (f) { ul.appendChild(fileRow(f, { bar: true })); });
+    $('phone-out-empty').hidden = !!(files && files.length);
+  }
+  $('phone-add').onclick = guard(function () { return window.api.pick('files').then(function (r) { if (r) { state.files = r.files; setPhoneOut(r.files); } }); });
+  $('phone-open').onclick = guard(function () { return window.api.openReceived(); });
+  window.api.on('share:files', function (d) { state.files = d.files; if (state.flow === 'phone') setPhoneOut(d.files); });
+  window.api.on('share:uploads', function (d) {
+    var ul = $('phone-in');
+    d.list.forEach(function (u) {
+      var li = ul.querySelector('li[data-id="' + u.id + '"]');
+      if (!li) { li = fileRow({ id: u.id, name: u.name, size: u.size }, { bar: true }); ul.appendChild(li); }
+      var p = u.size ? Math.min(100, u.received / u.size * 100) : 100;
+      var fill = li.querySelector('.fill'); fill.style.width = (u.done ? 100 : p) + '%'; fill.className = 'fill' + (u.done ? ' ok' : '');
+      li.querySelector('.meta').textContent = size(u.size) + '  ' + (u.done ? 'Saved' : Math.floor(p) + '%');
+    });
+    var done = d.list.filter(function (u) { return u.done; }).length;
+    if (d.list.length) { $('phone-status').textContent = done === d.list.length ? plural(done, 'file', 'files') + ' received from the phone.' : 'Receiving from the phone: ' + done + ' of ' + d.list.length + ' done...'; $('phone-status').className = 'status ' + (done === d.list.length ? 'ok' : ''); }
+  });
+
   /* ------------------------------------------------------------ step 4 (send): sharing */
   var expTimer = null;
   function formatCode(c) { return c.slice(0, 3) + ' ' + c.slice(3); }
@@ -209,6 +273,8 @@
       sel.hidden = r.links.length < 2;
       $('link').value = r.links.length ? r.links[0].url : 'No network found. Connect to Wi-Fi first.';
       $('copy-link').disabled = !r.links.length;
+      $('share-phone').hidden = !r.links.length;
+      if (r.links.length) { drawQR($('share-qr'), r.links[0].url); $('share-addr').textContent = r.links[0].address; }
       var ul = $('live-list'); ul.textContent = ''; r.files.forEach(function (f) { ul.appendChild(fileRow(f, { bar: true })); });
       setSendStatus('Waiting for the other computer...', '');
       clearInterval(expTimer);
@@ -217,20 +283,21 @@
       go('share');
     });
   }
-  $('link-pick').onchange = function () { var l = state.links[Number(this.value)]; if (l) $('link').value = l.url; };
+  $('link-pick').onchange = function () { var l = state.links[Number(this.value)]; if (l) { $('link').value = l.url; drawQR($('share-qr'), l.url); $('share-addr').textContent = l.address; } };
   $('copy-link').onclick = guard(function () { return window.api.copy($('link').value).then(function () { $('copy-link').textContent = 'Copied'; setTimeout(function () { $('copy-link').textContent = 'Copy link'; }, 1800); }); });
   window.api.on('share:ended', function (d) {
-    state.sending = false; clearInterval(expTimer);
+    state.sending = false; clearInterval(expTimer); clearInterval(phoneExp);
     if (state.flow === 'send' && state.step === 'share') go('choose');
+    if (state.flow === 'phone') showHome();
     if (d && d.reason === 'expired') showError('Sharing ended because it was open for too long. Press Start sharing to begin again.');
   });
-  window.api.on('share:client', function (d) { setSendStatus('Connected: ' + d.ip, 'ok'); });
+  window.api.on('share:client', function (d) { setSendStatus('Connected: ' + d.ip, 'ok'); if (state.flow === 'phone') { $('phone-status').textContent = 'Connected to ' + d.ip + '. Use the phone to send or get files.'; $('phone-status').className = 'status ok'; } });
   window.api.on('share:paired', function (d) { setSendStatus('The code was accepted from ' + d.ip + '.', 'ok'); });
   window.api.on('share:wrong-code', function (d) { setSendStatus('A wrong code was typed (' + d.left + ' tries left before this share locks).', 'bad'); });
   window.api.on('share:error', function (d) { showError(d.message); });
   window.api.on('share:progress', function (d) {
     Object.keys(d.sent).forEach(function (id) {
-      var li = document.querySelector('#live-list li[data-id="' + id + '"]'); if (!li) return;
+      var li = document.querySelector('#live-list li[data-id="' + id + '"]') || document.querySelector('#phone-out li[data-id="' + id + '"]'); if (!li) return;
       var f = state.files.find(function (x) { return x.id === id; }); if (!f) return;
       var p = f.size ? Math.min(100, d.sent[id] / f.size * 100) : 100;
       var fill = li.querySelector('.fill'); fill.style.width = p + '%'; fill.className = 'fill' + (p >= 100 ? ' ok' : '');
@@ -348,5 +415,5 @@
     setFiles(i.files);
     window.api.netQuick().then(function (r) { state.net = r.network; });
   });
-  window.__fileShare = { state: state, added: added, setFiles: setFiles, go: go, startFlow: startFlow };       /* handy for tests */
+  window.__fileShare = { state: state, added: added, setFiles: setFiles, go: go, startFlow: startFlow, startPhone: startPhone };       /* handy for tests */
 })();
