@@ -57,7 +57,8 @@
       loop: { on: false, start: 0, end: 8 },
       tracks: [],
       master: { gain: 1, fx: [] },
-      snap: true
+      snap: true,
+      meta: { title: '', artist: '', album: '', genre: '', year: '' }
     };
   }
   function fxDefaults(type) {
@@ -119,7 +120,11 @@
       loop: { on: !!(p.loop && p.loop.on), start: Math.max(0, +(p.loop && p.loop.start) || 0), end: Math.max(0.05, +(p.loop && p.loop.end) || 8) },
       tracks: (p.tracks || []).map(normTrack),
       master: { gain: num(p.master && p.master.gain, 1, 0, 4), fx: ((p.master && p.master.fx) || []).map(normFx).filter(Boolean) },
-      snap: p.snap !== false
+      snap: p.snap !== false,
+      meta: p.meta && typeof p.meta === 'object' ? {
+        title: String(p.meta.title || ''), artist: String(p.meta.artist || ''), album: String(p.meta.album || ''),
+        genre: String(p.meta.genre || ''), year: String(p.meta.year || '')
+      } : { title: '', artist: '', album: '', genre: '', year: '' }
     };
   }
 
@@ -659,7 +664,7 @@
       this.monitor = false;          // hear the input through the track while recording
       this.latencyOffsetMs = 0;      // extra shift for recorded takes, positive moves takes earlier
       this.autosave = true;
-      this.maxUndo = 200;
+      this.maxUndo = 100000;         // undo lasts the whole session (snapshots hold no audio, so they are small)
       this.lastSaved = 0;
       this._ev = new Map();
       this._undo = []; this._redo = [];
@@ -690,6 +695,8 @@
         const AC = window.AudioContext || window.webkitAudioContext;
         if (!AC) { this.emit('error', 'This browser does not support Web Audio, so sound cannot play here.'); return null; }
         try { this.ctx = new AC({ latencyHint: 'interactive' }); } catch (e) { this.ctx = new AC(); }
+        // plugins that run in an AudioWorklet load their code here; until it is ready they pass the sound through
+        if (typeof AM.prepareContext === 'function') { try { const pr = AM.prepareContext(this.ctx); if (pr && pr.catch) pr.catch(() => {}); } catch (e) { /* plugins stay bypassed */ } }
       }
       if (this.ctx.state === 'suspended' && this.ctx.resume) { try { const p = this.ctx.resume(); if (p && p.catch) p.catch(() => {}); } catch (e) { /* not allowed yet */ } }
       return this.ctx;
@@ -1330,7 +1337,7 @@
         if (g.offline && (t.mute || (anySolo && !t.solo) || (g.only && !g.only.has(t.id)))) return;
         t.clips.forEach((c) => {
           const cs = c.start, ce = c.start + c.length;
-          if (c.length <= 0 || ce <= a || cs >= b) return;
+          if (c.length <= 0 || ce <= a || cs >= b || c.mute) return;
           const from = Math.max(a, cs), to = Math.min(b, ce), at = when + (from - a);
           if (c.kind === 'midi') {
             if (t.type !== 'midi' || !AM.Midi || typeof AM.Midi.schedule !== 'function') return;
@@ -1667,6 +1674,7 @@
       const len = Math.max(1, Math.ceil((end - start) * sr));
       let ctx;
       try { ctx = new OAC({ numberOfChannels: 2, length: len, sampleRate: sr }); } catch (e) { ctx = new OAC(2, len, sr); }
+      if (typeof AM.prepareContext === 'function') { try { await AM.prepareContext(ctx); } catch (e) { /* worklet plugins pass the sound through */ } }
       const g = this._buildGraph(ctx, ctx.destination, { offline: true, tracks: opts.tracks || null });
       this._scheduleSegment(g, start, end, 0);
       const buf = await new Promise((res, rej) => {

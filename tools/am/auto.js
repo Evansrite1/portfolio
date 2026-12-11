@@ -155,5 +155,6 @@
       }).catch(function (e) { msg.textContent = (e && e.message) || String(e); }).then(function () { go.disabled = false; });
     };
   }
-  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', build); else build();
+  /* the Auto edit button and window now live in master.js (song details, then clean up and master); this older window is kept for reference */
+  AM.autoEditOldWindow = build;
 })();

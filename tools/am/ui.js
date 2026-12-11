@@ -281,7 +281,12 @@ window.AM = window.AM || {};
       { label: 'Keyboard shortcuts', icon: 'help', key: '?', fn: cmd.help }
     ];
   }
-  var MENUS = { file: fileMenu, edit: editMenu, track: trackMenu, view: viewMenu };
+  /* other parts (pro.js) add their own entries through AMr.ui.menuExtra[name]() */
+  function withExtra(name, list) { var x = AMr.ui.menuExtra && AMr.ui.menuExtra[name]; if (typeof x !== 'function') return list; try { var more = x() || []; return more.length ? list.concat([{ sep: 1 }], more) : list; } catch (e) { console.error(e); return list; } }
+  var MENUS = {
+    file: function () { return withExtra('file', fileMenu()); }, edit: function () { return withExtra('edit', editMenu()); },
+    track: function () { return withExtra('track', trackMenu()); }, view: function () { return withExtra('view', viewMenu()); }
+  };
   document.querySelectorAll('[data-menu]').forEach(function (b) {
     b.addEventListener('click', function () { if (menuBtn === b) { closeMenu(); return; } menuAt(b, MENUS[b.dataset.menu]()); });
     b.addEventListener('mouseenter', function () { if (menuBtn && menuBtn !== b && menuBtn.hasAttribute('data-menu')) menuAt(b, MENUS[b.dataset.menu]()); });
@@ -338,6 +343,8 @@ window.AM = window.AM || {};
   /* ------------------------------------------------------------------ arrange view geometry */
   var vs = $('vs'), lanesW = $('lanesw'), lanes = $('lanes'), ruler = $('ruler'), hs = $('hs'), hsIn = $('hs-in'), ph = $('ph');
   var lctx = lanes.getContext('2d'), rctx = ruler.getContext('2d');
+  /* the timeline draws after the first paint of the page (see the page head), so a cold start shows the studio at once */
+  document.addEventListener('amfonts', function () { redraw(); });
   var W = 600, LH = 200, DPR = 1;
   function viewW() { return W; }
   function xOf(t) { return (t - S.x0) * S.pps; }
@@ -392,6 +399,7 @@ window.AM = window.AM || {};
     return { start: c.start, offset: c.offset || 0, length: c.length, fadeIn: c.fadeIn || 0, fadeOut: c.fadeOut || 0, trackId: trackId, notes: c.notes };
   }
   function draw() {
+    if (window.__amFonts === false) return;
     drawRuler(); drawLanes();
   }
   function drawGrid(ctx, h, forRuler) {
@@ -449,12 +457,14 @@ window.AM = window.AM || {};
       });
     });
     later.forEach(function (x) { var ti = ts.findIndex(function (tt) { return tt.id === x[2].trackId; }); if (ti >= 0) drawClip(c, x[0], x[1], x[2], ti); });
+    if (typeof AMr.ui.onDrawLanes === 'function') { try { c.save(); AMr.ui.onDrawLanes(c, W, LH); } catch (e) { console.error(e); } finally { c.restore(); } }
   }
   function drawClip(c, t, cl, v, ti) {
     var x0 = xOf(v.start), x1 = xOf(v.start + v.length);
     if (x1 < -2 || x0 > W + 2) return;
     var y = ti * TH + 2, h = TH - 5, sel = S.sel.has(cl.id), col = t.color || '#4c8dff';
     var vx0 = Math.max(x0, -2), vx1 = Math.min(x1, W + 2);
+    if (cl.mute) { col = '#6a6a73'; c.globalAlpha = 0.55; }
     c.fillStyle = hexA(col, sel ? 0.34 : 0.22); c.fillRect(vx0, y, vx1 - vx0, h);
     c.fillStyle = hexA(col, sel ? 0.95 : 0.6); c.fillRect(vx0, y, vx1 - vx0, 14);
     var top = y + 15, hh = h - 16;
@@ -470,7 +480,7 @@ window.AM = window.AM || {};
     }
     /* name */
     c.fillStyle = sel ? '#111' : '#fff';
-    var label = (cl.name || (cl.kind === 'midi' ? 'MIDI' : 'Audio')) + (cl.reverse ? '  (reversed)' : '') + (cl.rate && cl.rate !== 1 ? '  x' + (+cl.rate).toFixed(2) : '');
+    var label = (cl.name || (cl.kind === 'midi' ? 'MIDI' : 'Audio')) + (cl.mute ? '  (inactive take)' : '') + (cl.reverse ? '  (reversed)' : '') + (cl.rate && cl.rate !== 1 ? '  x' + (+cl.rate).toFixed(2) : '');
     c.fillText(label, Math.max(x0, 0) + 12, y + 2);
     c.restore();
     /* fade handles at the top corners */
@@ -481,22 +491,25 @@ window.AM = window.AM || {};
     }
     c.strokeStyle = sel ? '#ffffff' : hexA(col, 0.9); c.lineWidth = sel ? 1.5 : 1;
     c.strokeRect(x0 + 0.5, y + 0.5, Math.max(1, x1 - x0 - 1), h - 1); c.lineWidth = 1;
+    c.globalAlpha = 1;
   }
   function peakSpp(sr, rate) { var want = sr * rate / S.pps; return Math.max(16, Math.pow(2, Math.round(Math.log2(Math.max(1, want))))); }
   function drawWave(c, cl, v, x0, x1, top, hh, color) {
     var src = E.sources && E.sources.get ? E.sources.get(cl.srcId) : null;
     if (!src || !src.buffer) { c.fillStyle = '#ff9d96'; c.fillText('Audio missing', Math.max(x0, 0) + 6, top + 4); return; }
     var sr = src.buffer.sampleRate, rate = +cl.rate || 1, spp = peakSpp(sr, rate), pk;
-    try { pk = E.getPeaks(cl.srcId, spp); } catch (e) { return; }
+    if (spp < 256) { pk = fineWave(src.buffer, cl, v, x0, x1, rate); spp = 1; }
+    else { try { pk = E.getPeaks(cl.srcId, spp); } catch (e) { return; } }
     if (!pk || !pk.max) return;
-    var n = pk.max.length, mid = top + hh / 2, amp = hh / 2 * clamp(cl.gain == null ? 1 : +cl.gain, 0, 4);
+    if (!pk.max.length) { c.fillStyle = 'rgba(255,255,255,.45)'; c.fillText('Drawing the waveform...', Math.max(x0, 0) + 6, top + 4); return; }
+    var base = pk.base || 0, n = pk.max.length, mid = top + hh / 2, amp = hh / 2 * clamp(cl.gain == null ? 1 : +cl.gain, 0, 4);
     var from = Math.max(0, Math.floor(x0)), to = Math.min(W, Math.ceil(x1)), k = sr / spp;
     c.fillStyle = color; c.beginPath();
     for (var x = from; x < to; x++) {
       var a0 = (x - x0) / S.pps, a1 = (x + 1 - x0) / S.pps, sA, sB;
       if (cl.reverse) { sA = v.offset + (v.length - a1) * rate; sB = v.offset + (v.length - a0) * rate; }
       else { sA = v.offset + a0 * rate; sB = v.offset + a1 * rate; }
-      var i0 = Math.floor(sA * k), i1 = Math.max(i0 + 1, Math.ceil(sB * k));
+      var i0 = Math.floor(sA * k) - base, i1 = Math.max(i0 + 1, Math.ceil(sB * k) - base);
       if (i1 <= 0 || i0 >= n) continue;
       var mn = 1, mx = -1;
       for (var i = Math.max(0, i0), e = Math.min(n, i1); i < e; i++) { if (pk.min[i] < mn) mn = pk.min[i]; if (pk.max[i] > mx) mx = pk.max[i]; }
@@ -508,6 +521,17 @@ window.AM = window.AM || {};
       c.rect(x, yA, 1, Math.max(1, yB - yA));
     }
     c.fill();
+  }
+  /* zoomed in: only the samples on screen are read, so long files stay smooth */
+  function fineWave(b, cl, v, x0, x1, rate) {
+    var sr = b.sampleRate, n = b.length, from = Math.max(0, Math.floor(x0)), to = Math.min(W, Math.ceil(x1));
+    var a0 = (from - x0) / S.pps, a1 = (to - x0) / S.pps, sA, sB;
+    if (cl.reverse) { sA = v.offset + (v.length - a1) * rate; sB = v.offset + (v.length - a0) * rate; } else { sA = v.offset + a0 * rate; sB = v.offset + a1 * rate; }
+    var i0 = clamp(Math.floor(sA * sr) - 2, 0, n), i1 = clamp(Math.ceil(sB * sr) + 2, i0, n), cnt = i1 - i0;
+    var out = new Float32Array(cnt), nch = b.numberOfChannels, chs = [];
+    for (var ch = 0; ch < nch; ch++) chs.push(b.getChannelData(ch));
+    for (var i = 0; i < cnt; i++) { var s2 = 0; for (var q = 0; q < nch; q++) s2 += chs[q][i0 + i]; out[i] = s2 / nch; }
+    return { min: out, max: out, base: i0 };
   }
   function drawNotes(c, cl, v, x0, x1, top, hh, col) {
     var notes = v.notes || cl.notes || [];
@@ -704,7 +728,7 @@ window.AM = window.AM || {};
       { sep: 1 },
       { label: 'Spectral repair', icon: 'wave', off: !audio, fn: function () { openSpectral(c.id); } },
       { label: 'Open in piano roll', icon: 'keys', off: audio, fn: function () { openPiano(t.id, c.id); } }
-    ]);
+    ].concat((function () { var x = AMr.ui.menuExtra && AMr.ui.menuExtra.clip; if (typeof x !== 'function') return []; try { var m = x(t, c) || []; return m.length ? [{ sep: 1 }].concat(m) : []; } catch (e) { console.error(e); return []; } })()));
   }
   function makeMidiClip(trackId, at) {
     var len = barSec();
@@ -985,6 +1009,7 @@ window.AM = window.AM || {};
   }
   function fmtParam(p, v) {
     v = +v; var u = p.unit || '', st = +p.step || 0.01;
+    if (p.options && p.options[Math.round(v - (p.min || 0))] != null) return String(p.options[Math.round(v - (p.min || 0))]);
     if (/^hz$/i.test(u) && v >= 1000) return (v / 1000).toFixed(v >= 10000 ? 1 : 2) + ' kHz';
     var dec = st >= 1 ? 0 : st >= 0.1 ? 1 : st >= 0.01 ? 2 : 3;
     return v.toFixed(dec) + (u ? ' ' + u : '');
@@ -1010,6 +1035,7 @@ window.AM = window.AM || {};
     if (host.dataset.sig === sig) {
       chain.forEach(function (fx) {
         var u = host.querySelector('[data-fx="' + fx.id + '"]'); if (!u) return;
+        if (u._ui && typeof u._ui.update === 'function') { try { u._ui.update(fx); } catch (e) { console.error(e); } }
         u.querySelectorAll('.pr').forEach(function (row) {
           if (document.activeElement === row._r) return;
           var v = paramValue(fx, row._p); row._r.value = toSlider(row._p, v); row._o.textContent = fmtParam(row._p, v);
@@ -1041,6 +1067,9 @@ window.AM = window.AM || {};
       else (def.params || []).forEach(function (p) {
         body.appendChild(paramRow(p, paramValue(fx, p), function (key, v) { var o = {}; o[key] = v; E.updateFx(target, fx.id, { params: o }); }));
       });
+      if (def && typeof def.ui === 'function') {
+        try { u._ui = def.ui(body, { fx: fx, target: target, engine: E, set: function (o) { E.updateFx(target, fx.id, { params: o }); }, toast: toast }); } catch (e) { console.error(e); }
+      }
       var gr = u.querySelector('.gr');
       gr.addEventListener('dragstart', function (e) { try { e.dataTransfer.setData('text/plain', fx.id); e.dataTransfer.effectAllowed = 'move'; e.dataTransfer.setDragImage(u, 20, 14); } catch (x) {} host._dragFx = fx.id; });
       gr.addEventListener('dragend', function () { host._dragFx = null; host.querySelectorAll('.over').forEach(function (x) { x.classList.remove('over'); }); });
@@ -1507,7 +1536,7 @@ window.AM = window.AM || {};
   $('gate-win').onclick = function () { passGate(false); };
   (function gate() {
     var mm = window.matchMedia ? function (q) { try { return window.matchMedia(q).matches; } catch (e) { return false; } } : function () { return false; };
-    var standalone = mm('(display-mode: standalone)') || mm('(display-mode: fullscreen)') || window.navigator.standalone === true;
+    var standalone = mm('(display-mode: standalone)') || mm('(display-mode: fullscreen)') || window.navigator.standalone === true || location.protocol === 'studio:';
     var seen = false; try { seen = !!sessionStorage.getItem('am_gate'); } catch (e) {}
     var small = (window.innerWidth || 1200) < 900;
     $('gate-phone').hidden = !small;
@@ -1515,6 +1544,16 @@ window.AM = window.AM || {};
     if (!standalone && !seen && !inFull() && !/[?&]nogate=1/.test(location.search)) $('gate').hidden = false;
   })();
   $('small-x').onclick = function () { $('small-banner').hidden = true; store('am_small_ok', true); setTimeout(resize, 0); };
+
+  /* the arrange view, shared with pro.js (selection, takes, punch, plugins) */
+  AMr.ui.view = {
+    xOf: xOf, tOf: tOf, laneAt: laneAt, hit: hit, snapT: snapT, redraw: redraw, resize: resize, localXY: localXY, zoomAt: zoomAt, setPps: function (v, x) { zoomAt(v / S.pps, x == null ? W / 2 : x); },
+    selectTrack: selectTrack, showMenu: showMenu, closeMenu: closeMenu, menuAt: menuAt, toast: toast, say: say, openDlg: openDlg, closeDlg: closeDlg,
+    paramRow: paramRow, busyDlg: busyDlg, fmtSecs: fmtSecs, fmtDb: fmtDb, ic: ic, esc: esc, findClip: findClip, findTrack: findTrack,
+    normalizeClip: normalizeClip, openStretch: openStretch, openRename: openRename, fileBase: fileBase, exportMix: exportMix, renderAll: renderAll,
+    updPlayhead: updPlayhead, updClock: updClock, syncTransport: syncTransport, startTick: startTick, startMeters: startMeters, isTyping: isTyping, anyDialogOpen: anyDialogOpen,
+    get TH() { return TH; }, get W() { return W; }, get LH() { return LH; }, get dragging() { return !!drag; }, lanes: lanes
+  };
 
   applyDock();
   showTab('mixer', true);

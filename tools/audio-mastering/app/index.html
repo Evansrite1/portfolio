@@ -3,10 +3,21 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Audio mastering</title>
+<title>Audio by Evans Large</title>
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#0e0e10">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
+<script>
+/* On a cold start of the browser (or of the desktop app) the first drawing on a canvas waits for the system font list,
+   which can take a few seconds. The timeline canvas therefore draws only after the rest of the studio has painted,
+   so the window appears at once. */
+(function () {
+  window.__amFonts = false;
+  function go() { if (window.__amFonts) return; window.__amFonts = true; document.dispatchEvent(new Event('amfonts')); }
+  window.addEventListener('load', function () { requestAnimationFrame(function () { requestAnimationFrame(function () { setTimeout(go, 0); }); }); });
+  setTimeout(go, 3000);
+})();
+</script>
 <style>
 :root{--bg:#0e0e10;--p:#161618;--h:#1f1f23;--p2:#1b1b1e;--line:#2b2b30;--line2:#3a3a41;--ink:#f1f1f3;--soft:#b6b6bd;--faint:#7c7c85;--acc:#ff5b52;--ok:#2fbf71;--blue:#4c8dff;--amber:#f5a524;--purple:#a56bff;--cyan:#27c4d6;--hw:268px;--th:76px;--dockh:260px}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
@@ -121,13 +132,14 @@ svg.i.xs{width:13px;height:13px}
 .pempty b{color:var(--ink)}
 
 /* mixer */
-.mixer{display:flex;gap:6px;padding:8px;height:100%;align-items:stretch;min-width:min-content}
-.ms{width:96px;flex:none;display:grid;grid-template-rows:auto minmax(0,1fr) auto minmax(60px,2fr) auto auto 4px;gap:4px;background:var(--p2);border:1px solid var(--line);border-radius:8px;padding:5px;min-height:0}
+#pane-mixer{overflow-x:hidden;overflow-y:auto}
+.mixer{display:flex;flex-wrap:wrap;gap:6px;padding:8px;width:100%;min-height:100%;align-items:stretch;align-content:stretch;min-width:0}
+.ms{width:96px;flex:1 1 86px;max-width:96px;min-width:86px;min-height:220px;display:grid;grid-template-rows:auto minmax(0,1fr) auto minmax(60px,2fr) auto auto 4px;gap:4px;background:var(--p2);border:1px solid var(--line);border-radius:8px;padding:5px;min-height:0}
 .ms.sel{border-color:var(--line2);background:#212127}
-.ms.master{width:112px;border-color:#3b2a2a}
+.ms.master{width:112px;max-width:112px;border-color:#3b2a2a}
 .ms .mn{font-size:.72rem;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-align:center}
 .ms .mcol{border-radius:2px;background:var(--c,#555)}
-.slots{display:grid;gap:2px;align-content:start;overflow:auto;min-height:0;background:#141416;border:1px solid var(--line);border-radius:5px;padding:2px}
+.slots{display:grid;grid-template-columns:minmax(0,1fr);gap:2px;align-content:start;overflow-x:hidden;overflow-y:auto;min-height:0;background:#141416;border:1px solid var(--line);border-radius:5px;padding:2px}
 .slot{display:flex;align-items:center;gap:2px;background:var(--p);border-radius:4px;padding:1px 2px;font-size:.64rem}
 .slot.off .sn{color:var(--faint);text-decoration:line-through}
 .slot .sn{flex:1;min-width:0;border:0;background:transparent;text-align:left;padding:1px 2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--ink)}
@@ -243,6 +255,17 @@ dialog::backdrop{background:rgba(0,0,0,.62)}
   .tmeter{display:none}
   .mast{grid-template-columns:1fr}
   .th .pan{width:40px}
+}
+/* phones: nothing may run off the right edge; bars wrap onto more lines instead */
+@media (max-width:640px){
+  :root{--hw:120px}
+  .top{flex-wrap:wrap;row-gap:2px}
+  .tp{row-gap:4px}
+  .tp > *{flex-shrink:1;min-width:0}
+  .banner{flex-wrap:wrap}
+  .banner .sp{white-space:normal}
+  .empty-state{left:0}
+  .empty-state .box{max-width:calc(100vw - 24px);padding:14px 12px;margin:0 12px}
 }
 </style>
 </head>
@@ -511,5 +534,11 @@ dialog::backdrop{background:rgba(0,0,0,.62)}
 <script src="/tools/am/spectral.js"></script>
 <script src="/tools/am/ui.js"></script>
 <script src="/tools/am/auto.js"></script>
+<script src="/tools/am/plugins/host.js"></script>
+<script src="/tools/am/plugins/peq.js"></script>
+<script src="/tools/am/plugins/denoise.js"></script>
+<script src="/tools/am/plugins/pitchfix.js"></script>
+<script src="/tools/am/pro.js"></script>
+<script src="/tools/am/master.js"></script>
 </body>
 </html>
