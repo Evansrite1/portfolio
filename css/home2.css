@@ -127,7 +127,7 @@
   section{padding-left:max(16px,env(safe-area-inset-left));padding-right:max(16px,env(safe-area-inset-right))}
   .efab{right:12px;bottom:12px}
 }
-html,body{overflow-x:hidden}
+html,body{overflow-x:clip}
 
 /* the page that explains what I build */
 .what-i-build{padding:clamp(40px,6vw,80px) 0}
@@ -480,3 +480,14 @@ a.review-src{text-decoration:none}
 .fc-base{flex-direction:row!important;justify-content:space-between;text-align:left}
 footer.foot-contact{padding-bottom:22px}
 .hx-bg .o1{opacity:.14}.hx-bg .o2{opacity:.12}
+
+/* ---------- phone menu: full screen, one link per row, close button always on top ---------- */
+@media (max-width:760px){
+  header.site,header.site.scrolled{-webkit-backdrop-filter:none!important;backdrop-filter:none!important;background:color-mix(in srgb,var(--paper) 96%,transparent)!important;flex-wrap:nowrap!important;align-items:center!important}
+  header.site .mark,header.site .nav-toggle,header.site .theme-toggle,header.site>button{position:relative;z-index:95}
+  header.site nav.site{position:fixed!important;inset:0!important;width:auto!important;height:100dvh;margin:0!important;flex-direction:column!important;flex-wrap:nowrap!important;align-items:stretch!important;justify-content:flex-start;gap:4px!important;padding:88px 24px 28px!important;font-family:var(--font-display,inherit)!important;font-size:1rem!important;visibility:hidden;overflow-y:auto!important;overscroll-behavior:contain;transition:transform .5s var(--ease-expo),visibility 0s .5s}
+  header.site nav.site.open{visibility:visible;transition:transform .5s var(--ease-expo)}
+  header.site nav.site a,header.site.scrolled nav.site a:not(.nav-cta){display:block!important;font-size:1.5rem;padding:14px 4px;color:var(--ink);margin:0}
+  header.site nav.site a::after{display:none}
+  header.site nav.site a.nav-cta{margin-top:18px;text-align:center;padding:16px;font-size:1.1rem;color:var(--accent-ink)}
+}

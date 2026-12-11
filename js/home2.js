@@ -99,7 +99,7 @@
   var tg = document.getElementById('nav-toggle'), nav = document.querySelector('nav.site');
   if (tg && nav) {
     var openIc = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg>', shutIc = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>';
-    var setNav = function (o) { nav.classList.toggle('open', o); tg.setAttribute('aria-expanded', o ? 'true' : 'false'); document.documentElement.style.overflow = o ? 'hidden' : ''; tg.innerHTML = o ? openIc : shutIc; };
+    var setNav = function (o) { nav.classList.toggle('open', o); tg.setAttribute('aria-expanded', o ? 'true' : 'false'); tg.innerHTML = o ? openIc : shutIc; };
     tg.addEventListener('click', function () { setNav(!nav.classList.contains('open')); });
     nav.addEventListener('click', function (e) { if (e.target.closest('a')) setNav(false); });
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape') setNav(false); });
