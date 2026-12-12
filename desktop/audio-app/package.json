@@ -9,7 +9,7 @@
   "private": true,
   "main": "main.js",
   "scripts": {
-    "start": "electron .",
+    "start": "node init && electron .",
     "test": "node --test \"test/*.test.js\"",
     "dist:win": "electron-builder --win --x64 --publish never",
     "dist:mac:arm64": "electron-builder --mac --arm64 --publish never",

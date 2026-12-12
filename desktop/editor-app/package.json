@@ -8,7 +8,7 @@
   "private": true,
   "main": "main.js",
   "scripts": {
-    "start": "electron .",
+    "start": "node init && electron .",
     "dist:win": "node build-web.js && electron-builder --win --x64 --publish never",
     "dist:mac": "node build-web.js && electron-builder --mac --x64 --arm64 --publish never",
     "dist:mac:arm64": "node build-web.js && electron-builder --mac --arm64 --publish never",

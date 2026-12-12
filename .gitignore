@@ -107,3 +107,4 @@ mailer-app/tests/__pycache__/
 
 desktop/presenter-installer/setup/out/
 desktop/presenter-app/web/
+config.bat

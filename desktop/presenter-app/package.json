@@ -8,7 +8,7 @@
   "private": true,
   "main": "main.js",
   "scripts": {
-    "start": "electron .",
+    "start": "node init && electron .",
     "smoke": "electron . --no-sandbox",
     "dist:win": "node build-web.js && electron-builder --win --x64 --publish never",
     "dist:mac": "node build-web.js && electron-builder --mac --x64 --arm64 --publish never",
@@ -111,7 +111,12 @@
       "title": "Presenter"
     },
     "afterPack": "build/afterPack.js",
-    "extraResources": [{ "from": "web", "to": "web" }],
+    "extraResources": [
+      {
+        "from": "web",
+        "to": "web"
+      }
+    ],
     "electronDist": "node_modules/electron/dist",
     "pkg": {
       "installLocation": "/Applications/Evans Large",

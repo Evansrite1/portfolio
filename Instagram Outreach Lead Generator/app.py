@@ -500,6 +500,8 @@ def update_install():
 def make_server():
     """A server object the launcher can start in a thread and shut down."""
     from werkzeug.serving import make_server as ms
+import utils.transport
+import utils.session
     HOME.mkdir(parents=True, exist_ok=True)
     OUT.mkdir(parents=True, exist_ok=True)
     KNOWN_DIRS[0].mkdir(parents=True, exist_ok=True)
